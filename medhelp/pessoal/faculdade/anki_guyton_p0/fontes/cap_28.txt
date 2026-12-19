@@ -1,0 +1,1825 @@
+--- [Pág. 1066] ---
+Conforme o filtrado glomerular adentra os túbulos renais, flui
+sequencialmente através de porções sucessivas do túbulo – túbulo contorcido
+proximal, alça de Henle, túbulo contorcido distal, túbulo coletor e ducto
+coletor – antes de ser excretado na forma de urina. Ao longo desse caminho,
+algumas substâncias são seletivamente reabsorvidas dos túbulos de volta
+para o sangue, enquanto outras são secretadas do sangue para o lúmen dos
+túbulos. Por fim, a urina formada e todas as substâncias nela presentes
+representam a soma desses três processos renais básicos – filtração
+glomerular, reabsorção tubular e secreção tubular:
+Excreção urinária = Filtração glomerular – Reabsorção tubular + Secreção tubular
+Para muitas substâncias, a reabsorção tubular exerce um papel muito
+mais importante do que a secreção na determinação da taxa final de excreção
+urinária. Contudo, a secreção tubular é responsável por quantidades
+significativas de íons potássio, hidrogênio e algumas outras substâncias que
+aparecem na urina.
+A REABSORÇÃO TUBULAR É QUANTITATIVAMENTE GRANDE
+E ALTAMENTE SELETIVA
+
+--- [Pág. 1067] ---
+A Tabela 28.1 demonstra a forma com que os rins depuram diversas
+substâncias que são filtradas livremente e reabsorvidas em taxas variáveis. A
+taxa de filtração de cada substância pode ser calculada da seguinte maneira:
+Filtração = Taxa de filtração glomerular × Concentração plasmática
+Esse cálculo pressupõe que a substância seja filtrada livremente e não
+esteja ligada a proteínas plasmáticas. Por exemplo, se a concentração
+plasmática de glicose for de aproximadamente 1 g/ℓ, a quantidade filtrada
+por dia será cerca de 180 ℓ/dia × 1 g/ ℓ, ou 180 g/dia. Como em geral
+praticamente nenhuma glicose filtrada é excretada, a taxa de reabsorção de
+glicose também será de 180 g/dia.
+Observando-se a Tabela 28.1, dois pontos tornam-se imediatamente
+aparentes. Primeiro, os processos de filtração glomerular e reabsorção
+tubular são quantitativamente grandes comparados à excreção de muitas
+substâncias. Portanto, uma pequena alteração na filtração glomerular ou
+reabsorção tubular tem o potencial de causar mudanças relativamente
+grandes na excreção urinária. Por exemplo, uma redução de 10% na
+reabsorção tubular, de 178,5 para 160,7 ℓ/dia, causará aumento do volume
+urinário de 1,5 para 19,3 ℓ/dia (quase 13 vezes) se a taxa de filtração
+glomerular (TFG) permanecer constante. Na realidade, alterações na
+reabsorção tubular e na filtração glomerular são intimamente coordenadas,
+de forma a evitar flutuações grandes na excreção urinária.
+Tabela 28.1 Taxa de filtração, reabsorção e excreção de diferentes substâncias
+pelos rins.
+Substância
+Quantidadeͅ
+ltrada
+Quantidade
+reabsorvida
+Quantidade
+excretada
+% da cargaͅ
+ltrada que é
+reabsorvida
+Glicose (g/dia)
+180
+180
+0
+100
+Bicarbonato
+4.320
+4.318
+2
+> 99,9
+
+--- [Pág. 1068] ---
+(mEq/dia)
+Sódio (mEq/dia)
+25.560
+25.410
+150
+99,4
+Cloreto
+(mEq/dia)
+19.440
+19.260
+180
+99,1
+Potássio
+(mEq/dia)
+756
+664
+92
+87,8
+Ureia (mEq/dia)
+46,8
+23,4
+23,4
+50
+Creatinina
+(mEq/dia)
+1,8
+0
+1,8
+0
+Segundo, ao contrário da filtração glomerular, que é relativamente não
+seletiva (essencialmente todos os solutos do plasma são filtrados, exceto
+proteínas plasmáticas ou substâncias a elas ligadas), a reabsorção tubular é
+altamente seletiva. Algumas substâncias, como a glicose e os aminoácidos,
+são quase completamente reabsorvidas nos túbulos, de forma que sua
+excreção urinária é essencialmente nula. Muitos íons do plasma, como sódio,
+cloreto e bicarbonato, também são altamente reabsorvidos, embora suas
+taxas de reabsorção e excreção urinária sejam variáveis, dependendo das
+necessidades do organismo. Resíduos do metabolismo, como ureia e
+creatinina, ao contrário, são pouco reabsorvidos nos túbulos e são excretados
+em quantidades relativamente grandes na urina.
+Sendo assim, por meio do controle da reabsorção de diferentes
+substâncias, os rins regulam a excreção de solutos de forma independente
+entre si – uma habilidade essencial ao controle preciso da composição dos
+líquidos corporais. Neste capítulo discutiremos os mecanismos que
+permitem aos rins reabsorver ou secretar seletivamente diferentes
+substâncias em taxas variadas.
+
+--- [Pág. 1069] ---
+A REABSORÇÃO TUBULAR INCLUI MECANISMOS PASSIVOS
+E ATIVOS
+Para que uma substância seja reabsorvida, ela deve primeiro ser transportada
+(1) através das membranas epiteliais tubulares para o líquido intersticial
+renal e, depois, (2) através da membrana capilar tubular de volta para o
+sangue (ver Figura 28.1). Portanto, a reabsorção de água e solutos inclui
+uma série de passos no transporte. A reabsorção através do epitélio tubular
+para o líquido intersticial inclui transporte ativo ou passivo pelos mesmos
+mecanismos básicos discutidos no Capítulo 4 para o transporte através de
+outras membranas celulares do organismo. Por exemplo, a água e os solutos
+podem ser transportados através das membranas celulares (trajeto
+transcelular) ou através dos espaços entre as junções celulares (trajeto
+paracelular ou intercelular). Em seguida, após sua reabsorção através das
+células epiteliais para o líquido intersticial, água e solutos são transportados
+através da parede dos capilares para o sangue, por meio da ultrafiltração
+(fluxo em massa) mediada por forças hidrostáticas e coloidosmóticas.
+Capilares peritubulares comportam-se como as extremidades venosas da
+maioria dos demais capilares porque há uma força resultante de reabsorção
+que move o líquido e os solutos do interstício para o sangue.
+
+--- [Pág. 1070] ---
+Figura 28.1 Reabsorção da água e solutos filtrados no lúmen tubular através das
+células epiteliais e interstício até o sangue. Solutos são transportados através das
+células (trajeto transcelular) por difusão passiva ou transporte ativo, ou entre as
+células (trajeto paracelular ou intercelular) por difusão. A água é transportada
+através das células e entre as células tubulares por osmose. O transporte de água
+e solutos do líquido intersticial para os capilares peritubulares ocorre por meio de
+ultrafiltração (fluxo em massa).
+TRANSPORTE ATIVO
+O transporte ativo pode mover um soluto contra seu gradiente eletroquímico;
+isso requer energia derivada do metabolismo. O transporte ligado
+diretamente a uma fonte de energia, como a hidrólise de trifosfato de
+adenosina (ATP), denomina-se transporte ativo primário. Um exemplo desse
+mecanismo é a bomba de sódio e potássio ATPase, ou bomba Na+-K+
+ATPase, que funciona ao longo da maior parte dos túbulos renais. O
+transporte associado indiretamente a uma fonte de energia, como aquele
+
+--- [Pág. 1071] ---
+causado por um gradiente iônico, denomina-se transporte ativo secundário.
+A reabsorção de glicose pelos túbulos renais é um exemplo de transporte
+ativo secundário. Embora os solutos possam ser reabsorvidos por
+mecanismos tubulares ativos e/ou passivos, a água sempre é reabsorvida
+passivamente através da membrana epitelial dos túbulos pelo processo de
+osmose.
+Solutos podem ser transportados através de ou entre as células
+epiteliais. As células tubulares renais, assim como outras células epiteliais,
+são mantidas unidas por junções comunicantes. Os espaços intercelulares
+laterais situam-se atrás das junções comunicantes e separam as células
+epiteliais do túbulo. Solutos podem ser reabsorvidos ou secretados através
+das células pelo trajeto transcelular ou entre as células, movendo-se através
+das junções comunicantes e espaços intercelulares, pelo trajeto paracelular.
+O sódio é uma substância que se move pelas duas vias, embora sua maior
+parte seja transportada pelo trajeto transcelular. Em alguns segmentos dos
+néfrons, especialmente no túbulo proximal, a água também é reabsorvida por
+meio do trajeto paracelular, sendo as substâncias nela diluídas, em especial
+os íons potássio, magnésio e cloreto, carreadas juntamente com o líquido
+absorvido entre as células.
+Transporte ativo primário através da membrana tubular ligado à
+hidrólise de trifosfato de adenosina. A importância especial do
+transporte ativo primário é sua capacidade de mover solutos contra um
+gradiente eletroquímico. A energia desse transporte ativo provém da
+hidrólise de ATP por meio da ATPase de membrana, que também é um
+componente do mecanismo transportador que liga e move solutos através das
+membranas celulares. Os transportadores ativos primários conhecidos dos
+rins incluem as bombas Na+-K+ ATPase, hidrogênio ATPase, hidrogênio-
+potássio ATPase e cálcio ATPase.
+Um bom exemplo de um sistema de transporte ativo primário é a
+reabsorção de íons sódio através da membrana tubular proximal, conforme
+demonstrado na Figura 28.2. Dos lados basolaterais da célula epitelial
+
+--- [Pág. 1072] ---
+tubular, a membrana celular possui um extenso sistema Na+-K+ ATPase que
+hidrolisa ATP e utiliza a energia liberada para transportar íons sódio para
+fora da célula até o interstício. Ao mesmo tempo, o potássio é transportado
+do interstício para dentro da célula. A operação dessa bomba iônica mantém
+nível baixo de sódio e alto de potássio intracelular, gerando uma carga
+negativa de aproximadamente –70 mV dentro da célula. O bombeamento
+ativo de sódio para fora da célula através da membrana basolateral favorece
+a difusão passiva de sódio através da membrana luminal da célula, do lúmen
+para a célula, por dois motivos: (1) existe um gradiente de concentração que
+favorece a difusão de sódio para a célula porque sua concentração
+intracelular é baixa (12 mEq/ℓ) e a concentração tubular é alta (140 mEq/ℓ);
+e (2) o potencial intracelular negativo de –70 mV atrai íons positivos de
+sódio do lúmen tubular para a célula.
+Figura 28.2 Mecanismo básico de transporte ativo de sódio através da célula
+epitelial tubular. A bomba de sódio e potássio transporta sódio do interior da célula
+através da membrana basolateral, criando uma baixa concentração intracelular de
+sódio e potencial elétrico intracelular negativo. Essa baixa concentração e o
+
+--- [Pág. 1073] ---
+1.
+2.
+3.
+potencial negativo causam difusão de íons sódio do lúmen tubular para a célula
+através da borda em escova.
+A reabsorção ativa de sódio pela bomba Na+-K+ ATPase ocorre na
+maioria das porções do túbulo. Em algumas partes do néfron, há também
+condições para mover grandes quantidades de sódio para dentro da célula.
+No túbulo proximal, existe uma extensa borda em escova do lado luminal da
+membrana (o lado voltado para o lúmen tubular) que multiplica sua área de
+superfície em cerca de 20 vezes. Também há proteínas carreadoras que se
+ligam a íons sódio na superfície luminal da membrana e os liberam dentro da
+célula, proporcionando difusão facilitada de sódio através da membrana para
+o interior da célula. Essas proteínas carreadoras também são importantes
+para o transporte ativo secundário de outras substâncias, como a glicose e
+aminoácidos, conforme será discutido adiante.
+Portanto, a reabsorção final de íons sódio do lúmen do túbulo para o
+sangue envolve pelo menos três passos:
+O sódio se difunde através da membrana luminal (também denominada
+membrana apical) para a célula segundo um gradiente eletroquímico
+estabelecido pela bomba Na+-K+ ATPase do lado basolateral da
+membrana.
+O sódio é transportado através da membrana basolateral pela bomba
+Na+-K+ ATPase contra um gradiente eletroquímico.
+Sódio, água e outras substâncias são reabsorvidos do líquido intersticial
+para os capilares peritubulares por meio de ultrafiltração, um processo
+passivo 
+gerado 
+pelos 
+gradientes 
+de 
+pressão 
+hidrostática 
+e
+coloidosmótica.
+Reabsorção ativa secundária através da membrana tubular. No
+transporte ativo secundário, duas ou mais substâncias interagem com uma
+proteína de membrana específica (proteína carreadora) e são transportadas
+juntas através da membrana. Conforme uma das substâncias (p. ex., o sódio)
+
+--- [Pág. 1074] ---
+se difunde segundo seu gradiente eletroquímico, a energia liberada é
+utilizada para conduzir outra substância (p. ex., a glicose) contra seu
+gradiente eletroquímico. Ou seja, o transporte ativo secundário não requer
+energia diretamente do ATP ou outras fontes de alto teor energético de
+fosfato. A fonte direta provém da energia liberada pela difusão facilitada
+simultânea de outra substância transportada segundo seu gradiente
+eletroquímico.
+A Figura 28.3 demonstra o transporte ativo secundário de glicose e
+aminoácidos no túbulo proximal. Em ambos os casos, proteínas carreadoras
+específicas presentes na borda em escova combinam-se com um íon sódio e
+uma molécula de aminoácido ou glicose ao mesmo tempo. Esses
+mecanismos de transporte são tão eficientes que removem praticamente toda
+a glicose e aminoácido do lúmen tubular. Após sua entrada na célula, a
+glicose e os aminoácidos saem através das membranas basolaterais por meio
+da difusão gerada pelas altas concentrações dessas moléculas na célula e
+facilitada por proteínas transportadoras específicas.
+Transportadores de sódio e glicose (SGLT2 e SGLT1) encontram-se
+localizados na borda em escova das células tubulares proximais e carreiam a
+glicose para dentro do citoplasma contra um gradiente de concentração,
+conforme descrito anteriormente. Aproximadamente 90% da glicose filtrada
+é reabsorvida pelo SGLT2 na porção inicial do túbulo proximal (segmento
+S1) e os 10% restantes são transportados pelo SGLT2 nos segmentos finais
+do túbulo proximal. Do lado basolateral da membrana, a glicose difunde-se
+para fora da célula até os espaços intersticiais com auxílio de
+transportadores de glicose – GLUT2 no segmento S1 e GLUT1 na porção
+final (segmento S3) do túbulo proximal.
+Ainda que o transporte de glicose contra o gradiente químico não utilize
+diretamente ATP, sua reabsorção depende da energia gasta pela bomba Na+-
+K+ ATPase presente na membrana basolateral. Graças à atividade dessa
+bomba, mantém-se um gradiente eletroquímico para difusão facilitada de
+sódio através da membrana luminal, sendo essa difusão de sódio a favor da
+
+--- [Pág. 1075] ---
+corrente para dentro da célula responsável pela energia do transporte
+simultâneo de glicose contra a corrente na membrana luminal. Portanto,
+refere-se a essa reabsorção de glicose como sendo um transporte ativo
+secundário porque a glicose é reabsorvida contra um gradiente
+eletroquímico, mas de forma secundária ao transporte ativo primário de
+sódio.
+Figura 28.3 Mecanismos de transporte ativo secundários. A célula superior
+demonstra o cotransporte da glicose e aminoácidos juntamente com íons sódio
+através do lado apical das células epiteliais tubulares, seguido de difusão
+facilitada através das membranas basolaterais. A célula inferior demonstra o
+contratransporte de íons hidrogênio do interior da célula através da membrana
+apical para dentro do lúmen tubular. O movimento de íons sódio para dentro da
+
+--- [Pág. 1076] ---
+célula, segundo o gradiente eletroquímico estabelecido pela bomba de sódio e
+potássio da membrana basolateral, proporciona energia para o transporte de íons
+hidrogênio da célula para o lúmen tubular. ATP: trifosfato de adenosina; NHE:
+trocador de sódio e hidrogênio; SGLT: cotransportador de sódio e glicose; GLUT:
+transportador de glicose.
+Outro ponto importante é que se diz que uma substância é submetida a
+transporte ativo quando ao menos um dos passos de sua reabsorção envolver
+transporte primário ou secundário, mesmo se outros passos do processo
+forem passivos. Para a reabsorção da glicose, ocorre transporte ativo
+secundário na membrana luminal, porém difusão facilitada passiva na
+membrana basolateral e entrada passiva no fluxo predominante dos capilares
+peritubulares.
+Secreção ativa secundária nos túbulos. Algumas substâncias são
+secretadas nos túbulos por transporte ativo secundário, que em geral envolve
+contratransporte dessa substância com íons sódio. No contratransporte, a
+energia liberada do movimento de uma das substâncias (p. ex., íons sódio) a
+favor da corrente possibilita o movimento de uma segunda substância no
+sentido oposto, contra a corrente.
+Um exemplo de contratransporte, demonstrado na Figura 28.3, é a
+secreção ativa de íons hidrogênio associada à reabsorção de sódio na
+membrana luminal do túbulo proximal. Nesse caso, a entrada de sódio na
+célula combina-se com a saída de hidrogênio da célula por meio do
+contratransporte de sódio-hidrogênio. Esse transporte é mediado por uma
+proteína específica (trocador de sódio-hidrogênio) presente na borda em
+escova da membrana luminal. Conforme o sódio é carreado para o interior
+da célula, íons hidrogênio são forçados na direção oposta para o lúmen
+tubular. Os princípios básicos do transporte ativo primário e secundário são
+discutidos no Capítulo 4.
+A pinocitose é um mecanismo de transporte ativo para a
+reabsorção de proteínas. Algumas partes do túbulo, especialmente do
+túbulo proximal, reabsorvem grandes moléculas como proteínas por meio da
+
+--- [Pág. 1077] ---
+pinocitose, um tipo de endocitose. Nesse processo, a proteína liga-se à borda
+em escova da membrana luminal e essa porção da membrana se invagina
+para o interior da célula até que se destaque completamente, formando uma
+vesícula que contém a proteína. Uma vez dentro da célula, a proteína é
+digerida a seus aminoácidos constituintes, os quais são reabsorvidos através
+da membrana basolateral para o líquido intersticial. Como a pinocitose
+requer energia, é considerada uma forma de transporte ativo.
+Transporte máximo de substâncias que são reabsorvidas
+ativamente. Para a maior parte das substâncias reabsorvidas ou secretadas
+ativamente, existe um limite na taxa com que o soluto pode ser transportado,
+que é geralmente chamado de transporte máximo. Esse limite se deve à
+saturação dos sistemas específicos de transporte envolvidos quando a
+quantidade do soluto que chega ao túbulo (denominada carga tubular)
+excede a capacidade das proteínas carreadoras e enzimas específicas
+envolvidas no processo de transporte.
+O sistema de transporte da glicose no túbulo proximal é um bom
+exemplo. Normalmente, não se encontram níveis mensuráveis de glicose na
+urina porque essencialmente toda a glicose filtrada é reabsorvida no túbulo
+proximal. Contudo, quando a carga filtrada excede a capacidade tubular de
+reabsorção da glicose, ocorre excreção urinária de glicose.
+No humano adulto, o transporte máximo da glicose situa-se em torno de
+375 mg/min, ao passo que sua carga filtrada é de apenas cerca de 125
+mg/min (TFG × glicose plasmática = 125 mℓ/min × 1 mg/mℓ). Com grandes
+aumentos na TFG e/ou na concentração de glicose plasmática que cursam
+com aumento da carga filtrada de glicose acima de 375 mg/min, o excedente
+filtrado não é reabsorvido e passa para a urina.
+A Figura 28.4 demonstra a relação entre a concentração plasmática de
+glicose, carga filtrada de glicose, transporte máximo para glicose e taxa de
+perda na urina. Observe que, quando a concentração plasmática de glicose é
+de 100 mg/100 mℓ e sua carga filtrada está normal (125 mg/min), não há
+perda de glicose na urina. Contudo, quando a concentração plasmática da
+
+--- [Pág. 1078] ---
+glicose se eleva para cerca de 200 mg/100 mℓ, aumentando a carga filtrada
+para cerca de 250 mg/min, uma pequena quantidade de glicose começa a
+aparecer na urina. Esse ponto recebe o nome de limiar renal para glicose.
+Note que essa presença de glicose na urina (no limiar) ocorre antes de ser
+atingido o transporte máximo. Uma razão para a diferença entre limiar e
+transporte máximo é que nem todos os néfrons apresentam o mesmo
+transporte máximo para glicose e, portanto, alguns começam a excretar
+glicose antes que outros tenham atingido seu transporte máximo. O
+transporte máximo médio para os rins, que normalmente gira em torno de
+375 mg/min, é alcançado quando todos os néfrons atingiram sua capacidade
+máxima de reabsorção de glicose.
+Figura 28.4 Relações entre a carga de glicose filtrada, taxa de reabsorção de
+glicose pelos túbulos renais e taxa de excreção de glicose na urina. O transporte
+máximo é a taxa máxima com que a glicose pode ser reabsorvida a partir dos
+
+--- [Pág. 1079] ---
+túbulos. O limiar renal para a glicose refere-se à carga de glicose filtrada a partir
+da qual se inicia sua excreção na urina.
+A glicose plasmática de um indivíduo saudável quase nunca se torna
+alta o suficiente para causar sua excreção na urina, mesmo após uma
+refeição. Todavia, no diabetes melito não controlado, a concentração
+plasmática de glicose pode chegar a níveis altos, fazendo com que a carga
+filtrada de glicose exceda o transporte máximo e resulte em sua excreção na
+urina. Alguns dos transportes máximos importantes para substâncias com
+reabsorção ativa pelos túbulos são demonstrados a seguir.
+ 
+Substância
+Transporte máximo
+Glicose
+375 mg/min
+Fosfato
+0,10 mmol/min
+Sulfato
+0,06 mmol/min
+Aminoácidos
+1,5 mmol/min
+Urato
+15 mg/min
+Lactato
+75 mg/min
+Proteínas plasmáticas
+30 mg/min
+Transporte máximo para substâncias com secreção ativa.
+Substâncias que sofrem secreção ativa também exibem transporte máximo,
+como segue:
+ 
+Substância
+Transporte máximo
+Creatinina
+16 mg/min
+
+--- [Pág. 1080] ---
+Ácido paramino-hipúrico (PAH)
+80 mg/min
+Substâncias que são transportadas ativamente, mas não
+apresentam transporte máximo. O motivo de solutos que são
+transportados ativamente em geral apresentarem transporte máximo é que o
+sistema de transporte se torna saturado conforme aumenta a carga tubular do
+soluto. Algumas substâncias que sofrem reabsorção ativa não apresentam
+transporte máximo porque sua taxa de transporte é determinada por outros
+fatores: (1) o gradiente eletroquímico para difusão da substância através da
+membrana; (2) a permeabilidade da membrana para a substância; e (3) o
+tempo durante o qual o líquido contendo essa substância permanece dentro
+do túbulo. O transporte desse tipo é denominado transporte gradiente-tempo
+porque a taxa de transporte depende do gradiente eletroquímico e do tempo
+durante o qual a substância permanece no túbulo, o que, por sua vez,
+depende do fluxo tubular.
+Um exemplo de transporte gradiente-tempo é a reabsorção de sódio no
+túbulo proximal, onde a capacidade máxima de transporte da bomba Na+-K+
+ATPase da membrana basolateral é geralmente maior que a real taxa
+resultante de reabsorção de sódio, visto que uma grande quantidade de sódio
+transportado para fora da célula extravasa de volta para o lúmen tubular
+através das junções nas células epiteliais. A taxa com que ocorre esse
+retroescoamento depende (1) da permeabilidade das junções comunicantes; e
+(2) das forças físicas intersticiais, que determinam a taxa do fluxo
+predominante de reabsorção a partir do líquido intersticial para os capilares
+peritubulares. Portanto, o transporte de sódio nos túbulos proximais obedece,
+principalmente, a princípios de transporte gradiente-tempo em vez de
+características de transporte máximo tubular. Essa observação significa que,
+quanto maior for a concentração de sódio nos túbulos proximais, tanto maior
+será sua taxa de reabsorção. Ademais, quanto mais lento for o fluxo do
+líquido tubular, maior a porcentagem de sódio disponível para ser
+reabsorvido nos túbulos proximais.
+
+--- [Pág. 1081] ---
+Nas porções mais distais do néfron, as células epiteliais possuem
+junções muito mais firmes e transportam quantidades muito menores de
+sódio. Nesses segmentos, a reabsorção de sódio apresenta transporte máximo
+similar ao de outras substâncias de transporte ativo. Esse transporte máximo
+pode ainda ser aumentado por alguns hormônios, como a aldosterona.
+REABSORÇÃO PASSIVA DE ÁGUA POR OSMOSE
+ASSOCIADA PRINCIPALMENTE À REABSORÇÃO DE
+SÓDIO
+Quando solutos são transportados para fora do túbulo por transporte ativo
+primário ou secundário, suas concentrações tendem a cair dentro do túbulo
+enquanto se elevam no interstício renal. Esse fenômeno gera uma diferença
+de concentração que provoca osmose de água na mesma direção dos solutos
+transportados, do lúmen tubular para o interstício renal. Algumas partes do
+túbulo, em especial o túbulo proximal, são altamente permeáveis à água,
+ocorrendo reabsorção de água tão rapidamente que resta somente um
+pequeno gradiente de concentração para solutos através da membrana.
+Uma grande parte do fluxo osmótico de água dos túbulos proximais
+ocorre através de canais de água (aquaporinas) presentes na membrana
+celular, bem como através das junções comunicantes entre as células
+epiteliais. Conforme denotado anteriormente, as junções entre as células não
+são tão firmes, pois permitem significativa difusão de água e íons menores.
+Essa condição é especialmente verdadeira nos túbulos proximais, que
+apresentam alta permeabilidade à água e permeabilidade menor – porém
+significativa – à maioria dos íons, como sódio, cloreto, potássio, cálcio e
+magnésio.
+A água que se move através das junções comunicantes por osmose
+também carreia consigo alguns solutos, processo denominado arrasto por
+solvente. Ademais, como a reabsorção de água, solutos orgânicos e íons
+
+--- [Pág. 1082] ---
+ocorre juntamente com a reabsorção de sódio, alterações nessa reabsorção
+influenciam significativamente a reabsorção da água e muitos outros solutos.
+Nas porções mais distais do néfron e início da alça de Henle até o
+túbulo coletor, as junções comunicantes tornam-se muito menos permeáveis
+à água e aos solutos e as células epiteliais também apresentam grande
+redução em sua área de superfície de membrana. Portanto, a água já não se
+move facilmente através das junções comunicantes da membrana tubular por
+osmose. Contudo, o hormônio antidiurético (ADH) pode aumentar
+sobremaneira a permeabilidade dos túbulos distais e túbulos coletores à
+água.
+Desse modo, o movimento da água através do epitélio tubular pode
+ocorrer somente se a membrana for permeável a ela, não importa qual a
+magnitude do gradiente osmótico. No túbulo proximal e segmento
+descendente da alça de Henle, a permeabilidade à água sempre é alta e ela
+sempre é altamente reabsorvida até atingir o equilíbrio osmótico com o
+líquido intersticial circunjacente. Essa alta permeabilidade se deve à
+abundante expressão do canal de água aquaporina-1 (AQP-1) nas
+membranas apical e basolateral. No segmento ascendente da alça de Henle, a
+permeabilidade à água sempre é baixa, ou seja, quase nenhuma água é
+reabsorvida apesar do alto gradiente osmótico. Já a permeabilidade nas
+porções distais dos túbulos – túbulos distais, túbulos coletores e ductos
+coletores – ocorre através das aquaporinas, podendo ser alta ou baixa,
+dependendo da presença ou ausência de ADH.
+REABSORÇÃO DE CLORO, UREIA E OUTROS
+SOLUTOS POR DIFUSÃO PASSIVA
+Quando o sódio é reabsorvido através da célula epitelial tubular, íons
+negativos, como cloreto, são transportados com ele em virtude dos seus
+potenciais elétricos. Ou seja, o transporte de íons sódio com carga positiva
+para fora do lúmen deixa este último carregado negativamente comparado ao
+
+--- [Pág. 1083] ---
+líquido intersticial, causando a difusão passiva de íons cloreto através do
+trajeto paracelular. Há ainda reabsorção adicional de íons cloreto decorrente
+de um gradiente de concentração que se desenvolve quando a água é
+reabsorvida do túbulo por osmose, o que concentra íons cloreto no lúmen
+tubular (ver Figura 28.5). Portanto, a reabsorção ativa de sódio está
+intimamente relacionada a uma reabsorção passiva de cloreto por meio de
+um potencial elétrico e um gradiente de concentração de cloreto.
+Íons cloreto também podem ser reabsorvidos por transporte ativo
+secundário. O mais importante dos processos de transporte ativo secundário
+para reabsorção de cloreto envolve o cotransporte com sódio através da
+membrana luminal.
+A ureia também sofre reabsorção passiva no túbulo, porém em grau
+muito menor que os íons cloreto. Conforme a água é reabsorvida dos túbulos
+(por osmose combinada à reabsorção de sódio), a concentração de ureia do
+lúmen tubular aumenta (ver Figura 28.5). Isso cria um gradiente de
+concentração que favorece a reabsorção de ureia. Contudo, a ureia não
+transpõe o túbulo tão rapidamente quanto a água. Em algumas partes do
+néfron, especialmente no ducto coletor medular mais interno, a reabsorção
+passiva de ureia é facilitada por transportadores de ureia específicos. Ainda
+assim, somente cerca de metade da ureia filtrada nos capilares glomerulares
+é reabsorvida nos túbulos. O remanescente permanece na urina, permitindo
+que os rins excretem grandes quantidades desse resíduo do metabolismo. Em
+mamíferos, mais de 90% do nitrogênio residual, gerado principalmente no
+fígado como um produto do metabolismo proteico, é normalmente excretado
+pelos rins na forma de ureia.
+
+--- [Pág. 1084] ---
+Figura 28.5 Mecanismos por meio dos quais a reabsorção de água, cloreto e
+ureia se equilibra com a reabsorção de sódio.
+Outro resíduo metabólico, a creatinina, é uma molécula ainda maior que
+a ureia, essencialmente impermeante à membrana tubular. Portanto, quase
+nenhuma creatinina filtrada sofre reabsorção, de forma que praticamente
+toda a quantidade filtrada pelos glomérulos é excretada na urina.
+REABSORÇÃO E SECREÇÃO AO LONGO DAS DIFERENTES
+PARTES DO NÉFRON
+Nas seções anteriores, discutimos os princípios básicos pelos quais a água e
+os solutos são transportados através da membrana tubular. Com essas
+generalizações 
+em 
+mente, 
+podemos 
+agora 
+discutir 
+as 
+diferentes
+características de segmentos tubulares individuais que lhes permitem
+desempenhar funções específicas. Somente as funções de transporte tubular
+quantitativamente mais importantes serão discutidas, especialmente a forma
+como se relacionam à reabsorção do sódio, do cloreto e da água. Nos
+
+--- [Pág. 1085] ---
+capítulos subsequentes, serão discutidas a reabsorção e a secreção de outras
+substâncias em diferentes partes do sistema tubular.
+REABSORÇÃO TUBULAR PROXIMAL
+Normalmente, cerca de 65% da carga filtrada de sódio e água, bem como
+uma pequena porcentagem do cloreto filtrado, são reabsorvidos no túbulo
+proximal antes que o filtrado adentre a alça de Henle. Essas porcentagens
+podem ser aumentadas ou diminuídas em diferentes condições fisiológicas,
+conforme será discutido adiante.
+Os túbulos proximais têm alta capacidade de reabsorção ativa e
+passiva. A alta capacidade do túbulo proximal para reabsorção resulta de
+suas características celulares especiais, conforme demonstrado na Figura
+28.6. As células epiteliais do túbulo proximal são altamente metabólicas e
+possuem alto número de mitocôndrias para sustentar intensos processos de
+transporte ativo. Ademais, células tubulares proximais apresentam uma
+longa borda em escova do lado luminal (apical) da membrana, bem como
+um extenso labirinto de canais intercelulares e basais que, juntos,
+proporcionam uma ampla área de superfície de membrana dos lados luminal
+e basolateral do epitélio para o transporte rápido de íons sódio e outras
+substâncias.
+
+--- [Pág. 1086] ---
+Figura 28.6 Características da ultraestrutura celular e transporte primário do
+túbulo proximal. Os túbulos proximais reabsorvem cerca de 65% do sódio, cloreto,
+bicarbonato e potássio filtrados, além de essencialmente toda a glicose e
+aminoácidos filtrados. Também secretam ácidos e bases orgânicos e íons
+hidrogênio para o lúmen tubular.
+A extensa superfície da membrana da borda em escova epitelial
+também é repleta de moléculas de proteína carreadoras que transportam uma
+grande parte dos íons sódio através da membrana luminal por meio do
+mecanismo de cotransporte com múltiplos nutrientes, como aminoácidos e
+glicose. O sódio adicional é transportado do lúmen tubular até a célula por
+meio de mecanismos de contratransporte que reabsorvem sódio enquanto
+secretam outras substâncias, especialmente íons hidrogênio. Conforme
+discutido no Capítulo 31, a secreção de íons hidrogênio no lúmen tubular é
+um passo importante na remoção de íons bicarbonato do túbulo (por meio da
+combinação de H+ com HCO3
+– para formar H2CO3 que, por sua vez, se
+dissocia em H2O e CO2).
+Embora a bomba Na+-K+ ATPase forneça a maior força de reabsorção
+de sódio, cloreto e água ao longo do túbulo proximal, há algumas diferenças
+
+--- [Pág. 1087] ---
+nos mecanismos pelos quais sódio e cloreto são transportados através do
+lado luminal das porções inicial e final da membrana tubular proximal.
+Na primeira metade do túbulo proximal, o sódio é reabsorvido por meio
+de cotransporte juntamente com glicose, aminoácidos e outros solutos.
+Todavia, na segunda metade do túbulo proximal, resta pouca glicose e
+aminoácidos para serem reabsorvidos. Nesse local, é principalmente o
+cloreto que sofre reabsorção com o sódio. A segunda metade do túbulo
+proximal apresenta concentração relativamente alta de cloreto (cerca de 140
+mEq/ℓ) comparada à porção inicial (cerca de 105 mEq/ℓ) porque, quando o
+sódio é reabsorvido, carreia consigo preferencialmente glicose, bicarbonato e
+íons orgânicos no início do túbulo proximal, deixando para trás uma solução
+com maior concentração de cloreto. Na segunda metade do túbulo proximal
+a alta concentração de cloreto favorece a difusão desse íon a partir do lúmen
+tubular através das junções intercelulares até o líquido intersticial renal.
+Quantidades menores de cloreto podem também ser reabsorvidas através de
+canais específicos de cloreto na membrana da célula tubular renal.
+Concentrações de solutos ao longo dos túbulos proximais. A
+Figura 28.7 resume as alterações na concentração de diversos solutos ao
+longo do túbulo proximal. Embora a quantidade de sódio do líquido tubular
+diminua drasticamente ao longo do túbulo proximal (bem como a
+osmolaridade total), a concentração de sódio permanece relativamente
+constante em virtude da permeabilidade dos túbulos proximais à água, que é
+alta ao ponto de manter a reabsorção de água no mesmo ritmo da reabsorção
+de sódio. Certos solutos orgânicos, como glicose, aminoácidos e
+bicarbonato, são reabsorvidos mais prontamente que a água, o que reduz
+significativamente suas concentrações ao longo do túbulo proximal. A
+concentração total de solutos, refletida pela osmolaridade, permanece
+essencialmente a mesma ao longo desse túbulo, visto que essa parte do
+néfron é extremamente permeável à água.
+
+--- [Pág. 1088] ---
+Figura 28.7 Alterações nas concentrações de diferentes substâncias do líquido
+tubular ao longo do túbulo contorcido proximal, comparadas às concentrações das
+mesmas substâncias no plasma e filtrado glomerular. O valor de 1,0 indica que a
+concentração da substância no líquido tubular é igual à sua concentração no
+plasma. Valores abaixo de 1,0 indicam que a substância é reabsorvida em maior
+proporção que a água, ao passo que valores acima de 1,0 indicam que a
+substância é reabsorvida em menor proporção que a água, ou que é secretada
+para os túbulos.
+Secreção de ácidos e bases orgânicas pelos túbulos proximais.
+O túbulo proximal também é um importante sítio de secreção de ácidos e
+bases orgânicas, como sais biliares, oxalato, urato e catecolaminas. Muitas
+dessas substâncias são produtos do metabolismo que devem ser rapidamente
+removidas do organismo. A secreção dessas substâncias no túbulo proximal,
+somada à sua filtração para dentro desse túbulo pelos capilares
+
+--- [Pág. 1089] ---
+glomerulares, combinadas à quase ausência de reabsorção pelos túbulos,
+contribuem para sua rápida excreção urinária.
+Juntamente com resíduos do metabolismo, os rins secretam muitos
+fármacos ou toxinas potencialmente nocivas para dentro dos túbulos,
+depurando rapidamente essas substâncias do sangue. No caso de alguns
+fármacos, como a penicilina e os salicilatos, o rápido clearance (depuração)
+pelos rins constitui um desafio na manutenção de sua concentração
+terapêutica efetiva.
+Outro composto que é rapidamente secretado pelos túbulos proximais é
+o ácido paramino-hipúrico (PAH). O PAH é secretado tão rapidamente que
+um indivíduo mediano pode depurar cerca de 90% do PAH plasmático que
+flui pelos rins, excretando-o na urina. Por essa razão, a taxa de clearance do
+PAH pode ser utilizada para estimar o fluxo plasmático renal (FPR),
+conforme discutido mais adiante.
+TRANSPORTE DE SOLUTOS E ÁGUA NA ALÇA DE
+HENLE
+A alça de Henle é composta por três segmentos de função distinta – o
+segmento descendente delgado, o segmento ascendente delgado e o
+segmento ascendente espesso. Os segmentos delgados descendente e
+ascendente, conforme seus nomes já indicam, possuem membranas epiteliais
+delgadas sem borda em escova, poucas mitocôndrias e níveis mínimos de
+atividade metabólica (ver Figura 28.8).
+A porção descendente do segmento delgado é altamente permeável à
+água e moderadamente permeável à maioria dos solutos, incluindo ureia e
+sódio. A função desse segmento do néfron é, principalmente, permitir a
+simples difusão de substâncias através de suas paredes. Cerca de 20% da
+água filtrada é reabsorvida na alça de Henle, sendo que quase toda essa
+reabsorção ocorre no segmento descendente delgado. O segmento
+ascendente, tanto sua porção delgada quanto a espessa, é praticamente
+
+--- [Pág. 1090] ---
+impermeável à água, uma característica importante para a concentração da
+urina.
+Figura 28.8 Características da ultraestrutura celular e transporte do segmento
+descendente delgado (acima) e do segmento ascendente espesso (abaixo) da
+alça de Henle. A porção descendente do segmento delgado da alça de Henle é
+altamente permeável à água e moderadamente permeável à maioria dos solutos,
+porém possui poucas mitocôndrias e pouca ou nenhuma reabsorção ativa. O
+segmento ascendente espesso da alça de Henle reabsorve cerca de 25% das
+cargas filtradas de sódio, cloreto e potássio, bem como grandes quantidades de
+
+--- [Pág. 1091] ---
+cálcio, bicarbonato e magnésio. Esse segmento também secreta íons hidrogênio
+no lúmen tubular.
+O segmento espesso da alça de Henle, que se inicia na metade superior
+do segmento ascendente, possui células epiteliais espessas com alta atividade
+metabólica, capazes de reabsorver ativamente sódio, cloreto e potássio (ver
+Figura 28.8). Aproximadamente 25% da carga filtrada de sódio, cloreto e
+potássio é reabsorvida na alça de Henle, principalmente em seu segmento
+ascendente espesso. Quantidades consideráveis de outros íons, como cálcio,
+bicarbonato e magnésio, também sofrem reabsorção no nesse segmento da
+alça de Henle. A capacidade de reabsorção de segmento ascendente delgado
+é muito menor comparada ao espesso, não ocorrendo reabsorção
+significativa de nenhum desses solutos nessa região.
+Um importante componente da reabsorção de solutos do segmento
+espesso é a bomba Na+-K+ ATPase presente nas membranas basolaterais das
+células epiteliais. Assim como no túbulo proximal, a reabsorção de outros
+solutos no segmento ascendente espesso da alça de Henle relaciona-se
+intimamente com a capacidade de reabsorção da bomba Na+-K+ ATPase, que
+mantém concentração intracelular de sódio baixa. Essa baixa concentração,
+por sua vez, promove gradiente de concentração favorável ao movimento do
+sódio do líquido tubular para o interior da célula. No segmento ascendente
+espesso, o movimento do sódio através da membrana luminal é mediado
+primariamente por um cotransportador de um sódio, dois cloretos e um
+potássio (NKCC2) (ver Figura 28.9). Essa proteína de cotransporte da
+membrana luminal utiliza a energia potencial liberada pela difusão de sódio
+a favor da corrente até o interior da célula para promover reabsorção de
+potássio para a célula contra um gradiente de concentração.
+
+--- [Pág. 1092] ---
+Figura 28.9 Mecanismos de transporte de sódio, cloreto e potássio no segmento
+ascendente espesso da alça de Henle. A bomba Na+-K+ ATPase da membrana
+celular basolateral mantém concentração baixa de sódio intracelular e potencial
+elétrico negativo na célula. O cotransportador de um sódio, dois cloretos e um
+potássio presente na membrana luminal transporta esses três íons do lúmen
+tubular para dentro das células, utilizando energia potencial liberada pela difusão
+do sódio ao longo do gradiente eletroquímico para as células. O sódio também é
+transportado para a célula tubular por meio de contratransporte com hidrogênio. A
+carga positiva (+8 mV) do lúmen tubular em relação ao líquido intersticial força
+cátions como Mg++ e Ca++ a se difundirem do lúmen para o líquido intersticial
+através do trajeto paracelular.
+O segmento ascendente espesso da alça de Henle é um sítio de ação dos
+potentes diuréticos de alça furosemida, ácido etacrínico e bumetanida, todos
+fármacos que inibem a ação do cotransportador NKCC2. Esses diuréticos
+
+--- [Pág. 1093] ---
+são discutidos no Capítulo 32. O segmento ascendente espesso também
+apresenta um mecanismo de contratransporte de sódio-hidrogênio na
+membrana celular luminal que promove reabsorção de sódio e secreção de
+hidrogênio (ver Figura 28.9).
+Também ocorre significativa reabsorção paracelular de cátions como
+Mg++, Ca++, Na+ e K+ no segmento ascendente espesso em virtude de uma
+carga ligeiramente positiva no lúmen tubular em relação ao líquido
+intersticial. Embora o cotransportador NKCC2 mova quantidades iguais de
+cátions e ânions para a célula, ocorre um leve retroescoamento de íons
+potássio para o lúmen, o que gera uma carga positiva de aproximadamente
++8 milivolts no lúmen tubular. Essa carga força cátions como o Mg++ e o
+Ca++ a se difundirem do lúmen até o líquido intersticial através do espaço
+paracelular.
+O segmento ascendente espesso da alça de Henle é praticamente
+impermeável à água. Portanto, a maior parte da água que chega até esse
+segmento permanece no túbulo, mesmo diante da reabsorção de grandes
+quantidades de soluto. O líquido tubular do segmento ascendente torna-se
+muito diluído à medida que flui em direção ao túbulo distal, uma importante
+característica para permitir que os rins concentrem ou diluam a urina sob
+diferentes condições, que será discutida com maiores detalhes no Capítulo
+29.
+TÚBULOS DISTAIS
+O segmento ascendente espesso da alça de Henle termina no túbulo distal. A
+primeira porção desse túbulo forma a mácula densa, um grupo de células
+epiteliais intimamente agregadas que faz parte do aparelho justaglomerular
+e promove controle da TFG e fluxo sanguíneo por meio de feedback nesse
+mesmo néfron.
+A próxima parte do túbulo distal é altamente contorcida e apresenta
+muitas das mesmas características de reabsorção do segmento ascendente
+
+--- [Pág. 1094] ---
+espesso da alça de Henle. Ou seja, promove ampla reabsorção de íons,
+incluindo sódio, potássio e cloreto, ao passo que é praticamente impermeável
+à água e à ureia. Por essa razão, recebe o nome de segmento diluidor, por
+contribuir com a diluição do líquido tubular.
+Aproximadamente 5% da carga filtrada de cloreto de sódio sofrem
+reabsorção no início do túbulo distal. O cotransportador de sódio-cloreto
+move cloreto de sódio do lúmen tubular para dentro da célula e a bomba
+Na+-K+ ATPase transporta sódio para fora da célula através da membrana
+basolateral (ver Figura 28.10). O cloreto difunde-se para fora da célula até o
+líquido intersticial renal através de canais de cloreto presentes na membrana
+basolateral.
+Diuréticos tiazídicos, os quais são amplamente utilizados no tratamento
+de distúrbios como hipertensão e insuficiência cardíaca, inibem o
+cotransportador de sódio-cloreto.
+Figura 28.10 Mecanismo de transporte de cloreto de sódio no início do túbulo
+distal. O sódio e o cloreto são transportados do lúmen tubular para a célula por
+um cotransportador que é inibido por diuréticos tiazídicos. O sódio é bombeado
+
+--- [Pág. 1095] ---
+para fora da célula pela bomba Na+-K+ ATPase e o cloreto se difunde para o
+líquido intersticial através de canais de cloreto.
+PORÇÃO FINAL DOS TÚBULOS DISTAIS E TÚBULOS
+COLETORES CORTICAIS
+A segunda metade do túbulo distal e o subsequente túbulo coletor cortical
+apresentam características funcionais similares. Anatomicamente, são
+compostos por dois tipos distintos de células, as células principais e as
+células intercalares (ver Figura 28.11). As células principais reabsorvem
+sódio e água do lúmen e secretam íons potássio para o lúmen. Células
+intercalares tipo A reabsorvem íons potássio e secretam íons hidrogênio para
+o lúmen tubular.
+Células principais reabsorvem sódio e secretam potássio. A
+reabsorção de sódio e a secreção de potássio pelas células principais
+depende da atividade da bomba Na+-K+ ATPase na membrana basolateral de
+cada célula (ver Figura 28.12). Essa bomba mantém baixa concentração de
+sódio dentro da célula e, portanto, favorece difusão do sódio para a célula
+através de canais específicos. A secreção de potássio por essas células do
+sangue ao lúmen tubular envolve dois passos: (1) o potássio adentra a célula
+graças à bomba Na+-K+ ATPase, que mantém alta concentração intracelular
+desse íon; e (2) uma vez na célula, o potássio difunde-se a favor de seu
+gradiente de concentração através da membrana luminal para o líquido
+tubular.
+As células principais são sítios primários de ação dos diuréticos
+poupadores de potássio, incluindo espironolactona (ou espirolactona),
+eplerenona, amilorida e triantereno. A espironolactona e a eplerenona são
+antagonistas do receptor de mineralocorticoide que competem com a
+aldosterona pelos sítios receptores nas células principais e, deste modo,
+inibem os efeitos estimuladores da aldosterona sobre a reabsorção de sódio e
+a secreção de potássio. A amilorida e o triantereno são bloqueadores de
+
+--- [Pág. 1096] ---
+canal de sódio que inibem diretamente a entrada desse íon nos canais
+específicos presentes nas membranas luminais e, portanto, reduzem a
+quantidade de sódio disponível para transporte através das membranas
+basolaterais pela bomba Na+-K+ ATPase. Isso, por sua vez, diminui o
+transporte de potássio para as células, o que por fim reduz a secreção de
+potássio para o líquido tubular. Por essa razão, bloqueadores de canais de
+sódio, bem como antagonistas de aldosterona, reduzem a excreção urinária
+de potássio, atuando como diuréticos poupadores de potássio.
+
+--- [Pág. 1097] ---
+Figura 28.11 Características da ultraestrutura e do transporte das porções inicial e
+final do túbulo distal e do túbulo coletor. A porção inicial do túbulo distal apresenta
+muitas características iguais às do segmento ascendente espesso da alça de
+Henle, promovendo reabsorção de sódio, cloreto, cálcio e magnésio, sendo,
+porém, praticamente impermeável à água e ureia. A porção final dos túbulos
+distais e os túbulos coletores corticais são compostos por dois tipos distintos de
+células, células principais e células intercalares. As primeiras reabsorvem sódio
+do lúmen e secretam íons potássio para o lúmen. Células intercalares tipo A
+reabsorvem íons potássio e bicarbonato do lúmen e secretam hidrogênio para o
+lúmen. A reabsorção de água nesse segmento tubular é controlada pela
+concentração do hormônio antidiurético (ADH).
+Células intercalares podem secretar ou reabsorver íons
+hidrogênio, bicarbonato e potássio. Células intercalares exercem um
+importante papel na regulação de ácidos e bases e constituem 30 a 40% das
+células que compõem os túbulos coletores e ductos coletores. Há dois tipos
+de células intercalares, tipo A e tipo B (ver Figura 28.13). Células
+intercalares tipo A secretam íons hidrogênio através de um transportador
+hidrogênio ATPase e um hidrogênio-potássio ATPase. O hidrogênio é
+produzido nessas células pela ação da anidrase carbônica sobre a água e o
+dióxido de carbono, formando ácido carbônico, que por sua vez se dissocia
+em íons hidrogênio e bicarbonato. Os íons hidrogênio são então secretados
+para o lúmen tubular, sendo disponibilizados para reabsorção através da
+membrana basolateral um íon bicarbonato para cada íon hidrogênio
+secretado. Células intercalares tipo A são especialmente importantes na
+eliminação de íons hidrogênio e reabsorção de bicarbonato durante quadros
+de acidose.
+
+--- [Pág. 1098] ---
+Figura 28.12 Mecanismo de reabsorção de sódio e cloreto e secreção de potássio
+das células principais da porção final dos túbulos distais e túbulos coletores
+corticais. O sódio adentra a célula através de canais especiais e é transportado
+para fora da célula pela bomba Na+-K+ ATPase. Antagonistas de aldosterona
+competem com esta por sítios de ligação na célula e, portanto, inibem os efeitos
+da aldosterona de estimulação da reabsorção de sódio e secreção de potássio.
+Bloqueadores de canais de sódio inibem diretamente a entrada desse íon nos
+canais.
+As células intercalares tipo B têm funções opostas às das células tipo A,
+secretando bicarbonato para o lúmen tubular enquanto absorvem hidrogênio
+durante a alcalose. As células tipo B possuem transportadores de hidrogênio
+e bicarbonato dos lados opostos da membrana celular comparadas às células
+tipo A. O contratransportador cloreto-bicarbonato presente na membrana
+apical das células intercalares tipo B denomina-se pendrina e é diferente do
+transportador cloreto-bicarbonato das células tipo A. Íons hidrogênio são
+
+--- [Pág. 1099] ---
+ativamente transportados para fora da membrana celular pelo transportador
+hidrogênio ATPase, e o bicarbonato é secretado para o lúmen, o que elimina
+o excesso de bicarbonato plasmático na alcalose. A indução de alcalose
+metabólica crônica aumenta o número de células intercalares tipo B, o que
+contribui para uma excreção aumentada de bicarbonato, ao passo que a
+acidose aumenta o número de células tipo A.
+Uma discussão mais detalhada acerca desse mecanismo é apresentada
+no Capítulo 31. Células intercalares também podem reabsorver ou secretar
+íons potássio, conforme demonstrado na Figura 28.13.
+
+--- [Pág. 1101] ---
+1.
+2.
+3.
+Figura 28.13 Células intercalares tipo A e tipo B do túbulo coletor. Células tipo A
+contêm transportadores ATPase de hidrogênio e de hidrogênio-potássio na
+membrana luminal, secretando íons hidrogênio enquanto reabsorvem bicarbonato
+e potássio na acidose. Nas células tipo B, os transportadores ATPase de
+hidrogênio e de hidrogênio-potássio localizam-se na membrana basolateral, de
+forma que essas células reabsorvem íons hidrogênio enquanto secretam íons
+bicarbonato e potássio na alcalose. O contratransportador cloreto-bicarbonato da
+membrana apical das células tipo B recebe o nome de pendrina e difere do
+transportador cloreto-bicarbonato das células intercalares tipo A.
+As características funcionais do final do túbulo distal e do túbulo
+coletor cortical podem ser resumidas como segue:
+As membranas tubulares dos dois segmentos são quase completamente
+impermeáveis à ureia, o que se assemelha ao segmento diluidor do
+início do túbulo distal. Portanto, praticamente toda a ureia que adentra
+esses segmentos percorre sua extensão e chega até os ductos coletores
+para ser excretada na urina, embora ocorra algum grau de reabsorção
+nos ductos coletores medulares.
+Tanto o final do túbulo distal quanto o túbulo coletor cortical
+reabsorvem íons sódio, sendo a taxa de reabsorção controlada por
+hormônios, especialmente a aldosterona. Ao mesmo tempo, esses
+segmentos secretam íons potássio do sangue dos capilares peritubulares
+para o lúmen tubular, em um processo também controlado pela
+aldosterona e outros fatores, como a concentração de íons potássio dos
+líquidos corporais.
+As células intercalares desses segmentos do néfron podem secretar
+grandes quantidades de íons hidrogênio devido a seu mecanismo
+hidrogênio ATPase durante a acidose. Esse processo difere da secreção
+ativa secundária de íons hidrogênio dos túbulos proximais porque é
+capaz de secretar hidrogênio contra um grande gradiente de
+concentração, de até 1.000 para 1. Isso contrasta com o gradiente
+relativamente baixo (4 a 10 vezes) para íons hidrogênio que pode ser
+
+--- [Pág. 1102] ---
+4.
+atingido por meio da secreção ativa secundária pelo túbulo proximal.
+Durante a alcalose, células intercalares tipo B secretam bicarbonato e
+reabsorvem ativamente hidrogênio. Portanto, as células intercalares
+exercem papel-chave na regulação de ácidos e bases dos líquidos
+corporais.
+A permeabilidade do final do túbulo distal e ducto coletor cortical à
+água é controlada pela concentração de ADH, também conhecido como
+vasopressina. Altos níveis de ADH tornam esses segmentos tubulares
+permeáveis à água; contudo, a ausência de ADH os torna praticamente
+impermeáveis a ela. Essa característica especial fornece um importante
+mecanismo de controle do grau de diluição ou concentração da urina.
+DUCTOS COLETORES MEDULARES
+Embora os ductos coletores medulares em geral reabsorvam menos que 5%
+da água e sódio filtrados, trata-se de um sítio final para o processamento da
+urina, ou seja, exercem um papel crítico na determinação do débito urinário
+final da água e solutos.
+As células epiteliais dos ductos coletores possuem formato
+aproximadamente cúbico, com superfícies lisas e número de mitocôndrias
+relativamente baixo (ver Figura 28.14). As características especiais desse
+segmento tubular são:
+
+--- [Pág. 1103] ---
+1.
+2.
+3.
+Figura 28.14 Características da ultraestrutura e transporte do ducto coletor
+medular. Ductos coletores medulares realizam reabsorção ativa de sódio e
+secretam íons hidrogênio, sendo permeáveis à ureia, que sofre reabsorção
+nesses segmentos tubulares. A reabsorção de água dos ductos coletores
+medulares é controlada pela concentração de hormônio antidiurético.
+A permeabilidade do ducto coletor medular à água é controlada pelo
+nível de ADH. Níveis altos de ADH causam intensa reabsorção de água
+para o interstício medular, reduzindo o volume de urina e concentrando
+a maioria dos solutos presentes na urina.
+Diferentemente do túbulo coletor cortical, o ducto coletor medular é
+permeável à ureia e possui transportadores de ureia especiais que
+facilitam sua difusão através das membranas luminal e basolateral.
+Portanto, parte da ureia tubular é reabsorvida para o interstício medular,
+auxiliando no aumento da osmolaridade dessa região dos rins e
+contribuindo com a capacidade geral dos rins de formar urina
+concentrada. Esse tópico será discutido no Capítulo 29.
+O ducto coletor medular é capaz de secretar íons hidrogênio contra um
+grande gradiente de concentração, assim como o túbulo coletor cortical.
+Portanto, o ducto coletor medular também exerce um papel-chave na
+regulação do equilíbrio acidobásico.
+
+--- [Pág. 1104] ---
+RESUMO DAS CONCENTRAÇÕES DE SOLUTOS
+DISTINTOS EM DIFERENTES SEGMENTOS
+TUBULARES
+A concentração que um dado soluto atingirá no líquido tubular é
+determinada pelo grau de reabsorção desse soluto e de reabsorção de água.
+Se ocorrer maior porcentagem de reabsorção de água, a substância torna-se
+mais concentrada. Se ocorrer maior porcentagem de reabsorção do soluto, a
+substância torna-se diluída.
+
+--- [Pág. 1105] ---
+Figura 28.15 Alterações nas concentrações médias de diferentes substâncias em
+diferentes pontos do sistema tubular em relação à concentração da mesma
+substância no plasma e no filtrado glomerular. O valor de 1,0 indica que a
+concentração da substância no líquido tubular é igual à sua concentração no
+plasma. Valores abaixo de 1,0 indicam que a substância é reabsorvida em maior
+proporção que a água, ao passo que valores acima de 1,0 indicam que a
+substância é reabsorvida em menor proporção que a água, ou que é secretada
+para os túbulos. PAH: ácido paramino-hipúrico.
+A Figura 28.15 demonstra o grau de concentração de diversas
+substâncias em diferentes segmentos tubulares. Todos os valores da figura
+representam a concentração do líquido tubular dividida pela concentração
+plasmática da substância em questão. Se a concentração plasmática da
+substância for admitida como constante, qualquer alteração na relação
+concentração do líquido tubular/plasma refletirá alterações na concentração
+do líquido tubular.
+Conforme o filtrado se move ao longo do sistema tubular, a relação
+aumenta progressivamente até mais de 1,0 caso ocorra maior reabsorção de
+água que de soluto, ou se houver secreção do soluto para o líquido tubular.
+Se a relação da concentração se tornar progressivamente menor que 1,0, isso
+significa que houve reabsorção de relativamente mais soluto do que água.
+As substâncias representadas no topo da Figura 28.15, como a
+creatinina, tornam-se altamente concentradas na urina. No geral, essas
+substâncias não são necessárias ao organismo, de forma que os rins se
+adaptaram para que ocorra baixa ou nenhuma reabsorção, ou que ocorra
+secreção dessas substâncias para os túbulos, resultando em excreção de
+grandes quantidades na urina. Por outro lado, as substâncias representadas
+mais abaixo na figura, como glicose e aminoácidos, são altamente
+reabsorvidas. Todas essas são substâncias que o organismo necessita
+preservar, sendo quase nenhuma delas perdida na urina.
+A relação da concentração de inulina no líquido tubular/plasma
+pode ser utilizada para avaliar a reabsorção de água pelos
+
+--- [Pág. 1106] ---
+túbulos renais. A inulina, um polissacarídeo utilizado para mensurar a
+TFG, não é reabsorvida ou secretada pelos túbulos renais. Alterações na
+concentração de inulina em diferentes pontos ao longo do túbulo renal irão,
+portanto, indicar mudanças na quantidade de água presente no líquido
+tubular.
+Por exemplo, a relação de concentração do líquido tubular/plasma para
+inulina aumenta até cerca de 3,0 ao final dos túbulos proximais, indicando
+que a concentração do líquido tubular é três vezes maior que a do plasma e
+do filtrado glomerular. Como a inulina não é secretada nem reabsorvida nos
+túbulos, uma relação de 3,0 significa que somente um terço da água filtrada
+permanece no túbulo renal e dois terços dessa água filtrada sofreram
+reabsorção conforme o líquido passou através do túbulo proximal. No final
+dos ductos coletores, a relação da concentração de inulina no líquido
+tubular/plasma aumenta para cerca de 125 (ver Figura 28.15), indicando que
+somente 1/125 da água filtrada permaneceu no túbulo e que mais de 99%
+dela foram reabsorvidos.
+REGULAÇÃO DA REABSORÇÃO TUBULAR
+Visto que é essencial manter um equilíbrio preciso entre a reabsorção tubular
+e a filtração glomerular, existem múltiplos mecanismos nervosos, hormonais
+e locais que regulam a reabsorção tubular, bem como a filtração glomerular.
+Uma importante característica da reabsorção tubular é que, para alguns
+solutos, ela pode ser regulada independentemente de outros, especialmente
+por meio de mecanismos de controle hormonais.
+BALANÇO GLOMERULOTUBULAR: A TAXA DE
+REABSORÇÃO AUMENTA EM RESPOSTA AO
+AUMENTO DA CARGA TUBULAR
+
+--- [Pág. 1107] ---
+Um dos mecanismos mais básicos de controle da reabsorção tubular é a
+capacidade intrínseca dos túbulos de aumentar sua taxa de reabsorção em
+resposta ao aumento da carga tubular (aumento do fluxo de entrada dos
+túbulos). Esse fenômeno recebe o nome de balanço glomerulotubular. Por
+exemplo, se a TFG aumentar de 125 para 150 mℓ/min, a taxa absoluta de
+reabsorção do túbulo proximal também aumentará de cerca de 81 mℓ/min
+(65% da TFG) para aproximadamente 97,5 mℓ/min (65% da TFG). Ou seja,
+o equilíbrio (balanço) glomerulotubular refere-se ao fato de que a taxa de
+reabsorção total aumenta conforme aumenta a carga filtrada, ainda que a
+porcentagem da TFG que é reabsorvida no túbulo proximal permaneça
+relativamente constante, em cerca de 65%.
+Também ocorre algum grau de balanço glomerulotubular em outros
+segmentos tubulares, especialmente na alça de Henle. Os mecanismos
+precisos responsáveis por isso não são completamente compreendidos, mas
+podem se dever, em parte, às alterações nas forças físicas do túbulo e do
+interstício circunjacente, conforme será discutido mais adiante. O que é certo
+é que os mecanismos do balanço glomerulotubular podem ocorrer
+independentemente de hormônios e podem ser demonstrados em rins
+completamente isolados ou mesmo em segmentos tubulares proximais
+completamente isolados.
+O equilíbrio glomerulotubular auxilia na prevenção da sobrecarga dos
+segmentos tubulares distais diante de um aumento da TFG. O mecanismo
+funciona como outra linha de defesa para atenuar os efeitos de mudanças
+espontâneas na TFG ou no débito urinário (a outra linha de defesa, que foi
+discutida anteriormente, inclui mecanismos de autorregulação renais,
+especialmente o feedback tubuloglomerular, que previne grandes alterações
+na TFG). Juntos, os mecanismos de autorregulação e o balanço
+glomerulotubular previnem que mudanças da pressão arterial ou outros
+distúrbios que possam prejudicar a homeostase do sódio e do volume
+provoquem grandes mudanças no fluxo de líquidos dos túbulos distais.
+
+--- [Pág. 1108] ---
+FORÇAS FÍSICAS DOS CAPILARES PERITUBULARES
+E DO LÍQUIDO INTERSTICIAL RENAL
+Forças hidrostáticas e coloidosmóticas regem a taxa de reabsorção através
+dos capilares peritubulares, assim como controlam a filtração nos capilares
+glomerulares. Alterações na reabsorção capilar peritubular podem
+influenciar as pressões hidrostática e coloidosmótica do interstício renal, que
+por fim influenciarão a reabsorção de água e solutos dos túbulos renais.
+Valores normais para forças físicas e taxa de reabsorção.
+Conforme o filtrado glomerular passa através dos túbulos renais, mais de
+99% da água e a maioria dos solutos são normalmente reabsorvidos. O
+líquido e os eletrólitos são reabsorvidos dos túbulos para o interstício renal e
+dele para os capilares peritubulares. A taxa normal de reabsorção capilar
+peritubular aproxima-se de 124 mℓ/min.
+A reabsorção através dos capilares peritubulares pode ser calculada da
+seguinte maneira:
+Reabsorção = Kf × Força resultante de reabsorção
+A força resultante de reabsorção representa a soma das forças
+hidrostáticas e coloidosmóticas que favorecem ou se opõem à reabsorção
+através dos capilares peritubulares. Essas forças incluem: (1) a pressão
+hidrostática dentro dos capilares peritubulares (pressão hidrostática capilar
+peritubular [Pc]), que se opõe à reabsorção; (2) a pressão hidrostática do
+líquido intersticial renal (Pli), externa aos capilares e que favorece a
+reabsorção; (3) a pressão coloidosmótica das proteínas plasmáticas dos
+capilares peritubulares (πc), que favorece a reabsorção; e (4) a pressão
+coloidosmótica das proteínas do líquido intersticial renal (πli), que se opõe à
+reabsorção.
+A Figura 28.16 demonstra as forças aproximadas que favorecem ou se
+opõem à reabsorção peritubular. Como a pressão normal dos capilares
+tubulares gira em torno de 13 mmHg e a pressão hidrostática do líquido
+
+--- [Pág. 1109] ---
+intersticial, em torno de 6 mmHg, existe um gradiente positivo de pressão
+hidrostática do capilar peritubular para o líquido intersticial de
+aproximadamente 7 mmHg, que se opõe à reabsorção de líquidos. Essa
+oposição à reabsorção é contrabalanceada pelas pressões coloidosmóticas
+que favorecem a reabsorção. A pressão coloidosmótica do plasma, que
+favorece a reabsorção, é de cerca de 32 mmHg, ao passo que a do interstício,
+que se opõe à reabsorção, é de aproximadamente 15 mmHg, o que gera uma
+força resultante osmótica de cerca de 17 mmHg a favor da reabsorção.
+Portanto, ao subtrair a força resultante hidrostática contrária à reabsorção (7
+mmHg) da força resultante coloidosmótica favorável à reabsorção (17
+mmHg), resta uma força resultante de reabsorção de cerca de 10 mmHg.
+Esse valor é alto, similar ao encontrado nos capilares glomerulares, embora
+na direção oposta.
+Figura 28.16 Resumo das forças hidrostáticas e coloidosmóticas que determinam
+a reabsorção de líquidos pelos capilares peritubulares. Os valores numéricos
+demonstrados são estimativas dos valores normais para humanos. A pressão
+resultante de reabsorção situa-se normalmente em torno de 10 mmHg, fazendo
+com que líquidos e solutos sejam reabsorvidos para os capilares peritubulares
+conforme são transportados através das células tubulares renais. ATP: trifosfato
+
+--- [Pág. 1110] ---
+1.
+2.
+de adenosina; Pc: pressão hidrostática do capilar peritubular; Pli: pressão
+hidrostática do líquido intersticial; πc: pressão coloidosmótica do capilar
+peritubular; πli: pressão coloidosmótica do líquido intersticial.
+Outro fator que contribui para uma alta taxa de reabsorção de líquidos
+nos capilares peritubulares é o alto coeficiente de filtração (Kf) gerado pela
+elevada condutividade hidráulica e pela ampla área de superfície dos
+capilares. Como a taxa normal de reabsorção gira em torno de 124 mℓ/min e
+a pressão final de reabsorção, em torno de 10 mmHg, o Kf em geral se situa
+próximo de 12,4 mℓ/min/mmHg.
+Regulação das forças físicas nos capilares peritubulares. Os dois
+determinantes da reabsorção dos capilares peritubulares são as pressões
+hidrostáticas e coloidosmóticas desses capilares. A pressão hidrostática do
+capilar peritubular sofre influência da pressão arterial e da resistência das
+arteríolas aferente e eferente, como segue:
+Aumentos na pressão arterial tendem a elevar a pressão hidrostática dos
+capilares peritubulares e reduzir a taxa de reabsorção. Esse efeito é
+atenuado em algum grau pelos mecanismos de autorregulação que
+mantêm o fluxo sanguíneo renal e as pressões hidrostáticas dos vasos
+renais relativamente constantes.
+Um aumento na resistência das arteríolas aferente ou eferente causa
+redução da pressão hidrostática dos capilares peritubulares e tende a
+aumentar a taxa de reabsorção. Embora a vasoconstrição das arteríolas
+eferentes aumente a pressão hidrostática do capilar glomerular, ela
+reduz a pressão hidrostática do capilar peritubular.
+O segundo maior determinante da reabsorção capilar peritubular é a
+pressão coloidosmótica do plasma desses capilares. O aumento da pressão
+coloidosmótica causa aumento da reabsorção nos capilares peritubulares. A
+pressão coloidosmótica dos capilares peritubulares é determinada pelos
+seguintes fatores: (1) pressão coloidosmótica plasmática sistêmica (o
+
+--- [Pág. 1111] ---
+aumento da concentração plasmática sistêmica de proteínas tende a aumentar
+a pressão coloidosmótica dos capilares peritubulares e, por consequência, a
+reabsorção); e (2) fração de filtração – quanto maior a taxa de filtração,
+maior a fração do plasma que é filtrada no glomérulo e, consequentemente,
+mais concentradas a proteínas que permanecem no plasma. Portanto, o
+aumento da fração de filtração também tende a aumentar a taxa de
+reabsorção dos capilares peritubulares. Como a fração de filtração se define
+como uma relação TFG/FPR, o aumento dessa fração de filtração pode ser
+resultado de um aumento na TFG ou uma redução no FPR. Alguns
+vasoconstritores renais, como a angiotensina II, aumentam a reabsorção dos
+capilares peritubulares por meio de uma diminuição do FPR e aumento da
+fração de filtração, conforme será discutido adiante.
+Mudanças no Kf dos capilares peritubulares também influenciam a taxa
+de reabsorção porque o Kf é uma medida da permeabilidade e área de
+superfície dos capilares. O aumento desse coeficiente eleva a reabsorção, ao
+passo que sua diminuição reduz a reabsorção dos capilares peritubulares. O
+Kf permanece relativamente constante na maioria das condições fisiológicas.
+A Tabela 28.2 resume os fatores que podem influenciar a taxa de reabsorção
+dos capilares peritubulares.
+Pressões hidrostática e coloidosmótica do interstício renal.
+Alterações nas forças físicas dos capilares peritubulares ulteriormente
+influenciam a reabsorção tubular renal por meio de alterações nas forças
+físicas do interstício renal que circunda os túbulos. Por exemplo, a
+diminuição da força de reabsorção através das membranas capilares
+peritubulares causada pelo aumento da pressão hidrostática ou pela
+diminuição da pressão coloidosmótica desses capilares irá causar redução na
+entrada de líquido e solutos do interstício para os capilares peritubulares.
+Esse fato irá, por sua vez, elevar a pressão hidrostática e reduzir a pressão
+coloidosmótica do líquido intersticial renal em razão da diluição das
+proteínas presentes no interstício. Essas alterações resultam na diminuição
+
+--- [Pág. 1112] ---
+•
+•
+•
+•
+•
+da reabsorção final de líquido dos túbulos renais para o interstício,
+especialmente nos túbulos proximais.
+Tabela 28.2 Fatores que podem influenciar a reabsorção nos capilares
+peritubulares.
+↑ Pc → ↓ Reabsorção
+↓ RA → ↑ Pc
+↓ RE → ↑ Pc
+↑ Pressão arterial → ↑ Pc
+↑ πc → ↑ Reabsorção
+↑ πA → ↑ πc
+↑ FF → ↑ πc
+↑ Kf → ↑ Reabsorção
+FF: fração de ͅ ltração; Kf: coeͅ ciente de ͅ ltração dos capilares peritubulares; Pc: pressão hidrostática dos capilares
+peritubulares; πA: pressão coloidosmótica do plasma arterial; πc: pressão coloidosmótica dos capilares peritubulares; RA e
+RE: resistência das arteríolas aferente e eferente, respectivamente.
+Os mecanismos pelos quais as mudanças nas pressões hidrostática e
+coloidosmótica do líquido intersticial influenciam a reabsorção tubular
+podem ser compreendidos examinando-se os caminhos de reabsorção dos
+solutos e da água (ver Figura 28.17). Uma vez que os solutos adentram os
+canais intercelulares ou o interstício renal por meio de transporte ativo ou
+difusão passiva, a água é atraída do lúmen tubular para o interstício por
+osmose. Ademais, água e solutos que adentraram os espaços intersticiais
+podem ser deslocados para os capilares peritubulares ou se difundir
+novamente através das junções epiteliais para o lúmen. As chamadas junções
+comunicantes entre as células epiteliais do túbulo proximal não são, na
+realidade, vedadas, de forma que consideráveis quantidades de sódio podem
+se difundir nas duas direções através dessas junções. Com a taxa normal de
+reabsorção dos capilares peritubulares, o movimento final de água e solutos
+direciona-se para dentro dos capilares peritubulares, com pouco
+retroescoamento de volta ao lúmen tubular. Contudo, quando a reabsorção
+
+--- [Pág. 1113] ---
+dos capilares peritubulares diminui, ocorre aumento na pressão hidrostática
+do líquido intersticial e uma tendência de retroescoamento de quantidades
+maiores de água e solutos de volta para o lúmen tubular, o que reduz a taxa
+final de reabsorção (ver Figura 28.17).
+
+--- [Pág. 1114] ---
+Figura 28.17 Reabsorção tubular proximal e capilar peritubular sob condições
+normais (acima) e durante queda da reabsorção capilar peritubular (abaixo)
+causada por aumento da pressão hidrostática do capilar peritubular (Pc) ou
+diminuição da pressão coloidosmótica do capilar peritubular (πc). A diminuição da
+reabsorção capilar peritubular, por sua vez, reduz a reabsorção resultante de
+solutos e água por aumentar a quantidade de solutos e água que extravasam de
+volta para o lúmen tubular através das junções comunicantes das células epiteliais
+tubulares, especialmente no túbulo proximal.
+O contrário é verdadeiro quando a reabsorção dos capilares
+peritubulares aumenta acima do nível normal. Um aumento inicial nessa
+reabsorção tende a diminuir a pressão hidrostática do líquido intersticial e
+aumentar sua pressão coloidosmótica. Ambas as forças favorecem o
+movimento de líquido e solutos para fora do lúmen e em direção ao
+interstício. Portanto, o retroescoamento de água e solutos para o lúmen
+tubular diminui e a reabsorção final aumenta.
+Sendo assim, por meio de alterações nas pressões hidrostática e
+coloidosmótica do interstício renal, a captação de água e solutos pelos
+capilares peritubulares equilibra-se com a reabsorção de água e solutos do
+lúmen tubular para o interstício. Em geral, forças que aumentam a
+reabsorção nos capilares peritubulares também aumentam a reabsorção nos
+túbulos renais. Da mesma forma, alterações hemodinâmicas que inibem a
+reabsorção dos capilares peritubulares também inibem a reabsorção tubular
+de água e solutos.
+EFEITO DA PRESSÃO ARTERIAL SOBRE O DÉBITO
+URINÁRIO: NATRIURESE E DIURESE POR PRESSÃO
+Mesmo pequenas alterações na pressão arterial podem causar aumento
+significativo na excreção urinária de sódio e água, fenômenos denominados
+natriurese por pressão e diurese por pressão. Graças aos mecanismos de
+autorregulação descritos no Capítulo 27, o aumento da pressão arterial
+
+--- [Pág. 1115] ---
+dentro dos limites de 75 a 160 mmHg em geral produz efeito muito pequeno
+sobre o fluxo sanguíneo renal e a TFG. O discreto aumento da TFG que
+ocorre contribui em parte com o efeito da pressão arterial aumentada sobre o
+débito urinário. Quando a regulação da TFG está comprometida, como
+ocorre frequentemente na doença renal, o aumento da pressão arterial pode
+causar elevação muito maior da TFG.
+Um segundo efeito do aumento da pressão arterial renal que eleva o
+débito urinário é a diminuição causada na porcentagem de carga filtrada de
+sódio e água que são reabsorvidos nos túbulos. Embora os mecanismos
+responsáveis por esse efeito não estejam completamente elucidados, incluem
+uma cascata de fatores físicos, bem como efeitos parácrinos e hormonais. O
+aumento da pressão arterial causa ligeiro aumento na pressão hidrostática
+dos capilares peritubulares, especialmente nos vasos retos da medula renal,
+com subsequente aumento da pressão hidrostática do líquido intersticial
+renal. Conforme será discutido adiante, o aumento da pressão hidrostática do
+líquido intersticial renal potencializa o retroescoamento de sódio para o
+lúmen tubular, o que diminui a reabsorção final de sódio e água, resultando
+em um aumento do débito urinário diante da elevação da pressão arterial.
+Um terceiro fator que contribui com a natriurese e a diurese de pressão
+é a diminuição da formação de angiotensina II. A angiotensina II por si
+mesma aumenta a reabsorção de sódio nos túbulos e estimula a secreção da
+aldosterona, que aumenta ainda mais essa reabsorção de sódio. Portanto, a
+diminuição da formação de angiotensina II contribui para diminuir a
+reabsorção de sódio tubular que ocorre com o aumento da pressão arterial.
+Há ainda um quarto fator que contribui com a natriurese de pressão: a
+internalização de proteínas transportadoras de sódio das membranas apicais
+para o interior do citoplasma das células tubulares renais, o que resulta na
+diminuição da quantidade de sódio que será transportada através das
+membranas celulares. Esse efeito da pressão arterial aumentada pode ser
+mediado, em parte, pela redução da formação de angiotensina II e outros
+autacoides ou por sinais parácrinos.
+
+--- [Pág. 1116] ---
+CONTROLE HORMONAL DA REABSORÇÃO
+TUBULAR
+A regulação precisa dos volumes e concentrações de solutos dos líquidos
+corporais requer que os rins excretem diferentes solutos e água em taxas
+variadas, algumas vezes de forma independente entre si. Por exemplo,
+quando ocorre aumento na entrada de potássio no organismo, os rins devem
+excretar mais potássio ao mesmo tempo que mantêm normal a excreção de
+sódio e outros eletrólitos. Da mesma forma, quando a entrada de sódio é
+alterada, os rins devem ajustar a excreção urinária de sódio adequadamente
+sem grandes alterações na excreção de outros eletrólitos. Diversos
+hormônios do organismo são responsáveis por essa especificidade da
+reabsorção tubular de diferentes eletrólitos e água. A Tabela 28.3 resume
+alguns dos hormônios mais importantes na regulação da reabsorção tubular,
+seus principais sítios de ação nos túbulos renais e seus efeitos sobre a
+excreção de solutos e água. Alguns desses hormônios serão discutidos com
+maiores detalhes nos Capítulos 29 e 30, e suas ações nos túbulos renais serão
+brevemente revisadas aqui.
+Tabela 28.3 Hormônios que regulam a reabsorção tubular.
+Hormônio
+Sítio de ação
+Efeitos
+Aldosterona
+Túbulo e ducto coletor
+↑ Reabsorção de NaCl e H2O; ↑
+secreção de K+; ↑ secreção de
+H+
+Angiotensina II
+Túbulo proximal, segmento
+ascendente espesso da alça de
+Henle, túbulo distal, túbulo
+coletor
+↑ Reabsorção de NaCl e H2O; ↑
+secreção de H+
+Hormônio
+antidiurético
+Túbulo distal/ducto e túbulo
+coletores
+↑ Reabsorção de H2O
+
+--- [Pág. 1117] ---
+Hormônio atrial
+natriurético
+Túbulo distal/túbulo e ducto
+coletores
+↓ Reabsorção de NaCl
+Paratormônio (PTH)
+Túbulo proximal, segmento
+ascendente espesso da alça de
+Henle, túbulo distal
+↓ Reabsorção de PO4
+–; ↑
+Reabsorção de Ca++
+A aldosterona estimula a reabsorção renal de sódio e a secreção
+renal de potássio. A aldosterona, secretada pela zona glomerulosa das
+células corticais da adrenal, é um importante regulador da reabsorção e
+secreção de íons potássio e hidrogênio pelos túbulos renais. Um dos mais
+importantes sítios de ação da aldosterona são as células principais do
+túbulo coletor cortical. O mecanismo por meio do qual a aldosterona
+aumenta a reabsorção de sódio e a secreção de potássio é a estimulação da
+bomba Na+-K+ ATPase do lado basolateral da membrana do túbulo coletor
+cortical. Ela também aumenta a permeabilidade do lado luminal da
+membrana ao sódio por meio da inserção de canais de sódio epiteliais. Os
+mecanismos de ação da aldosterona sobre as células encontram-se discutidos
+no Capítulo 78.
+Os estímulos mais importantes para secreção de aldosterona são: (1)
+aumento da concentração extracelular de potássio; e (2) aumento dos níveis
+de angiotensina II, que ocorrem normalmente em condições associadas a
+depleção de volume e de sódio ou pressão arterial baixa. O aumento da
+secreção de aldosterona associado a essas condições causa retenção renal de
+sódio e água, auxiliando na restauração do volume de líquido extracelular e
+da pressão arterial de volta ao normal.
+Quando ocorre um déficit da aldosterona, como na insuficiência da
+glândula adrenal (doença de Addison), ocorre drástica perda de sódio do
+organismo com acúmulo de potássio. Da mesma forma, a secreção excessiva
+de aldosterona, como ocorre em pacientes com certos tipos de tumores na
+glândula adrenal (síndrome de Conn), está associada a retenção de sódio e
+redução da concentração plasmática de potássio, devida em parte à excreção
+
+--- [Pág. 1118] ---
+1.
+2.
+excessiva de potássio pelos rins. Embora a regulação diária do equilíbrio do
+sódio possa ser mantida com níveis mínimos de aldosterona, a incapacidade
+de ajustar adequadamente a secreção desse hormônio compromete
+gravemente a regulação da excreção renal de potássio e sua concentração nos
+líquidos corporais. Portanto, a aldosterona é ainda mais importante como um
+regulador da concentração de potássio do que de sódio, conforme discutido
+no Capítulo 30.
+A angiotensina II aumenta a reabsorção de sódio e água. A
+angiotensina II é talvez o mais potente hormônio retentor de sódio do
+organismo. Conforme discutido no Capítulo 19, a formação de angiotensina
+II aumenta em circunstâncias associadas à queda da pressão arterial e/ou
+baixo volume de líquido extracelular, como ocorre na hemorragia ou perda
+de sais e água por sudorese excessiva ou diarreia grave. O aumento da
+formação de angiotensina II ajuda a recuperar a pressão arterial e o volume
+extracelular por meio do aumento da reabsorção de sódio e água dos túbulos
+renais, o que se dá por três principais efeitos:
+A angiotensina II estimula a secreção de aldosterona que, por sua vez,
+aumenta a reabsorção de sódio.
+A angiotensina II causa vasoconstrição das arteríolas eferentes, o que
+promove dois efeitos sobre a dinâmica capilar peritubular que
+culminam no aumento da reabsorção de sódio e água. Primeiro, a
+constrição da arteríola eferente reduz a pressão hidrostática dos
+capilares peritubulares, o que aumenta a reabsorção tubular,
+especialmente a partir dos túbulos proximais. Segundo, essa
+vasoconstrição, por reduzir o fluxo sanguíneo dos rins, aumenta a
+fração de filtração glomerular e eleva a concentração de proteínas e a
+pressão coloidosmótica dos capilares peritubulares. Esse mecanismo
+também aumenta a força de reabsorção desses capilares e a reabsorção
+tubular de sódio e água.
+
+--- [Pág. 1119] ---
+3.
+A angiotensina II estimula diretamente a reabsorção de sódio nos
+túbulos proximais, alça de Henle, túbulos distais e túbulos coletores.
+Um dos efeitos diretos da angiotensina II é estimular a bomba Na+-K+
+ATPase na membrana basolateral da célula tubular epitelial. Um
+segundo efeito é a estimulação da troca entre sódio e hidrogênio na
+membrana luminal, especialmente no túbulo proximal. Um terceiro
+efeito da angiotensina II, ainda, é o estímulo do cotransporte de sódio-
+bicarbonato na membrana basolateral (ver Figura 28.18).
+Portanto, a angiotensina II estimula o transporte de sódio tanto na
+superfície luminal quanto basolateral da membrana das células epiteliais, na
+maior parte dos segmentos tubulares. Essas múltiplas ações da angiotensina
+II causam marcante retenção de sódio e água pelos rins quando seus níveis
+se elevam no organismo, exercendo um papel crítico em possibilitar que este
+se adapte a muitas variações de ganho de sódio sem que ocorram grandes
+mudanças no volume de líquido extracelular e na pressão arterial, conforme
+discutido no Capítulo 30.
+Ao mesmo tempo em que a angiotensina II aumenta a reabsorção
+tubular de sódio, seu efeito vasoconstritor sobre as arteríolas eferentes
+também auxilia na manutenção da excreção normal de resíduos metabólicos,
+como ureia e creatinina, as quais dependem principalmente de uma adequada
+TFG para serem excretadas. Desse modo, o aumento da formação de
+angiotensina II permite aos rins reter sódio e água sem causar retenção de
+produtos residuais do metabolismo.
+
+--- [Pág. 1120] ---
+Figura 28.18 Efeitos diretos da angiotensina II (Ang II) de aumentar a reabsorção
+de sódio no túbulo proximal. A Ang II estimula o trocador de sódio e hidrogênio
+(NHE) na membrana luminal, o transportador Na+-K+ ATPase e o cotransportador
+sódio-bicarbonato da membrana basolateral. Os mesmos efeitos da Ang II
+provavelmente ocorrem em diversas outras partes dos túbulos renais, incluindo
+alça de Henle, túbulo distal e túbulo coletor. AT1: receptor de angiotensina II tipo I.
+O hormônio antidiurético aumenta a reabsorção de água. A mais
+importante ação do ADH nos rins é aumentar a permeabilidade à água no
+epitélio do túbulo distal, túbulo coletor e ducto coletor. Esse efeito ajuda o
+organismo a conservar água em situações como desidratação. Com ausência
+de ADH, a permeabilidade dos túbulos distais e ductos coletores à água
+permanece baixa, fazendo com que os rins excretem grandes quantidades de
+urina diluída, uma condição denominada diabetes insípido. Portanto, a ação
+do ADH exerce um papel-chave no controle do grau de diluição ou
+concentração da urina, conforme discutido com maiores detalhes nos
+Capítulos 29 e 76.
+O ADH liga-se a receptores V2 específicos presentes no fim do túbulo
+distal, túbulos coletores e ductos coletores, aumentando a formação de
+monofosfato cíclico de adenosina (AMPc) e ativando proteinoquinases (ver
+
+--- [Pág. 1121] ---
+Figura 28.19). Essa ação, por sua vez, estimula o movimento de uma
+proteína intracelular, denominada aquaporina-2 (AQP-2), no lado luminal
+das membranas celulares. As moléculas de AQP-2 aglomeram-se e fundem-
+se à membrana celular por exocitose para formar canais de água que
+permitem a rápida difusão de água através das células. Existem outras
+aquaporinas, AQP-3 e AQP-4, do lado basolateral da membrana celular, as
+quais criam uma passagem para que a água deixe rapidamente as células,
+embora essas aquaporinas não sejam reguladas pelo ADH. O aumento
+crônico dos níveis de ADH também aumenta a formação de AQP-2 nas
+células tubulares renais por estimular a transcrição genética de AQP-2.
+Quando a concentração de ADH diminui, as moléculas de AQP-2 são
+lançadas de volta no citoplasma, removendo os canais de água da membrana
+luminal e, consequentemente, reduzindo a permeabilidade da membrana à
+água. Essas ações do ADH serão discutidas mais profundamente no
+Capítulos 29 e 76.
+
+--- [Pág. 1122] ---
+Figura 28.19 Mecanismo de ação da arginina vasopressina (AVP) sobre as
+células epiteliais do fim dos túbulos distais, túbulos coletores e ductos coletores. A
+AVP liga-se a seus receptores V2, os quais são acoplados a proteínas G
+estimuladoras (GE) que ativam a adenilato ciclase (AC) e estimulam a formação
+de monofosfato cíclico de adenosina (AMPc). Isso, por sua vez, ativa a
+proteinoquinase A e a fosforilação de proteínas intracelulares, causando
+movimento de aquaporina-2 (AQP-2) para o lado luminal da membrana celular. As
+moléculas de AQP-2 fundem-se para formar canais de água. No lado basolateral
+da membrana celular existem outras aquaporinas, AQP-3 e AQP-4, as quais
+permitem fluxo de água para fora da célula, embora essas aquaporinas não
+pareçam ser reguladas pela AVP.
+O peptídeo atrial natriurético reduz a reabsorção de sódio e
+água. Quando células específicas dos átrios cardíacos sofrem estiramento
+devido à expansão do volume de plasma sanguíneo e aumento da pressão
+arterial, secretam em resposta um peptídeo denominado peptídeo atrial
+
+--- [Pág. 1123] ---
+natriurético 
+(PAN), 
+atualmente 
+conhecido 
+como 
+hormônio 
+atrial
+natriurético (HAN). Níveis aumentados desse hormônio inibem a reabsorção
+de sódio e água pelos túbulos renais, especialmente nos ductos coletores. O
+PAN também inibe a secreção de renina e, por consequência, a formação de
+angiotensina II, o que reduz a reabsorção tubular renal. Essa diminuição da
+reabsorção de sódio e água aumenta a excreção urinária, o que auxilia no
+retorno do volume de sangue ao normal.
+Os níveis de PAN se elevam muito na insuficiência cardíaca congestiva,
+quando os átrios se tornam estirados em virtude do bombeamento
+comprometido dos ventrículos. Esse alto nível de PAN atenua a retenção de
+sódio e água nessa doença.
+O paratormônio aumenta a reabsorção de cálcio. O paratormônio
+(PTH) é um dos mais importantes hormônios reguladores de cálcio do
+organismo. Sua principal ação nos rins envolve aumento da reabsorção
+tubular de cálcio, especialmente nos túbulos distais e túbulos conectores,
+segmentos tubulares que ligam os túbulos distais ao ducto coletor cortical. O
+paratormônio também apresenta outras ações, incluindo a inibição da
+reabsorção de fosfato pelo túbulo proximal e estimulação da reabsorção de
+magnésio pela alça de Henle, conforme discutido no Capítulo 30.
+A ATIVAÇÃO DO SISTEMA NERVOSO SIMPÁTICO
+AUMENTA A REABSORÇÃO DE SÓDIO
+A ativação do sistema nervoso simpático, quando intensa, pode diminuir a
+excreção de sódio e água por meio da vasoconstrição das arteríolas renais, o
+que reduz a TFG. Mesmo níveis baixos de ativação já podem reduzir a
+excreção de sódio e água em razão do aumento da reabsorção de sódio pelo
+túbulo proximal, segmento ascendente espesso da alça de Henle e, talvez,
+porções mais distais do túbulo renal. Isso ocorre por meio da ativação de
+receptores alfa-adrenérgicos nas células epiteliais dos túbulos renais.
+
+--- [Pág. 1124] ---
+A estimulação do sistema nervoso simpático também aumenta a
+liberação de renina e formação de angiotensina II, o que contribui com o
+efeito geral de aumento de reabsorção tubular e redução da excreção renal de
+sódio.
+UTILIZAÇÃO DE MÉTODOS DE CLEARANCE PARA
+QUANTIFICAR A FUNÇÃO RENAL
+As taxas com que diferentes substâncias são depuradas do plasma fornecem
+um método útil para quantificar a eficácia dos rins em excretar substâncias
+diversas (Tabela 28.4). Por definição, o clearance renal de uma substância é
+igual ao volume de plasma do qual foi completamente depurada a substância
+pelos rins por unidade de tempo.
+Tabela 28.4 Utilização do clearance para quantificar a função renal.
+Cs: taxa de clearance da substância s; EPAH: razão de extração de PAH; FPRE: ͆ uxo plasmático renal efetivo; FPR: ͆ uxo
+plasmático renal; FSR: ͆ uxo sanguíneo renal; P: concentração plasmática; PAH: ácido paramino-hipúrico; PPAH:
+concentração arterial renal de PAH; S: uma dada substância; TFG; taxa de ͅ ltração glomerular; U: concentração urinária;
+V·: ͆ uxo urinário; VPAH: concentração venosa renal de PAH.
+
+--- [Pág. 1125] ---
+Embora não haja um único volume de plasma que seja completamente
+depurado de uma substância, o clearance renal fornece um método útil para
+quantificar a função excretora dos rins. Pode-se utilizar esse método para
+quantificar o fluxo sanguíneo renal, a TFG, a reabsorção tubular e a secreção
+tubular.
+A fim de ilustrarmos o princípio do clearance renal, consideremos o
+seguinte exemplo: se o plasma que passa através dos rins contém 1
+miligrama de uma substância em cada mililitro, e se 1 miligrama dessa
+substância também é excretado na urina por minuto, então 1 m ℓ/min de
+plasma está sendo depurado dessa substância. O clearance refere-se ao
+volume de plasma necessário para fornecer a quantidade dessa substância
+excretada na urina por unidade de tempo. Matematicamente, tem-se:
+Cs × Ps = Us × V
+em que Cs é a taxa de clearance de uma dada substância s, Ps é a
+concentração plasmática dessa substância, Us é a concentração urinária da
+substância e V é o fluxo urinário. Por meio de um rearranjo da equação, o
+clearance pode ser expresso como:
+Portanto, o clearance renal de uma substância é calculada a partir da
+taxa de excreção urinária (Us × V) dessa substância dividida por sua
+concentração plasmática.
+O CLEARANCE DA INULINA PODE SER UTILIZADO
+COMO ESTIMATIVA DA TAXA DE FILTRAÇÃO
+GLOMERULAR
+
+--- [Pág. 1126] ---
+Se uma substância for filtrada livremente (tanto quanto a água) e não sofrer
+reabsorção ou secreção pelos túbulos renais, a taxa com que ela será
+excretada na urina (Us × V) será igual à taxa de filtração pelos rins (TFG ×
+Ps). Ou seja:
+TFG × Ps = Us × V
+A TFG, portanto, pode ser calculada como o clearance da substância,
+como segue:
+Uma substância que se encaixa nesses critérios é a inulina, uma
+molécula de polissacarídeo com peso molecular de aproximadamente 5.200.
+A inulina, que não é produzida pelo organismo, é encontrada na raiz de
+algumas plantas, devendo ser administrada por via intravenosa a um paciente
+com intuito de mensurar sua TFG.
+A Figura 28.20 demonstra a forma como os rins depuram a inulina.
+Nesse exemplo, a concentração plasmática é de 1 mg/mℓ; a concentração
+urinária, de 125 mg/mℓ; e o fluxo urinário, de 1 m ℓ/min. Portanto, 125
+mg/min de inulina passam para a urina. Dessa forma, o clearance da inulina
+é calculado como taxa de excreção de inulina dividida pela concentração
+plasmática, que resulta no valor de 125 mℓ/min. Ou seja, 125 mililitros de
+plasma que fluem pelos rins devem ser filtrados para fornecer a inulina que
+aparece na urina.
+
+--- [Pág. 1127] ---
+Figura 28.20 Mensuração da taxa de filtração glomerular (TFG) a partir do
+clearance renal de inulina. A inulina é filtrada livremente pelos capilares
+glomerulares, mas não é reabsorvida pelos túbulos renais. Pinulina: concentração
+plasmática de inulina; Uinulina: concentração urinária de inulina; V·: fluxo urinário.
+A inulina não é a única substância que pode ser usada para determinar a
+TFG. Outras substâncias já utilizadas com essa finalidade incluem o
+iotalamato, o ácido etilenodiaminotetracético (EDTA) crômico, a cistatina C
+e a creatinina.
+O CLEARANCE E A CONCENTRAÇÃO PLASMÁTICA
+DE CREATININA PODEM SER UTILIZADOS PARA
+ESTIMAR A TAXA DE FILTRAÇÃO GLOMERULAR
+
+--- [Pág. 1128] ---
+A creatinina é um subproduto do metabolismo dos músculos e é depurada
+dos líquidos corporais quase completamente por meio da filtração
+glomerular. Portanto, o clearance de creatinina pode também ser empregado
+para avaliar a TFG. Como a mensuração do clearance de creatinina não
+requer infusão intravenosa no paciente, esse método é muito mais
+amplamente utilizado do que o clearance da inulina na estimativa clínica da
+TFG. Contudo, o clearance de creatinina não constitui um marcador perfeito
+da TFG porque uma pequena quantidade é secretada pelos túbulos, ou seja, a
+quantidade excretada excede ligeiramente a quantidade filtrada. Existe
+normalmente um discreto erro de mensuração da creatinina plasmática que
+leva à superestimação de sua concentração plasmática; felizmente, esses dois
+erros tendem a se anular. Portanto, o clearance da creatinina fornece uma
+estimativa razoável da TFG.
+Em alguns casos, pode não ser prático colher urina de um paciente para
+mensurar o clearance de creatinina (CCr). Uma aproximação das mudanças
+na TFG, contudo, pode ser obtida simplesmente por meio da mensuração da
+concentração plasmática de creatinina (PCr), a qual é inversamente
+proporcional à TFG:
+Se a TFG de repente cair para 50% de seu valor, os rins filtrarão e
+excretarão transitoriamente somente metade da creatinina, causando seu
+acúmulo nos líquidos corporais e aumentando sua concentração plasmática.
+Essa concentração plasmática continuará a subir até que a carga filtrada (PCr
+× TFG) e a excreção (UCr × V·) da creatinina retornem ao normal e seja
+restabelecido o equilíbrio entre sua produção e excreção. Essa resposta
+ocorrerá quando o nível plasmático de creatinina aumentar até
+aproximadamente o dobro do normal, conforme demonstrado na Figura
+28.21.
+
+--- [Pág. 1129] ---
+Se a TFG decair até um quarto do normal, o nível plasmático de
+creatinina aumentará cerca de quatro vezes acima do normal, da mesma
+forma que uma queda da TFG para um oitavo do normal aumentará o nível
+de creatinina plasmática em oito vezes. Portanto, sob condições estáveis, a
+taxa de excreção de creatinina iguala-se à sua taxa de produção, mesmo
+diante de reduções na TFG. Entretanto, essa taxa normal de excreção de
+creatinina ocorre à custa de uma alta concentração plasmática, como
+demonstrado na Figura 28.22.
+
+--- [Pág. 1130] ---
+Figura 28.21 Efeito da redução da taxa de filtração glomerular (TFG) em 50%
+sobre a concentração sérica de creatinina e taxa de excreção de creatinina
+quando a sua taxa de produção permanece constante. PCreatinina: concentração
+plasmática de creatinina.
+
+--- [Pág. 1131] ---
+Figura 28.22 Relação aproximada entre a taxa de filtração glomerular (TFG) e a
+concentração plasmática de creatinina sob condições estáveis. A redução da TFG
+em 50% aumentará o nível de creatinina plasmática duas vezes acima do normal
+se a produção de creatinina do organismo permanecer constante.
+O CLEARANCE DO ÁCIDO PARAMINO-HIPÚRICO
+PODE SER UTILIZADO PARA ESTIMAR O FLUXO
+PLASMÁTICO RENAL
+Em teoria, se uma substância for completamente depurada do plasma, sua
+taxa do clearance será igual à TFG total. Em outras palavras, a quantidade
+da substância ofertada aos rins pelo sangue (FPR × Ps) seria igual à
+quantidade excretada na urina (Us × V·). Portanto, o FPR poderia ser
+calculado da seguinte forma:
+
+--- [Pág. 1132] ---
+Visto que a TFG é de somente cerca de 20% do fluxo plasmático total,
+para que uma substância fosse completamente depurada do plasma, ela
+deveria ser excretada não somente por filtração glomerular, mas também por
+secreção tubular (ver Figura 28.23). Não há uma substância conhecida que
+seja completamente depurada pelos rins. Uma substância, o PAH, é depurada
+do plasma em aproximadamente 90%. Portanto, o clearance do PAH pode
+ser utilizado para estimar a TFG. Para maior precisão, pode-se corrigir a
+porcentagem de PAH que permanece no sangue quando este deixa os rins. A
+porcentagem do PAH que é removida do sangue é conhecida como razão de
+extração do PAH e gira em torno de 90% em rins normais. Já em rins
+doentes, a razão pode se tornar diminuída em virtude da incapacidade dos
+túbulos lesionados de secretar o PAH para o líquido tubular.
+O cálculo do FPR pode ser demonstrado pelo seguinte exemplo:
+considerando-se a concentração plasmática do PAH como 0,01 mg/mℓ, sua
+concentração urinária como 5,85 mg/mℓ e o fluxo urinário como 1 mℓ/min, o
+clearance poderá ser calculado como taxa de excreção urinária de PAH (5,85
+[mg/mℓ] × 1 [mℓ/min]) dividida pela concentração plasmática de PAH (0,01
+mg/mℓ). Portanto, o clearance de PAH será de 585 mℓ/min.
+
+--- [Pág. 1133] ---
+Figura 28.23 Mensuração do fluxo plasmático renal a partir do clearance renal do
+ácido paramino-hipúrico (PAH). O PAH é filtrado livremente pelos capilares
+glomerulares e também é secretado pelos capilares peritubulares do sangue para
+o lúmen tubular. A quantidade de PAH do plasma da artéria renal é
+aproximadamente igual à quantidade de PAH excretada na urina. Portanto, o fluxo
+plasmático renal pode ser calculado a partir do clearance do PAH. Para o cálculo
+ser mais preciso, pode-se corrigi-lo com a porcentagem de PAH que permanece
+no sangue após sua saída dos rins. PPAH: concentração plasmática arterial de
+PAH; UPAH: concentração urinária de PAH; V·: fluxo urinário.
+Se a razão de extração do PAH for 90%, o real FPR poderá ser
+calculado dividindo-se 585 mℓ/min por 0,9, o que resultará em 650 mℓ/min.
+Ou seja, o FPR total pode ser calculado como:
+
+--- [Pág. 1134] ---
+A razão de extração (EPAH) é calculada como a diferença entre a
+concentração arterial renal de PAH (PPAH) e sua concentração venosa renal
+(VPAH), dividindo-se o resultado pela concentração arterial renal:
+É possível calcular o fluxo sanguíneo total que passa pelos rins a partir
+do FPR e do hematócrito (porcentagem de hemácias no sangue). Se o
+hematócrito for de 45% e o FPR total 650 mℓ/min, o fluxo sanguíneo total de
+ambos os rins será 650/(1 – 0,45), ou 1.182 mℓ/min.
+A FRAÇÃO DE FILTRAÇÃO É CALCULADA A PARTIR
+DA TFG DIVIDIDA PELO FPR
+A fim de calcular a fração de filtração, que é a fração do plasma filtrada
+através da membrana glomerular, deve-se primeiro conhecer o FPR
+(clearance de PAH) e a TFG (clearance de inulina). Se o FPR for 650
+mℓ/min e a TFG 125 mℓ/min, a fração de filtração (FF) poderá ser calculada
+como:
+FF = TFG/FPR = 125/650 = 0,19
+CÁLCULO DA REABSORÇÃO OU SECREÇÃO
+TUBULAR A PARTIR DOS CLEARANCES RENAIS
+Se forem conhecidas as taxas de filtração glomerular e a excreção renal de
+uma substância, é possível calcular se há reabsorção ou secreção resultante
+dessa substância pelos túbulos renais. Por exemplo, se a taxa de excreção (Us
+× V·) for menor que a carga filtrada dessa mesma substância (TFG × Ps),
+então uma parte dela deve ter sido reabsorvida pelos túbulos renais. Da
+mesma forma, se a taxa de excreção da substância for maior que sua carga
+
+--- [Pág. 1135] ---
+■
+■
+■
+■
+filtrada, então a taxa com que ela aparece na urina representa a soma da taxa
+de filtração glomerular e da secreção tubular.
+O exemplo a seguir demonstra o cálculo da reabsorção tubular.
+Admitamos que os seguintes valores laboratoriais tenham sido obtidos para
+um paciente:
+Fluxo urinário = 1 mℓ/min
+Concentração urinária de sódio (UNa) = 70 mEq/ℓ = 70 μEq/mℓ
+Concentração plasmática de sódio = 140 mEq/ℓ = 140 μEq/mℓ
+TFG (clearance de inulina) = 100 mℓ/min.
+Nesse exemplo, a carga filtrada de sódio é igual a TFG × PNa, ou 100
+mℓ/min × 140 μEq/mℓ = 14.000 μEq/min. A excreção urinária de sódio (UNa
+× fluxo urinário) é igual a 70 μEq/min. Portanto, a reabsorção tubular de
+sódio será a diferença entre a carga filtrada e a excreção urinária, ou 14.000
+μEq/min – 70 μEq/min = 13.930 μEq/min.
+Comparação entre o clearance da inulina e o clearance de
+diferentes solutos. As generalizações seguintes podem ser realizadas
+comparando-se o clearance de uma substância com a da inulina, o padrão-
+ouro para a mensuração da TFG: (1) se a taxa de clearance da substância for
+igual à da inulina, essa substância é somente ͅ ltrada, sem sofrer
+reabsorção ou secreção; (2) se a taxa de clearance da substância for menor
+que a da inulina, então é provável que tenha ocorrido reabsorção pelos
+túbulos do néfron; e (3) se a taxa de clearance da substância for maior que
+a da inulina, então provavelmente houve secreção da substância pelos
+túbulos. A lista abaixo demonstra o clearance aproximado de algumas
+substâncias normalmente controladas pelos rins:
+
+--- [Pág. 1136] ---
+Substância
+Taxa de clearance (mℓ/min)
+Glicose
+0
+Sódio
+0,9
+Cloreto
+1,3
+Potássio
+12,0
+Fosfato
+25,0
+Inulina
+125,0
+Creatinina
+140,0
+Bibliografia
+Bie P: Natriuretic peptides and normal body fluid regulation. Compr Physiol 8:1211,
+2018.
+Delpire E, Gagnon KB: Na+ -K+ -2Cl- Cotransporter (NKCC) physiological function
+in nonpolarized cells and transporting epithelia. Compr Physiol 25;8:871, 2018.
+Féraille E, Dizin E: Coordinated control of ENaC and Na+,K+-ATPase in renal
+collecting duct. J Am Soc Nephrol 27:2554, 2016.
+Fromm M, Piontek J, Rosenthal R, Günzel D, Krug SM: Tight junctions of the
+proximal tubule and their channel proteins. Pflugers Arch 469:877, 2018.
+Gonzalez-Vicente A, Saez F, Monzon CM, Asirwatham J, Garvin JL: Thick
+ascending limb sodium transport in the pathogenesis of hypertension. Physiol
+Rev 99:235, 2019.
+Hall JE, Brands MW: The renin-angiotensin-aldosterone system: renal mechanisms
+and circulatory homeostasis. In: Seldin DW, Giebisch G (eds): The Kidney—
+Physiology and Pathophysiology, 3rd ed. New York: Raven Press, 2000.
+Hall JE, do Carmo JM, da Silva AA, Wang Z, Hall ME: Obesity-induced
+hypertension: interaction of neurohumoral and renal mechanisms. Circ Res
+116:991, 2015.
+Hall JE, Granger JP, do Carmo JM, et al: Hypertension: physiology and
+pathophysiology. Compr Physiol 2:2393, 2012.
+Klein JD, Sands JM: Urea transport and clinical potential of urearetics. Curr Opin
+Nephrol Hypertens 25:444, 2016.
+Knepper MA, Kwon TH, Nielsen S: Molecular physiology of water balance. N Engl J
+Med 372:1349, 2015.
+
+--- [Pág. 1137] ---
+Ko B: Parathyroid hormone and the regulation of renal tubular calcium transport.
+Curr Opin Nephrol Hypertens 26:405, 2017.
+Makrides V, Camargo SM, Verrey F: Transport of amino acids in the kidney. Compr
+Physiol 4:367, 2014.
+McCormick JA, Ellison DH: Distal convoluted tubule. Compr Physiol 5:45, 2015.
+Moe SM: Calcium homeostasis in health and in kidney disease. Compr Physiol
+6:1781, 2016.
+Mount DB. Thick ascending limb of the loop of Henle. Clin J Am Soc Nephrol
+9:1974, 2014.
+Nielsen S, Frøkiær J, Marples D, et al: Aquaporins in the kidney: from molecules to
+medicine. Physiol Rev 82:205, 2002.
+Palmer LG, Schnermann J: Integrated control of Na transport along the nephron.
+Clin J Am Soc Nephrol 10:676, 2015.
+Reilly RF, Ellison DH: Mammalian distal tubule: physiology, pathophysiology, and
+molecular anatomy. Physiol Rev 80:277, 2000.
+Rieg T, Vallon V: Development of SGLT1 and SGLT2 inhibitors. Diabetologia
+61:2079, 2018.
+Rossier BC, Baker ME, Studer RA: Epithelial sodium transport and its control by
+aldosterone: the story of our internal environment revisited. Physiol Rev 95:297,
+2015.
+Roy A, Al-bataineh MM, Pastor-Soler NM: Collecting duct intercalated cell function
+and regulation. Clin J Am Soc Nephrol 10:305, 2015.
+Seegmiller JC, Eckfeldt JH, Lieske JC: Challenges in measuring glomerular
+filtration rate: a clinical laboratory perspective. Adv Chronic Kidney Dis 25:84,
+2018.
+Staruschenko A: Beneficial effects of high potassium: contribution of renal
+basolateral K+ channels. Hypertension 71:1015, 2018.
+Staruschenko A: Regulation of transport in the connecting tubule and cortical
+collecting duct. Compr Physiol 2:1541, 2012.
+Thomson SC, Blantz RC: Glomerulotubular balance, tubuloglomerular feedback,
+and salt homeostasis. J Am Soc Nephrol 19:2272, 2008.
+Wang K, Kestenbaum B: Proximal tubular secretory clearance: a neglected partner
+of kidney function. Clin J Am Soc Nephrol 13:1291, 2018.
+Wang T, Weinbaum S, Weinstein AM: Regulation of glomerulotubular balance: flow-
+activated proximal tubule function. Pflugers Arch 469:643, 2017.
+Yamazaki O, Ishizawa K, Hirohama D, Fujita T, Shibata S: Electrolyte transport in
+the renal collecting duct and its regulation by the renin-angiotensin-aldosterone
+
+--- [Pág. 1138] ---
+system. Clin Sci (Lond) 133:75, 2019.

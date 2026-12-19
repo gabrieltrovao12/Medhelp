@@ -1,0 +1,974 @@
+--- [Pág. 1522] ---
+As principais funções da respiração são fornecer oxigênio aos tecidos e
+remover dióxido de carbono. Os quatro componentes principais da
+respiração são: (1) ventilação pulmonar, que significa a entrada e a saída de
+ar entre a atmosfera e os alvéolos pulmonares; (2) difusão de oxigênio (O2) e
+dióxido de carbono (CO2) entre os alvéolos e o sangue; (3) transporte de
+oxigênio e dióxido de carbono pelo sangue e líquidos corporais até as
+células teciduais e de volta aos pulmões; e (4) regulação da ventilação e
+outros aspectos da respiração. Este capítulo consiste em uma discussão
+acerca da ventilação pulmonar e os próximos cinco capítulos abrangem
+outras funções respiratórias e a fisiologia de anormalidades respiratórias
+específicas.
+MECÂNICA DA VENTILAÇÃO PULMONAR
+MÚSCULOS QUE PROMOVEM EXPANSÃO E
+CONTRAÇÃO DOS PULMÕES
+Os pulmões podem ser expandidos e contraídos de duas formas: (1) pelo
+movimento do diafragma para cima e para baixo, o que alonga ou encurta a
+
+--- [Pág. 1523] ---
+cavidade torácica; e (2) pela elevação ou depressão das costelas, aumentando
+ou diminuindo o diâmetro anteroposterior da cavidade torácica. A Figura
+38.1 demonstra esses dois métodos.
+A respiração normal silenciosa é realizada quase completamente pelo
+movimento do diafragma. Durante a inspiração, a contração do diafragma
+traciona as superfícies inferiores dos pulmões para baixo. Em seguida, na
+expiração, o diafragma simplesmente relaxa e a retração elástica dos
+pulmões, parede torácica e estruturas abdominais comprime o interior dos
+pulmões, expelindo o ar. Durante o esforço respiratório, entretanto, as forças
+elásticas não são potentes o suficiente para causar a expiração rápida
+necessária, de forma que a força extra é obtida principalmente com a
+contração dos músculos abdominais, o que pressiona o conteúdo abdominal
+para cima contra o diafragma, comprimindo os pulmões.
+O segundo método de expansão dos pulmões é a elevação do gradil
+costal. Essa elevação das costelas expande os pulmões pois, na posição
+natural de repouso, as costelas inclinam-se para baixo, conforme
+demonstrado na imagem esquerda da Figura 38.1, permitindo que o esterno
+se rebaixe em direção à coluna vertebral. Quando o gradil costal se eleva,
+porém, as costelas projetam-se quase diretamente para frente, movendo o
+esterno para frente e para longe da coluna, o que aumenta a espessura
+anteroposterior do tórax em cerca de 20% durante a inspiração máxima
+comparada à expiração. Portanto, todos os músculos que elevam a caixa
+torácica são classificados como músculos da inspiração, ao passo que os
+músculos que deprimem a caixa torácica são classificados como músculos
+da expiração.
+
+--- [Pág. 1524] ---
+Figura 38.1 Contração e expansão da caixa torácica durante a expiração e a
+inspiração, demonstrando a contração do diafragma, a função dos músculos
+intercostais e a elevação e a depressão do gradil costal. AP: anteroposterior.
+Os músculos mais importantes que elevam a caixa torácica são os
+intercostais externos, sendo outros auxiliares os seguintes: (1) músculos
+esternocleidomastóideos, que se elevam a partir do esterno; (2) serrátil
+anterior, que eleva a maioria das costelas; e (3) escaleno, que eleva as duas
+primeiras costelas.
+Os músculos que tracionam o gradil costal para baixo durante a
+expiração são principalmente os seguintes: (1) retos abdominais, com o seu
+potente efeito de tracionar as costelas inferiores ao mesmo tempo que
+comprimem o conteúdo abdominal para cima contra o diafragma juntamente
+com a ação de outros músculos abdominais; e (2) intercostais internos.
+A Figura 38.1 também demonstra o mecanismo com que os
+intercostais externos e internos atuam promovendo a inspiração e a
+
+--- [Pág. 1525] ---
+expiração. Na esquerda, as costelas estão anguladas para baixo durante a
+expiração e os intercostais externos estão alongados para frente e para baixo.
+Conforme esses músculos se contraem, tracionam as costelas superiores para
+frente em relação às costelas inferiores, o que causa alavancagem das
+costelas para cima, promovendo a inspiração. Os intercostais internos
+funcionam da maneira oposta, como músculos expiratórios, pois se angulam
+entre as costelas na direção oposta e promovem alavancagem oposta.
+PRESSÕES QUE CAUSAM MOVIMENTO DO AR
+PARA DENTRO E PARA FORA DOS PULMÕES
+Ver Vídeo 38.1. O pulmão é uma estrutura elástica que colaba como um
+balão e expele todo o seu ar através da traqueia quando não existe uma força
+que o mantenha inflado. Ademais, não há aderências entre o pulmão e as
+paredes da caixa torácica, exceto no ponto de suspensão da região do hilo a
+partir do mediastino, região mediana da cavidade torácica. Ou seja, os
+pulmões “flutuam” na cavidade torácica, circundados por uma delgada
+camada de líquido pleural que lubrifica seu movimento dentro da cavidade.
+A sucção contínua do excesso de líquido para canais linfáticos ainda mantém
+ligeira pressão de sucção (pressão negativa) entre as pleuras parietal e
+visceral; a pleura parietal (folheto parietal da pleura) está aderida à fáscia da
+parede torácica, a pleura visceral (folheto visceral da pleura) está aderida ao
+parênquima pulmonar; os dois folhetos delimitam a cavidade pleural.
+Portanto, mesmo sendo fixados firmemente à parede torácica, os pulmões
+são bem lubrificados e podem deslizar livremente conforme ocorrem
+expansão e contração do tórax.
+Pressão intrapleural e suas alterações durante a respiração. A
+pressão intrapleural é a pressão do líquido presente no delgado espaço entre
+a pleura visceral e a pleura parietal. Essa pressão consiste em uma leve
+sucção, o que significa se tratar de uma pressão negativa. A pressão
+intrapleural normal, no início da inspiração, é de, aproximadamente –5
+
+--- [Pág. 1526] ---
+centímetros de água (cmH2O), que é a quantidade de sucção necessária para
+manter os pulmões abertos em nível de repouso. Durante a inspiração
+normal, a expansão da caixa torácica traciona os pulmões para fora com uma
+força maior e cria uma pressão mais negativa, chegando à média de –7,5
+cmH2O.
+Essas relações entre a pressão intrapleural e a alteração do volume
+pulmonar são demonstradas na Figura 38.2; o painel inferior demonstra a
+crescente negatividade da pressão intrapleural desde –5 a –7,5 cmH2O
+durante a inspiração, e o painel superior demonstra um aumento no volume
+pulmonar em 0,5 ℓ. Em seguida, durante a expiração, os eventos
+essencialmente se revertem.
+Pressão intra-alveolar: pressão do ar dentro dos alvéolos
+pulmonares. Quando a glote se abre sem que ocorra fluxo de ar para
+dentro ou para fora dos pulmões, as pressões de todas as partes da árvore
+respiratória, até os alvéolos, estão iguais à pressão atmosférica, que é
+considerada como referência zero nas vias respiratórias – ou seja, 0 cmH2O
+de pressão. Para causar influxo de ar até os alvéolos durante a inspiração, a
+pressão intra-alveolar precisa cair até um valor ligeiramente menor que a
+pressão atmosférica (abaixo de 0). A segunda curva (denominada “pressão
+intra-alveolar”) da Figura 38.2 demonstra esse evento na inspiração normal,
+com a pressão intra-alveolar decaindo para aproximadamente –1 cmH2O.
+Essa pressão ligeiramente negativa é suficiente para propulsionar 0,5 ℓ de ar
+para dentro dos pulmões nos 2 segundos necessários para uma inspiração
+normal de repouso.
+
+--- [Pág. 1527] ---
+Figura 38.2 Mudanças no volume pulmonar, pressão intra-alveolar, pressão
+intrapleural e pressão transpulmonar durante a respiração normal.
+Durante a expiração, a pressão intra-alveolar aumenta para cerca de +1
+cmH2O, o que força 0,5 ℓ de ar inspirado para fora dos pulmões durante os 2
+a 3 segundos da expiração.
+Pressão transpulmonar: diferença entre as pressões intra-
+alveolar e intrapleural. Observe que a pressão transpulmonar da Figura
+38.2 é a diferença entre a pressão dos alvéolos (pressão intra-alveolar) e a
+pressão das superfícies externas dos pulmões (pressão intrapleural). Trata-se
+de uma medida das forças elásticas dos pulmões, que tendem a colapsá-los a
+cada instante da respiração, recebendo o nome de pressão de retração.
+
+--- [Pág. 1528] ---
+Complacência pulmonar
+A extensão até a qual os pulmões irão se expandir para cada unidade de
+aumento na pressão transpulmonar (caso haja decorrido tempo suficiente
+para se atingir o equilíbrio) recebe o nome de complacência pulmonar. A
+complacência total de ambos os pulmões juntos de um adulto normal gira em
+torno de 200 mℓ de ar/cmH2O de pressão transpulmonar. Ou seja, cada vez
+que a pressão transpulmonar aumenta em 1 cmH2O, o volume pulmonar,
+após 10 a 20 segundos, se expande em 200 mℓ.
+Diagrama de complacência pulmonar. A Figura 38.3 mostra um
+diagrama que relaciona as alterações do volume pulmonar às alterações da
+pressão intrapleural que, por sua vez, modifica a pressão transpulmonar.
+Observe que a relação é diferente para a inspiração e para a expiração. Cada
+curva é registrada alterando-se a pressão intrapleural em pequenos passos e
+permitindo-se que o volume pulmonar atinja um nível estável entre passos
+sucessivos. As duas curvas são chamadas, respectivamente, de curva de
+complacência inspiratória e curva de complacência expiratória, sendo o
+diagrama completo denominado diagrama de complacência pulmonar.
+
+--- [Pág. 1529] ---
+Figura 38.3 Diagrama de complacência de um indivíduo normal. Esse diagrama
+representa alterações no volume pulmonar durante alterações da pressão
+transpulmonar (pressão intra-alveolar menos pressão intrapleural).
+As características do diagrama de complacência são determinadas pelas
+forças elásticas dos pulmões. Essas forças podem ser divididas em duas
+partes: (1) forças elásticas do tecido pulmonar; e (2) forças elásticas
+causadas pela tensão superficial do líquido que reveste as paredes internas
+dos alvéolos e outros espaços pulmonares de ar.
+As forças elásticas do tecido pulmonar são determinadas principalmente
+pelas fibras de elastina e colágeno entremeadas ao longo do parênquima
+pulmonar. Em pulmões vazios, essas fibras permanecem em um estado
+elasticamente contraído e retorcido. Após insuflação dos pulmões, as fibras
+tornam-se estiradas e retilíneas, alongando-se e exercendo maior força
+elástica.
+Já as forças elásticas causadas pela tensão superficial são muito mais
+complexas. O significado da tensão superficial é demonstrado na Figura
+
+--- [Pág. 1530] ---
+38.4, que compara o diagrama de complacência pulmonar quando os
+pulmões estão preenchidos por solução salina ou por ar. Quando os pulmões
+estão preenchidos por ar, existe uma interface entre o líquido alveolar e o ar
+presente nos alvéolos. Nos pulmões preenchidos com solução salina, não há
+interface ar-líquido e, portanto, não ocorre efeito de tensão superficial;
+somente as forças elásticas do tecido pulmonar atuam em um pulmão
+preenchido por solução salina.
+Observe que as pressões transpleurais necessárias para expandir um
+pulmão preenchido por ar são aproximadamente três vezes maiores do que
+as necessárias para expandir pulmões preenchidos por solução salina.
+Portanto, pode-se concluir que as forças elásticas do tecido pulmonar que
+tendem a causar colapso do pulmão preenchido por ar representam somente
+cerca de um terço da elasticidade total do pulmão, ao passo que as forças
+da tensão superficial na interface líquido-ar dos alvéolos representam cerca
+de dois terços.
+Figura 38.4 Comparação dos diagramas de complacência de pulmões
+preenchidos por solução salina ou por ar quando a pressão intra-alveolar é
+
+--- [Pág. 1531] ---
+mantida igual à pressão atmosférica (0 cmH2O) e após sua modificação para
+alterar a pressão transpulmonar.
+As forças elásticas de tensão superficial líquido-ar dos pulmões também
+aumentam sobremaneira quando há ausência de uma substância chamada
+surfactante no líquido alveolar.
+Surfactante, tensão superͅ cial e colapso alveolar
+Princípio da tensão superficial. Quando a água forma uma superfície
+com o ar, moléculas de água da superfície apresentam uma atração
+especialmente forte entre si. Como resultado, a superfície da água está
+sempre tentando se contrair. É isso que mantém gotas de chuva estáveis –
+uma membrana contrátil firme de moléculas de água ao redor de toda a gota
+de chuva. Agora, tendo em mente esses princípios, vejamos o que ocorre nas
+superfícies internas dos alvéolos. Aqui, a superfície da água também está
+tentando se contrair. Isso tende a forçar o ar para fora dos alvéolos através
+dos brônquios e, ao fazê-lo, leva os alvéolos a uma tendência de colapso. O
+efeito resultante é a produção de uma força contrátil elástica de todo o
+pulmão, denominada força elástica da tensão superficial.
+Surfactante e seu efeito sobre a tensão superficial. O surfactante é
+um agente ativo de superfície na água, o que significa que ele diminui
+sobremaneira a tensão superficial da água. Sua secreção é realizada por
+células epiteliais especiais denominadas células epiteliais alveolares tipo II
+(pneumócitos tipo II), que constituem cerca de 10% de toda a área de
+superfície alveolar. Essas células são granulares, contendo inclusões lipídicas
+que são secretadas no surfactante para dentro dos alvéolos.
+O surfactante é uma mistura complexa de diversos fosfolipídios,
+proteínas e íons. Os componentes mais importantes são os fosfolipídios
+dipalmitoil fosfatidilcolina, apoproteínas surfactantes e íons cálcio. O
+dipalmitoil fosfatidilcolina e muitos outros fosfolipídios menos importantes
+são responsáveis por diminuir a tensão superficial. Realizam essa função ao
+
+--- [Pág. 1532] ---
+não se dissolverem uniformemente no líquido que reveste a superfície
+alveolar. Em vez disso, parte da molécula se dissolve e o restante se distribui
+sobre a superfície da água nos alvéolos. Essa superfície apresenta de 1/12 à
+metade da tensão superficial da superfície da água pura.
+Quantitativamente, as tensões superficiais de diferentes líquidos
+aquosos são aproximadamente as seguintes: água pura, 72 dinas/cm; líquidos
+normais que revestem os alvéolos sem surfactante, 50 dinas/cm; líquidos
+normais que revestem os alvéolos com quantidades normais de surfactante
+incluído, entre 5 e 30 dinas/cm.
+Pressão de alvéolos ocluídos causada pela tensão superͅ cial. Se as
+passagens que conduzem o ar a partir dos alvéolos pulmonares forem
+bloqueadas, a tensão superͅ cial alveolar tenderá a colapsar os alvéolos.
+Esse colapso cria pressão positiva nos alvéolos, tentando expelir o ar. A
+intensidade da pressão gerada desse modo em um alvéolo pode ser
+calculada a partir da seguinte fórmula:
+Para um alvéolo de tamanho médio com raio de aproximadamente
+100 micrômetros e revestido com surfactante normal, esse cálculo resulta
+em pressão de cerca de 4 cmH2O (3 mmHg). Se os alvéolos fossem
+revestidos com água pura sem qualquer surfactante, a pressão seria
+calculada em cerca de 18 cmH2O (4,5 vezes mais alta). Portanto, vê-se quão
+importante é o surfactante em diminuir a tensão superͅ cial alveolar e,
+portanto, reduzir também o esforço necessário para que os músculos
+respiratórios expandam os pulmões.
+
+--- [Pág. 1533] ---
+A pressão causada pela tensão superͅ cial relaciona-se
+inversamente com o raio alveolar. Note a partir da fórmula anterior
+que, quanto menor for o alvéolo, maior será a pressão intra-alveolar
+causada pela tensão superͅ cial. Ou seja, quando os alvéolos apresentam
+metade de seu raio normal (50 micrômetros em vez de 100 micrômetros),
+as pressões notadas anteriormente são dobradas. Esse fenômeno é
+especialmente signiͅ cativo em bebês lactentes prematuros, cujos alvéolos
+muitas vezes apresentam raio menor que 25% o de um adulto. Ademais, o
+surfactante normalmente não começa a ser secretado nos alvéolos até o
+período entre o sexto e sétimo mês de gestação, podendo ser mais tarde
+ainda em alguns casos. Portanto, muitos bebês prematuros possuem pouco
+ou nenhum surfactante em seus alvéolos ao nascimento, apresentando
+pulmões com forte tendência de colapso, algumas vezes seis a oito vezes
+mais que um pulmão adulto. Essa situação causa síndrome da angústia
+respiratória do neonato. Trata-se de uma síndrome fatal se não tratada com
+medidas vigorosas, especialmente ventilação com pressão positiva
+adequada.
+EFEITO DA CAIXA TORÁCICA SOBRE A
+EXPANSIBILIDADE PULMONAR
+Até agora, discutimos a expansibilidade dos pulmões isolados, sem
+considerar a caixa torácica. A caixa torácica tem suas próprias características
+elásticas e viscosas, de forma que, mesmo se não houvesse pulmões no
+tórax, ainda seria necessário esforço muscular para expandi-la.
+Complacência do tórax e pulmões juntos
+
+--- [Pág. 1534] ---
+A complacência de todo o sistema pulmonar (pulmões e caixa torácica
+juntos) é mensurada durante a expansão dos pulmões em um indivíduo
+completamente relaxado ou paralisado. Para medir a complacência, o ar é
+forçado para dentro dos pulmões pouco a pouco enquanto se registram as
+pressões e volumes pulmonares. É necessário quase o dobro da pressão para
+insuflar todo esse sistema pulmonar em comparação com os mesmos
+pulmões fora da caixa torácica. Portanto, a complacência do sistema
+conjunto pulmões-tórax é quase exatamente a metade da dos pulmões
+isolados (110 mℓ/cmH2O de pressão para o sistema conjunto, comparados a
+200 mℓ/cmH2O dos pulmões isolados). Ademais, quando os pulmões são
+expandidos até altos volumes ou comprimidos até baixos volumes, as
+limitações do tórax atingem graus extremos. Perto desses limites, a
+complacência do sistema pulmões-tórax pode ser menor que 20% do valor
+de pulmões isolados.
+Trabalho respiratório
+Já foi apontado que, durante a respiração normal em repouso, toda a
+contração muscular respiratória ocorre na inspiração, com a expiração
+sendo um processo quase completamente passivo causado pelo recuo
+elástico dos pulmões e caixa torácica. Portanto, sob condições de repouso,
+os músculos respiratórios normalmente realizam “trabalho” para promover
+a inspiração, porém não para promover expiração.
+O trabalho inspiratório pode ser dividido em três frações: (1) uma
+necessária para expandir os pulmões contra as forças elásticas dos pulmões
+e tórax, denominada trabalho de complacência ou trabalho elástico; (2) uma
+necessária para vencer a viscosidade do pulmão e estruturas da parede
+torácica, denominada trabalho de resistência tecidual; e (3) uma necessária
+para vencer a resistência das vias respiratórias ao movimento de ar para os
+pulmões, denominada trabalho de resistência das vias respiratórias.
+
+--- [Pág. 1535] ---
+Energia necessária para a respiração. Durante a respiração normal de
+repouso, somente 3 a 5% de toda a energia gasta pelo organismo são
+necessários para a ventilação pulmonar. Todavia, durante o exercício
+extenuante, a quantidade de energia necessária pode aumentar até 50
+vezes, especialmente se o indivíduo apresentar algum grau de aumento da
+resistência das vias respiratórias ou diminuição da complacência pulmonar.
+Portanto, uma das maiores limitações da intensidade de exercício que pode
+ser realizado é a capacidade do indivíduo de promover energia muscular
+suͅ ciente somente para o processo respiratório.
+VOLUMES E CAPACIDADES PULMONARES
+REGISTRO DAS ALTERAÇÕES NO VOLUME
+PULMONAR: ESPIROMETRIA
+A ventilação pulmonar pode ser estudada por meio do registro do
+movimento de volume de ar para dentro e para fora dos pulmões, método
+denominado espirometria. Um espirômetro básico típico é demonstrado na
+Figura 38.5. Trata-se de um cilindro invertido sobre uma câmara de água,
+com um contrapeso. O cilindro contém um gás respiratório, em geral ar ou
+oxigênio, e um tubo conecta a boca à câmara do gás. Quando o indivíduo
+respira para dentro e fora da câmara, o cilindro sobe e desce, permitindo um
+registro correto.
+
+--- [Pág. 1536] ---
+1.
+Figura 38.5 Espirômetro.
+A Figura 38.6 demonstra uma espirometria indicando alterações no
+volume pulmonar sob diferentes condições respiratórias. A fim de facilitar a
+descrição dos eventos da ventilação pulmonar, o ar dos pulmões foi
+subdividido nesse diagrama em quatro volumes e quatro capacidades, que
+correspondem à média de um adulto jovem do sexo masculino. A Tabela
+38.1 resume os volumes e capacidades médios de homens e mulheres
+saudáveis.
+Volumes pulmonares
+A Figura 38.6 lista quatro volumes pulmonares que, juntos, igualam-se ao
+volume máximo de expansão dos pulmões. Os volumes demonstrados
+correspondem a indivíduos médios do sexo masculino, embora os pulmões
+variem consideravelmente dependendo de tipo físico, idade, peso, sexo e
+outros fatores, como a altitude onde reside o indivíduo. A significância de
+cada volume pulmonar é a seguinte:
+O volume corrente é o volume de ar inspirado ou expirado a cada
+respiração normal; corresponde a cerca de 500 mℓ no homem saudável
+médio.
+
+--- [Pág. 1537] ---
+Figura 38.6 Mudanças pulmonares durante a respiração normal e durante
+inspiração e expiração máximas.
+Tabela 38.1 Volumes e capacidades pulmonares médios de homens e mulheres
+jovens e saudáveis.
+Volumes e capacidades pulmonares
+Homens
+Mulheres
+Volume (mℓ)
+Volume corrente
+500
+400
+Volume de reserva inspiratório
+3.000
+1.900
+Volume expiratório
+1.100
+700
+Volume residual
+1.200
+1.100
+Capacidades (mℓ)
+
+--- [Pág. 1538] ---
+2.
+3.
+4.
+1.
+2.
+Capacidade inspiratória
+3.500
+2.400
+Capacidade residual funcional
+2.300
+1.800
+Capacidade vital
+4.600
+3.100
+Capacidade pulmonar total
+5.800
+4.200
+O volume de reserva inspiratório é o volume extra de ar que pode ser
+inspirado acima do volume corrente normal quando o indivíduo inspira
+com força máxima; geralmente equivale a cerca de 3.000 mℓ.
+O volume de reserva expiratório é o volume extra máximo de ar que
+pode ser expirado durante expiração forçada após o término de uma
+expiração corrente normal; normalmente gira em torno de 1.100 mℓ em
+homens.
+O volume residual é o volume de ar que permanece nos pulmões após a
+expiração forçada máxima; gira em torno da média de 1.200 mℓ.
+Capacidades pulmonares
+Ao descrever os eventos do ciclo pulmonar, por vezes é útil considerar dois
+ou mais volumes juntos. Algumas combinações recebem o nome de
+capacidades pulmonares. À direita da Figura 38.6 estão listadas as
+capacidades pulmonares importantes, que podem ser descritas como segue:
+A capacidade inspiratória é a soma do volume corrente e o volume de
+reserva inspiratório. Trata-se da quantidade de ar (cerca de 3.500 mℓ)
+que um indivíduo pode inspirar, desde o início do nível expiratório
+normal até a distensão máxima dos pulmões.
+A capacidade residual funcional é igual à soma do volume de reserva
+expiratório e o volume residual. Representa a quantidade de ar que
+permanece nos pulmões ao final da expiração normal (cerca de 2.300
+mℓ).
+
+--- [Pág. 1539] ---
+3.
+4.
+A capacidade vital equivale à soma entre o volume de reserva
+inspiratório, o volume corrente e o volume de reserva expiratório.
+Trata-se da quantidade máxima de ar que uma pessoa pode expelir dos
+pulmões após os haver preenchido até o máximo, expirando em seguida
+até seu máximo (cerca de 4.600 mℓ).
+A capacidade pulmonar total é o volume máximo até o qual os
+pulmões podem ser expandidos com o máximo esforço possível (cerca
+de 5.800 m ℓ); equivale à soma da capacidade vital com o volume
+residual.
+A maior parte dos volumes e capacidades pulmonares são 20 a 30%
+menores em mulheres comparadas a homens, sendo maiores em indivíduos
+grandes e atléticos e menores em indivíduos pequenos e astênicos.
+ABREVIAÇÕES E SÍMBOLOS UTILIZADOS EM
+ESTUDOS DE FUNÇÃO PULMONAR
+A espirometria é apenas um dos muitos procedimentos de mensuração
+utilizados diariamente por médicos pneumologistas. Muitos desses
+procedimentos dependem fortemente de computação matemática. A fim de
+simplificar tais cálculos, bem como a apresentação dos dados da função
+pulmonar, diversas abreviações e símbolos se tornaram padronizados. Os
+mais importantes são fornecidos na Tabela 38.2. Utilizando esses símbolos,
+apresentamos aqui algumas equações algébricas simples demonstrando
+algumas das inter-relações dos volumes e capacidades pulmonares. O
+estudante deve refletir a respeito delas e verificar essas relações.
+Tabela 38.2 Abreviações e símbolos da função pulmonar.
+Abreviação
+Função
+VC
+Volume corrente
+
+--- [Pág. 1540] ---
+CRF
+Capacidade residual funcional
+VRE
+Volume de reserva expiratório
+VR
+Volume residual
+CI
+Capacidade inspiratória
+VRI
+Volume de reserva inspiratório
+CPT
+Capacidade pulmonar total
+CV
+Capacidade vital
+Rva
+Resistência das vias respiratórias ao ͆ uxo de ar para dentro dos pulmões
+C
+Complacência
+VEM
+Volume de gás no espaço morto
+VA
+Volume de gás alveolar
+V·I
+Volume inspirado na ventilação por minuto
+V·E
+Volume expirado na ventilação por minuto
+V·D
+Fluxo desviado
+V·A
+Ventilação alveolar por minuto
+V·O2
+Taxa de extração de oxigênio por minuto
+V·CO2
+Quantidade de dióxido de carbono eliminado por minuto
+V·CO
+Taxa de extração de monóxido de carbono por minuto
+DPO2
+Capacidade pulmonar de difusão de oxigênio
+
+--- [Pág. 1541] ---
+DPCO2
+Capacidade pulmonar de difusão de monóxido de carbono
+PATM
+Pressão atmosférica
+PIA
+Pressão intra-alveolar
+PIP
+Pressão intrapleural
+PO2
+Pressão parcial de oxigênio
+PCO2
+Pressão parcial de dióxido de carbono
+PN2
+Pressão parcial de nitrogênio
+PaO2
+Pressão parcial de oxigênio do sangue arterial
+PaCO2
+Pressão parcial de dióxido de carbono do sangue arterial
+PAO2
+Pressão parcial de oxigênio do gás alveolar
+PACO2
+Pressão parcial de dióxido de carbono do gás alveolar
+PAH2O
+Pressão parcial de água do gás alveolar
+R
+Taxa de troca respiratória
+Q·
+Débito cardíaco
+[O2]a
+Concentração de oxigênio do sangue arterial
+[O2]V–
+Concentração de oxigênio do sangue venoso misto
+SO2
+Porcentagem de saturação de hemoglobina com oxigênio
+SaO2
+Porcentagem de saturação de hemoglobina com oxigênio no sangue
+arterial
+
+--- [Pág. 1542] ---
+CV = VRI + VC + VRE
+CV = CI + VRE         
+CPT = CV + VR        
+CPT = CI + CRF       
+CRF = VRE + VR      
+DETERMINAÇÃO DA CAPACIDADE RESIDUAL
+FUNCIONAL, VOLUME RESIDUAL E CAPACIDADE
+PULMONAR TOTAL: MÉTODO DE DILUIÇÃO COM
+HÉLIO
+A capacidade residual funcional (CRF), que corresponde ao volume de ar
+que permanece nos pulmões ao final de cada expiração normal, é importante
+para a determinação da função pulmonar. Como seu valor se altera
+significativamente em alguns tipos de doença pulmonar, em geral é desejável
+mensurá-la. O espirômetro não pode ser utilizado para mensurar a CRF
+diretamente porque o ar do volume residual dos pulmões não pode ser
+expirado para o aparelho. Esse volume constitui cerca de metade da CRF.
+Para se mensurar a CRF, o espirômetro deve ser utilizado de forma indireta,
+em geral com um método de diluição com hélio, como segue.
+Um espirômetro de volume conhecido é preenchido com ar misturado
+com hélio em concentração conhecida. Antes de respirar com o espirômetro,
+o indivíduo irá expirar normalmente. Ao final dessa expiração, o volume que
+resta nos pulmões é a CRF. Nesse ponto, o indivíduo imediatamente inicia
+uma inspiração a partir do espirômetro, e os gases do espirômetro irão se
+misturar com os gases pulmonares. Como resultado, o hélio irá se diluir
+pelos gases da CRF e o volume da CRF poderá ser calculado pelo grau de
+diluição do hélio, utilizando a seguinte fórmula:
+
+--- [Pág. 1543] ---
+em que CRF é a capacidade residual funcional, [He]i é a concentração
+inicial de hélio no espirômetro, [He]f é a concentração final de hélio no
+espirômetro e ViEsp é o volume inicial do espirômetro.
+Uma vez determinada a CRF, o volume residual (VR) poderá ser
+determinado subtraindo-se dela o volume de reserva expiratório (VRE),
+conforme mensurado na espirometria normal. Ademais, a capacidade
+pulmonar total (CPT) poderá ser determinada somando-se a capacidade
+inspiratória (CI) com a CRF. Isto é:
+VR = CRF – VRE
+e
+CPT = CRF + CI
+O VOLUME MINUTO É IGUAL À FREQUÊNCIA
+RESPIRATÓRIA MULTIPLICADA PELO VOLUME
+CORRENTE
+O volume minuto é a quantidade total de ar novo que adentra as passagens
+respiratórias a cada minuto e equivale ao volume corrente multiplicado pela
+frequência respiratória (número de incursões respiratórias por minuto). O
+volume corrente normal é de cerca de 500 mℓ e a frequência respiratória
+normal é de aproximadamente 12 respirações/min. Portanto, o volume
+minuto aproxima-se de 6 ℓ/min. Um indivíduo pode viver por um curto
+período de tempo com volume minuto tão baixo quanto 1,5 ℓ/min e
+frequência respiratória de apenas 2 a 4 respirações/min.
+A frequência respiratória, em algumas ocasiões, aumenta até 40 a 50
+respirações/min, com volume corrente chegando próximo da capacidade
+vital, em cerca de 4.600 mℓ em um homem jovem. Isso pode gerar volume
+minuto maior que 200 ℓ/min, ou mais que 30 vezes o normal. A maioria das
+
+--- [Pág. 1544] ---
+pessoas não consegue sustentar mais que metade a dois terços desses valores
+por mais do que 1 minuto.
+VENTILAÇÃO ALVEOLAR
+A principal importância da ventilação pulmonar é renovar de maneira
+contínua o ar das áreas de troca gasosa dos pulmões, onde há proximidade
+com o sangue pulmonar. Essas áreas incluem alvéolos, sacos alveolares,
+ductos alveolares e bronquíolos respiratórios. A taxa com que ar novo atinge
+essas áreas recebe o nome de ventilação alveolar.
+ESPAÇO MORTO E SEU EFEITO SOBRE A
+VENTILAÇÃO ALVEOLAR
+Parte do ar que uma pessoa respira nunca chega até as áreas de troca gasosa,
+apenas preenche as passagens respiratórias, como cavidade nasal, faringe e
+traqueia, onde não ocorre troca gasosa. Esse ar recebe o nome de ar do
+espaço morto porque não tem utilidade na troca gasosa.
+Na expiração, o ar do espaço morto é expirado primeiro, antes que
+qualquer ar alveolar alcance a atmosfera. Portanto, o espaço morto constitui
+uma desvantagem à remoção de gases expiratórios dos pulmões.
+Mensuração do volume do espaço morto. Um método simples para se
+mensurar o volume do espaço morto é demonstrado no gráͅ co da Figura
+38.7. Ao se realizar essa mensuração, o indivíduo inicia subitamente uma
+inspiração profunda de O2 100%, que preenche todo o espaço morto com
+oxigênio puro. Parte desse oxigênio também se misturará com o ar
+alveolar, mas não o substituirá completamente. Em seguida, o indivíduo
+expira através de um medidor de nitrogênio de registro rápido, o que
+
+--- [Pág. 1545] ---
+resulta na curva demonstrada na ͅ gura. A primeira porção de ar expirado
+vem de regiões de espaço morto das vias respiratórias, onde o ar foi
+completamente substituído por O2. Portanto, na parte inicial do registro,
+aparece somente O2, com concentração de nitrogênio igual a 0.
+Posteriormente, quando o ar alveolar começa a chegar até o medidor de
+nitrogênio, a concentração de nitrogênio rapidamente se eleva porque o ar
+contendo alta quantidade de nitrogênio passa a se misturar com o ar do
+espaço morto. Após expiração de mais ar, todo o ar do espaço morto terá
+sido removido das vias respiratórias e restará somente ar alveolar. Sendo
+assim, a concentração registrada de nitrogênio atinge um platô
+equivalente à sua concentração alveolar, conforme demonstrado do lado
+direito da ͅ gura. A área cinza representa o ar que não contém nitrogênio e
+constitui a mensuração do volume de ar do espaço morto. Para a
+quantiͅ cação exata, utiliza-se a seguinte equação:
+Figura 38.7 Registro das alterações na concentração de nitrogênio do ar expirado
+após uma única inspiração prévia de oxigênio puro. Esse registro pode ser
+
+--- [Pág. 1546] ---
+utilizado para calcular o espaço morto, conforme discutido no texto.
+em que VEM é o ar do espaço morto e VE é o volume total de ar expirado.
+Admita-se, por exemplo, que a área cinza do gráͅ co equivalha a 30
+centímetros quadrados, a área rosa a 70 centímetros quadrados e o volume
+total expirado seja de 500 mℓ. O espaço morto seria igual a
+Volume do espaço morto normal. O ar do espaço morto normal de um
+indivíduo jovem do sexo masculino é de aproximadamente 150 mℓ. Esse
+valor aumenta ligeiramente com a idade.
+Espaço morto anatômico versus espaço morto ͅ siológico. O método
+descrito para mensuração do espaço morto fornece o volume de todo o
+espaço morto do sistema respiratório, exceto alvéolos e outras áreas
+intimamente relacionadas de troca gasosa. Esse espaço recebe o nome de
+espaço morto anatômico. Ocasionalmente, alguns alvéolos estão não
+funcionais ou parcialmente funcionais em razão de ͆ uxo sanguíneo
+ausente ou muito baixo nos capilares pulmonares adjacentes. Portanto,
+esses alvéolos também são considerados espaço morto. Quando o espaço
+morto alveolar é incluído na mensuração do espaço morto total, recebe o
+nome de espaço morto ͅ siológico, contrapondo-se ao espaço morto
+anatômico. Em um indivíduo com pulmões saudáveis, os espaços mortos
+anatômico e ͅ siológico são aproximadamente iguais, visto que todos os
+
+--- [Pág. 1547] ---
+alvéolos são funcionais no pulmão normal. Contudo, no indivíduo com
+alvéolos parcialmente funcionais ou não funcionais em algumas regiões
+pulmonares, o espaço morto ͅ siológico pode apresentar volume 10 vezes
+maior do que o volume de espaço morto anatômico, ou 1 a 2 ℓ. Esses
+problemas serão discutidos no Capítulo 40, com relação à troca gasosa
+pulmonar, e no Capítulo 43, com relação a algumas doenças pulmonares.
+FREQUÊNCIA DA VENTILAÇÃO ALVEOLAR
+A ventilação alveolar por minuto equivale ao volume total de ar novo que
+adentra os alvéolos e áreas adjacentes de troca gasosa a cada minuto, ou seja,
+à frequência respiratória multiplicada pela quantidade de ar novo que adentra
+essas áreas em cada respiração:
+em que 
+A é o volume de ventilação alveolar por minuto, Freq é a
+frequência respiratória por minuto, VC é o volume corrente e VEM é o volume
+de espaço morto fisiológico.
+Sendo assim, com um volume corrente normal de 500 mℓ, espaço morto
+normal de 150 m ℓ e frequência respiratória de 12 respirações/min, a
+ventilação alveolar será de 12 × (500 – 150), ou 4.200 mℓ/min.
+A ventilação alveolar é um dos principais fatores que determinam as
+concentrações de oxigênio e dióxido de carbono dos alvéolos. Portanto,
+quase todas as discussões relacionadas às trocas gasosas dos próximos
+capítulos sobre sistema respiratório são concentradas na ventilação alveolar.
+Funções das vias respiratórias
+Traqueia, brônquios e bronquíolos
+
+--- [Pág. 1548] ---
+A Figura 38.8 destaca as vias respiratórias. O ar distribui-se para os
+pulmões através da traqueia, brônquios e bronquíolos.
+Um dos mais importantes desaͅ os das vias respiratórias é se
+manterem abertas e permitirem passagem fácil do ar até os alvéolos e de
+volta. Para que a traqueia não colapse, múltiplos anéis cartilaginosos
+estendem-se por cerca de cinco sextos de seu entorno. Nas paredes dos
+brônquios, placas cartilaginosas curvas menos extensas também mantêm
+rigidez razoável, embora permitam movimento suͅ ciente para que os
+pulmões se expandam e contraiam. Essas placas se tornam
+progressivamente menos extensas nos brônquios de gerações maiores,
+desaparecendo nos bronquíolos, que em geral apresentam diâmetro
+menor que 1,5 milímetro. Os bronquíolos não são impedidos de colapsar
+pela rigidez de sua parede. Na realidade, são mantidos expandidos
+principalmente pelas mesmas pressões transpulmonares que expandem os
+alvéolos. Ou seja, à medida que os alvéolos se alargam, os bronquíolos
+também se alargam, porém em menor grau.
+Parede muscular dos brônquios e bronquíolos. Em todas as áreas da
+traqueia e dos brônquios não ocupadas por placas cartilaginosas, as
+paredes são compostas principalmente por músculo liso. As paredes dos
+bronquíolos também são revestidas quase completamente por músculo
+liso, exceto pelos bronquíolos mais terminais, denominados bronquíolos
+respiratórios, que consistem principalmente em epitélio pulmonar e tecido
+conjuntivo subjacente com poucas ͅ bras musculares lisas. Muitas doenças
+pulmonares obstrutivas resultam do estreitamento de brônquios e
+bronquíolos menores, geralmente pela contração excessiva do músculo
+liso.
+Resistência ao ͆ uxo de ar na árvore brônquica. Sob condições
+respiratórias normais, o ar ͆ ui através das vias respiratórias de forma tão
+
+--- [Pág. 1549] ---
+fácil que um gradiente entre atmosfera e alvéolos menor que 1 cmH2O é
+suͅ ciente para causar ͆ uxo de ar na respiração em repouso. A maior
+quantidade de resistência ao ͆ uxo de ar ocorre não nas passagens menores
+de bronquíolos terminais, mas em alguns dos bronquíolos maiores e
+brônquios próximos à traqueia. O motivo dessa alta resistência é que existe
+relativamente menor número desses brônquios maiores em comparação
+com aproximadamente 65.000 bronquíolos terminais paralelos, através dos
+quais deve passar apenas uma ínͅ ma quantidade de ar.
+Figura 38.8 Passagens respiratórias.
+
+--- [Pág. 1550] ---
+Em algumas doenças, os bronquíolos menores exercem papel muito
+maior na determinação da resistência ao ͆ uxo de ar em razão de seu
+menor tamanho e por serem facilmente obstruídos pelos seguintes fatores:
+(1) contração muscular de suas paredes; (2) edema das paredes; ou (3)
+acúmulo de muco em seu lúmen.
+Controle neural e local da musculatura bronquiolar: dilatação
+simpática dos bronquíolos. O controle direto dos bronquíolos por ͅ bras
+nervosas simpáticas é relativamente fraco, pois poucas dessas ͅ bras
+penetram até as porções centrais do pulmão. Todavia, a árvore brônquica é
+muito mais exposta a noradrenalina e adrenalina liberadas no sangue pela
+estimulação simpática da medula adrenal. Ambos os hormônios,
+especialmente a adrenalina por sua maior estimulação de receptores beta-
+adrenérgicos, causam dilatação da árvore brônquica.
+Constrição parassimpática dos bronquíolos. Algumas ͅ
+bras
+parassimpáticas oriundas do nervo vago penetram no parênquima
+pulmonar. Esses nervos secretam acetilcolina e, quanto ativados, causam
+constrição leve a moderada dos bronquíolos. Quando uma doença como a
+asma já provocou constrição bronquiolar, a sobreposição de um estímulo
+nervoso parassimpático em geral piora a condição. Diante dessa situação, a
+administração de fármacos que bloqueiem os efeitos da acetilcolina, como
+a atropina, pode algumas vezes relaxar as passagens respiratórias o
+suͅ ciente para aliviar a obstrução.
+Eventualmente, os nervos parassimpáticos também são ativados por
+re͆ exos originados nos pulmões. A maior parte desses re͆ exos se inicia
+com a irritação da membrana epitelial das vias respiratórias por gases
+nocivos, poeira, fumaça de cigarro ou infecção bronquial. Ademais,
+frequentemente ocorre re͆ exo constritor bronquiolar após oclusão de
+pequenas artérias pulmonares por microêmbolos.
+
+--- [Pág. 1551] ---
+Fatores secretórios locais que podem causar constrição
+bronquiolar. Diversas substâncias produzidas nos pulmões em geral são
+ativas em causar constrição bronquiolar. Duas das mais importantes são a
+histamina e a substância de reação lenta da anaͅ laxia (SRS-A). Ambas são
+liberadas no tecido pulmonar por mastócitos durante reações alérgicas,
+especialmente causadas pelo pólen em suspensão no ar. Portanto, exercem
+papel-chave em causar obstrução das vias respiratórias na asma alérgica, o
+que é especialmente verdadeiro sobre a substância de reação lenta da
+anaͅ laxia.
+Os mesmos compostos irritantes que causam re͆ exos constritores
+parassimpáticos das vias respiratórias – fumaça, poeira, dióxido de enxofre
+e alguns elementos ácidos da poluição – também podem atuar
+diretamente sobre o tecido pulmonar iniciando reações locais não neurais
+que causam constrição obstrutiva das vias respiratórias.
+Revestimento por muco e ação dos cílios na limpeza das vias
+respiratórias
+Todas as vias respiratórias, desde a cavidade nasal até os bronquíolos
+terminais, são mantidas úmidas por uma camada de muco que reveste
+toda a superfície. O muco é secretado, em parte, pelas células mucosas
+caliciformes do epitélio de revestimento das vias respiratórias e, em parte,
+por pequenas glândulas submucosas. Além de manter as superfícies
+úmidas, o muco aprisiona pequenas partículas do ar inspirado e as impede
+de chegar até os alvéolos. O muco é removido das vias respiratórias da
+maneira explicada a seguir.
+Toda a superfície das passagens respiratórias, na cavidade nasal e vias
+inferiores até os bronquíolos terminais, é revestida por epitélio ciliado, com
+cerca de 200 cílios em cada célula epitelial. Esses cílios vibram
+continuamente em frequência de 10 a 20 vezes/segundo por um
+
+--- [Pág. 1552] ---
+1.
+2.
+3.
+mecanismo explicado no Capítulo 2, com a direção de seus batimentos
+sempre apontada para a faringe. Ou seja, os cílios dos pulmões golpeiam
+para cima e os da cavidade nasal para baixo. Esses batimentos contínuos
+produzem um lento ͆ uxo de muco, cuja velocidade é igual a alguns
+milímetros por minuto, em direção à faringe. Assim, o muco e as partículas
+nele aprisionadas são deglutidos ou tossidos para o exterior.
+Re͆ exo da tosse
+Os brônquios e a traqueia são tão sensíveis ao toque suave que pequenas
+quantidades de matéria estranha ou outras causas de irritação já iniciam
+um re͆ exo de tosse. A laringe e a carina (ponto de bifurcação da traqueia
+nos brônquios) são especialmente sensíveis, sendo os bronquíolos
+terminais e mesmo os alvéolos sensíveis a estímulos químicos corrosivos
+como a presença do gás dióxido de enxofre ou cloro. Impulsos nervosos
+aferentes seguem das vias respiratórias principalmente pelo nervo vago até
+o bulbo no encéfalo. Lá, uma sequência automática de eventos é
+de͆ agrada pelos circuitos neuronais do bulbo, causando os efeitos a seguir:
+Até 2,5 ℓ de ar são inspirados rapidamente.
+A epiglote fecha-se e as cordas vocais se travam ͅ rmemente para
+segurar o ar nos pulmões.
+Os músculos abdominais se contraem fortemente, pressionando
+contra o diafragma enquanto outros músculos respiratórios, como
+intercostais internos, também se contraem com força.
+Consequentemente, a pressão pulmonar eleva-se rapidamente, para
+até 100 mmHg ou mais.
+
+--- [Pág. 1553] ---
+4.
+As cordas vocais e a epiglote abrem-se súbita e amplamente, de
+forma que o ar sob alta pressão dos pulmões exploda para fora.
+Algumas vezes, esse ar é expelido a uma velocidade de 120 a 160
+km/h.
+É importante frisar que a forte compressão dos pulmões colaba os
+brônquios e a traqueia por causar invaginação de sua porção não
+cartilaginosa para dentro, de forma que o ar, no momento da explosão,
+passe através de fendas brônquicas e traqueais. O ar em rápido movimento
+em geral carreia consigo qualquer material estranho que esteja presente
+nos brônquios ou na traqueia.
+Re͆ exo do espirro
+O re͆ exo do espirro é muito similar ao da tosse, exceto por dizer respeito ao
+nariz em vez das vias respiratórias inferiores. O estímulo que inicia o re͆ exo
+do espirro é uma irritação das passagens aéreas nasais. Impulsos aferentes
+passam pelo quinto nervo craniano para o bulbo, onde o re͆ exo é
+de͆ agrado. Uma série de reações similares às que ocorrem na tosse se
+iniciam, porém com depressão da úvula, de forma que grandes
+quantidades de ar passem rapidamente através do nariz, auxiliando na
+remoção de materiais estranhos nessa região.
+Funções respiratórias normais do nariz
+À medida que o ar passa através do nariz, três funções respiratórias
+normais distintas são realizadas pela cavidade nasal: (1) o ar é aquecido
+pela extensa superfície das conchas e septo, com área total de cerca de 160
+centímetros quadrados (ver Figura 38.8); (2) o ar é umedecido quase
+completamente, mesmo antes de passar para além do nariz; e (3) o ar é
+parcialmente ͅ ltrado. Essas funções, juntas, recebem o nome de função de
+
+--- [Pág. 1554] ---
+condicionamento do ar das passagens aéreas superiores. Normalmente, a
+temperatura do ar inspirado aumenta até uma faixa distante 0,5°C da
+temperatura corporal e 2 a 3% da saturação completa antes de chegar na
+traqueia. Quando uma pessoa respira através de um tubo que vai
+diretamente para a traqueia (como ocorre com uma traqueostomia), o
+efeito de resfriamento e especialmente de ressecamento do pulmão pode
+causar grave formação de crostas e infecção.
+Função de ͅ ltração do nariz. Os pelos presentes na entrada das narinas
+são importantes para a ͅ ltração de partículas grandes. Muito mais
+importante, todavia, é a remoção de partículas por precipitação turbulenta.
+O ar que passa através das vias respiratórias atinge várias abas obstrutoras
+– as conchas nasais (que produzem turbulência do ar), o septo e a parede
+da faringe. Cada vez que o ar se choca com cada uma dessas obstruções,
+precisa mudar a direção de seu movimento. As partículas suspensas no ar,
+cujas massa e propulsão são muito maiores que as do ar, não conseguem
+mudar sua direção de movimento tão rápido quanto o ar. Portanto,
+continuam se movendo para frente, chocando-se contra as superfícies das
+obstruções e tornando-se aprisionadas no revestimento de muco, para
+serem transportadas pelos cílios até a faringe e serem deglutidas.
+Tamanho das partículas aprisionadas nas passagens respiratórias.
+O mecanismo de turbulência nasal para remoção de partículas do ar é tão
+eͅ ciente que quase nenhuma partícula com diâmetro maior que 6
+micrômetros chega aos pulmões através do nariz. Esse tamanho é menor
+que o de uma hemácia.
+Dentre as demais partículas, muitas com diâmetro entre 1 e 5
+micrômetros depositam-se sobre os bronquíolos menores em virtude da
+precipitação gravitacional. Por exemplo, é comum ocorrer doença
+bronquiolar terminal em mineiros de carvão devida ao depósito de
+
+--- [Pág. 1555] ---
+partículas de poeira. Algumas partículas ainda menores (com diâmetro < 1
+micrômetro) difundem-se nas paredes dos alvéolos e aderem ao líquido
+alveolar. Todavia, muitas partículas de diâmetro menor que 0,5 micrômetro
+permanecem suspensas no ar alveolar e são expelidas na expiração. Por
+exemplo, partículas de fumaça de cigarro têm cerca de 0,3 micrômetro de
+diâmetro. Quase nenhuma dessas partículas se precipita nas vias
+respiratórias antes de chegarem aos alvéolos. Infelizmente, até um terço
+delas se precipita nos alvéolos pelo processo de difusão, com as demais
+permanecendo suspensas para serem expelidas no ar expirado.
+Figura 38.9 A. Anatomia da laringe. B. Função da laringe durante a fonação,
+demonstrando as posições das cordas vocais em diferentes tipos de fonação.
+(Modificada de Greene MC: The Voice and Its Disorders, 4th ed. Philadelphia: JB
+Lippincott, 1980.)
+Muitas partículas aprisionadas nos alvéolos são removidas por
+macrófagos alveolares, conforme explicado no Capítulo 34, sendo outras
+carreadas pela circulação linfática pulmonar. Um excesso de partículas
+pode causar crescimento de tecido ͅ broso no septo alveolar, levando a uma
+debilidade permanente.
+
+--- [Pág. 1556] ---
+Vocalização
+A fala envolve não apenas o sistema respiratório, mas também: (1) centros
+de controle nervosos de fala especíͅ cos situados no córtex do encéfalo,
+discutidos no Capítulo 58; (2) centros de controle respiratório do encéfalo; e
+(3) estruturas de articulação e ressonância das cavidades oral e nasal. A
+fala é composta por duas funções mecânicas: (1) fonação, que é promovida
+pela laringe; e (2) articulação, que é promovida pelas estruturas da boca.
+Fonação. A laringe, demonstrada na Figura 38.9 A, é especialmente
+adaptada para atuar como um dispositivo de vibração. Os elementos
+vibratórios são as pregas vocais, comumente chamadas cordas vocais. As
+cordas vocais se protraem a partir das paredes laterais da laringe em
+direção ao centro da glote. Encontram-se tensionadas por diversos
+músculos especíͅ cos da própria laringe.
+A Figura 38.9 B demonstra as cordas vocais como são visualizadas
+quando se inspeciona a glote com um laringoscópio. Durante a respiração
+normal, as cordas ͅ cam bem abertas para permitir fácil passagem de ar.
+Durante a fonação, as cordas movem-se juntas para que a passagem de ar
+entre elas produza vibração. O tom da vibração é determinado
+principalmente pelo grau de estiramento das cordas, mas também por
+quão ͅ rmemente elas se aproximam uma da outra e pela massa de seus
+bordos.
+A Figura 38.9 A demonstra uma visualização dissecada das pregas
+vocais após remoção do epitélio de revestimento mucoso. Imediatamente
+dentro de cada corda existe um forte ligamento elástico denominado
+ligamento vocal. Esse ligamento se insere anteriormente na grande
+cartilagem tireoide, que é a cartilagem que se projeta para frente a partir
+da superfície anterior do pescoço e recebe o nome de pomo de Adão.
+Posteriormente, o ligamento vocal se insere nos processos vocais de duas
+
+--- [Pág. 1557] ---
+cartilagens aritenoides. A cartilagem tireoide e as cartilagens aritenoides
+articulam-se por baixo com outra cartilagem (não demonstrada na Figura
+38.9), chamada cartilagem cricoide.
+As cordas vocais podem ser estiradas por meio de rotação anterior da
+cartilagem tireoide ou rotação posterior das cartilagens aritenoides,
+ativada por músculos que se estendem das cartilagens tireoide e
+aritenoides até a cartilagem cricoide. Músculos localizados nas cordas
+vocais 
+laterais 
+aos 
+ligamentos 
+vocais, 
+chamados 
+músculos
+tireoaritenóideos, podem tracionar as aritenoides em direção à cartilagem
+tireoide, afrouxando as cordas vocais. Ademais, projeções desses músculos
+dentro das cordas vocais podem modiͅ car a forma e a massa das bordas das
+cordas vocais, aguçando-as para produzir sons agudos ou atenuando-as
+para produzir sons mais graves.
+Diversos outros grupos de pequenos músculos laríngeos estão
+situados entre as cartilagens aritenoides e a cartilagem cricoide, podendo
+rotacioná-las para dentro ou para fora, ou tracionar suas bases uma em
+direção à outra ou para longe uma da outra, resultando nas diversas
+conͅ gurações das cordas vocais demonstradas na Figura 38.9 B.
+Articulação e ressonância. Os três principais órgãos de articulação da
+fala são os lábios, a língua e o palato mole. Esses órgãos não necessitam ser
+discutidos com detalhes aqui pois todos já somos familiarizados com seu
+movimento durante a fala e outras vocalizações.
+Os elementos ressonadores incluem a boca, o nariz e os seios nasais
+associados, a faringe e até mesmo a cavidade torácica. Mais uma vez, todos
+já somos familiarizados com as qualidades de ressonância dessas
+estruturas. Por exemplo, a função dos ressonadores nasais é demonstrada
+pela alteração da qualidade da voz quando uma pessoa apresenta um
+grave resfriado que bloqueia as passagens de ar desses ressonadores.
+
+--- [Pág. 1558] ---
+Bibliografia
+Driessen AK, McGovern AE, Narula M, et al: Central mechanisms of airway
+sensation and cough hypersensitivity. Pulm Pharmacol Ther 47:9, 2017.
+Fahy JV, Dickey BF: Airway mucus function and dysfunction. N Engl J Med
+363:2233, 2010.
+Hogg JC, Paré PD, Hackett TL: The contribution of small airway obstruction to the
+pathogenesis of chronic obstructive pulmonary disease. Physiol Rev 97:529,
+2017.
+Keller JA, McGovern AE, Mazzone SB: Translating cough mechanisms into better
+cough suppressants. Chest 152:833, 2017.
+Lai-Fook SJ: Pleural mechanics and fluid exchange. Physiol Rev 84:385, 2004.
+Levin DL, Schiebler ML, Hopkins SR: Physiology for the pulmonary functional
+imager. Eur J Radiol 86:308, 2017.
+Lopez-Rodriguez E, Pérez-Gil J: Structure-function relationships in pulmonary
+surfactant membranes: from biophysics to therapy. Biochim Biophys Acta
+1838:1568, 2014.
+Ma J, Rubin BK, Voynow JA: Mucins, mucus, and goblet cells. Chest 154:169,
+2018.
+Mazzone SB, Undem BJ: Vagal afferent innervation of the airways in health and
+disease. Physiol Rev 96:975, 2016.
+Prakash YS: Emerging concepts in smooth muscle contributions to airway structure
+and function: implications for health and disease. Am J Physiol Lung Cell Mol
+Physiol 311:L1113, 2016.
+Strohl KP, Butler JP, Malhotra A: Mechanical properties of the upper airway. Compr
+Physiol 2:1853, 2012.
+Suki B, Sato S, Parameswaran H, et al: Emphysema and mechanical stress-
+induced lung remodeling. Physiology (Bethesda) 28:404, 2013.
+Whitsett JA, Kalin TV, Xu Y, Kalinichenko VV: Building and regenerating the lung
+cell by cell. Physiol Rev 99:513, 2019.
+Widdicombe JH, Wine JJ: Airway gland structure and function. Physiol Rev
+95:1241, 2015.

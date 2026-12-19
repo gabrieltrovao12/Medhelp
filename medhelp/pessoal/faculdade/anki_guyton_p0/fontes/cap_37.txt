@@ -1,0 +1,1068 @@
+--- [Pág. 1482] ---
+EVENTOS DA HEMOSTASIA
+O termo hemostasia significa prevenção da perda de sangue. Sempre que um
+vaso sanguíneo é seccionado ou rompido, a hemostasia é obtida por vários
+mecanismos: (1) constrição vascular; (2) formação de um tampão
+plaquetário; (3) formação de um coágulo sanguíneo, como resultado da
+coagulação do sangue; e (4) eventual crescimento de tecido fibroso no
+coágulo sanguíneo para fechar permanentemente o orifício no vaso.
+ESPASMO VASCULAR
+Imediatamente após um vaso sanguíneo ter sido cortado ou rompido, o
+traumatismo na parede do vaso faz com que o músculo liso na parede se
+contraia; isso reduz, de maneira instantânea, o fluxo de sangue no vaso
+rompido. A contração resulta de: (1) espasmo miogênico local; (2) fatores
+locais (autacoides) provenientes dos tecidos traumatizados, do endotélio
+vascular e das plaquetas sanguíneas; e (3) reflexos nervosos. Os reflexos
+nervosos são iniciados por impulsos nervosos de dor ou por outros impulsos
+sensoriais que se originam do vaso traumatizado ou dos tecidos próximos.
+No entanto, ainda mais vasoconstrição provavelmente resulta da contração
+
+--- [Pág. 1483] ---
+miogênica local dos vasos sanguíneos, iniciada pelo dano direto à parede
+vascular. E, para os vasos menores, as plaquetas são responsáveis por grande
+parte da vasoconstrição, liberando uma substância vasoconstritora, o
+tromboxano A2.
+Quanto mais gravemente um vaso é traumatizado, maior é o grau de
+espasmo vascular. O espasmo pode durar muitos minutos ou até horas,
+tempo no qual podem ocorrer os processos de formação do tampão
+plaquetário e coagulação sanguínea.
+FORMAÇÃO DO TAMPÃO PLAQUETÁRIO
+Vários orifícios vasculares muito pequenos se desenvolvem por todo o corpo
+a cada dia. Se o corte no vaso sanguíneo for minúsculo, ele geralmente é
+selado por um tampão plaquetário, e não por um coágulo sanguíneo. Para
+entender esse processo, é importante que primeiro se discuta a natureza das
+próprias plaquetas.
+Características físicas e químicas das plaquetas
+As plaquetas (também chamadas de trombócitos) são discos minúsculos de 1
+a 4 micrômetros de diâmetro. Elas são formadas na medula óssea a partir de
+megacariócitos, que são células hematopoéticas extremamente grandes na
+medula; os megacariócitos fragmentam-se nas diminutas plaquetas na
+medula óssea ou logo após entrarem no sangue, sobretudo quando se
+comprimem através dos capilares. A concentração normal de plaquetas no
+sangue está entre 150.000 e 450.000/mℓ.
+As plaquetas têm muitas características funcionais de células
+completas, embora não tenham núcleos nem possam reproduzir-se. Seu
+citoplasma é composto por: (1) moléculas de actina e de miosina, que são
+proteínas contráteis semelhantes às encontradas nas células musculares, e
+ainda outra proteína contrátil, a trombostenina, que pode causar a contração
+das plaquetas; (2) resíduos do retículo endoplasmático e do complexo de
+
+--- [Pág. 1484] ---
+Golgi que sintetizam várias enzimas e, especialmente, armazenam grandes
+quantidades de íons cálcio; (3) mitocôndrias e sistemas enzimáticos capazes
+de formar trifosfato de adenosina (ATP) e difosfato de adenosina (ADP); (4)
+sistemas enzimáticos que sintetizam prostaglandinas, que são hormônios
+locais causadores de várias reações vasculares e outras reações teciduais
+locais; (5) uma proteína importante, chamada fator estabilizador da fibrina,
+sobre a qual discutiremos posteriormente em relação à coagulação
+sanguínea; e (6) um fator de crescimento que faz as células endoteliais
+vasculares, as células musculares lisas vasculares e os fibroblastos se
+multiplicarem e crescerem, ocasionando, assim, o crescimento celular que
+eventualmente ajuda a reparar as paredes vasculares danificadas.
+Na superfície da membrana celular das plaquetas há uma camada de
+glicoproteínas que impede a aderência ao endotélio normal e ainda causa
+aderência às áreas lesionadas da parede do vaso, especialmente às células
+endoteliais que sofreram lesão e, ainda mais, a qualquer colágeno exposto na
+profundidade da parede do vaso. Além disso, a membrana plaquetária
+contém grandes quantidades de fosfolipídios que ativam vários estágios no
+processo de coagulação sanguínea, conforme discutido posteriormente.
+Assim, a plaqueta é uma estrutura ativa. Tem meia-vida no sangue de
+apenas 8 a 12 dias, e, portanto, ao longo de várias semanas, seus processos
+funcionais esgotam-se, sendo então eliminada da circulação principalmente
+pelo sistema de macrófagos teciduais. Mais da metade das plaquetas é
+removida pelos macrófagos no baço, onde o sangue passa por malha de
+trabéculas compactas.
+Mecanismo de formação do tampão plaquetário
+O reparo plaquetário das aberturas vasculares é baseado em várias funções
+importantes das plaquetas. Estas, quando entram em contato com uma
+superfície vascular danificada – especialmente com as fibras de colágeno na
+parede vascular –, mudam rapidamente suas próprias características de
+forma drástica (ver Figura 37.1). As plaquetas começam a dilatar-se,
+
+--- [Pág. 1485] ---
+assumem formas irregulares com numerosos pseudópodos irradiando e
+projetando-se de suas superfícies, suas proteínas contráteis se contraem de
+maneira intensa e causam a liberação de grânulos contendo múltiplos fatores
+ativos. Estes, por sua vez, tornam-se viscosos, de modo que aderem ao
+colágeno nos tecidos e a uma proteína chamada fator de von Willebrand
+(FvW), que extravasa do plasma para o tecido traumatizado. As
+glicoproteínas da superfície plaquetária ligam-se ao FvW na matriz exposta
+abaixo do endotélio danificado. As plaquetas então secretam quantidades
+aumentadas de ADP e de fator ativador de plaquetas (PAF), e suas enzimas
+formam o tromboxano A2. O tromboxano é um vasoconstritor e, juntamente
+com o ADP e o PAF, atua nas plaquetas próximas para ativá-las também; a
+viscosidade dessas plaquetas adicionais ativadas faz com que elas sejam
+aderidas às plaquetas originalmente ativadas.
+Portanto, no local de uma perfuração na parede de um vaso sanguíneo,
+a parede vascular danificada ativa um número cada vez maior de plaquetas
+que atraem mais e mais plaquetas adicionais, formando assim um tampão
+plaquetário. Esse tampão está solto no início, mas, em geral, consegue
+bloquear a perda de sangue se a abertura vascular for pequena. Então,
+durante o processo subsequente de coagulação sanguínea, formam-se
+filamentos de fibrina que compõem a rede de fibrina. Esses filamentos se
+prendem firmemente às plaquetas que aderem à rede de fibrina, construindo,
+assim, um tampão compacto.
+Importância do mecanismo plaquetário para o fechamento de
+orifícios vasculares. O mecanismo de formação dos tampões
+plaquetários é de extrema importância para fechar diminutas rupturas nos
+vasos sanguíneos muito pequenos que ocorrem milhares de vezes ao dia. Na
+verdade, vários pequenos orifícios, através das próprias células endoteliais,
+costumam ser fechados pelas plaquetas que, de fato, fundem-se com as
+células endoteliais para formar membranas celulares endoteliais adicionais.
+Literalmente, milhares de pequenas áreas hemorrágicas desenvolvem-se a
+cada dia sob a pele (petéquias, que aparecem como pontos roxos ou
+
+--- [Pág. 1486] ---
+vermelhos na pele) e ao longo dos tecidos internos de uma pessoa com
+poucas plaquetas sanguíneas. Esse fenômeno não ocorre em pessoas com
+número normal de plaquetas.
+FORMAÇÃO DO COÁGULO NO VASO ROMPIDO
+O terceiro mecanismo de hemostasia é a formação do coágulo sanguíneo.
+Este começa a desenvolver-se em 15 a 20 segundos, se o traumatismo na
+parede vascular for grave, e em 1 a 2 minutos, se o traumatismo for leve.
+Substâncias ativadoras da parede vascular traumatizada, das plaquetas e das
+proteínas sanguíneas que aderem à parede vascular traumatizada iniciam o
+processo de coagulação. Os eventos físicos desse processo são mostrados na
+Figura 37.2; a Tabela 37.1 lista os fatores de coagulação mais importantes.
+Dentro de 3 a 6 minutos após a ruptura de um vaso, toda a abertura ou
+extremidade rompida do vaso é preenchida com o coágulo, se a abertura do
+vaso não for muito grande. Após 20 a 60 minutos, o coágulo retrai-se,
+fechando ainda mais o vaso. As plaquetas também desempenham um papel
+importante nessa retração do coágulo, como será discutido posteriormente.
+FIBROSE OU DISSOLUÇÃO DOS COÁGULOS
+SANGUÍNEOS
+Depois de formado, o coágulo sanguíneo pode seguir um de dois cursos: ou
+(1) ser invadido por fibroblastos, que subsequentemente formam tecido
+conjuntivo por todo o coágulo; ou (2) dissolver-se. O curso usual para um
+coágulo formado em um pequeno orifício da parede de um vaso é a invasão
+pelos fibroblastos, começando algumas horas após a formação do coágulo,
+que é promovida, pelo menos parcialmente, pelo fator de crescimento
+secretado pelas plaquetas. Esse processo continua para completar a
+organização do coágulo em tecido fibroso em cerca de 1 a 2 semanas.
+
+--- [Pág. 1487] ---
+Figura 37.1 Formação de um tampão plaquetário em um vaso sanguíneo
+rompido. A lesão endotelial e a exposição da matriz extracelular vascular facilitam
+a adesão e a ativação plaquetária, que muda sua forma e causa liberação de
+difosfato de adenosina (ADP), tromboxano A2 (TXA2) e fator ativador de plaquetas
+(PAF). Esses fatores secretados pelas plaquetas recrutam plaquetas adicionais
+(agregação) para formar um tampão hemostático. O fator de von Willebrand
+(FvW) atua como uma ponte de adesão entre o colágeno subendotelial e o
+receptor de plaquetas da glicoproteína Ib (GpIb).
+
+--- [Pág. 1488] ---
+Figura 37.2 Processo de coagulação em um vaso sanguíneo traumatizado.
+(Modificada de Seegers WH: Hemostatic Agents. Springfield, IL: Charles C
+Thomas, 1948.)
+Tabela 37.1 Fatores de coagulação no sangue e seus sinônimos.a
+Fator de
+coagulação
+Sinônimo(s)
+Fibrinogênio
+Fator I
+Protrombina
+Fator II
+Fator tecidual
+Fator III; tromboplastina tecidual
+Cálcio
+Fator IV
+Fator Vb
+Proacelerina; fator lábil; Ac-globulina (Ac-G)
+Fator VII
+Acelerador da conversão da protrombina sérica (ACPS); proconvertina;
+
+--- [Pág. 1489] ---
+fator estável
+Fator VIII
+Fator anti-hemofílico (FAH); globulina anti-hemofílica (GAH); fator anti-
+hemofílico A
+Fator IX
+Componente da tromboplastina plasmática (CTP); fator de Christmas;
+fator anti-hemofílico B
+Fator X
+Fator de Stuart; fator de Stuart-Prower
+Fator XI
+Antecedente da tromboplastina plasmática; fator anti-hemofílico C
+Fator XII
+Fator de Hageman
+Fator XIII
+Fator estabilizador da ͅ brina
+Pré-calicreína
+Fator de Fletcher
+Cininogênio de alto
+peso molecular
+Fator de Fitzgerald; cininogênio de alto peso molecular (CAPM)
+Plaquetas
+aOs sinônimos são listados aqui principalmente por seu interesse histórico. bN.R.C.: O fator VI não aparece na tabela
+porque se descobriu que ele e o fator V são a mesma molécula (proacelerina).
+Por outro lado, quando o excesso de sangue extravasa para os tecidos e
+coágulos teciduais se formam onde não são necessários, geralmente são
+ativadas substâncias especiais nos coágulos, as quais funcionam como
+enzimas para dissolvê-los, conforme discutiremos neste capítulo.
+MECANISMO DA COAGULAÇÃO SANGUÍNEA
+MECANISMO GERAL
+
+--- [Pág. 1490] ---
+1.
+2.
+3.
+1.
+Foram encontradas no sangue e nos tecidos mais de 50 substâncias
+importantes que causam ou afetam a coagulação sanguínea – algumas que
+promovem a coagulação, chamadas pró-coagulantes, e outras que inibem a
+coagulação, chamadas anticoagulantes. A coagulação do sangue depende do
+equilíbrio entre esses dois grupos de substâncias. Na corrente sanguínea, os
+anticoagulantes normalmente predominam; assim, o sangue não coagula
+enquanto está circulando nos vasos sanguíneos. No entanto, quando um vaso
+é rompido, os pró-coagulantes da área do tecido lesionado são ativados e
+ultrapassam os anticoagulantes, e então um coágulo se desenvolve.
+A coagulação ocorre em três etapas essenciais:
+Em resposta ao rompimento do vaso ou a dano ao próprio sangue, uma
+cascata complexa de reações químicas ocorre no sangue, envolvendo
+mais de 12 fatores de coagulação sanguínea. O resultado efetivo é a
+formação de um complexo de substâncias ativadas, chamadas
+coletivamente de ativador da protrombina.
+O ativador da protrombina catalisa a conversão da protrombina em
+trombina.
+A trombina atua como uma enzima para converter o fibrinogênio em
+fibras de fibrina, que formam um emaranhado de plaquetas, células
+sanguíneas e plasma para originar o coágulo.
+Discutiremos primeiro o mecanismo pelo qual o coágulo sanguíneo é
+formado, começando com a conversão da protrombina em trombina; em
+seguida, voltaremos aos estágios iniciais do processo de coagulação em que
+o ativador da protrombina é formado.
+CONVERSÃO DA PROTROMBINA EM TROMBINA
+O ativador da protrombina é formado como resultado ou da ruptura de
+um vaso sanguíneo ou de danos a substâncias especiais no sangue.
+
+--- [Pág. 1491] ---
+2.
+3.
+O ativador da protrombina, na presença de quantidades suficientes de
+cálcio iônico (Ca2+), ocasiona a conversão da protrombina em trombina
+(ver Figuras 37.3 e 37.4).
+A trombina causa polimerização das moléculas de fibrinogênio em
+fibras de fibrina dentro de 10 a 15 segundos.
+Figura 37.3 Esquema para a conversão da protrombina em trombina e
+polimerização do fibrinogênio para formar as fibras de fibrina.
+Assim, o fator limitante da taxa de coagulação sanguínea é geralmente a
+formação do ativador da protrombina, e não as reações subsequentes além
+desse ponto, pois essas etapas terminais costumam ocorrer rapidamente para
+formar o coágulo.
+As plaquetas também desempenham um papel importante na conversão
+da protrombina em trombina, porque grande parte da protrombina se liga
+primeiramente aos receptores de protrombina nas plaquetas, que já estão
+ligadas ao tecido danificado.
+
+--- [Pág. 1492] ---
+Protrombina e trombina. A protrombina é uma proteína plasmática, uma
+α2-globulina, com peso molecular de 68.700. Está presente no plasma
+normal em uma concentração de cerca de 15 mg/dℓ. É uma proteína instável,
+que pode dividir-se facilmente em compostos menores, um dos quais é a
+trombina, cujo peso molecular é de 33.700, quase metade do da protrombina.
+Continuamente, a protrombina é formada pelo fígado e usada em todo o
+corpo para a coagulação sanguínea. Se o fígado não consegue produzi-la, em
+1 dia ou mais a concentração de protrombina no plasma cai muito, a ponto
+de não ser suficiente para proporcionar a coagulação normal do sangue.
+A vitamina K é necessária ao fígado para a ativação normal da
+protrombina, bem como de alguns outros fatores da coagulação. Portanto, a
+falta de vitamina K ou a presença de doença hepática, que impeça a
+formação normal da protrombina, pode diminuir os níveis de protrombina a
+ponto de causar uma tendência à hemorragia.
+CONVERSÃO DE FIBRINOGÊNIO EM FIBRINA |
+FORMAÇÃO DO COÁGULO
+Fibrinogênio formado no fígado é essencial para a formação do
+coágulo. O fibrinogênio é uma proteína de alto peso molecular
+(aproximadamente 340.000) que ocorre no plasma em quantidades de 100 a
+700 mg/dℓ. Ele é formado no fígado; no entanto, a doença hepática pode
+diminuir tanto a concentração de fibrinogênio circulante como a de
+protrombina, observada anteriormente.
+Devido ao seu grande tamanho molecular, pouco fibrinogênio
+normalmente extravasa dos vasos sanguíneos para os líquidos intersticiais;
+estes, por sua vez, não tendem a coagular em razão de o fibrinogênio ser um
+dos fatores essenciais no processo de coagulação. No entanto, quando a
+permeabilidade dos capilares aumenta patologicamente, o fibrinogênio
+extravasa para os líquidos teciduais em quantidades suficientes para
+
+--- [Pág. 1493] ---
+possibilitar a coagulação desses líquidos, da mesma maneira com que o
+plasma e o sangue total podem coagular.
+Ação da trombina sobre o fibrinogênio para formar a fibrina. A
+trombina é uma enzima proteica com fraca capacidade proteolítica. Ela atua
+no fibrinogênio para remover quatro peptídeos de baixo peso molecular de
+cada molécula de fibrinogênio, formando uma molécula de monômero de
+fibrina, que tem a capacidade automática de polimerizar com outras
+moléculas de monômero de fibrina para formar os filamentos de fibrina.
+Portanto, muitas moléculas de monômero de fibrina polimerizam em
+segundos em longos filamentos de fibrina que constituem a rede de fibrina.
+Nos estágios iniciais da polimerização, as moléculas de monômero de
+fibrina são mantidas juntas por fracas ligações de hidrogênio não covalentes,
+e as fibras recém-formadas não têm ligações cruzadas umas com as outras.
+Portanto, o coágulo resultante é fraco e pode ser rompido facilmente. No
+entanto, outro processo ocorre durante os próximos minutos e fortalece
+muito a rede de fibrina: trata-se de uma substância chamada fator
+estabilizador da fibrina, que está presente em pequenas quantidades nas
+globulinas plasmáticas normais, mas também é liberada pelas plaquetas
+aprisionadas no coágulo. Antes que o fator estabilizador da fibrina possa ter
+um efeito sobre os filamentos de fibrina, ele deve ser ativado. A mesma
+trombina que causa a formação da fibrina também ativa o fator estabilizador
+da fibrina. Essa substância ativada então opera como uma enzima para
+formar ligações covalentes entre mais e mais moléculas de monômero de
+fibrina, bem como múltiplas ligações cruzadas entre os filamentos de fibrina
+adjacentes, adicionando, assim, muita força à malha tridimensional de
+fibrina.
+
+--- [Pág. 1494] ---
+Figura 37.4 Cascata de coagulação após lesão vascular. A exposição do sangue
+à parede vascular causa liberação do fator tecidual (também chamado de fator III
+ou tromboplastina) pelas células endoteliais, expressão de fosfolipídios, ativação
+da trombina, que atua sobre o fibrinogênio para formar fibrina, e polimerização da
+fibrina, para criar uma rede que estabiliza o tampão plaquetário.
+Coágulo sanguíneo. O coágulo é composto de uma rede de filamentos de
+fibrina que corre em todas as direções e aprisiona células sanguíneas,
+plaquetas e plasma (ver Figura 37.4). Os filamentos de fibrina também
+aderem às superfícies danificadas dos vasos sanguíneos; portanto, o coágulo
+sanguíneo torna-se aderente a qualquer abertura vascular e, assim, evita mais
+perda de sangue.
+Retração do coágulo e expulsão do soro. Alguns minutos após a
+formação de um coágulo, ele começa a contrair-se e geralmente expele a
+maior parte do seu líquido em 20 a 60 minutos. O líquido expelido é
+chamado de soro, porque todo o seu fibrinogênio e a maioria dos outros
+fatores de coagulação foram removidos; dessa forma, o soro difere do
+plasma e não pode coagular, pois não possui esses fatores, ou seja, o soro é o
+plasma sem o fibrinogênio.
+As plaquetas são necessárias para que ocorra a retração do coágulo.
+Portanto, quando isso não acontece, é possível que o número de plaquetas no
+sangue circulante esteja baixo. Micrografias eletrônicas de plaquetas em
+
+--- [Pág. 1495] ---
+coágulos sanguíneos mostram que elas se ligam às fibras de fibrina de tal
+modo que, na verdade, unem fibras diferentes. Além disso, as plaquetas
+aprisionadas no coágulo continuam a liberar substâncias pró-coagulantes,
+sendo uma das mais importantes o fator estabilizador da fibrina, que
+ocasiona cada vez mais ligações cruzadas entre as fibras de fibrina
+adjacentes. Além disso, as plaquetas contribuem diretamente para a
+contração do coágulo, ativando as moléculas de trombostenina, actina e
+miosina plaquetárias, que são todas proteínas contráteis das plaquetas; elas
+causam forte contração das espículas plaquetárias aderidas à fibrina. Essa
+ação também ajuda a comprimir a malha de fibrina em massa menor. A
+contração é ativada e acelerada pela trombina e por íons cálcio liberados dos
+estoques de cálcio nas mitocôndrias, no retículo endoplasmático e no
+complexo de Golgi das plaquetas.
+À medida que o coágulo se retrai, as bordas do vaso sanguíneo rompido
+são unidas, contribuindo ainda mais para a hemostasia.
+FEEDBACK POSITIVO DA FORMAÇÃO DO
+COÁGULO
+O coágulo sanguíneo, quando começa a desenvolver-se, normalmente se
+estende dentro de minutos no sangue circundante – isto é, o coágulo inicia
+um feedback positivo para promover mais coagulação. Uma das causas mais
+importantes desse progresso do coágulo é que a ação proteolítica da
+trombina permite que ela atue sobre muitos dos outros fatores de coagulação
+sanguínea, além do fibrinogênio. Por exemplo, a trombina tem um efeito
+proteolítico direto sobre a protrombina, tendendo a convertê-la em ainda
+mais trombina, e atua sobre alguns dos fatores de coagulação sanguínea
+responsáveis pela formação do ativador da protrombina. Esses efeitos,
+discutidos nos parágrafos subsequentes, incluem a aceleração das ações dos
+fatores VIII, IX, X, XI e XII e a agregação plaquetária. Uma vez que uma
+quantidade crítica de trombina é formada, um feedback positivo desenvolve-
+
+--- [Pág. 1496] ---
+se, causando ainda mais coagulação sanguínea e mais e mais trombina a ser
+formada; assim, o coágulo sanguíneo continua a crescer até que cesse o
+extravasamento de sangue.
+INÍCIO DA COAGULAÇÃO: FORMAÇÃO DO
+ATIVADOR DA PROTROMBINA
+Agora que discutimos o processo de coagulação, serão descritos os
+mecanismos mais complexos que iniciam a coagulação. Eles são acionados
+da seguinte maneira: (1) traumatismo à parede vascular e aos tecidos
+adjacentes; (2) traumatismo ao sangue; ou (3) contato do sangue com células
+endoteliais danificadas ou com o colágeno e outros elementos teciduais fora
+do vaso sanguíneo. Em cada caso, isso leva à formação do ativador da
+protrombina, que então causa a conversão da protrombina em trombina e
+todas as etapas subsequentes da coagulação.
+Em geral, o ativador da protrombina é considerado como sendo
+formado de duas maneiras, embora, na realidade, ambas interajam
+constantemente entre si: (1) pela via extrínseca que começa com o
+traumatismo da parede vascular e dos tecidos circundantes; e (2) pela via
+intrínseca que começa no sangue.
+Tanto na via extrínseca quanto na intrínseca, uma série de diferentes
+proteínas plasmáticas chamadas fatores de coagulação sanguínea
+desempenham um papel importante. A maioria dessas proteínas tem formas
+inativas de enzimas proteolíticas. Quando convertidas em suas formas
+ativas, suas ações enzimáticas causam as sucessivas reações em cascata do
+processo de coagulação.
+A maioria dos fatores de coagulação listados na Tabela 37.1 é
+designada por algarismos romanos. Para indicar a forma ativada do fator,
+uma letra minúscula “a” é adicionada após o algarismo romano, como o
+fator VIIIa para indicar o estado ativado do fator VIII.
+
+--- [Pág. 1497] ---
+1.
+2.
+3.
+Via extrínseca da coagulação sanguínea
+A via extrínseca para iniciar a formação do ativador da protrombina começa
+com uma parede vascular traumatizada ou tecidos extravasculares
+traumatizados que entram em contato com o sangue. Essa condição leva às
+seguintes etapas, conforme mostrado na Figura 37.4 e na Figura 37.5:
+Liberação do fator tecidual. O tecido traumatizado libera um complexo
+de vários fatores denominado fator tecidual ou tromboplastina tecidual.
+Esse fator é composto principalmente por fosfolipídios das membranas
+do tecido mais um complexo lipoproteico que funciona sobretudo como
+uma enzima proteolítica.
+Ativação do fator X – papel do fator VII e do fator tecidual. O
+complexo lipoproteico do fator tecidual ainda se combina com o fator
+VII da coagulação sanguínea e, na presença de íons cálcio, atua
+enzimaticamente no fator X para formar o fator X ativado (Xa).
+Efeito do fator X ativado (Xa) para formar o ativador da protrombina –
+papel do fator V. O fator X ativado combina-se imediatamente com os
+fosfolipídios teciduais que fazem parte dos fatores teciduais ou com os
+fosfolipídios adicionais liberados pelas plaquetas, bem como com o
+fator V, para formar o complexo denominado ativador da protrombina.
+Em poucos segundos, na presença de Ca2+, a protrombina é clivada para
+formar trombina, e o processo de coagulação prossegue conforme já
+explicado. A princípio, o fator V no complexo ativador da protrombina
+é inativo, mas, uma vez que a coagulação se inicie e a trombina comece
+a formar-se, a ação proteolítica da trombina ativa o fator V. Essa
+ativação então se torna um forte acelerador adicional da ativação da
+protrombina. Assim, no complexo final do ativador da protrombina, o
+fator X ativado é a verdadeira protease que causa a clivagem da
+protrombina para formar a trombina. O fator V ativado acelera muito a
+atividade dessa protease, e os fosfolipídios plaquetários agem como um
+veículo que acelera ainda mais o processo. Observe especialmente o
+
+--- [Pág. 1498] ---
+efeito de feedback positivo da trombina, agindo por meio do fator V,
+para acelerar todo o processo uma vez que ele seja iniciado.
+Figura 37.5 Via extrínseca para iniciar a coagulação sanguínea.
+Via intrínseca da coagulação sanguínea
+O segundo mecanismo para iniciar a formação do ativador da protrombina e,
+portanto, iniciar a coagulação começa com o traumatismo ao próprio sangue
+ou com a exposição do sangue ao colágeno de uma parede de vaso
+sanguíneo traumatizada. Em seguida, o processo continua por meio da série
+de reações em cascata mostradas na Figura 37.6.
+
+--- [Pág. 1499] ---
+1.
+2.
+3.
+4.
+5.
+O traumatismo sanguíneo causa (1) ativação do fator XII e (2)
+liberação de fosfolipídios plaquetários. O traumatismo ao sangue ou a
+exposição sanguínea ao colágeno da parede vascular altera dois
+importantes fatores de coagulação no sangue: o fator XII e as plaquetas.
+O fator XII, quando perturbado, por exemplo, ao entrar em contato com
+o colágeno ou com uma superfície molhável, como o vidro, assume
+uma nova configuração molecular que o converte em uma enzima
+proteolítica 
+chamada 
+fator 
+XII 
+ativado. 
+Simultaneamente, 
+o
+traumatismo sanguíneo também danifica as plaquetas por causa da
+aderência ao colágeno ou a uma superfície molhável (ou por danos de
+outros tipos); isso libera os fosfolipídios plaquetários contendo a
+lipoproteína chamada fator plaquetário 3, que também desempenha um
+papel nas reações subsequentes de coagulação.
+Ativação do fator XI. O fator XII ativado também atua enzimaticamente
+sobre o fator XI para ativar esse fator, que é a segunda etapa da via
+intrínseca. Essa reação também requer cininogênio de alto peso
+molecular e é acelerada pela pré-calicreína.
+Ativação do fator IX pelo fator XI ativado. O fator XI ativado então age
+enzimaticamente no fator IX para ativar esse fator também.
+Ativação do fator X – papel do fator VIII. O fator IX ativado, agindo
+em conjunto com o fator VIII ativado e com os fosfolipídios
+plaquetários e com o fator III das plaquetas traumatizadas, ativa o fator
+X. Naturalmente, quando o fator VIII ou as plaquetas estão em falta,
+essa etapa é deficiente. O fator VIII é o que está ausente em uma pessoa
+com hemofilia clássica, sendo, por isso, chamado de fator anti-
+hemofílico. As plaquetas são o fator de coagulação ausente na doença
+hemorrágica chamada trombocitopenia.
+Ação do fator X ativado para formar o ativador da protrombina – papel
+do fator V. Essa etapa da via intrínseca é igual à última da via
+extrínseca. Ou seja, o fator X ativado combina-se com o fator V e com
+os fosfolipídios plaquetários ou teciduais para originar o complexo
+
+--- [Pág. 1500] ---
+denominado ativador da protrombina. O ativador da protrombina, por
+sua vez, inicia a clivagem da protrombina para formar trombina em
+segundos, colocando em movimento o processo final de coagulação,
+conforme descrito anteriormente.
+
+--- [Pág. 1501] ---
+Figura 37.6 Via intrínseca para iniciar a coagulação sanguínea. APM: alto peso
+molecular.
+Papel do cálcio nas vias intrínseca e extrínseca
+Exceto para as duas primeiras etapas da via intrínseca, os íons cálcio são
+necessários para o progresso ou a aceleração de todas as reações da
+coagulação sanguínea. Portanto, na ausência de íons cálcio, a coagulação
+sanguínea não ocorre por qualquer uma das vias.
+No organismo, a concentração de íons cálcio raramente cai o suficiente
+para afetar de maneira significativa a cinética da coagulação sanguínea. No
+entanto, quando o sangue é removido de alguém, ele pode ser impedido de
+coagular, reduzindo a concentração de íons cálcio para abaixo do nível limiar
+para a coagulação, por meio da descalcificação, fazendo com que o cálcio
+iônico reaja com substâncias como o íon citrato ou precipitando o cálcio
+com substâncias como o íon oxalato.
+Interação das vias extrínseca e intrínseca | Resumo do processo de
+coagulação sanguínea
+Está claro a partir dos esquemas dos sistemas intrínseco e extrínseco que,
+após o rompimento dos vasos sanguíneos, a coagulação ocorre por ambas as
+vias simultaneamente. O fator tecidual inicia a via extrínseca, enquanto o
+contato do fator XII e das plaquetas com o colágeno na parede vascular
+inicia a via intrínseca.
+Uma diferença especialmente importante entre as vias extrínseca e
+intrínseca é que a via extrínseca pode ser explosiva; uma vez iniciada, sua
+velocidade de conclusão até o coágulo final é limitada apenas pela
+quantidade de fator tecidual liberado dos tecidos traumatizados e pelas
+quantidades dos fatores X, VII e V no sangue. Com traumatismos teciduais
+graves, a coagulação pode ocorrer em apenas 15 segundos. A via intrínseca é
+
+--- [Pág. 1502] ---
+muito mais lenta para prosseguir, geralmente levando de 1 a 6 minutos para
+causar a coagulação.
+Anticoagulantes intravasculares evitam a coagulação sanguínea no
+sistema vascular normal
+Fatores relacionados à superfície endotelial. Provavelmente, estes
+são os fatores mais importantes para prevenir a coagulação no sistema
+vascular normal: (1) a uniformidade da superfície da célula endotelial, que
+impede a ativação por contato do sistema de coagulação intrínseco; (2) uma
+camada de glicocálice no endotélio (o glicocálice é um mucopolissacarídeo
+adsorvido às superfícies das células endoteliais), que repele os fatores de
+coagulação e as plaquetas, evitando, assim, a ativação da coagulação; e (3)
+uma proteína ligada à membrana endotelial, a trombomodulina, que se liga à
+trombina. Não apenas a ligação da trombina com a trombomodulina
+desacelera o processo de coagulação pela remoção da trombina, mas também
+o complexo trombomodulina-trombina ativa uma proteína plasmática, a
+proteína C, que atua como um anticoagulante ao inativar os fatores V e VIII
+ativados.
+Quando a parede endotelial é lesada, sua uniformidade e sua camada de
+glicocálice-trombomodulina são perdidas, o que ativa tanto o fator XII
+quanto as plaquetas, desencadeando, assim, a via intrínseca de coagulação.
+Se o fator XII e as plaquetas entrarem em contato com o colágeno
+subendotelial, a ativação é ainda mais intensa.
+As células endoteliais intactas também produzem outras substâncias,
+como a prostaciclina e o óxido nítrico (NO), que inibem a agregação
+plaquetária e o início da coagulação sanguínea. A prostaciclina, também
+chamada de prostaglandina I2 (PGI2), é um membro da família eicosanoide
+de lipídios e um vasodilatador, bem como um inibidor da agregação
+plaquetária. Conforme discutido no Capítulo 17, o NO é um vasodilatador
+potente, liberado pelas células endoteliais vasculares saudáveis por todo o
+
+--- [Pág. 1503] ---
+corpo, além de ser um importante inibidor da agregação plaquetária. Quando
+as células endoteliais são danificadas, sua produção de prostaciclina e de NO
+é intensamente diminuída.
+Ação antitrombina da fibrina e da antitrombina III. Entre os
+anticoagulantes mais importantes no sangue estão aqueles que removem a
+trombina do sangue. Os mais potentes desses agentes são: (1) os filamentos
+de fibrina formados durante o processo de coagulação; e (2) uma a-globulina
+denominada antitrombina III ou cofator antitrombina-heparina.
+Enquanto um coágulo está formando-se, cerca de 85 a 90% da trombina
+formada a partir da protrombina são adsorvidos pelos filamentos de fibrina,
+conforme eles se desenvolvem. Essa adsorção ajuda a evitar a propagação da
+trombina para o restante do sangue e, portanto, a propagação excessiva do
+coágulo.
+A trombina não adsorvida nos filamentos de fibrina logo se combina
+com a antitrombina III, bloqueando ainda mais o efeito da trombina sobre o
+fibrinogênio e, então, também inativando a própria trombina durante os
+próximos 12 a 20 minutos.
+Heparina. A heparina é outro potente anticoagulante, mas, pelo fato de sua
+concentração no sangue ser normalmente baixa, ela tem efeitos
+anticoagulantes significativos apenas em condições fisiológicas especiais.
+No entanto, a heparina é amplamente utilizada como um agente
+farmacológico na prática médica, em concentrações muito mais altas, para
+evitar a coagulação intravascular.
+A molécula de heparina é um polissacarídeo conjugado muito
+carregado negativamente. Por si só, tem pouca ou nenhuma propriedade
+anticoagulante, mas, quando se combina com a antitrombina III, a eficácia
+da antitrombina III para a remoção da trombina aumenta de cem a mil vezes
+e, dessa maneira, atua como um anticoagulante. Portanto, havendo excesso
+de heparina, a remoção da trombina livre do sangue circulante pela
+antitrombina III é quase instantânea.
+
+--- [Pág. 1504] ---
+O complexo de heparina e antitrombina III remove vários outros fatores
+de coagulação ativados além da trombina, aumentando ainda mais a eficácia
+da anticoagulação – entre eles, os fatores IX, X, XI e XII ativados.
+A heparina é produzida por muitas células diferentes do corpo, mas as
+maiores quantidades são formadas pelos mastócitos basofílicos localizados
+no tecido conjuntivo pericapilar em todo o corpo. De maneira contínua,
+essas células secretam pequenas quantidades de heparina, que se difunde no
+sistema circulatório. Os basófilos do sangue, funcionalmente quase idênticos
+aos mastócitos, liberam pequenas quantidades de heparina no plasma.
+Os mastócitos são abundantes nos tecidos que circundam os capilares
+dos pulmões e, em menor extensão, os capilares do fígado. É fácil entender
+por que grandes quantidades de heparina podem ser necessárias nessas áreas,
+porque os capilares dos pulmões e do fígado recebem muitos coágulos
+embólicos que se formaram no fluxo lento do sangue venoso; a produção
+suficiente de heparina impede o crescimento dos coágulos.
+PLASMINA CAUSA LISE DOS COÁGULOS
+SANGUÍNEOS
+As proteínas plasmáticas contêm uma globulina chamada plasminogênio
+(pró-fibrinolisina), que, quando ativada, torna-se uma substância chamada
+plasmina (fibrinolisina). A plasmina é uma enzima proteolítica que se
+assemelha à tripsina, a enzima digestiva proteolítica mais importante da
+secreção pancreática. A plasmina digere as fibras de fibrina e algumas outras
+proteínas coagulantes, como fibrinogênio, fator V, fator VIII, protrombina e
+fator XII. Portanto, sempre que a plasmina é formada, ela pode causar a lise
+de um coágulo, destruindo muitos dos fatores de coagulação, às vezes até
+ocasionando hipocoagulabilidade do sangue.
+Ativação do plasminogênio para formar a plasmina e promover a
+lise dos coágulos. Quando um coágulo é formado, uma grande
+quantidade de plasminogênio é aprisionada no coágulo, junto com outras
+
+--- [Pág. 1505] ---
+proteínas plasmáticas. O plasminogênio não irá tornar-se plasmina ou causar
+lise do coágulo até que seja ativado. Os tecidos lesados e o endotélio
+vascular liberam, de maneira muito lenta, um potente ativador denominado
+ativador do plasminogênio tecidual (t-PA); alguns dias mais tarde, depois
+que o coágulo tiver interrompido o sangramento, o t-PA eventualmente
+converterá o plasminogênio em plasmina, que, por sua vez, removerá o
+restante do coágulo sanguíneo desnecessário. Na verdade, muitos pequenos
+vasos sanguíneos, nos quais o fluxo sanguíneo foi bloqueado por coágulos,
+são reabertos por esse mecanismo. Assim, uma função especialmente
+importante do sistema da plasmina é remover pequenos coágulos de milhões
+de minúsculos vasos periféricos que eventualmente ficariam ocluídos se não
+houvesse como eliminá-los.
+CONDIÇÕES CAUSADORAS DE SANGRAMENTO EXCESSIVO
+EM HUMANOS
+O sangramento excessivo pode resultar de uma deficiência de qualquer um
+dos muitos fatores de coagulação sanguínea. Três tipos específicos de
+tendências hemorrágicas estudados ao máximo são discutidos aqui –
+hemorragia ocasionada por: (1) deficiência de vitamina K, (2) hemofilia e
+(3) trombocitopenia (deficiência de plaquetas).
+DIMINUIÇÃO DE PROTROMBINA, FATOR VII, FATOR
+IX E FATOR X CAUSADA PELA DEFICIÊNCIA DE
+VITAMINA K
+Com poucas exceções, quase todos os fatores de coagulação sanguínea são
+formados pelo fígado. Portanto, doenças hepáticas como hepatite, cirrose e
+insuficiência hepática fulminante (degeneração do fígado causada por
+toxinas, infecções ou outros agentes) podem, às vezes, deprimir tanto o
+
+--- [Pág. 1506] ---
+sistema de coagulação que o paciente desenvolve uma grave tendência à
+hemorragia.
+A deficiência de vitamina K é outra causa da formação deprimida dos
+fatores de coagulação pelo fígado. A vitamina K é um fator essencial para
+uma carboxilase hepática que adiciona um grupo carboxila aos resíduos de
+ácido glutâmico em cinco importantes fatores de coagulação – protrombina
+(fator II), fator VII, fator IX, fator X e proteína C. Ao adicionar o grupo
+carboxila aos resíduos de ácido glutâmico nos fatores de coagulação
+imaturos, a vitamina K é oxidada e se torna inativa. Outra enzima, a
+subunidade 1 do complexo epóxido redutase da vitamina K (VKORC1),
+reduz a vitamina K de volta à sua forma ativa. Na ausência de vitamina K
+ativa, a insuficiência subsequente desses fatores de coagulação no sangue
+pode levar a tendências hemorrágicas graves.
+De maneira contínua, a vitamina K é sintetizada no trato intestinal por
+bactérias, de modo que sua deficiência raramente ocorre em pessoas
+saudáveis, como resultado da ausência de vitamina K na dieta (exceto em
+neonatos, antes do estabelecimento de sua flora bacteriana intestinal). No
+entanto, em pessoas com doenças gastrointestinais, a deficiência de vitamina
+K tende a resultar da má absorção de gorduras pelo tubo gastrointestinal,
+porque a vitamina K é lipossolúvel e normalmente absorvida pelo sangue
+junto com os lipídios.
+Uma das causas mais prevalentes da deficiência de vitamina K é a
+insuficiência hepática para secretar bile no tubo gastrointestinal, decorrente
+da obstrução dos ductos biliares ou de doença hepática. A ausência de bile
+impede a digestão e a absorção adequadas de gorduras e, portanto, também
+deprime a absorção de vitamina K. Assim, a doença hepática frequentemente
+diminui a produção de protrombina e de alguns outros fatores de coagulação,
+em razão da má absorção de vitamina K e da doença das células hepáticas.
+Como resultado, a vitamina K é injetada em pacientes cirúrgicos com doença
+hepática ou com ductos biliares obstruídos antes da realização de
+procedimentos cirúrgicos. Em geral, se a vitamina K for administrada em um
+
+--- [Pág. 1507] ---
+paciente deficiente, 4 a 8 horas antes do procedimento cirúrgico, e as células
+do parênquima hepático estiverem com pelo menos metade da sua função
+normal, fatores de coagulação suficientes serão produzidos para evitar o
+sangramento excessivo durante a cirurgia.
+HEMOFILIA
+A hemofilia é uma doença hemorrágica que ocorre quase exclusivamente em
+homens. Em 85% dos casos, é originada pela ausência ou anormalidade do
+fator VIII; esse tipo de hemofilia é denominado hemofilia A ou hemofilia
+clássica. Cerca de 1 em cada 10.000 homens nos EUA tem hemofilia
+clássica. Nos outros 15% dos pacientes com hemofilia B, a tendência ao
+sangramento é causada pela deficiência do fator IX. Ambos os fatores são
+transmitidos geneticamente por meio do cromossomo feminino (X) e são
+recessivos em sua herança. Portanto, é raro uma mulher ter hemofilia porque
+pelo menos um de seus dois cromossomos X tem os genes apropriados. Se
+um de seus cromossomos X for deficiente, ela será portadora de hemofilia;
+seus descendentes do sexo masculino terão 50% de chance de herdar a
+doença, e seus descendentes do sexo feminino terão 50% de chance de
+herdar a condição de portadores.
+Embora as portadoras do sexo feminino tenham um alelo normal e
+geralmente não desenvolvam a hemofilia sintomática, algumas podem
+apresentar um traço de sangramento leve. Também é possível que portadoras
+do sexo feminino desenvolvam a hemofilia leve devido à perda de parte ou
+de todo o cromossomo X normal (como na síndrome de Turner) ou à
+inativação (lyonização)1 dos cromossomos X. Para a mulher herdar a
+hemofilia sintomática A ou B desenvolvida, ela tem de receber dois
+cromossomos X deficientes, um de sua mãe portadora e o outro de seu pai,
+que deve ter hemofilia. A maioria dos casos de hemofilia é hereditária, mas
+cerca de um terço dos pacientes hemofílicos não tem uma história familiar
+da doença, que parece ser ocasionada por novos eventos de mutação.
+
+--- [Pág. 1508] ---
+O traço hemorrágico na hemofilia pode ter vários graus de gravidade,
+dependendo da deficiência genética. O sangramento geralmente não ocorre,
+exceto após o traumatismo, mas, em alguns pacientes, o grau de traumatismo
+necessário para causar um sangramento grave e prolongado pode ser tão leve
+que dificilmente é perceptível. Por exemplo, é possível o sangramento durar
+dias após a extração de um dente.
+O fator VIII tem dois componentes ativos, um grande componente com
+um peso molecular na casa dos milhões e um componente menor com um
+peso molecular de cerca de 230.000. O componente menor é o mais
+importante na via intrínseca da coagulação, sendo a deficiência dessa parte
+do fator VIII a causadora da hemofilia clássica. Outra doença hemorrágica
+com características um tanto diferentes, chamada doença de von Willebrand,
+resulta da perda do componente grande.
+Quando uma pessoa com hemofilia clássica apresenta sangramento
+prolongado e grave, a única terapia verdadeiramente eficaz é a injeção de
+fator VIII purificado ou fator IX. Ambos os fatores de coagulação estão
+disponíveis como proteínas recombinantes, embora tenham um custo alto e
+suas meias-vidas sejam, de certo modo, curtas; portanto, esses produtos não
+estão prontamente disponíveis para muitos pacientes com hemofilia,
+sobretudo em países desfavorecidos do ponto de vista econômico.
+TROMBOCITOPENIA
+Trombocitopenia significa a presença de um número muito baixo de
+plaquetas no sangue circulante. Assim como os hemofílicos, pessoas com
+trombocitopenia têm tendência hemorrágica, embora, nestas, o sangramento
+seja geralmente em muitas vênulas ou capilares pequenos – e não nos
+grandes 
+vasos, 
+como 
+ocorre 
+em 
+indivíduos 
+com 
+hemofilia.
+Consequentemente, há pequenas hemorragias puntiformes em todos os
+tecidos do corpo. A pele dessas pessoas exibe um grande número de
+pequenas petéquias (pontos hemorrágicos), púrpuras (pequenas manchas
+hemorrágicas) e equimoses (manchas vermelhas ou arroxeadas), dando à
+
+--- [Pág. 1509] ---
+doença o nome de púrpura trombocitopênica. Conforme observado, as
+plaquetas são muito especialmente importantes para o reparo de rupturas
+minúsculas em capilares e outros pequenos vasos.
+A contagem de plaquetas abaixo de 30.000/μℓ, em comparação com o
+valor normal de 150.000 a 450.000/μ ℓ, aumenta o risco de sangramento
+excessivo após cirurgia ou lesão. O sangramento espontâneo, entretanto,
+normalmente não ocorrerá até que o número de plaquetas no sangue caia,
+ficando abaixo de 30.000/μℓ. Níveis tão baixos quanto 10.000/μℓ costumam
+ser letais.
+Mesmo sem determinar a contagem de plaquetas específicas no sangue,
+às vezes pode-se suspeitar da existência de trombocitopenia se o coágulo
+sanguíneo da pessoa não se retrair. Como já observado, é normal a retração
+do coágulo depender da liberação de múltiplos fatores de coagulação do
+grande número de plaquetas aprisionadas na malha de fibrina do coágulo.
+As principais causas de trombocitopenia incluem: (1) diminuição da
+produção de plaquetas na medula óssea devido a infecções ou sepse,
+deficiência de nutrientes ou distúrbios mielodisplásicos, que geralmente
+também reduzem a produção de outras células (hemácias e leucócitos); (2)
+destruição de plaquetas periféricas por anticorpos; (3) sequestro (acúmulo)
+de plaquetas no baço, sobretudo em indivíduos com hipertensão portal e
+baço excessivamente grande (esplenomegalia); (4) consumo de plaquetas em
+trombos; e (5) diluição do sangue devido a reanimação com líquidos ou
+transfusão maciça.
+A maioria das pessoas com trombocitopenia tem a doença conhecida
+como 
+púrpura 
+trombocitopênica 
+idiopática 
+(PTI), 
+que 
+significa
+trombocitopenia de causa desconhecida. Na maioria dessas pessoas,
+descobriu-se que, por motivos desconhecidos, anticorpos específicos
+formaram-se e reagem contra as plaquetas para destruí-las. O alívio do
+sangramento por 1 a 4 dias pode frequentemente ser obtido em paciente com
+trombocitopenia por meio de transfusões de sangue total fresco que contém
+um grande número de plaquetas. Além disso, é possível a esplenectomia
+
+--- [Pág. 1510] ---
+(remoção cirúrgica do baço) ser útil, às vezes resultando na cura quase
+completa, porque o baço tende a remover muitas plaquetas do sangue.
+CONDIÇÕES TROMBOEMBÓLICAS
+Trombos e êmbolos. Um coágulo anormal que se desenvolve em um
+vaso sanguíneo é chamado de trombo. Depois que o coágulo se desenvolve,
+o fluxo contínuo de sangue que passa pelo coágulo provavelmente o separa
+de sua fixação e faz com que o coágulo flua com o sangue; esses coágulos de
+fluxo livre são conhecidos como êmbolos. Além disso, os êmbolos que se
+originam em grandes artérias ou no lado esquerdo do coração podem fluir
+perifericamente e obstruir artérias ou arteríolas no cérebro, nos rins ou em
+outro lugar. Os êmbolos que se originam no sistema venoso ou no lado
+direito do coração tendem a fluir para os pulmões e causar embolia arterial
+pulmonar.
+Causas das condições tromboembólicas. As causas das condições
+tromboembólicas em pessoas geralmente são duplas: (1) uma superfície
+endotelial áspera ou irregular de um vaso – como a que pode ser ocasionada
+por aterosclerose, infecção ou trauma – é provável que inicie o processo de
+coagulação; e (2) o sangue frequentemente coagula quando flui muito de
+maneira muito lenta através dos vasos sanguíneos, onde pequenas
+quantidades de trombina e outros pró-coagulantes estão sempre sendo
+formados.
+Uso do ativador do plasminogênio tecidual no tratamento de
+coágulos intravasculares. O ativador do plasminogênio tecidual (t-PA)
+geneticamente modificado está disponível. Quando administrado por meio
+de um cateter a uma área com trombo, é eficaz na ativação do plasminogênio
+em plasmina, que, por sua vez, pode dissolver alguns coágulos
+intravasculares. Por exemplo, se usado dentro de 1 ou 2 horas após a oclusão
+trombótica de uma artéria coronária, poupa frequentemente o coração de
+danos mais graves.
+
+--- [Pág. 1511] ---
+TROMBOSE VENOSA PROFUNDA E EMBOLIA
+PULMONAR MACIÇA
+Uma vez que a coagulação quase sempre ocorre quando o fluxo sanguíneo é
+bloqueado por muitas horas em qualquer vaso do corpo, a imobilidade dos
+pacientes confinados ao leito, somada à prática de apoiar os joelhos em
+travesseiros, muitas vezes causa coagulação intravascular devido à estase
+sanguínea em uma ou mais veias da perna por horas a fio. Em seguida, o
+coágulo cresce, sobretudo na direção do fluxo do sangue venoso – que se
+move lentamente –, às vezes crescendo em toda a extensão das veias
+profundas da perna, levando a um quadro de trombose venosa profunda
+(TVP), que, em determinadas ocasiões, pode acometer até a veia ilíaca
+comum e a veia cava inferior. Cerca de 10% das vezes, grande parte do
+coágulo desprende-se de suas ligações à parede do vaso e flui livremente
+com o sangue venoso através do lado direito do coração e para as artérias
+pulmonares, causando o bloqueio maciço dos ramos das artérias pulmonares,
+chamado de embolia pulmonar maciça. Se o coágulo for grande o suficiente
+para ocluir ambas as artérias pulmonares ao mesmo tempo, ocorre a morte
+imediata. Se apenas uma artéria pulmonar for bloqueada, é possível que a
+morte não ocorra ou que a embolia leve à morte em algumas horas a vários
+dias depois, devido ao crescimento do coágulo nos vasos pulmonares. No
+entanto, mais uma vez, a terapia com t-PA pode salvar vidas.
+COAGULAÇÃO INTRAVASCULAR DISSEMINADA
+Ocasionalmente, o mecanismo de coagulação é ativado em áreas
+disseminadas da circulação, dando origem à condição denominada
+coagulação intravascular disseminada (CIVD). Essa condição, em geral,
+resulta da presença de grandes quantidades de tecido traumatizado ou
+necrótico no corpo, que libera grandes quantidades de fator tecidual no
+sangue. Frequentemente, os coágulos são pequenos, mas numerosos, e
+obstruem grande parte dos pequenos vasos sanguíneos periféricos. Esse
+
+--- [Pág. 1512] ---
+processo ocorre sobretudo em pacientes com septicemia disseminada, em
+que bactérias ou toxinas bacterianas circulantes – especialmente endotoxinas
+– ativam os mecanismos de coagulação. A obstrução de pequenos vasos
+periféricos diminui muito o fornecimento de oxigênio e de outros nutrientes
+aos tecidos, uma situação que leva ao choque circulatório ou o agrava. Em
+parte, é por essa razão que o choque séptico é letal em 35 a 50% dos
+pacientes.
+Um efeito peculiar da coagulação intravascular disseminada é que o
+paciente, ocasionalmente, começa a sangrar. O motivo para esse
+sangramento é que muitos dos fatores de coagulação são removidos pela
+coagulação disseminada, fazendo com que sobrem poucos pró-coagulantes
+para possibilitar a hemostasia normal do restante do sangue.
+ANTICOAGULANTES PARA USO CLÍNICO
+Em algumas condições tromboembólicas, é desejável atrasar o processo de
+coagulação. Vários anticoagulantes foram desenvolvidos para esse fim. Os
+mais úteis clinicamente são a heparina e os cumarínicos.
+HEPARINA | ANTICOAGULANTE INTRAVENOSO
+A heparina comercial é extraída de vários tecidos animais diferentes e
+preparada em forma quase pura. A injeção de quantidades relativamente
+pequenas, cerca de 0,5 a 1 mg/kg de peso corporal, faz com que o tempo de
+coagulação sanguínea aumente de um normal de cerca de 6 minutos para 30
+minutos ou mais. Além disso, essa mudança no tempo de coagulação ocorre
+de maneira instantânea, impedindo ou retardando imediatamente o
+desenvolvimento de uma condição tromboembólica.
+A ação da heparina dura cerca de 1,5 a 4 horas. A heparina injetada é
+destruída por uma enzima no sangue conhecida como heparinase.
+
+--- [Pág. 1513] ---
+CUMARÍNICOS COMO ANTICOAGULANTES
+Quando um cumarínico (como a varfarina) é administrado a um paciente,
+começam a diminuir as quantidades de protrombina ativa e dos fatores VII,
+IX e X, todos formados pelo fígado. A varfarina causa esse efeito ao inibir a
+enzima VKORC1. Conforme discutido anteriormente, essa enzima converte a
+forma oxidada e inativa da vitamina K em sua forma reduzida e ativa. Ao
+inibir o VKORC1, a varfarina diminui a disponibilidade da forma ativa da
+vitamina K nos tecidos. Quando essa diminuição ocorre, os fatores de
+coagulação não são mais carboxilados e se tornam biologicamente inativos.
+Ao longo de vários dias, os estoques corporais dos fatores de coagulação
+ativos degradam-se e são substituídos por fatores inativos. Embora os fatores
+de coagulação continuem a ser produzidos, eles diminuíram muito a
+atividade coagulante.
+Após a administração de uma dose eficaz de varfarina, a atividade
+coagulante do sangue diminui para cerca de 50% do normal ao final de 12
+horas e para cerca de 20% do normal ao final de 24 horas. Em outras
+palavras, o processo de coagulação não é bloqueado de imediato, mas deve
+aguardar a degradação da protrombina ativa e dos demais fatores de
+coagulação afetados já presentes no plasma. Em geral, a coagulação normal
+retorna 1 a 3 dias após a interrupção da terapia com cumarínicos.
+PREVENÇÃO DA COAGULAÇÃO SANGUÍNEA FORA
+DO CORPO
+Embora o sangue removido do corpo e mantido em um tubo de ensaio de
+vidro costume coagular em cerca de 6 minutos, o sangue coletado em
+recipientes siliconizados geralmente não coagula por 1 hora ou mais. O
+motivo dessa demora é que o preparo das superfícies dos recipientes com
+silicone evita a ativação por contato das plaquetas e do fator XII, os dois
+fatores principais que iniciam o mecanismo intrínseco de coagulação. Por
+outro lado, os recipientes de vidro não tratados possibilitam ativação por
+
+--- [Pág. 1514] ---
+contato das plaquetas e do fator XII, com rápido desenvolvimento dos
+coágulos.
+A heparina pode ser usada para evitar a coagulação do sangue fora do
+corpo, bem como no corpo, sendo especialmente usada em procedimentos
+cirúrgicos nos quais o sangue deve passar por uma máquina coração-pulmão
+ou por uma máquina de rim artificial e, em seguida, retornar ao paciente.
+Várias substâncias que diminuem a concentração de íons cálcio no
+sangue também podem ser usadas para evitar a coagulação sanguínea fora
+do corpo. Por exemplo, um composto solúvel de oxalato misturado em
+quantidade muito pequena com uma amostra de sangue causa precipitação
+de oxalato de cálcio do plasma e, assim, diminui tanto o nível de cálcio
+iônico que a coagulação sanguínea é bloqueada.
+Qualquer substância que remova o cálcio iônico (Ca2+) do sangue
+impede a coagulação. O íon citrato carregado negativamente é bastante
+valioso para esse propósito; ele é misturado com sangue, em geral, na forma
+de citrato de sódio, citrato de amônio ou citrato de potássio. O íon citrato
+combina-se com o cálcio no sangue para produzir um composto de cálcio
+não ionizado, e a falta de cálcio iônico impede a coagulação. Os
+anticoagulantes à base de citrato têm uma vantagem importante sobre os
+anticoagulantes de oxalato, porque o oxalato é tóxico para o corpo, enquanto
+quantidades moderadas de citrato podem ser injetadas por via intravenosa.
+Após a injeção, o íon citrato é removido do sangue em alguns minutos pelo
+fígado e polimerizado em glicose ou metabolizado diretamente para obter
+energia. Por conseguinte, 500 mililitros de sangue que ficaram incoaguláveis
+pelo citrato podem normalmente ser transfundidos para um receptor em
+alguns minutos, sem consequências terríveis. No entanto, se o fígado estiver
+danificado, ou se grandes quantidades de sangue ou plasma com citrato
+forem administradas muito rapidamente (em frações de minuto), o íon citrato
+pode não ser removido com a velocidade necessária, sendo possível que o
+citrato, sob essas condições, deprima muito o nível de íon cálcio no sangue,
+capaz de resultar em tetania e morte convulsiva.
+
+--- [Pág. 1515] ---
+TESTES DE COAGULAÇÃO SANGUÍNEA
+TEMPO DE SANGRAMENTO
+Quando um instrumento pontiagudo é usado para furar a ponta do dedo ou o
+lóbulo da orelha, o sangramento normalmente dura de 1 a 6 minutos. Esse
+tempo depende muito da profundidade da lesão e do grau de hiperemia no
+dedo ou no lóbulo da orelha no momento do teste. A falta de qualquer um
+dos vários fatores de coagulação pode prolongar o tempo de sangramento,
+mas ele é especialmente prolongado pela falta de plaquetas.
+TEMPO DE COAGULAÇÃO
+Muitos métodos foram desenvolvidos para determinar o tempo de
+coagulação sanguínea. O mais usado é coletar o sangue em um tubo de
+ensaio de vidro quimicamente limpo e, em seguida, inclinar o tubo para
+frente e para trás a cada 30 segundos, até que o sangue coagule. Por este
+método, o tempo normal de coagulação é de 6 a 10 minutos. Procedimentos
+usando vários tubos de ensaio também foram desenvolvidos para determinar
+o tempo de coagulação com mais precisão.
+Infelizmente, o tempo de coagulação varia muito, dependendo do
+método usado para medi-lo; por isso, não é mais usado em muitas clínicas.
+Em vez disso, são feitas as dosagens dos próprios fatores de coagulação,
+usando procedimentos químicos sofisticados.
+TEMPO DE PROTROMBINA E RNI (RELAÇÃO
+NORMATIZADA INTERNACIONAL)
+O tempo de atividade de protrombina (TAP) indica a concentração de
+protrombina no sangue. A Figura 37.7 mostra a relação entre a concentração
+
+--- [Pág. 1516] ---
+de protrombina e o tempo de protrombina. O método para determiná-lo é
+descrito a seguir.:
+O sangue removido do paciente é imediatamente misturado com
+oxalato para que nenhuma protrombina possa transformar-se em trombina.
+Então, uma grande quantidade de íon cálcio e de fator tecidual é rapidamente
+misturada ao sangue com oxalato. O excesso de cálcio anula o efeito do
+oxalato, e o fator tecidual ativa a reação da protrombina à trombina por meio
+da via extrínseca da coagulação. O tempo necessário para coagulação é
+conhecido como tempo de protrombina ou tempo de atividade de
+protrombina. A duração do tempo é determinada principalmente pela
+concentração de protrombina. O tempo de protrombina normal é de cerca de
+12 segundos. Em cada laboratório, uma curva relacionando a concentração
+de protrombina ao tempo de protrombina, como a mostrada na Figura 37.7,
+é traçada para o método usado, de modo a que a protrombina no sangue
+possa ser quantificada.
+Os resultados obtidos para o tempo de protrombina podem variar
+consideravelmente, inclusive no mesmo indivíduo, se houver diferenças na
+atividade do fator tecidual e do sistema analítico utilizado para realizar o
+teste. O fator tecidual é isolado de tecidos humanos, como o tecido da
+placenta, e lotes diferentes podem ter atividades diferentes. A relação
+normatizada internacional (RNI) foi elaborada como um meio de padronizar
+as medidas do tempo de protrombina. Para cada lote de fator tecidual, o
+fabricante atribui um índice de sensibilidade internacional (ISI), que indica
+a atividade do fator tecidual com uma amostra padronizada. O ISI
+geralmente varia entre 1,0 e 2,0. A RNI é a razão entre o tempo de
+protrombina (TAP) da pessoa e o da amostra de controle normal elevada à
+potência do ISI:
+
+--- [Pág. 1517] ---
+Figura 37.7 Relação da concentração de protrombina no sangue com o tempo de
+protrombina.
+O intervalo normal da RNI em uma pessoa saudável é de 0,9 a 1,3. Um
+nível alto da RNI (p. ex., 4 ou 5) indica alto risco de sangramento, enquanto
+uma RNI baixa (p. ex., 0,5) sugere que há uma chance de ter um coágulo.
+Pacientes em terapia com varfarina geralmente apresentam RNI de 2,0 a 3,0.
+Testes semelhantes aos do tempo de protrombina e da RNI foram
+desenvolvidos para determinar as quantidades de outros fatores de
+coagulação sanguínea. Em cada um desses testes, excessos de íons cálcio e
+de todos os outros fatores, além daquele que está sendo testado, são
+adicionados de uma só vez ao sangue com oxalato. Em seguida, o tempo
+
+--- [Pág. 1518] ---
+necessário para a coagulação é estabelecido da mesma maneira que para o
+tempo de protrombina. Se o fator testado for deficiente, o tempo de
+coagulação será prolongado. O próprio tempo pode então ser usado para
+quantificar a concentração do fator.
+Bibliografia
+Becker RC, Sexton T, Smyth SS: Translational implications of platelets as vascular
+first responders. Circ Res 122:506, 2018.
+Furie B, Furie BC: Mechanisms of thrombus formation. N Engl J Med 359:938,
+2008.
+Gupta S, Shapiro AD: Optimizing bleed prevention throughout the lifespan: womb to
+tomb. Haemophilia 24 Suppl 6:76, 2018.
+Hess CN, Hiatt WR: Antithrombotic therapy for peripheral artery disease in 2018.
+JAMA 319:2329, 2018.
+Hunt BJ: Bleeding and coagulopathies in critical care. N Engl J Med 370:847, 2014.
+Koupenova M, Clancy L, Corkrey HA, Freedman JE: Circulating platelets as
+mediators of immunity, inflammation, and thrombosis. Circ Res 122:337, 2018.
+Kucher N: Clinical practice. Deep-vein thrombosis of the upper extremities. N Engl J
+Med 364:861, 2011.
+Leebeek FW, Eikenboom JC: Von Willebrand’s disease. N Engl J Med 375:2067,
+2016.
+Luyendyk JP, Schoenecker JG, Flick MJ: The multifaceted role of fibrinogen in
+tissue injury and inflammation. Blood 133:511, 2019.
+Maas C, Renné T: Coagulation factor XII in thrombosis and inflammation. Blood
+131:1903, 2018.
+McFadyen JD, Schaff M, Peter K: Current and future antiplatelet therapies:
+emphasis on preserving haemostasis. Nat Rev Cardiol 15:181, 2018.
+Mohammed BM, Matafonov A, Ivanov I, et al: An update on factor XI structure and
+function. Thromb Res 161:94, 2018.
+Nachman RL, Rafii S: Platelets, petechiae, and preservation of the vascular wall. N
+Engl J Med 359:1261, 2008.
+Negrier C, Shima M, Hoffman M: The central role of thrombin in bleeding disorders.
+Blood 
+Rev 
+2019 
+May 
+22. 
+pii: 
+S0268-960X(18)30097-3.
+https://www.doi.org/10.1016/j.blre.2019.05.006
+
+--- [Pág. 1519] ---
+Peters R, Harris T: Advances and innovations in haemophilia treatment. Nat Rev
+Drug Discov 17:493, 2018.
+Samuelson Bannow B, Recht M, Négrier C, et al: Factor VIII: long-established role
+in haemophilia A and emerging evidence beyond haemostasis. Blood Rev 35:43,
+2019.
+Tillman BF, Gruber A, McCarty OJT, Gailani D: Plasma contact factors as
+therapeutic targets. Blood Rev 32:433, 2018.
+van der Meijden PEJ, Heemskerk JWM: Platelet biology and functions: new
+concepts and clinical perspectives. Nat Rev Cardiol 16:166, 2019.
+Wells PS, Forgie MA, Rodger MA: Treatment of venous thromboembolism. JAMA
+311:717, 2014.
+Weyand AC, Pipe SW: New therapies for hemophilia. Blood 133:389, 2019.
+
+--- [Pág. 1520] ---
+___________
+1N.R.C.: O nome se refere a uma homenagem à geneticista britânica Mary F. Lyon, que
+descobriu esse processo de inativação do cromossomo X.

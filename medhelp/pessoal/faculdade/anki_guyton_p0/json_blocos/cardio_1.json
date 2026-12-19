@@ -1,0 +1,298 @@
+{
+  "bloco": "cardio_1",
+  "area": "Cardiovascular",
+  "deck": "Fisiologia::Cardiovascular",
+  "capitulos": [
+    {
+      "numero": 9,
+      "titulo": "Músculo Cardíaco; O Coração como Bomba e Função das Valvas",
+      "cards": [
+        {
+          "id": "G14-C09-01",
+          "tipo": "cloze",
+          "subtopico": "Potencial de ação cardíaco (platô)",
+          "frente": "O <b>platô</b> do potencial de ação ventricular (~0,2 s) é mantido pela abertura prolongada de {{c1::canais lentos de Ca²⁺ tipo L}} (cálcio-sódio) associada à {{c2::redução da permeabilidade ao K⁺}} logo após o início do potencial de ação.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> O influxo lento de Ca²⁺ contrabalança o pequeno efluxo de K⁺, prolongando a contração ventricular em até 15 vezes em relação ao músculo esquelético. Bloqueadores de canais de Ca²⁺ tipo L (ex.: verapamil, diltiazem) reduzem o inotropismo.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-02",
+          "tipo": "basico",
+          "subtopico": "Período refratário cardíaco",
+          "frente": "Por que o músculo cardíaco <b>não sofre tetania</b> como o músculo esquelético?",
+          "verso": "Porque seu <b>período refratário absoluto</b> é muito longo (≈ 0,25–0,30 s no ventrículo), durando quase todo o tempo da contração e impedindo nova despolarização antes do relaxamento.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Esse mecanismo garante o relaxamento diastólico necessário para o enchimento ventricular entre batimentos. Nos átrios, o período refratário é mais curto (≈ 0,15 s), permitindo frequências rítmicas mais altas (como no flutter atrial).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-03",
+          "tipo": "cloze",
+          "subtopico": "Acoplamento excitação-contração",
+          "frente": "No acoplamento excitação-contração cardíaco, o Ca²⁺ extracelular entra pelos <b>túbulos T</b> via canais tipo L e desencadeia {{c1::liberação de Ca²⁺ induzida por Ca²⁺}} a partir do retículo sarcoplasmático por ativação dos {{c2::receptores de rianodina}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Diferentemente do músculo esquelético, a força de contração cardíaca depende fortemente da concentração extracelular de Ca²⁺, pois os túbulos T cardíacos são amplos e contêm mucopolissacarídeos carregados negativamente que reservam Ca²⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-04",
+          "tipo": "basico",
+          "subtopico": "Relaxamento diastólico (remoção de Ca²⁺)",
+          "frente": "Quais os <b>dois principais mecanismos</b> que removem o Ca²⁺ citosólico para promover o relaxamento miocárdico ao final do platô?",
+          "verso": "<ul><li><b>SERCA (Ca²⁺-ATPase do RS):</b> bombeia a maior parte do Ca²⁺ de volta ao retículo sarcoplasmático.</li><li><b>Trocador Na⁺/Ca²⁺ (NCX):</b> extrui Ca²⁺ para o líquido extracelular (impulsionado pelo gradiente da Na⁺/K⁺-ATPase).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Digitálicos (ex.: digoxina) inibem a Na⁺/K⁺-ATPase, elevam o Na⁺ intracelular, reduzem a extrusão de Ca²⁺ pelo NCX e aumentam a disponibilidade de Ca²⁺ no RS (efeito inotrópico positivo).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-05",
+          "tipo": "cloze",
+          "subtopico": "Ciclo cardíaco (enchimento ventricular)",
+          "frente": "Em repouso, cerca de {{c1::80%}} do enchimento ventricular ocorre passivamente antes da sístole atrial, enquanto a <b>contração atrial</b> (bombas de escorva) contribui com os {{c2::20%}} finais.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Por isso, pacientes com fibrilação atrial geralmente toleram o repouso, mas podem descompensar no esforço ou na hipertrofia ventricular rígida, quando a perda do componente atrial compromete a pré-carga.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-06",
+          "tipo": "basico",
+          "subtopico": "Fases isovolumétricas e bulhas B1/B2",
+          "frente": "O que gera as bulhas cardíacas <b>B1</b> e <b>B2</b>, e qual fase do ciclo cardíaco se inicia imediatamente após cada uma?",
+          "verso": "<b>B1:</b> fechamento das valvas AV (mitral e tricúspide) → inicia a <b>contração isovolumétrica</b>.<br><b>B2:</b> fechamento das valvas semilunares (aórtica e pulmonar) → inicia o <b>relaxamento isovolumétrico</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> O fechamento da valva aórtica coincide com a incisura dicrótica na curva de pressão aórtica. Nas duas fases isovolumétricas, todas as quatro valvas estão fechadas e o volume ventricular permanece constante.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-07",
+          "tipo": "cloze",
+          "subtopico": "Volumes ventriculares normais",
+          "frente": "No ventrículo esquerdo normal em repouso: <b>VDF</b> ≈ {{c1::110–120 mL}}, <b>VSF</b> ≈ 40–50 mL, <b>volume sistólico (VS)</b> ≈ {{c2::70 mL}} e <b>fração de ejeção (FE)</b> ≈ 60%.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> FE = VS / VDF. Em insuficiência cardíaca com fração de ejeção reduzida (ICFER), o VSF aumenta e a FE cai abaixo de 40%, reduzindo a eficiência de esvaziamento ventricular.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-08",
+          "tipo": "cloze",
+          "subtopico": "Curva pressão-volume do VE",
+          "frente": "Na alça pressão-volume do VE, as 4 fases em sequência são enchimento, {{c1::contração isovolumétrica}}, ejeção e relaxamento isovolumétrico, e a <b>área interna</b> da alça representa o {{c2::trabalho sistólico externo (EW)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> A largura horizontal da alça equivale ao volume sistólico (VDF − VSF). A energia química consumida pelo miocárdio é proporcional tanto ao trabalho externo quanto à energia potencial (área total pressão-volume).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-09",
+          "tipo": "cloze",
+          "subtopico": "Pré-carga",
+          "frente": "A <b>pré-carga</b> ventricular é o grau de tensão/estiramento do miocárdio antes da contração, representada clinicamente pela {{c1::pressão diastólica final (PDF)}} (ou pelo volume diastólico final, VDF).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> O aumento da pré-carga desloca o ponto diastólico final para a direita na alça pressão-volume, elevando o volume sistólico pelo mecanismo de Frank-Starling.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-10",
+          "tipo": "cloze",
+          "subtopico": "Pós-carga e Lei de Laplace",
+          "frente": "A <b>pós-carga</b> do VE corresponde à {{c1::pressão aórtica}} contra a qual o ventrículo ejeta, expressa como tensão parietal pela <b>Lei de Laplace</b>: {{c2::T = (P × r) / (2h)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Na hipertensão arterial crônica (↑ P), o VE desenvolve hipertrofia concêntrica (↑ espessura h) para normalizar a tensão parietal (T) e conter o aumento do consumo miocárdico de O₂.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-11",
+          "tipo": "basico",
+          "subtopico": "Efeito da pós-carga na alça PV",
+          "frente": "Como o <b>aumento agudo da pós-carga</b> (ex.: crise hipertensiva) altera o VSF, o VS e o formato da alça pressão-volume do VE?",
+          "verso": "<b>VSF:</b> ↑ (a valva aórtica fecha mais precocemente).<br><b>VS:</b> ↓.<br><b>Alça PV:</b> fica mais alta e mais estreita.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Nos batimentos subsequentes, o acúmulo de volume residual eleva o VDF (pré-carga), ativando o mecanismo de Frank-Starling para restaurar parcialmente o volume sistólico.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-12",
+          "tipo": "basico",
+          "subtopico": "Contratilidade (inotropismo) na alça PV",
+          "frente": "Mantendo pré-carga e pós-carga constantes, como o <b>aumento da contratilidade</b> modifica a relação pressão-volume sistólica final (ESPVR), o VSF e o VS?",
+          "verso": "<ul><li><b>ESPVR:</b> desloca-se para cima e para a esquerda (maior inclinação).</li><li><b>VSF:</b> ↓ (esvaziamento mais completo).</li><li><b>VS e FE:</b> ↑ (alça mais larga).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> A contratilidade reflete a força intrínseca de contração independente de carga, sendo aumentada por catecolaminas (β₁), aumento do Ca²⁺ intracelular e inotrópicos positivos.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-13",
+          "tipo": "cloze",
+          "subtopico": "Lei de Frank-Starling",
+          "frente": "Pelo mecanismo intrínseco de <b>Frank-Starling</b>, maior retorno venoso estira mais as fibras miocárdicas, levando os filamentos de {{c1::actina e miosina}} a um grau mais ótimo de sobreposição e elevando {{c2::a força de contração e o VS}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> O estiramento sarcomérico também aumenta a sensibilidade da troponina C ao Ca²⁺. Assim, dentro de limites fisiológicos, o coração bombeia automaticamente todo o sangue que retorna pelas veias, mantendo equilibrados os débitos do VD e do VE.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-14",
+          "tipo": "cloze",
+          "subtopico": "Controle simpático cardíaco",
+          "frente": "A estimulação <b>simpática</b> cardíaca (noradrenalina em receptores {{c1::β₁}}) aumenta a FC, a contratilidade e a velocidade de relaxamento, podendo elevar o débito cardíaco em {{c2::mais de 100% (até 2–3×)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> A via β₁/Gs/AMPc/PKA fosforila canais de Ca²⁺ tipo L (↑ influxo de Ca²⁺) e fosfolambam (↑ recaptação de Ca²⁺ pela SERCA → lusitropismo positivo), deslocando a curva de função cardíaca para cima e para a esquerda.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-15",
+          "tipo": "basico",
+          "subtopico": "Controle parassimpático vs. simpático",
+          "frente": "Por que a <b>estimulação vagal (parassimpática) intensa</b> reduz drasticamente a frequência cardíaca, mas diminui a força de contração ventricular em apenas ~20–30%?",
+          "verso": "Porque as fibras vagais (ACh em receptores M₂) inervam predominantemente os <b>nós SA e AV e os átrios</b>, com distribuição muito escassa no miocárdio ventricular.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Mesmo com pouca ação inotrópica direta nos ventrículos, a bradicardia intensa induzida pelo vago pode reduzir o débito cardíaco em até 50% ou mais.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-16",
+          "tipo": "basico",
+          "subtopico": "Efeito da hipercalemia no coração",
+          "frente": "Como a <b>hipercalemia</b> (excesso de K⁺ no LEC) altera o potencial de membrana e a função contrátil do coração?",
+          "verso": "Torna o potencial de repouso <b>menos negativo</b> (despolarização parcial), reduzindo a amplitude do potencial de ação → coração <b>dilatado e flácido</b>, ↓ FC e risco de bloqueio AV.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> Concentrações de K⁺ de apenas 8–12 mEq/L podem causar fraqueza extrema do miocárdio, arritmias graves e morte. A despolarização parcial inativa parte dos canais rápidos de Na⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        },
+        {
+          "id": "G14-C09-17",
+          "tipo": "basico",
+          "subtopico": "Efeito da hipercalcemia no coração",
+          "frente": "Qual é o efeito do <b>excesso de Ca²⁺ no LEC (hipercalcemia)</b> sobre o coração e como ele se compara ao da hipercalemia?",
+          "verso": "Exerce efeito <b>oposto</b> ao da hipercalemia, induzindo <b>contração espástica</b> do coração por ativar diretamente o processo contrátil.",
+          "extra": "<b>Guyton 14ª ed., Cap. 9:</b> A deficiência de Ca²⁺ causa fraqueza cardíaca semelhante à hipercalemia, mas raramente atinge níveis letais para o coração na prática porque sinais neuromusculares periféricos (tetania) surgem antes.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap09"]
+        }
+      ]
+    },
+    {
+      "numero": 16,
+      "titulo": "Microcirculação e Sistema Linfático",
+      "cards": [
+        {
+          "id": "G14-C16-01",
+          "tipo": "cloze",
+          "subtopico": "Estrutura da microcirculação e vasomotilidade",
+          "frente": "A <b>vasomotilidade</b> (fluxo capilar intermitente) resulta da contração rítmica das {{c1::meta-arteríolas e esfíncteres pré-capilares}}, regulada principalmente pela {{c2::concentração tecidual de O₂}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Quando o consumo metabólico aumenta e o O₂ tecidual cai, os esfíncteres pré-capilares abrem-se com maior frequência e por períodos mais longos, ajustando o suprimento capilar à demanda local.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-02",
+          "tipo": "basico",
+          "subtopico": "Difusão lipossolúvel vs. hidrossolúvel",
+          "frente": "Por que substâncias <b>lipossolúveis</b> (O₂, CO₂) atravessam a parede capilar muito mais rapidamente que substâncias <b>hidrossolúveis</b> (água, Na⁺, glicose)?",
+          "verso": "As <b>lipossolúveis</b> difundem-se diretamente por toda a área das membranas endoteliais, enquanto as <b>hidrossolúveis</b> passam apenas pelas <b>fendas intercelulares (poros)</b>, que representam menos de 1/1000 da área capilar.",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Apesar da pequena área dos poros (largura ≈ 6–7 nm), a difusão de água e pequenos íons é extremamente rápida (até 80× o fluxo plasmático), mas a permeabilidade cai bruscamente com o peso molecular (quase nula para albumina, ≈ 69.000 Da).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-03",
+          "tipo": "cloze",
+          "subtopico": "Equação e forças de Starling",
+          "frente": "Na equação de Starling, <b>Filtração líquida = Kf × (Pc − Pif − πp + πif)</b>, as forças que favorecem a saída de líquido (filtração) são {{c1::Pc, πif e Pif negativa}}, enquanto a principal força de reabsorção é {{c2::πp}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Como Pif normal no subcutâneo frouxo é negativa (≈ −3 mmHg), o termo (− Pif) torna-se positivo (+3 mmHg), somando-se a Pc e πif para puxar líquido para fora do capilar.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-04",
+          "tipo": "cloze",
+          "subtopico": "Coeficiente de filtração capilar (Kf)",
+          "frente": "O <b>coeficiente de filtração capilar (Kf)</b> expressa o produto da {{c1::permeabilidade hidráulica}} pela {{c2::área de superfície}} dos capilares (em mL/min por mmHg de pressão líquida de filtração).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> No organismo inteiro, o Kf é ≈ 6,67 mL/min/mmHg; multiplicado pela força líquida média de filtração (+0,3 mmHg), gera ≈ 2 mL/min de filtração líquida drenados pelos linfáticos.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-05",
+          "tipo": "cloze",
+          "subtopico": "Pressão líquida: extremidade arterial vs. venosa",
+          "frente": "Segundo o Guyton, a pressão líquida de filtração é de {{c1::+13 mmHg}} na extremidade arterial (Pc = 30 mmHg → filtração) e de {{c2::−7 mmHg}} na extremidade venosa (Pc = 10 mmHg → reabsorção).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Em ambas as extremidades, Pif (−3 mmHg) e πif (8 mmHg) somam +11 mmHg para fora, contra πp (28 mmHg) para dentro. A queda de Pc ao longo do capilar reverte o vetor de filtração para reabsorção.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-06",
+          "tipo": "cloze",
+          "subtopico": "Equilíbrio médio de Starling",
+          "frente": "Considerando Pc média (17,3 mmHg), Pif (−3 mmHg), πif (8 mmHg) e πp (28 mmHg), a <b>força líquida média de filtração</b> nos capilares sistêmicos é de {{c1::+0,3 mmHg}}, gerando excesso filtrado continuamente drenado pelo {{c2::sistema linfático}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Forças médias para fora = 17,3 + 3,0 + 8,0 = 28,3 mmHg; força para dentro = 28,0 mmHg. Cerca de 90% do líquido filtrado na extremidade arterial é reabsorvido na extremidade venosa e ~10% segue para a linfa.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-07",
+          "tipo": "cloze",
+          "subtopico": "Pressão oncótica plasmática e efeito Donnan",
+          "frente": "A pressão coloidosmótica plasmática normal (~28 mmHg) é composta por ~19 mmHg gerados diretamente pelas moléculas proteicas e ~9 mmHg devidos ao {{c1::efeito Donnan}} (retenção de {{c2::cátions, sobretudo Na⁺}}, pelas cargas negativas das proteínas).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> O efeito Donnan amplia em quase 50% a pressão oncótica esperada apenas pelo número de moléculas de proteína, reforçando a retenção de água no compartimento intravascular.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-08",
+          "tipo": "basico",
+          "subtopico": "Papel da albumina na pressão oncótica",
+          "frente": "Por que a <b>albumina</b> responde por ~80% da pressão oncótica plasmática total (~22 mmHg), superando amplamente globulinas (~20%) e fibrinogênio (~0%)?",
+          "verso": "Porque a pressão osmótica depende do <b>número de moléculas</b> (concentração molar), e a albumina combina a maior concentração plasmática com o <b>menor peso molecular</b> (≈ 69.000 Da).",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Na hipoalbuminemia (síndrome nefrótica, cirrose ou desnutrição grave), a queda de πp reduz drasticamente a força de reabsorção capilar e desencadeia edema generalizado (anasarca).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-09",
+          "tipo": "cloze",
+          "subtopico": "Funções do sistema linfático",
+          "frente": "O sistema linfático retorna cerca de {{c1::2–3 L/dia}} de líquido filtrado à circulação venosa e representa a {{c2::única via de retorno das proteínas}} extravasadas no interstício para o sangue.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> O fluxo linfático total é de ~120 mL/h (~100 mL/h pelo ducto torácico e ~20 mL/h por outros canais). Sem retorno linfático de proteínas, a πif igualaria a πp e ocorreria choque hipovolêmico e morte em ~24 h.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-10",
+          "tipo": "basico",
+          "subtopico": "Bomba linfática e Pif negativa",
+          "frente": "Como a <b>bomba linfática</b> propulsa a linfa e mantém a pressão do líquido intersticial (Pif) subatmosférica (≈ −3 mmHg)?",
+          "verso": "Pela <b>contração miogênica intrínseca</b> dos segmentos linfáticos entre <b>valvas unidirecionais</b>, auxiliada por compressão externa (músculos esqueléticos e pulsações arteriais), sugando continuamente líquido e proteínas do interstício.",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> As células endoteliais sobrepostas dos capilares linfáticos funcionam como minivalvas que se abrem quando o interstício é esticado por filamentos de ancoragem, impedindo refluxo.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-11",
+          "tipo": "cloze",
+          "subtopico": "Os 3 fatores de segurança contra edema",
+          "frente": "Os <b>3 fatores de segurança contra edema</b> no Guyton somam {{c1::≈ 17 mmHg}}: baixa complacência tecidual na faixa negativa (≈ 3 mmHg), {{c2::aumento do fluxo linfático (≈ 7 mmHg) e washout de proteínas intersticiais (≈ 7 mmHg)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Isso significa que a pressão capilar precisa subir ~17 mmHg acima do normal (ou a πp cair ~17 mmHg) antes que surja edema extracelular franco.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-12",
+          "tipo": "basico",
+          "subtopico": "Baixa complacência intersticial",
+          "frente": "Como a <b>baixa complacência intersticial na faixa de Pif negativa</b> (−3 a 0 mmHg) protege os tecidos contra edema?",
+          "verso": "Pequenos aumentos de volume intersticial elevam rapidamente a Pif de −3 até 0 mmHg, criando forte contrapressão contra nova filtração; somente quando <b>Pif supera 0 mmHg</b> a complacência dispara e ocorre acúmulo franco de líquido livre.",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Na faixa negativa, o gel de proteoglicanos mantém o interstício compacto; acima de 0 mmHg, o gel é rompido e o tecido acumula litros de líquido livre (edema com cacifo/Godet).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-13",
+          "tipo": "basico",
+          "subtopico": "Washout de proteínas intersticiais",
+          "frente": "Por que o <b>aumento do fluxo linfático</b> promove redução da pressão oncótica intersticial (<i>washout</i> de proteínas)?",
+          "verso": "Porque o líquido filtrado em excesso é pobre em proteínas; ao acelerar o fluxo linfático (10–50×), as proteínas intersticiais são removidas mais rapidamente do que extravasam, <b>reduzindo πif</b> e diminuindo a filtração líquida.",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Esse mecanismo de lavagem proteica contribui sozinho com ~7 mmHg do fator de segurança total de ~17 mmHg contra edema.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        },
+        {
+          "id": "G14-C16-14",
+          "tipo": "basico",
+          "subtopico": "Mecanismos fisiopatológicos de edema",
+          "frente": "Quais são os <b>4 mecanismos fisiopatológicos básicos</b> capazes de gerar edema intersticial?",
+          "verso": "<ul><li><b>↑ Pc</b> (ex.: insuficiência cardíaca, obstrução venosa, retenção renal de Na⁺/água).</li><li><b>↓ πp</b> (ex.: síndrome nefrótica, cirrose, desnutrição).</li><li><b>↑ Permeabilidade capilar / Kf</b> (ex.: inflamação, queimaduras, histamina).</li><li><b>Obstrução linfática</b> (ex.: filariose, ressecção de linfonodos).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 16:</b> Na inflamação e no linfedema, o edema tende a ser rico em proteínas (↑ πif), perdendo o fator de segurança do washout proteico e agravando ainda mais a filtração.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap16"]
+        }
+      ]
+    }
+  ]
+}

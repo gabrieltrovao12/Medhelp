@@ -1,0 +1,484 @@
+{
+  "bloco": "respiratorio",
+  "area": "Respiratório",
+  "deck": "Fisiologia::Respiratório",
+  "capitulos": [
+    {
+      "numero": 38,
+      "titulo": "Ventilação Pulmonar",
+      "cards": [
+        {
+          "id": "G14-C38-01",
+          "tipo": "cloze",
+          "subtopico": "Mecânica da respiração em repouso",
+          "frente": "Na respiração tranquila, a inspiração depende principalmente da contração do {{c1::diafragma}} (auxiliado pelos intercostais externos), enquanto a expiração é um processo {{c2::passivo}} promovido pela retração elástica dos pulmões e da caixa torácica.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> A contração do diafragma traciona a base pulmonar para baixo (aumento vertical) e os intercostais externos elevam as costelas (aumento anteroposterior).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-02",
+          "tipo": "basico",
+          "subtopico": "Músculos da respiração forçada",
+          "frente": "Quais são os principais músculos recrutados na <b>expiração forçada</b> e na <b>inspiração forçada</b>?",
+          "verso": "<b>Expiração forçada:</b> músculos abdominais (ex.: retos abdominais, que elevam o diafragma) e intercostais internos.<br><b>Inspiração forçada:</b> esternocleidomastóideo, serrátil anterior e escalenos.",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> O uso da musculatura acessória (esternocleidomastóideo/escalenos) e a contração abdominal expiratória são sinais clínicos de aumento do trabalho respiratório (ex.: crise asmática ou exacerbação de DPOC).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-03",
+          "tipo": "cloze",
+          "subtopico": "Pressão pleural",
+          "frente": "No ciclo respiratório normal, a <b>pressão pleural</b> (P<sub>pl</sub>) é de aproximadamente {{c1::−5 cmH<sub>2</sub>O}} no início da inspiração (repouso) e torna-se mais negativa, atingindo cerca de {{c2::−7,5 cmH<sub>2</sub>O}} no final da inspiração.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> A negatividade pleural resulta do equilíbrio entre a retração elástica pulmonar para dentro e a tendência da caixa torácica de expandir para fora; no pneumotórax, a P<sub>pl</sub> iguala-se a 0 cmH<sub>2</sub>O e o pulmão colapsa.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-04",
+          "tipo": "basico",
+          "subtopico": "Pressão alveolar no ciclo respiratório",
+          "frente": "Como varia a <b>pressão alveolar</b> (P<sub>alv</sub>) durante a inspiração e a expiração normais, e qual o seu papel no fluxo aéreo?",
+          "verso": "<ul><li><b>Inspiração:</b> cai para ~<b>−1 cmH<sub>2</sub>O</b> (abaixo da atmosférica), aspirando ~500 mL de ar em ~2 s.</li><li><b>Expiração:</b> sobe para ~<b>+1 cmH<sub>2</sub>O</b> (acima da atmosférica), expelindo ~500 mL de ar em ~2–3 s.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Com a glote aberta e fluxo zero (fim da expiração e fim da inspiração), P<sub>alv</sub> = 0 cmH<sub>2</sub>O (igual à pressão atmosférica de referência).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-05",
+          "tipo": "cloze",
+          "subtopico": "Pressão transpulmonar",
+          "frente": "A <b>pressão transpulmonar</b> (P<sub>tp</sub>) é definida pela diferença {{c1::P<sub>alv</sub> − P<sub>pl</sub>}} e representa a medida da {{c2::força de retração elástica}} dos pulmões que tende a colapsá-los a cada grau de expansão.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Em repouso (CRF), P<sub>alv</sub> = 0 e P<sub>pl</sub> = −5 cmH<sub>2</sub>O, logo P<sub>tp</sub> = +5 cmH<sub>2</sub>O, mantendo os alvéolos abertos.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-06",
+          "tipo": "cloze",
+          "subtopico": "Complacência pulmonar normal",
+          "frente": "A <b>complacência pulmonar</b> normal (ambos os pulmões) é de cerca de {{c1::200 mL/cmH<sub>2</sub>O}} de pressão transpulmonar, sendo determinada ~1/3 pelas fibras elásticas teciduais e ~2/3 pela {{c2::tensão superficial alveolar}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Quando o pulmão é preenchido com solução salina (eliminando a interface ar-líquido), a pressão necessária para expandi-lo cai drasticamente, comprovando o predomínio da tensão superficial.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-07",
+          "tipo": "basico",
+          "subtopico": "Alterações patológicas da complacência",
+          "frente": "Como a <b>complacência pulmonar</b> (ΔV / ΔP) se altera na <b>fibrose/edema pulmonar</b> versus no <b>enfisema</b>?",
+          "verso": "<ul><li><b>Fibrose / edema pulmonar:</b> ↓ complacência (pulmão rígido; requer maior ΔP para expandir o mesmo volume).</li><li><b>Enfisema:</b> ↑ complacência (destruição de elastina e septos alveolares → ↓ retração elástica e aprisionamento aéreo).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> No enfisema, o aumento da complacência dificulta a expiração passiva (por perda de retração elástica), elevando a CRF e o volume residual.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-08",
+          "tipo": "cloze",
+          "subtopico": "Tensão superficial e Lei de Laplace",
+          "frente": "Pela <b>Lei de Laplace</b> aplicada aos alvéolos, a pressão de colapso alveolar (P) é dada por {{c1::P = 2T / r}}, onde T é a tensão superficial e r é o {{c2::raio alveolar}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Sem surfactante, quanto menor o raio alveolar, maior a pressão de colapso, o que levaria os alvéolos menores a esvaziarem-se nos maiores (atelectasia).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-09",
+          "tipo": "cloze",
+          "subtopico": "Surfactante pulmonar",
+          "frente": "O <b>surfactante pulmonar</b> é secretado pelos {{c1::pneumócitos tipo II}} e tem como principal componente fosfolipídico a {{c2::dipalmitoilfosfatidilcolina (DPPC)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Além da DPPC, o surfactante contém apoproteínas específicas e íons Ca²⁺; suas moléculas anfipáticas alinham-se na interface ar-líquido reduzindo drasticamente a tensão superficial.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-10",
+          "tipo": "basico",
+          "subtopico": "Estabilização alveolar pelo surfactante",
+          "frente": "Por que o <b>surfactante</b> estabiliza alvéolos de tamanhos diferentes e ainda previne o <b>edema alveolar</b>?",
+          "verso": "<ul><li><b>Estabilidade:</b> em alvéolos menores, as moléculas de surfactante ficam mais concentradas, reduzindo T proporcionalmente mais e equalizando P = 2T/r.</li><li><b>Antiedema:</b> ao reduzir T, diminui a força de sucção que puxaria líquido dos capilares para o alvéolo.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> O surfactante aumenta a complacência pulmonar, reduz o trabalho inspiratório e mantém os alvéolos secos e abertos.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-11",
+          "tipo": "basico",
+          "subtopico": "SDR do recém-nascido prematuro",
+          "frente": "Qual a fisiopatologia da <b>Síndrome do Desconforto Respiratório (SDR)</b> do recém-nascido prematuro?",
+          "verso": "Imaturidade dos pneumócitos tipo II → <b>↓ surfactante</b> → <b>↑ tensão superficial</b> em alvéolos de pequeno raio → ↑ pressão de colapso (P = 2T/r) → <b>atelectasia difusa</b>, ↓ complacência e edema alveolar.",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> A secreção de surfactante inicia-se por volta do 6º–7º mês de gestação; corticoides antenatais aceleram a maturação pulmonar e surfactante exógeno trata o quadro.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-12",
+          "tipo": "cloze",
+          "subtopico": "Os 4 volumes pulmonares",
+          "frente": "Os 4 <b>volumes pulmonares</b> clássicos no adulto jovem (Guyton) são: volume corrente (VC) ≈ {{c1::500 mL}}, volume de reserva inspiratório (VRI) ≈ {{c1::3.000 mL}}, volume de reserva expiratório (VRE) ≈ {{c2::1.100 mL}} e volume residual (VR) ≈ {{c2::1.200 mL}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Os quatro volumes não se sobrepõem e sua soma total corresponde à Capacidade Pulmonar Total (~5.800 mL); em mulheres, os valores são cerca de 20–25% menores.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-13",
+          "tipo": "cloze",
+          "subtopico": "As 4 capacidades pulmonares",
+          "frente": "As 4 <b>capacidades pulmonares</b> (soma de 2 ou mais volumes) são: CI = {{c1::VC + VRI}} (~3.500 mL), CRF = {{c1::VRE + VR}} (~2.300 mL), CV = {{c2::VRI + VC + VRE}} (~4.600 mL) e CPT = {{c2::CV + VR}} (~5.800 mL).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> CI = capacidade inspiratória; CRF = capacidade residual funcional; CV = capacidade vital (máximo volume expirável após inspiração máxima); CPT = capacidade pulmonar total.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-14",
+          "tipo": "basico",
+          "subtopico": "Limitações da espirometria simples",
+          "frente": "Quais volume e capacidades pulmonares <b>NÃO podem ser medidos</b> diretamente pela espirometria simples, e por quê?",
+          "verso": "<b>Volume residual (VR)</b>, <b>capacidade residual funcional (CRF)</b> e <b>capacidade pulmonar total (CPT)</b> — pois o ar do VR não pode ser expirado para dentro do espirômetro.",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> A medida da CRF (e consequente cálculo de VR e CPT) requer técnicas indiretas como o método de diluição de hélio ou a pletismografia corporal.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-15",
+          "tipo": "basico",
+          "subtopico": "Equilíbrio mecânico na CRF",
+          "frente": "O que representa mecanicamente a <b>Capacidade Residual Funcional (CRF)</b> ao final de uma expiração normal?",
+          "verso": "É o ponto de equilíbrio estático do sistema respiratório no qual a força de <b>retração elástica dos pulmões para dentro</b> iguala exatamente a força de <b>expansão elástica da caixa torácica para fora</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> A CRF (~2.300 mL) também atua como reservatório de ar que evita flutuações bruscas na P<sub>A</sub>O<sub>2</sub> e P<sub>A</sub>CO<sub>2</sub> entre os ciclos respiratórios.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-16",
+          "tipo": "basico",
+          "subtopico": "Espaço morto anatômico vs. fisiológico",
+          "frente": "Qual a diferença entre <b>espaço morto anatômico</b> e <b>espaço morto fisiológico</b>, e quando eles divergem?",
+          "verso": "<ul><li><b>Anatômico (~150 mL):</b> volume das vias aéreas de condução sem troca gasosa.</li><li><b>Fisiológico:</b> espaço morto anatômico + <b>espaço morto alveolar</b> (alvéolos ventilados, porém não perfundidos).</li></ul>Normalmente são iguais; o fisiológico excede o anatômico quando há perda de perfusão alveolar (ex.: TEP, enfisema).",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> O aumento do espaço morto fisiológico eleva o trabalho respiratório necessário para manter a ventilação alveolar e a P<sub>a</sub>CO<sub>2</sub> normais.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        },
+        {
+          "id": "G14-C38-17",
+          "tipo": "cloze",
+          "subtopico": "Fórmula da ventilação alveolar",
+          "frente": "A <b>ventilação alveolar</b> (V<sub>A</sub>) — volume de ar novo que atinge as zonas de troca gasosa por minuto — é calculada por {{c1::V<sub>A</sub> = FR × (VC − V<sub>D</sub>)}}, correspondendo normalmente a {{c2::4.200 mL/min}} em repouso (12 × [500 − 150]).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 38:</b> Respiração rápida e superficial (↑ FR com ↓ VC) reduz drasticamente a V<sub>A</sub> porque o espaço morto (V<sub>D</sub>) consome fração cada vez maior de cada incursão.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap38"]
+        }
+      ]
+    },
+    {
+      "numero": 40,
+      "titulo": "Princípios das Trocas Gasosas; Difusão de O₂ e CO₂ pela Membrana Respiratória",
+      "cards": [
+        {
+          "id": "G14-C40-01",
+          "tipo": "cloze",
+          "subtopico": "Lei de Dalton e umidificação",
+          "frente": "Pela Lei de Dalton, a umidificação do ar inspirado a 37 °C adiciona pressão de vapor d'água (P<sub>H2O</sub>) de {{c1::47 mmHg}}, reduzindo a P<sub>i</sub>O<sub>2</sub> de ~159 mmHg (ar seco) para {{c2::≈ 149 mmHg}} ao nível do mar.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> P<sub>i</sub>O<sub>2</sub> = F<sub>i</sub>O<sub>2</sub> × (P<sub>atm</sub> − P<sub>H2O</sub>) = 0,21 × (760 − 47) ≈ 149 mmHg; a P<sub>H2O</sub> depende exclusivamente da temperatura corporal (47 mmHg a 37 °C), independentemente da altitude.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-02",
+          "tipo": "cloze",
+          "subtopico": "Pressões parciais no ar alveolar",
+          "frente": "Em condições normais ao nível do mar (Guyton), as pressões parciais no <b>ar alveolar</b> são P<sub>A</sub>O<sub>2</sub> ≈ {{c1::104 mmHg}} e P<sub>A</sub>CO<sub>2</sub> ≈ {{c2::40 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> A P<sub>A</sub>O<sub>2</sub> é menor que a P<sub>i</sub>O<sub>2</sub> (149 mmHg) pela absorção contínua de O<sub>2</sub> para o sangue capilar e pela diluição pelo CO<sub>2</sub> que entra continuamente nos alvéolos.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-03",
+          "tipo": "cloze",
+          "subtopico": "Pressões parciais venosas mistas e arteriais",
+          "frente": "No adulto normal (Guyton), o <b>sangue venoso misto</b> chega aos pulmões com P<sub>v</sub>O<sub>2</sub> ≈ {{c1::40 mmHg}} e P<sub>v</sub>CO<sub>2</sub> ≈ {{c1::45 mmHg}}, enquanto o <b>sangue arterial sistêmico</b> apresenta P<sub>a</sub>O<sub>2</sub> ≈ {{c2::95 mmHg}} e P<sub>a</sub>CO<sub>2</sub> ≈ {{c2::40 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> O gradiente inicial de difusão no capilar pulmonar é de 64 mmHg para o O<sub>2</sub> (104 − 40) e apenas 5 mmHg para o CO<sub>2</sub> (45 − 40).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-04",
+          "tipo": "basico",
+          "subtopico": "Shunt fisiológico (mistura venosa)",
+          "frente": "Por que a <b>P<sub>a</sub>O<sub>2</sub> arterial sistêmica (~95 mmHg)</b> é menor que a P<sub>O2</sub> do sangue que deixa os capilares pulmonares (~104 mmHg)?",
+          "verso": "Devido ao <b>shunt fisiológico (mistura venosa)</b> de ~2% do débito cardíaco: sangue venoso não oxigenado das <b>veias brônquicas</b> (e veias de Tebésio) mistura-se ao sangue oxigenado nas veias pulmonares/átrio esquerdo.",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Esse pequeno shunt anatômico normal explica por que existe um gradiente alvéolo-arterial fisiológico de ~5–10 mmHg em adultos jovens saudáveis.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-05",
+          "tipo": "cloze",
+          "subtopico": "Equação do gás alveolar",
+          "frente": "A <b>equação do gás alveolar</b> calcula a P<sub>A</sub>O<sub>2</sub> estimada por: {{c1::P<sub>A</sub>O<sub>2</sub> = F<sub>i</sub>O<sub>2</sub> × (P<sub>atm</sub> − 47) − P<sub>a</sub>CO<sub>2</sub> / R}}, onde o quociente respiratório normal (R) é aproximadamente {{c2::0,8}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> R = produção de CO<sub>2</sub> / consumo de O<sub>2</sub> (≈ 0,8 em dieta mista; 1,0 para carboidratos; 0,7 para lipídios). Na hipoventilação, ↑ P<sub>a</sub>CO<sub>2</sub> reduz diretamente a P<sub>A</sub>O<sub>2</sub>.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-06",
+          "tipo": "basico",
+          "subtopico": "Gradiente alvéolo-arterial (P(A-a)O2)",
+          "frente": "Como o <b>gradiente alvéolo-arterial de O<sub>2</sub> (A-a)</b> diferencia as causas fisiopatológicas de hipoxemia?",
+          "verso": "<ul><li><b>Gradiente A-a NORMAL:</b> hipoventilação pura (ex.: sedação/depressão do SNC) ou baixa F<sub>i</sub>O<sub>2</sub>/altitude (P<sub>A</sub>O<sub>2</sub> e P<sub>a</sub>O<sub>2</sub> caem juntas).</li><li><b>Gradiente A-a AUMENTADO:</b> distúrbio V/Q, shunt D→E ou defeito de difusão (troca alveolar comprometida).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> O gradiente A-a normal é ~5–15 mmHg em adultos jovens e aumenta discretamente com a idade (~idade/4 + 4).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-07",
+          "tipo": "cloze",
+          "subtopico": "Lei de Fick da difusão gasosa",
+          "frente": "Pela <b>Lei de Fick</b> para difusão gasosa através de uma membrana, a taxa de difusão (D) é proporcional a {{c1::(ΔP × A × S) / (d × √PM)}}, sendo S a solubilidade, d a {{c2::espessura}} da membrana e PM o peso molecular.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> A razão S/√PM é o coeficiente de difusão do gás; fibrose e edema pulmonar reduzem D por aumentarem d, enquanto o enfisema reduz D por diminuir a área A.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-08",
+          "tipo": "basico",
+          "subtopico": "Coeficiente de difusão do CO2 vs. O2",
+          "frente": "Por que o <b>CO<sub>2</sub> difunde ~20 vezes mais rápido</b> que o O<sub>2</sub> pela membrana respiratória, apesar de ter maior peso molecular?",
+          "verso": "Porque a <b>solubilidade do CO<sub>2</sub></b> nos líquidos da membrana respiratória é ~24× maior que a do O<sub>2</sub>, compensando com folga a pequena desvantagem do maior √PM.",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Consequência clínica: doenças com espessamento da membrana (ex.: fibrose intersticial) causam hipoxemia muito antes de causarem hipercapnia.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-09",
+          "tipo": "cloze",
+          "subtopico": "Camadas da membrana respiratória",
+          "frente": "A <b>membrana respiratória</b> tem espessura média de apenas {{c1::≈ 0,6 μm}} (área ~70 m²) e é formada, do alvéolo ao capilar, por: líquido/surfactante, epitélio alveolar, membrana basal epitelial, {{c2::espaço intersticial}}, membrana basal capilar e endotélio capilar.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Como o diâmetro capilar (~5 μm) é menor que o da hemácia, a membrana eritrocitária toca o endotélio, minimizando a distância de difusão pelo plasma.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-10",
+          "tipo": "cloze",
+          "subtopico": "Capacidade de difusão (DLO2 e DLCO)",
+          "frente": "A <b>capacidade de difusão do O<sub>2</sub> (D<sub>L</sub>O<sub>2</sub>)</b> em repouso é de aproximadamente {{c1::21 mL/min/mmHg}} (triplicando no exercício), sendo avaliada na prática clínica por meio da {{c2::D<sub>L</sub>CO}} (monóxido de carbono).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> No exercício, a D<sub>L</sub>O<sub>2</sub> sobe para ~65 mL/min/mmHg pelo recrutamento/distensão de capilares pulmonares (↑ área) e pela melhor correspondência V/Q.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-11",
+          "tipo": "basico",
+          "subtopico": "Princípio da medição pela DLCO",
+          "frente": "Por que o <b>monóxido de carbono (CO)</b> é o gás ideal para medir clinicamente a capacidade de difusão da membrana respiratória (D<sub>L</sub>CO)?",
+          "verso": "Porque o CO liga-se tão avidamente à hemoglobina que a <b>P<sub>CO</sub> no plasma capilar permanece ≈ 0</b>; assim, a captação depende quase exclusivamente da difusão pela membrana (ΔP ≈ P<sub>A</sub>CO).",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> D<sub>L</sub>CO está reduzida no enfisema (↓ área), fibrose/edema (↑ espessura) e anemia (↓ Hb disponível), e elevada na policitemia e hemorragia alveolar.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-12",
+          "tipo": "cloze",
+          "subtopico": "Equilíbrio capilar pulmonar e margem de segurança",
+          "frente": "No capilar pulmonar em repouso (tempo de trânsito ~0,75 s), a P<sub>O2</sub> sanguínea equilibra-se com a P<sub>A</sub>O<sub>2</sub> (~104 mmHg) logo no {{c1::primeiro 1/3}} do capilar (~0,25 s), oferecendo uma {{c2::margem de segurança}} de 2/3 para o exercício intenso.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Mesmo quando o débito cardíaco aumenta no exercício e reduz o tempo de trânsito para ~0,25–0,3 s, o pulmão normal ainda consegue saturar completamente o sangue.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-13",
+          "tipo": "basico",
+          "subtopico": "Troca limitada por perfusão vs. difusão",
+          "frente": "Diferencie troca gasosa <b>limitada por perfusão</b> de <b>limitada por difusão</b>, citando quando o O<sub>2</sub> passa a ser limitado por difusão.",
+          "verso": "<ul><li><b>Limitada por perfusão:</b> equilíbrio atingido rapidamente antes do fim do capilar; só ↑ transferência se ↑ fluxo sanguíneo (ex.: O<sub>2</sub> normal, N<sub>2</sub>O).</li><li><b>Limitada por difusão:</b> equilíbrio não é atingido até o fim do capilar (ex.: CO, ou <b>O<sub>2</sub> no exercício em fibrose pulmonar / alta altitude</b>).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Na fibrose pulmonar, o tempo de trânsito reduzido durante o esforço impede o equilíbrio completo do O<sub>2</sub>, desencadeando dessaturação ao exercício.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-14",
+          "tipo": "cloze",
+          "subtopico": "Relação ventilação-perfusão (V/Q)",
+          "frente": "A <b>relação ventilação-perfusão (V<sub>A</sub>/Q)</b> global normal dos pulmões em repouso é de aproximadamente {{c1::0,8}} (V<sub>A</sub> ≈ 4,2 L/min ÷ débito cardíaco ≈ 5 L/min).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> O desequilíbrio V/Q é o mecanismo fisiopatológico mais frequente de hipoxemia na prática clínica (ex.: DPOC, asma, pneumonia, TEP).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-15",
+          "tipo": "basico",
+          "subtopico": "Espectro V/Q: shunt vs. espaço morto alveolar",
+          "frente": "Compare os extremos da relação V/Q — <b>shunt (V/Q = 0)</b> vs. <b>espaço morto alveolar (V/Q = ∞)</b> — quanto à composição gasosa e à resposta ao O<sub>2</sub> a 100%.",
+          "verso": "<ul><li><b>Shunt (V/Q = 0):</b> sem ventilação; o sangue deixa o capilar igual ao <b>venoso misto</b> (P<sub>O2</sub> ≈ 40, P<sub>CO2</sub> ≈ 45 mmHg); <b>resposta pobre/nula ao O<sub>2</sub> 100%</b>.</li><li><b>Espaço morto alveolar (V/Q = ∞):</b> sem perfusão; o ar alveolar iguala-se ao <b>ar inspirado umidificado</b> (P<sub>O2</sub> ≈ 149, P<sub>CO2</sub> ≈ 0 mmHg).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> No shunt verdadeiro (ex.: atelectasia, SDRA, shunt intracardíaco D→E), o sangue desviado não entra em contato com o O<sub>2</sub> suplementar, explicando a refratariedade à oxigenoterapia.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-16",
+          "tipo": "cloze",
+          "subtopico": "Gradiente ápice-base da relação V/Q",
+          "frente": "Em ortostatismo, a relação V/Q é {{c1::maior no ápice}} (~2,5× o ideal → tendência a espaço morto) e {{c2::menor na base}} (~0,6× o ideal → tendência a shunt fisiológico), pois a gravidade reduz mais o fluxo sanguíneo do que a ventilação no ápice.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 40:</b> Tanto a ventilação quanto a perfusão são maiores na base do que no ápice, mas o gradiente hidrostático faz a perfusão cair muito mais acentuadamente rumo ao ápice (elevando a P<sub>A</sub>O<sub>2</sub> apical, o que favorece o <i>Mycobacterium tuberculosis</i>).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        },
+        {
+          "id": "G14-C40-17",
+          "tipo": "basico",
+          "subtopico": "Zonas de West",
+          "frente": "Quais são as relações entre P<sub>A</sub>, P<sub>a</sub> e P<sub>v</sub> nas <b>3 Zonas de West</b> do fluxo sanguíneo pulmonar, e quais existem no pulmão normal em ortostatismo?",
+          "verso": "<ul><li><b>Zona 1 (P<sub>A</sub> > P<sub>a</sub> > P<sub>v</sub>):</b> sem fluxo (capilares colapsados; apenas patológica — ex.: choque, PEEP alta).</li><li><b>Zona 2 (P<sub>a</sub> > P<sub>A</sub> > P<sub>v</sub>):</b> fluxo intermitente (sístole), presente no <b>ápice</b> normal.</li><li><b>Zona 3 (P<sub>a</sub> > P<sub>v</sub> > P<sub>A</sub>):</b> fluxo contínuo, presente nas regiões <b>médias e bases</b> normais.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 39 e 40:</b> No exercício ou decúbito dorsal, a pressão arterial pulmonar sobe e praticamente todo o pulmão opera em Zona 3.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap40"]
+        }
+      ]
+    },
+    {
+      "numero": 41,
+      "titulo": "Transporte de Oxigênio e Dióxido de Carbono no Sangue e nos Líquidos Teciduais",
+      "cards": [
+        {
+          "id": "G14-C41-01",
+          "tipo": "cloze",
+          "subtopico": "Formas de transporte de O2",
+          "frente": "Em condições normais, cerca de {{c1::97%}} do O<sub>2</sub> transportado dos pulmões aos tecidos circula em combinação química reversível com a <b>hemoglobina</b>, e apenas {{c2::3%}} circula dissolvido fisicamente no plasma e na água celular.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Embora represente apenas 3% do transporte total, é a fração dissolvida que determina a P<sub>a</sub>O<sub>2</sub> e cria o gradiente para difusão tecidual e ligação à Hb.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-02",
+          "tipo": "cloze",
+          "subtopico": "Equação do conteúdo arterial de O2",
+          "frente": "O <b>conteúdo arterial de O<sub>2</sub> (C<sub>a</sub>O<sub>2</sub>)</b> é calculado por {{c1::(1,34 × Hb × S<sub>a</sub>O<sub>2</sub>) + (0,003 × P<sub>a</sub>O<sub>2</sub>)}}, totalizando cerca de {{c2::≈ 20 mL O<sub>2</sub>/dL}} com Hb = 15 g/dL e S<sub>a</sub>O<sub>2</sub> ≈ 97%.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Cada grama de Hb saturada liga ~1,34 mL de O<sub>2</sub>; com débito cardíaco de 5 L/min, a oferta global de O<sub>2</sub> (DO<sub>2</sub>) é ≈ 1.000 mL/min.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-03",
+          "tipo": "cloze",
+          "subtopico": "Coeficiente de utilização de O2",
+          "frente": "Em repouso, o <b>coeficiente de utilização de O<sub>2</sub></b> é de aproximadamente {{c1::25%}}, correspondendo à liberação de cerca de {{c2::5 mL de O<sub>2</sub>/dL}} de sangue para os tecidos (C<sub>a</sub>O<sub>2</sub> ≈ 20 → C<sub>v</sub>O<sub>2</sub> ≈ 15 mL/dL).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Com débito cardíaco de 5 L/min, os tecidos consomem ~250 mL O<sub>2</sub>/min em repouso; durante exercício extenuante, o coeficiente de utilização pode subir para 75–85%.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-04",
+          "tipo": "basico",
+          "subtopico": "Curva da oxi-hemoglobina: formato sigmoide e platô",
+          "frente": "O que determina o <b>formato sigmoide</b> da curva de dissociação da oxi-hemoglobina e qual a importância fisiológica da <b>região de platô acima de 60 mmHg</b>?",
+          "verso": "<ul><li><b>Formato sigmoide:</b> cooperatividade positiva (a ligação de cada molécula de O<sub>2</sub> aumenta a afinidade dos sítios heme seguintes).</li><li><b>Platô (&gt; 60 mmHg):</b> mantém a S<sub>a</sub>O<sub>2</sub> ≥ 90% mesmo diante de quedas moderadas da P<sub>A</sub>O<sub>2</sub> (ex.: altitude ou pneumopatia leve).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Na faixa de 60 a 100 mmHg, a saturação varia pouco (de ~89% para ~97%); já abaixo de 60 mmHg, a curva torna-se íngreme e pequenas quedas de P<sub>O2</sub> causam dessaturação acentuada.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-05",
+          "tipo": "cloze",
+          "subtopico": "P50 e função tampão de O2",
+          "frente": "A <b>P<sub>50</sub></b> normal da hemoglobina (P<sub>O2</sub> necessária para 50% de saturação) é de {{c1::≈ 26–27 mmHg}}; na porção íngreme da curva (20–40 mmHg), a Hb atua como {{c2::sistema tampão de O<sub>2</sub> tecidual}}, mantendo a P<sub>O2</sub> tecidual quase estável.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Um aumento da P<sub>50</sub> indica desvio da curva para a direita (↓ afinidade); uma redução da P<sub>50</sub> indica desvio para a esquerda (↑ afinidade).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-06",
+          "tipo": "cloze",
+          "subtopico": "Desvio para a direita da curva oxi-Hb",
+          "frente": "O desvio da curva da oxi-hemoglobina para a <b>DIREITA</b> é promovido por {{c1::↑ H⁺ (↓ pH), ↑ CO<sub>2</sub>, ↑ temperatura e ↑ 2,3-BPG}}, causando {{c2::↓ afinidade}} da Hb pelo O<sub>2</sub> (↑ P<sub>50</sub>) e facilitando a liberação tecidual.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> No músculo em exercício, o aumento simultâneo de CO<sub>2</sub>, ácido lático (H⁺) e calor desloca a curva acentuadamente à direita, multiplicando a extração de O<sub>2</sub>.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-07",
+          "tipo": "basico",
+          "subtopico": "Desvio para a esquerda da curva oxi-Hb",
+          "frente": "Quais fatores deslocam a curva de dissociação da oxi-hemoglobina para a <b>ESQUERDA</b>, e qual a consequência para a liberação de O<sub>2</sub>?",
+          "verso": "<b>Fatores:</b> ↑ pH (alcalose/↓ H⁺), ↓ CO<sub>2</sub>, ↓ temperatura, ↓ 2,3-BPG, hemoglobina fetal (HbF) e monóxido de carbono (CO).<br><b>Consequência:</b> ↑ afinidade da Hb pelo O<sub>2</sub> (↓ P<sub>50</sub>), <b>dificultando a liberação de O<sub>2</sub> aos tecidos</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> A metemoglobinemia (Fe³⁺ nos grupos heme) também desloca a curva dos sítios remanescentes para a esquerda, agravando a hipóxia tecidual.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-08",
+          "tipo": "basico",
+          "subtopico": "Regulação pelo 2,3-BPG",
+          "frente": "Como os níveis eritrocitários de <b>2,3-BPG</b> respondem à <b>hipóxia crônica/altitude</b> versus ao <b>armazenamento de sangue em banco</b>?",
+          "verso": "<ul><li><b>Hipóxia crônica / altitude:</b> ↑ 2,3-BPG → desvio à direita → facilita a descarga tecidual de O<sub>2</sub> (compensação adaptativa).</li><li><b>Sangue estocado:</b> ↓ 2,3-BPG → desvio à esquerda → reduz a liberação imediata de O<sub>2</sub> após transfusão maciça.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Em altitudes extremas, o excesso de 2,3-BPG pode tornar-se desvantajoso por prejudicar a captação pulmonar de O<sub>2</sub> quando a P<sub>A</sub>O<sub>2</sub> já está muito baixa.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-09",
+          "tipo": "basico",
+          "subtopico": "Efeito Bohr",
+          "frente": "Explique o <b>efeito Bohr</b> nos capilares teciduais e seu processo inverso nos capilares pulmonares.",
+          "verso": "<ul><li><b>Nos tecidos:</b> ↑ CO<sub>2</sub> e ↑ H⁺ (↓ pH) deslocam a curva à direita → ↓ afinidade da Hb → <b>↑ liberação de O<sub>2</sub></b>.</li><li><b>Nos pulmões:</b> difusão de CO<sub>2</sub> para os alvéolos reduz P<sub>CO2</sub> e H⁺ → desvio à esquerda → <b>↑ captação de O<sub>2</sub></b>.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> A ligação de H⁺ e CO<sub>2</sub> estabiliza a conformação tensa (T / desoxi-Hb) da hemoglobina, reduzindo sua afinidade pelo O<sub>2</sub>.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-10",
+          "tipo": "cloze",
+          "subtopico": "Afinidade da Hb pelo monóxido de carbono",
+          "frente": "O <b>monóxido de carbono (CO)</b> liga-se ao mesmo sítio do O<sub>2</sub> na hemoglobina com afinidade cerca de {{c1::250 vezes}} maior, formando {{c2::carboxi-hemoglobina (COHb)}} mesmo em pressões parciais minúsculas (~0,4 mmHg).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> O tratamento consiste em O<sub>2</sub> a 100% (ou hiperbárico) para deslocar competitivamente o CO da Hb e reduzir sua meia-vida; em casos selecionados, CO<sub>2</sub> a 5% estimula a ventilação.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-11",
+          "tipo": "basico",
+          "subtopico": "Fisiopatologia da intoxicação por CO",
+          "frente": "Na <b>intoxicação por CO</b>, por que a P<sub>a</sub>O<sub>2</sub> arterial permanece normal apesar da hipóxia tecidual grave?",
+          "verso": "Porque o CO não altera o O<sub>2</sub> dissolvido no plasma (<b>P<sub>a</sub>O<sub>2</sub> normal</b>, sem cianose nem estímulo quimiorreceptor periférico), mas causa duplo prejuízo: <b>↓ C<sub>a</sub>O<sub>2</sub></b> (ocupa sítios heme) e <b>desvio à esquerda</b> da Hb restante, impedindo a liberação tecidual de O<sub>2</sub>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> O oxímetro de pulso convencional superestima falsamente a S<sub>a</sub>O<sub>2</sub> (não distingue COHb de O<sub>2</sub>Hb); o diagnóstico exige co-oximetria arterial.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-12",
+          "tipo": "basico",
+          "subtopico": "Parâmetros de O2 na anemia pura",
+          "frente": "Em um paciente com <b>anemia grave pura</b> (Hb = 7,5 g/dL) e função pulmonar normal, como ficam a P<sub>a</sub>O<sub>2</sub>, a S<sub>a</sub>O<sub>2</sub> e o C<sub>a</sub>O<sub>2</sub>?",
+          "verso": "<ul><li><b>P<sub>a</sub>O<sub>2</sub>:</b> normal (~95 mmHg).</li><li><b>S<sub>a</sub>O<sub>2</sub>:</b> normal (~97%).</li><li><b>C<sub>a</sub>O<sub>2</sub>:</b> ↓ pela metade (~10 mL O<sub>2</sub>/dL) pela menor massa de hemoglobina.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> A oferta tecidual na anemia é parcialmente compensada por ↑ débito cardíaco, ↑ extração tecidual e ↑ 2,3-BPG (desvio à direita).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-13",
+          "tipo": "cloze",
+          "subtopico": "Formas de transporte de CO2",
+          "frente": "O <b>CO<sub>2</sub></b> é transportado no sangue sob 3 formas (Guyton): ~{{c1::70%}} como íon bicarbonato (HCO<sub>3</sub>⁻), ~{{c2::23%}} ligado à Hb/proteínas (carbamino-hemoglobina) e ~7% dissolvido no plasma.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Em repouso, são transportados ~4 mL de CO<sub>2</sub> por 100 mL de sangue dos tecidos aos pulmões (conteúdo venoso ~52 → arterial ~48 mL/dL).",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-14",
+          "tipo": "cloze",
+          "subtopico": "Anidrase carbônica eritrocitária",
+          "frente": "A rápida conversão de CO<sub>2</sub> + H<sub>2</sub>O em H<sub>2</sub>CO<sub>3</sub> (→ H⁺ + HCO<sub>3</sub>⁻) ocorre no interior das hemácias graças à enzima {{c1::anidrase carbônica}}, sendo o H⁺ gerado tamponado principalmente pela {{c2::hemoglobina}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> A anidrase carbônica acelera a reação em cerca de 5.000 vezes (fração de segundo); a desoxi-Hb é melhor tampão de H⁺ que a oxi-Hb, favorecendo a captação de CO<sub>2</sub> nos tecidos.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-15",
+          "tipo": "cloze",
+          "subtopico": "Desvio de cloreto (efeito Hamburger)",
+          "frente": "No <b>desvio de cloreto (efeito Hamburger)</b> nos capilares teciduais, o HCO<sub>3</sub>⁻ formado na hemácia difunde-se para o plasma em troca da entrada de {{c1::Cl⁻}} através do trocador aniônico de membrana {{c2::banda 3}} (processo inverso nos pulmões).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Essa troca eletroneutra explica por que as hemácias venosas têm maior conteúdo de Cl⁻ e volume ligeiramente maior (por entrada osmótica de H<sub>2</sub>O) que as arteriais.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-16",
+          "tipo": "basico",
+          "subtopico": "Efeito Haldane",
+          "frente": "O que é o <b>efeito Haldane</b> e qual sua importância quantitativa comparada ao efeito Bohr?",
+          "verso": "Nos pulmões, a ligação do O<sub>2</sub> torna a Hb um ácido mais forte, o que <b>desloca H⁺</b> (formando H<sub>2</sub>CO<sub>3</sub> → CO<sub>2</sub>) e <b>libera CO<sub>2</sub> carbamino</b>, impulsionando a eliminação pulmonar de CO<sub>2</sub>.<br>É <b>quantitativamente muito mais importante</b> para o transporte de CO<sub>2</sub> (praticamente dobra a descarga pulmonar) do que o efeito Bohr é para o O<sub>2</sub>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 41:</b> Nos tecidos ocorre o inverso: a desoxigenação da Hb aumenta sua capacidade de tamponar H⁺ e formar carbamino-Hb, dobrando a captação tecidual de CO<sub>2</sub>.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        },
+        {
+          "id": "G14-C41-17",
+          "tipo": "basico",
+          "subtopico": "Hemoglobina fetal (HbF) vs. adulta (HbA)",
+          "frente": "Por que a <b>hemoglobina fetal (HbF)</b> apresenta curva de dissociação desviada para a esquerda em relação à HbA, e qual a vantagem fisiológica?",
+          "verso": "Porque a HbF (α<sub>2</sub>γ<sub>2</sub>) liga-se com <b>menor afinidade ao 2,3-BPG</b> do que a HbA (α<sub>2</sub>β<sub>2</sub>), conferindo <b>maior afinidade pelo O<sub>2</sub></b> (↓ P<sub>50</sub>) e facilitando a transferência de O<sub>2</sub> do sangue materno para o fetal na placenta.",
+          "extra": "<b>Guyton 14ª ed., Cap. 41 e 83:</b> Além da HbF, o duplo efeito Bohr na placenta (CO<sub>2</sub> sai do sangue fetal para o materno) amplifica ainda mais a passagem de O<sub>2</sub> ao feto.",
+          "tags": ["fisiologia", "guyton", "P0", "respiratorio", "guyton::cap41"]
+        }
+      ]
+    }
+  ]
+}

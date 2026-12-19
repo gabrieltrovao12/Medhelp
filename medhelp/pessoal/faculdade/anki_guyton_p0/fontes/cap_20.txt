@@ -1,0 +1,1054 @@
+--- [Pág. 770] ---
+O débito cardíaco é a quantidade de sangue bombeado pelo coração para a
+aorta a cada minuto. Essa também é a quantidade de sangue que flui pela
+circulação. Como o débito cardíaco é a soma do fluxo sanguíneo para todos os
+tecidos do corpo, é um dos fatores mais importantes a se considerar em
+relação ao funcionamento do sistema cardiovascular.
+O retorno venoso é igualmente importante porque é a quantidade de
+sangue que flui das veias para o átrio direito a cada minuto. O retorno venoso
+e o débito cardíaco devem se igualar, exceto por poucos batimentos cardíacos,
+quando o sangue é temporariamente armazenado ou removido do coração e
+dos pulmões.
+VALORES NORMAIS PARA O DÉBITO CARDÍACO EM
+REPOUSO E EM MOVIMENTO
+O débito cardíaco varia muito, de acordo com o nível de atividade do corpo.
+Os seguintes fatores, entre outros, afetam diretamente o débito cardíaco: (1) o
+nível basal do metabolismo orgânico; (2) o nível de exercício; (3) a idade; e
+(4) o tamanho do corpo.
+Para homens jovens saudáveis, a média do débito cardíaco em repouso é
+de cerca de 5,6 ℓ/min. Para as mulheres, esse valor é de cerca de 4,9 ℓ/min.
+Quando o fator idade também é considerado – porque com o processo de
+
+--- [Pág. 771] ---
+envelhecimento diminui tanto a atividade corporal quanto a massa de alguns
+tecidos (p. ex., músculos esqueléticos) –, o débito cardíaco médio para o
+adulto em repouso, em números arredondados, costuma ser cerca de 5 ℓ/min.
+No entanto, o débito cardíaco varia consideravelmente entre homens e
+mulheres saudáveis, dependendo da massa muscular, da adiposidade, do nível
+de atividade física e de outros fatores que influenciam a taxa metabólica e as
+necessidades nutricionais dos tecidos.
+Índice cardíaco
+Experimentos mostram que o débito cardíaco, em valores aproximados,
+aumenta proporcionalmente à área de superfície corporal. Portanto, o débito
+cardíaco é frequentemente expresso em termos do índice cardíaco, que
+representa o débito cardíaco por metro quadrado de superfície corporal. Um
+adulto médio de 70 kg tem uma área de superfície corporal de cerca de 1,7
+metro quadrado, o que signiͅ ca que o índice cardíaco médio normal para
+adultos é de cerca de 3 ℓ/min/m2 de área de superfície corporal.
+Efeito do envelhecimento sobre o débito cardíaco. A Figura 20.1
+mostra o débito cardíaco, expresso como índice cardíaco, em diferentes faixas
+etárias. O índice cardíaco aumenta rapidamente para um nível superior a 4
+ℓ/min/m2 aos 10 anos e diminui para cerca de 2,4 ℓ/min/m2 aos 80 anos.
+Adiante neste capítulo, explicaremos que o débito cardíaco é regulado ao
+longo da vida quase em proporção direta à atividade metabólica geral.
+Portanto, o índice cardíaco em declínio é indicativo de diminuição da
+atividade e/ou redução da massa muscular que ocorre com o envelhecimento.
+
+--- [Pág. 772] ---
+Figura 20.1 Índice cardíaco de uma pessoa – débito cardíaco por metro quadrado
+de área de superfície – em diferentes idades. (Modificada de Guyton AC, Jones CE,
+Coleman TG: Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed.
+Philadelphia: WB Saunders, 1973.)
+CONTROLE DO DÉBITO CARDÍACO PELO RETORNO VENOSO –
+MECANISMO DE FRANK-STARLING
+Embora a função cardíaca seja obviamente crucial na determinação do débito
+cardíaco, os vários fatores da circulação periférica que afetam o fluxo de
+sangue das veias para o coração, chamados de retorno venoso, normalmente
+são os controladores primários do débito cardíaco.
+A principal razão pela qual os fatores periféricos geralmente são tão
+importantes no controle do débito cardíaco é que o coração tem um
+mecanismo 
+embutido 
+que 
+normalmente 
+permite 
+que 
+ele 
+bombeie
+automaticamente a quantidade de sangue que flui das veias para o átrio direito.
+
+--- [Pág. 773] ---
+Esse mecanismo, chamado de lei de Frank-Starling da circulação sanguínea,
+foi discutido no Capítulo 9. Basicamente, essa lei afirma que, quando
+quantidades maiores de sangue fluem para o coração, esse aumento de volume
+provoca o estiramento das paredes das câmaras cardíacas. Como resultado do
+estiramento, o músculo cardíaco se contrai com uma força maior (aumento da
+contratilidade) e essa ação ejeta o sangue extra que entrou na circulação
+sistêmica. Portanto, o sangue que flui para o coração é bombeado
+automaticamente, sem demora, para a aorta e flui novamente pela circulação.
+Outro fator importante, discutido nos Capítulos 10 e 18, é que a distensão
+do coração provoca um aumento na frequência cardíaca. O estiramento do nó
+sinusal na parede do átrio direito tem efeito direto sobre sua ritmicidade,
+aumentando a frequência cardíaca em até 10 a 15%. Além disso, o átrio direito
+distendido desencadeia um reflexo nervoso chamado reflexo de Bainbridge,
+passando primeiro para o centro vasomotor cerebral e depois de volta ao
+coração pelos nervos simpáticos e vagos, o que também aumenta a frequência
+cardíaca.
+Na maioria das condições usuais não estressantes, o débito cardíaco é
+controlado, principalmente, por fatores periféricos que determinam o retorno
+venoso. Entretanto, como discutiremos mais adiante neste capítulo, se o
+volume de sangue que retorna for maior do que a capacidade de bombeamento
+cardíaco, o coração se tornará o fator limitante que determina o débito
+cardíaco.
+O débito cardíaco é o somatório do ͆ uxo sanguíneo de todos os tecidos
+– o metabolismo tecidual regula a maior parte do ͆ uxo sanguíneo
+local
+O retorno venoso ao coração é a soma de todos os fluxos sanguíneos locais,
+através de todos os segmentos individuais de tecido da circulação periférica
+(ver Figura 20.2). Portanto, pode se concluir que a regulação do débito
+cardíaco é a soma de todas as regulações locais do fluxo sanguíneo.
+
+--- [Pág. 774] ---
+Os mecanismos locais de regulação do fluxo sanguíneo foram discutidos
+no Capítulo 17. Na maioria dos tecidos, o fluxo aumenta principalmente em
+proporção ao metabolismo de cada tecido. Por exemplo, o fluxo sanguíneo
+local quase sempre aumenta quando o consumo de oxigênio nos tecidos
+aumenta; este efeito é demonstrado na Figura 20.3 para diferentes níveis de
+atividade física. Observe que à medida que aumenta a produção de trabalho
+produzido durante o exercício, paralelamente aumentam também o consumo
+de oxigênio e o débito cardíaco.
+Figura 20.2 O débito cardíaco é igual ao retorno venoso e representa a soma dos
+fluxos sanguíneos dos tecidos e órgãos. Exceto quando o coração está gravemente
+enfraquecido e incapaz de bombear o retorno venoso de forma adequada, o débito
+
+--- [Pág. 775] ---
+cardíaco (fluxo sanguíneo total dos tecidos) é determinado, principalmente, pelas
+necessidades metabólicas dos tecidos e órgãos do corpo.
+Figura 20.3 Efeito do aumento dos níveis de atividade sobre o aumento do débito
+cardíaco (linha contínua vermelha) e sobre o consumo de oxigênio (linha tracejada
+azul). (Modificada de Guyton AC, Jones CE, Coleman TG: Circulatory Physiology:
+Cardiac Output and Its Regulation, 2nd ed. Philadelphia: WB Saunders, 1973.)
+Em resumo, o débito cardíaco é determinado pela soma de todos os
+fatores orgânicos que controlam o fluxo sanguíneo local. Todos os fluxos
+locais são adicionados para formar o retorno venoso, e o coração bombeia
+automaticamente esse sangue de retorno para as artérias, para circular
+novamente pelo sistema.
+A variação do débito cardíaco é inversamente proporcional à
+resistência vascular periférica total, quando a pressão arterial não
+varia. A Figura 20.4 é a mesma Figura 19.5. É repetida aqui para ilustrar um
+princípio extremamente importante no controle do débito cardíaco: sob muitas
+condições, o nível de débito cardíaco no longo prazo varia inversamente em
+relação às alterações na resistência vascular periférica total, desde que a
+pressão arterial permaneça inalterada. Observe na Figura 20.4 que, quando a
+resistência vascular periférica total é exatamente normal (na marca de 100%
+
+--- [Pág. 776] ---
+na figura), o débito cardíaco também é normal. Então, quando a resistência
+vascular periférica total fica acima do normal, o débito cardíaco cai;
+inversamente, quando a resistência vascular periférica total diminui, o débito
+cardíaco aumenta. Pode-se compreender facilmente esse fenômeno
+reconsiderando uma das formas da lei de Ohm, conforme expresso no
+Capítulo 14:
+Assim, sempre que o nível de longo prazo da resistência vascular
+periférica total sofre uma alteração (mas sem que as outras funções da
+circulação estejam alteradas), o débito cardíaco varia quantitativamente na
+direção exatamente oposta.
+
+--- [Pág. 777] ---
+Figura 20.4 Efeito crônico de diferentes níveis de resistência vascular periférica
+total sobre o débito cardíaco, mostrando uma relação inversa entre a resistência
+vascular periférica total e o débito cardíaco. AV: atrioventricular. (Modificada de
+Guyton AC: Arterial Pressure and Hypertension. Philadelphia: WB Saunders, 1980.)
+Limites para o débito cardíaco
+Existem limites definidos para a quantidade de sangue que o coração consegue
+bombear e que podem ser expressos quantitativamente, na forma de curvas de
+débito cardíaco.
+A Figura 20.5 demonstra uma curva de débito cardíaco normal,
+mostrando o débito cardíaco por minuto em cada nível de pressão do átrio
+direito. Esse é um tipo de curva de função cardíaca, discutido no Capítulo 9.
+Observe que o nível de platô dessa curva de débito cardíaco normal é cerca de
+13 ℓ/min, 2,5 vezes o débito cardíaco normal de cerca de 5 ℓ/min. Isso
+significa que o coração humano normal, funcionando sem qualquer
+estimulação especial, consegue bombear um retorno venoso até cerca de 2,5
+vezes o volume normal antes que o coração se torne um fator limitante no
+controle do débito cardíaco.
+
+--- [Pág. 778] ---
+Figura 20.5 Curvas de débito cardíaco para o coração normal e para corações
+hipofuncionantes e hiperfuncionantes. (Modificada de Guyton AC, Jones CE,
+Coleman TG: Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed.
+Philadelphia: WB Saunders, 1973.)
+A Figura 20.5 mostra várias curvas de débito cardíaco para corações que
+não estão bombeando normalmente. As curvas na parte superior da figura são
+registros de corações hiperfuncionantes, que estão bombeando melhor do que
+o normal. As curvas na parte de baixo são para corações hipofuncionantes, que
+estão bombeando volumes abaixo do normal.
+Fatores que provocam aumento da contratilidade miocárdica
+Dois tipos genéricos de fatores que podem fazer o coração bombear com mais
+força do que o normal (hiperfunção) são a estimulação nervosa e a hipertrofia
+do músculo cardíaco.
+
+--- [Pág. 779] ---
+A excitação nervosa pode aumentar o bombeamento cardíaco. No
+Capítulo 9, vimos que uma combinação de estimulação simpática e inibição
+parassimpática faz duas coisas para aumentar a efetividade do bombeamento
+cardíaco: (1) aumenta muito a frequência cardíaca – às vezes, em pessoas
+jovens, do nível normal de 72 batimentos/min para até 180 a 200
+batimentos/min – e (2) aumenta a força de contração do coração (chamada de
+aumento de contratilidade ou efeito inotrópico positivo) para o dobro de sua
+capacidade normal. Combinando esses dois efeitos, a excitação nervosa
+máxima do coração pode elevar o nível de platô da curva de débito cardíaco
+para quase duas vezes o platô da curva normal, como mostrado pelo nível de
+25 ℓ/min da curva superior na Figura 20.5.
+A hipertrofia cardíaca pode aumentar a eficácia do bombeamento.
+Um aumento de longo prazo na carga de trabalho, mas não excessivo a ponto
+de danificar o coração, faz com que o músculo cardíaco aumente em massa e
+força contrátil, da mesma maneira que exercícios intensos provocam a
+hipertrofia dos músculos esqueléticos. Por exemplo, o coração de corredores
+de maratona pode ter sua massa aumentada em 50 a 75%. Esse fator aumenta
+o nível de platô da curva de débito cardíaco em 60 a 100% e, portanto, permite
+que o coração bombeie um volume muito maior do que os valores normais de
+débito cardíaco.
+Quando se combina excitação nervosa e hipertrofia do coração, como
+ocorre com corredores de maratona, o efeito total pode permitir que o coração
+bombeie de 30 a 40 ℓ/min, cerca de 2,5 vezes o volume que pode ser
+alcançado por uma pessoa comum. Esse nível elevado de bombeamento é um
+dos fatores mais importantes na determinação do tempo de prova do corredor.
+Fatores que provocam déͅ cit da função cardíaca (hipofunção)
+Qualquer fator que reduza a capacidade de bombeamento cardíaco provoca a
+hipofunção do coração. Alguns dos fatores que podem diminuir a capacidade
+de bombeamento do coração são descritos a seguir:
+
+--- [Pág. 780] ---
+■
+■
+■
+■
+■
+■
+■
+■
+Aumento da pressão arterial contra a qual o coração deve bombear, como
+na hipertensão grave
+Inibição da excitação nervosa do coração
+Fatores patológicos que causam anormalidades no ritmo cardíaco ou na
+frequência cardíaca
+Bloqueio da artéria coronária, causando um ataque cardíaco
+Doença cardiovascular
+Doença cardíaca congênita
+Miocardite (inflamação do músculo cardíaco)
+Hipóxia cardíaca.
+REGULAÇÃO NERVOSA DO DÉBITO CARDÍACO
+Importância do sistema nervoso na manutenção da pressão
+arterial quando os vasos sanguíneos periféricos se dilatam. A
+Figura 20.6 mostra uma diferença importante no controle do débito cardíaco
+com e sem o funcionamento do sistema nervoso autônomo. As curvas sólidas
+demonstram o efeito no cão normal da dilatação intensa dos vasos sanguíneos
+periféricos, provocada pela administração do fármaco dinitrofenol, que
+aumenta o metabolismo de praticamente todos os tecidos corporais cerca de
+quatro vezes.1 Com os mecanismos de controle nervoso intactos, a dilatação
+de todos os vasos sanguíneos periféricos praticamente não causou alteração na
+pressão arterial, mas aumentou o débito cardíaco em quase quatro vezes. No
+entanto, depois que o controle autônomo do sistema nervoso foi bloqueado, a
+vasodilatação dos vasos sanguíneos com dinitrofenol (curvas tracejadas)
+causou uma queda profunda na pressão arterial para cerca de metade do valor
+normal, e o débito cardíaco aumentou apenas 1,6 vez em vez de quadruplicar.
+
+--- [Pág. 781] ---
+Figura 20.6 Experimento em cão para demonstrar a importância da manutenção da
+estimulação nervosa da pressão arterial como pré-requisito para o controle do
+débito cardíaco. Observe que, com o controle neural da pressão, o estimulante
+metabólico dinitrofenol aumentou muito o débito cardíaco; sem o controle neural, a
+pressão arterial caiu e o débito cardíaco aumentou muito pouco. (Extraída de
+experimentos do Dr. M. Banet.)
+Assim, a manutenção de uma pressão arterial normal pelos reflexos do
+sistema nervoso, pelos mecanismos explicados no Capítulo 18, é essencial
+para atingir débitos cardíacos elevados quando os tecidos periféricos dilatam
+seus vasos sanguíneos para aumentar o retorno venoso.
+Efeito do sistema nervoso no aumento da pressão arterial durante
+o exercício. Durante a prática de exercícios, aumentos intensos no
+metabolismo da musculatura esquelética ativa causam relaxamento das
+arteríolas musculares para permitir o suprimento adequado de oxigênio e
+outros nutrientes necessários para sustentar a contração muscular. Isso diminui
+muito a resistência vascular periférica total, o que normalmente diminuiria a
+pressão arterial também. No entanto, o sistema nervoso imediatamente faz a
+compensação. A mesma atividade cerebral que envia sinais motores aos
+
+--- [Pág. 782] ---
+músculos, envia sinais simultâneos aos centros nervosos autônomos do
+cérebro para estimular a atividade circulatória, causando grande constrição das
+veias, aumento da frequência cardíaca e aumento da contratilidade do coração.
+Juntas, todas as alterações aumentam a pressão arterial acima do normal, o
+que, por sua vez, força ainda mais o fluxo sanguíneo através dos músculos
+ativos.
+Em resumo, quando os vasos sanguíneos do tecido local se dilatam e
+aumentam o retorno venoso e o débito cardíaco acima do normal, o sistema
+nervoso desempenha um papel fundamental na prevenção da queda da pressão
+arterial para níveis desastrosamente baixos. Durante o exercício, o sistema
+nervoso vai ainda mais longe, fornecendo sinais adicionais para elevar a
+pressão arterial acima do normal, o que serve para aumentar o débito cardíaco
+em 30 a 100%.
+Débito cardíaco patologicamente alto ou patologicamente baixo
+Diversas anormalidades clínicas podem fazer com que o débito cardíaco
+aumente ou diminua. As anormalidades mais importantes do débito
+cardíaco são mostradas na Figura 20.7.
+Débito cardíaco elevado causado pela redução da resistência
+vascular periférica total
+O lado esquerdo da Figura 20.7 identiͅ ca as condições que resultam em
+débitos cardíacos anormalmente altos. Uma das características distintivas
+dessas condições é que todas resultam da redução crônica da resistência
+vascular periférica total. Nenhuma delas resulta da excitação excessiva do
+próprio coração, o que explicaremos a seguir. Consideremos algumas das
+condições que podem diminuir a resistência vascular periférica e ao mesmo
+tempo aumentar o débito cardíaco acima do normal.
+
+--- [Pág. 783] ---
+1.
+2.
+3.
+Beribéri. Esta doença é causada por deͅ ciência de vitamina B1
+(tiamina) na dieta. A falta dessa vitamina causa diminuição da
+capacidade dos tecidos de utilizar alguns nutrientes celulares, e os
+mecanismos locais de controle do ͆ uxo sanguíneo nos tecidos, por sua
+vez, provocam acentuada vasodilatação periférica compensatória.
+Algumas vezes, a resistência vascular periférica total diminui para
+apenas metade do normal. Consequentemente, os níveis de retorno
+venoso e débito cardíaco no longo prazo também podem aumentar
+para duas vezes o valor normal.
+Fístula arteriovenosa. Anteriormente, observamos que sempre que
+existe uma fístula (também chamada de shunt AV) entre uma artéria e
+uma veia principais, grandes quantidades de sangue ͆
+uem
+diretamente da artéria para a veia. Isso também diminui muito a
+resistência vascular periférica total e, da mesma maneira, aumenta o
+retorno venoso e o débito cardíaco.
+Hipertireoidismo. No hipertireoidismo, o metabolismo da maioria dos
+tecidos do corpo aumenta consideravelmente. O uso de oxigênio
+aumenta a liberação de substâncias vasodilatadoras pelos tecidos.
+Portanto, 
+a 
+resistência 
+vascular 
+periférica 
+total 
+diminui
+acentuadamente em razão das reações locais de controle do ͆ uxo
+sanguíneo nos tecidos por todo o corpo; consequentemente, o retorno
+venoso e o débito cardíaco frequentemente aumentam para 40 a 80%
+acima do normal.
+
+--- [Pág. 784] ---
+4.
+Anemia. Na anemia, dois efeitos periféricos diminuem muito a
+resistência vascular periférica total. Um desses efeitos é a redução da
+viscosidade do sangue, resultante da diminuição da concentração de
+hemácias. O outro efeito é a diminuição do fornecimento de oxigênio
+aos tecidos, o que causa vasodilatação local. Como consequência, o
+débito cardíaco aumenta muito.
+Qualquer outro fator que reduza a resistência vascular periférica total
+cronicamente também aumenta o débito cardíaco se a pressão arterial não
+diminuir muito.
+Figura 20.7 O débito cardíaco em diferentes condições patológicas. Entre
+parênteses é mostrado o número de pacientes estudados em cada condição.
+AV: atrioventricular. (Modificada de Guyton AC, Jones CE, Coleman TG:
+Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed. Philadelphia:
+WB Saunders, 1973.)
+
+--- [Pág. 785] ---
+1.
+Baixo débito cardíaco
+A Figura 20.7 mostra, à direita, várias condições que causam um débito
+cardíaco anormalmente baixo. Essas condições se enquadram em duas
+categorias: (1) anormalidades que diminuem a eͅ cácia de bombeamento
+cardíaco; e (2) anormalidades que diminuem o retorno venoso.
+Diminuição do débito cardíaco causada por fatores cardíacos.
+Sempre que o coração sofre lesões graves, independentemente da causa, seu
+nível limitado de bombeamento pode ͅ car abaixo do necessário para
+oferecer um ͆ uxo sanguíneo adequado aos tecidos. Alguns exemplos desta
+condição incluem o seguinte: (1) bloqueio acentuado dos vasos sanguíneos
+coronarianos e consequente infarto do miocárdio; (2) doença cardíaca valvar
+grave; (3) miocardite; (4) tamponamento pericárdico; e (5) distúrbios
+metabólicos cardíacos. Os efeitos de várias dessas condições são mostrados à
+direita na Figura 20.7, demonstrando os reduzidos débitos cardíacos que
+produzem esse resultado.
+Quando o débito cardíaco cai tanto que os tecidos de todo o corpo
+começam a sofrer deͅ ciência nutricional, a condição é chamada de choque
+cardiogênico. Essa condição é discutida no Capítulo 22 em relação à
+insuͅ ciência cardíaca.
+Diminuição do débito cardíaco causada por fatores periféricos não
+cardíacos – retorno venoso reduzido. Qualquer coisa que interͅ ra no
+retorno venoso também pode levar à diminuição do débito cardíaco. Alguns
+desses fatores são descritos a seguir:
+Redução do volume sanguíneo. O fator periférico não cardíaco que mais
+comumente resulta em redução do débito cardíaco é a diminuição do
+volume sanguíneo, geralmente decorrente de uma hemorragia. A
+perda de sangue pode diminuir o enchimento do sistema vascular a
+
+--- [Pág. 786] ---
+2.
+3.
+4.
+um nível tão baixo que não há sangue suͅ ciente nos vasos periféricos
+para criar pressões vasculares periféricas altas o suͅ ciente para
+empurrar o sangue de volta para o coração.
+Dilatação venosa aguda. A dilatação venosa aguda ocorre mais
+frequentemente quando o sistema nervoso simpático se torna
+repentinamente inativo. Por exemplo, um desmaio geralmente resulta
+da perda repentina da atividade do sistema nervoso simpático, o que
+faz com que vasos periféricos de capacitância, especialmente as veias,
+se dilatem acentuadamente. Essa dilatação diminui a pressão de
+enchimento do sistema vascular, porque o volume de sangue não
+pode mais criar a pressão adequada nos vasos sanguíneos periféricos,
+agora ͆ ácidos. Como resultado, o sangue acumula-se nos vasos e não
+retorna ao coração tão rapidamente quanto deveria.
+Obstrução das grandes veias. Em raras ocasiões, as grandes veias ͅ cam
+obstruídas e o sangue nos vasos periféricos não consegue ͆ uir de volta
+para o coração. Consequentemente, o débito cardíaco cai
+acentuadamente.
+Diminuição da massa tecidual, especialmente diminuição da massa
+muscular esquelética. Com o processo normal de envelhecimento ou
+com períodos prolongados de inatividade física, ocorre uma redução
+no tamanho dos músculos esqueléticos. Essa redução, por sua vez,
+diminui o consumo total de oxigênio e a necessidade de ͆ uxo
+sanguíneo para os músculos, resultando em diminuições no ͆ uxo
+sanguíneo do músculo esquelético e no débito cardíaco.
+
+--- [Pág. 787] ---
+5.
+Diminuição da taxa metabólica dos tecidos. Se houver redução na taxa
+metabólica do tecido, como ocorre no músculo esquelético durante
+repouso prolongado no leito, o consumo de oxigênio e as
+necessidades nutricionais dos tecidos também serão menores, o que
+diminuirá o ͆ uxo sanguíneo para os tecidos, resultando em redução
+do débito cardíaco. Outras condições, como hipotireoidismo, também
+podem reduzir a taxa metabólica e, portanto, o ͆ uxo sanguíneo para
+os tecidos e o débito cardíaco.
+Independentemente da causa da redução do débito cardíaco, seja um
+fator periférico ou cardíaco, se o valor ͅ car abaixo do necessário para a
+nutrição adequada dos tecidos, a pessoa entrará em choque circulatório. Essa
+condição pode ser fatal em um intervalo que varia de alguns minutos a
+horas. O choque circulatório é um cenário clínico tão importante que será
+discutido em detalhes no Capítulo 24.
+CURVAS DE DÉBITO CARDÍACO UTILIZADAS NA
+ANÁLISE QUANTITATIVA DE SUA REGULAÇÃO
+Nossa discussão sobre a regulação do débito cardíaco até agora é adequada
+para a compreensão dos fatores que controlam o débito cardíaco na maioria
+das condições simples. No entanto, para compreender a regulação do débito
+cardíaco em situações especialmente estressantes, como em extremos do
+exercício, insuficiência cardíaca e choque circulatório, uma análise
+quantitativa mais complexa é apresentada nas seções a seguir.
+Para realizar uma análise mais quantitativa, é necessário distinguir
+separadamente os dois principais fatores relacionados à regulação do débito
+cardíaco: (1) a capacidade de bombeamento do coração, representada pelas
+curvas do débito cardíaco; e (2) os fatores periféricos que afetam o fluxo
+
+--- [Pág. 788] ---
+sanguíneo das veias para o coração, representados pelas curvas de retorno
+venoso. Então, podemos colocar essas curvas juntas de forma quantitativa para
+mostrar como elas interagem simultaneamente umas com as outras para
+determinar o débito cardíaco, o retorno venoso e a pressão atrial direita.
+Algumas das curvas de débito cardíaco usadas para representar a eficácia
+quantitativa do bombeamento cardíaco já foram mostradas na Figura 20.5. No
+entanto, é necessário um conjunto adicional de curvas para mostrar o efeito
+sobre o débito cardíaco causado pela alteração das pressões externas do lado
+de fora do coração, conforme explicado na próxima seção.
+Efeito da pressão externa, fora do coração, sobre as curvas de
+débito cardíaco. A Figura 20.8 mostra o efeito de alterações na pressão
+cardíaca externa sobre a curva de débito cardíaco. A pressão externa normal é
+igual à pressão intrapleural normal (pressão na cavidade torácica), que é cerca
+de −4 mmHg. Observe, na figura, que um aumento na pressão intrapleural,
+para −2 mmHg, desloca toda a curva do débito cardíaco para a direita na
+mesma proporção. Esse deslocamento ocorre porque o preenchimento das
+câmaras cardíacas com sangue requer 2 mmHg extras de pressão atrial direita
+para superar o aumento da pressão do lado de fora do coração. Da mesma
+forma, um aumento na pressão intrapleural para +2 mmHg requer um aumento
+de 6 mmHg na pressão atrial direita com valor normal de −4 mmHg, o que
+desloca toda a curva de débito cardíaco 6 mmHg para a direita.
+
+--- [Pág. 789] ---
+1.
+2.
+3.
+4.
+5.
+Figura 20.8 Curvas de débito cardíaco em diferentes níveis de pressão intrapleural
+e diferentes graus de tamponamento cardíaco. (Modificada de Guyton AC, Jones
+CE, Coleman TG: Circulatory Physiology: Cardiac Output and Its Regulation, 2nd
+ed. Philadelphia: WB Saunders, 1973.)
+Alguns fatores que podem alterar a pressão do lado de fora do coração e,
+assim, deslocar a curva de débito cardíaco são descritos a seguir:
+Mudanças cíclicas na pressão intrapleural durante a respiração, que são
+cerca de ± 2 mmHg durante o ciclo normal, mas podem chegar a ± 50
+mmHg durante a respiração forçada.
+Respiração contra uma pressão negativa, que desloca a curva para uma
+pressão atrial direita mais negativa (à esquerda).
+Respiração com pressão positiva, que desloca a curva para a direita.
+Abertura da caixa torácica, que aumenta a pressão intrapleural para 0
+mmHg e desloca a curva de débito cardíaco para a direita em 4 mmHg.
+Tamponamento cardíaco, que significa acúmulo de grande quantidade de
+líquido na cavidade pericárdica ao redor do coração, com consequente
+aumento da pressão cardíaca externa e deslocamento da curva para a
+direita.
+
+--- [Pág. 790] ---
+Observe na Figura 20.8 que o tamponamento cardíaco desloca as partes
+superiores das curvas mais para a direita do que as partes inferiores, porque a
+pressão do tamponamento externo alcança valores mais altos à medida que as
+câmaras cardíacas se enchem de volumes aumentados durante o alto débito
+cardíaco.
+Combinações de diferentes padrões de curvas de débito
+cardíaco. A Figura 20.9 mostra que a curva final do débito cardíaco pode
+mudar como resultado de alterações simultâneas nos seguintes fatores: (1)
+pressão cardíaca externa; e (2) eficácia do coração como bomba. Por exemplo,
+a combinação de um coração hiperfuncionante com um aumento da pressão
+intrapleural levaria a um nível máximo elevado de débito cardíaco em virtude
+da maior capacidade de bombeamento do coração, mas a curva de débito
+cardíaco seria deslocada para a direita (para pressões atriais mais altas) devido
+ao aumento da pressão intrapleural. Assim, sabendo o que está acontecendo
+com a pressão externa e com a capacidade de bombeamento do coração, pode-
+se expressar a capacidade momentânea do coração para bombear sangue por
+uma única curva de débito cardíaco.
+Figura 20.9 Combinações dos dois padrões principais de curvas de débito
+cardíaco, mostrando o efeito das alterações sobre a pressão extracardíaca e sobre
+
+--- [Pág. 791] ---
+1.
+2.
+3.
+a eficácia do coração como bomba. (Modificada de Guyton AC, Jones CE, Coleman
+TG: Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed. Philadelphia:
+WB Saunders, 1973.)
+CURVAS DE RETORNO VENOSO
+A circulação sistêmica inteira deve ser considerada antes que uma análise
+completa da regulação cardíaca possa ser realizada. Para analisar
+experimentalmente o funcionamento da circulação sistêmica, o coração e os
+pulmões foram retirados da circulação de um animal e substituídos por uma
+bomba e sistema de oxigenação artificial. Em seguida, fatores como volume
+sanguíneo, resistência vascular e pressão venosa central no átrio direito, foram
+alterados para determinar de que maneira a circulação sistêmica funciona em
+diferentes estados circulatórios. A partir desses estudos, podem ser
+determinados os três fatores principais que afetam o retorno venoso ao
+coração a partir da circulação sistêmica:
+Pressão no átrio direito, que exerce uma força retrógrada nas veias, para
+impedir o fluxo de sangue das veias para o átrio direito.
+Grau de preenchimento da circulação sistêmica (medido pela pressão
+média de enchimento sistêmico), que força o sangue sistêmico em direção
+ao coração (esta é a pressão que pode ser medida em toda a circulação
+sistêmica quando o fluxo de sangue é totalmente interrompido, e que será
+discutida em detalhes posteriormente)
+Resistência ao fluxo sanguíneo entre os vasos periféricos e o átrio direito.
+Todos esses fatores podem ser expressos quantitativamente pela curva de
+retorno venoso, como explicaremos nas próximas seções.
+Curva normal de retorno venoso
+Do mesmo modo que a curva de débito cardíaco correlaciona o bombeamento
+de sangue pelo coração à pressão atrial direita, a curva de retorno venoso
+
+--- [Pág. 792] ---
+também correlaciona o retorno venoso com a pressão atrial direita – isto é, o
+fluxo de sangue venoso para o coração a partir da circulação sistêmica em
+diferentes níveis de pressão do átrio direito.
+A Figura 20.10 mostra uma curva normal de retorno venoso. Essa curva
+mostra que, quando a capacidade de bombeamento do coração diminui e faz
+com que a pressão atrial direita aumente, a força retrógrada da pressão atrial
+crescente sobre as veias da circulação sistêmica diminui o retorno venoso de
+sangue ao coração. Se todos os reflexos circulatórios nervosos forem
+impedidos de atuar, o retorno venoso diminuirá para zero quando a pressão do
+átrio direito aumentar para cerca de +7 mmHg. Esse ligeiro aumento na
+pressão do átrio direito causa uma diminuição drástica no retorno venoso,
+porque qualquer aumento na pressão retrógrada faz com que o sangue se
+acumule na circulação sistêmica em vez de retornar ao coração.
+Ao mesmo tempo que a pressão do átrio direito está aumentando e
+provocando a estase venosa, o bombeamento cardíaco também se aproxima de
+zero em virtude da diminuição do retorno venoso. Tanto a pressão arterial
+quanto a venosa alcançam o equilíbrio quando todo o fluxo na circulação
+sistêmica cessa a uma pressão de 7 mmHg, que, por definição, é a pressão
+média de enchimento sistêmico.
+Figura 20.10 Curva normal de retorno venoso. O platô é causado pelo colapso das
+grandes veias que entram no tórax quando a pressão do átrio direito fica abaixo da
+pressão atmosférica. Observe também que o retorno venoso é zero quando a
+
+--- [Pág. 793] ---
+pressão do átrio direito aumenta para se igualar à pressão média de enchimento
+sistêmico.
+Platô na curva de retorno venoso com pressões atriais negativas,
+causado pelo colapso das grandes veias. Quando a pressão do átrio
+direito fica abaixo de zero, ou seja, abaixo da pressão atmosférica,
+praticamente não ocorre aumento adicional no retorno venoso, e no momento
+em que a pressão do átrio direito cai para cerca de −2 mmHg, o retorno
+venoso alcança um platô. Ela permanece nesse platô mesmo que a pressão do
+átrio direito caia para −20 mmHg, −50 mmHg ou ainda mais. Esse platô é
+resultado do colapso das grandes veias que entram no tórax. A pressão
+negativa no átrio direito suga as paredes das veias assim que elas entram no
+tórax, o que impede qualquer fluxo adicional de sangue das veias periféricas.
+Consequentemente, mesmo com pressões muito negativas no átrio direito o
+retorno venoso não pode aumentar significativamente acima do que ocorre
+com uma pressão atrial normal de 0 mmHg.
+Pressão média de enchimento circulatório, pressão média de
+enchimento sistêmico – efeitos sobre o retorno venoso
+Quando o bombeamento cardíaco é interrompido por choque elétrico no
+coração de modo a provocar fibrilação ventricular, ou quando é interrompido
+de qualquer outra forma, o fluxo de sangue cessa alguns segundos depois em
+toda a circulação. Sem fluxo sanguíneo, as pressões em toda a circulação
+tornam-se iguais. Esse nível equilibrado de pressão é denominado pressão
+média de enchimento circulatório.
+O aumento do volume sanguíneo eleva a pressão média de
+enchimento circulatório. Quanto maior o volume de sangue na circulação,
+mais alta é a pressão de média enchimento circulatório, porque o volume extra
+de sangue estira as paredes da vasculatura. A curva vermelha na Figura 20.11
+mostra o efeito normal aproximado de diferentes níveis de volume sanguíneo
+sobre a pressão média de enchimento circulatório. Observe que para um
+
+--- [Pág. 794] ---
+volume de sangue de cerca de 4.000 m ℓ, a pressão média de enchimento
+circulatório é próxima de zero, porque esse é um volume que não sobrecarrega
+a circulação, mas, para um volume de 5.000 mℓ, a pressão de enchimento tem
+o valor normal de 7 mmHg. Do mesmo modo, com volumes ainda mais altos,
+a pressão média de enchimento circulatório aumenta quase linearmente.
+Figura 20.11 Efeito de alterações no volume sanguíneo total sobre a pressão média
+de enchimento circulatório (curva de volume-pressão para todo o sistema
+circulatório). Essas curvas também mostram os efeitos de uma forte estimulação
+simpática e da inibição simpática completa.
+A estimulação nervosa simpática aumenta a pressão média de
+enchimento circulatório. A curva verde e a curva azul na Figura 20.11
+mostram, respectivamente, os efeitos de níveis altos e baixos de atividade
+nervosa simpática sobre a pressão média de enchimento circulatório. A forte
+estimulação simpática contrai todos os vasos sanguíneos sistêmicos, bem
+como os vasos sanguíneos pulmonares maiores e até as câmaras cardíacas.
+
+--- [Pág. 795] ---
+Portanto, a capacidade do sistema diminui de modo que, a cada nível de
+volume sanguíneo, a pressão média de enchimento circulatório aumenta. Com
+um volume sanguíneo normal, a estimulação simpática máxima aumenta a
+pressão média de enchimento circulatório de 7 mmHg em cerca de duas vezes,
+ou aproximadamente 14 mmHg.
+Por outro lado, a inibição completa do sistema nervoso simpático relaxa
+os vasos sanguíneos e o coração, diminuindo a pressão média de enchimento
+circulatório do valor normal de 7 mmHg para cerca de 4 mmHg. Observe na
+Figura 20.11 como as curvas são íngremes, o que significa que mesmo
+pequenas alterações no volume sanguíneo ou na capacidade sistêmica,
+causadas por níveis diferentes de atividade simpática, podem ter grandes
+efeitos sobre a pressão média de enchimento circulatório.
+Pressão média de enchimento sistêmico e sua relação com a
+pressão média de enchimento circulatório. A pressão média de
+enchimento sistêmico (PES) é ligeiramente diferente da pressão média de
+enchimento circulatório. É a pressão medida em qualquer parte da circulação
+sistêmica depois que o fluxo sanguíneo foi interrompido pelo pinçamento dos
+grandes vasos sanguíneos no coração, para que as pressões na circulação
+sistêmica possam ser medidas independentemente das pressões na circulação
+pulmonar. A pressão média de enchimento sistêmico, embora seja
+praticamente impossível medir em um animal vivo, é, quase sempre,
+praticamente igual à pressão média de enchimento circulatório, porque a
+circulação pulmonar tem menos de um oitavo da capacitância da circulação
+sistêmica e apenas cerca de um décimo do volume de sangue.
+Efeito de alterações na pressão média de enchimento sistêmico
+sobre a curva de retorno venoso. A Figura 20.12 mostra os efeitos na
+curva de retorno venoso causados pelo aumento ou diminuição da PES.
+Observe que o valor normal de PES é de aproximadamente 7 mmHg. Então,
+na curva mais alta da figura, a PES foi aumentada para 14 mmHg e, na curva
+mais baixa, diminuiu para 3,5 mmHg. Essas curvas demonstram que, quanto
+mais alta a PES (que também significa uma maior capacidade do sistema
+circulatório se encher de sangue), mais a curva de retorno venoso se desloca
+
+--- [Pág. 796] ---
+para cima e para a direita. Por outro lado, quanto menor a PES, mais a curva
+se desloca para baixo e para a esquerda.
+Figura 20.12 Curvas de retorno venoso mostrando a curva normal quando a
+pressão média de enchimento sistêmico (PES) é de 7 mmHg e o efeito da alteração
+nos valores de PES para 3,5, 7 ou 14 mmHg. (Modificada de Guyton AC, Jones CE,
+Coleman TG: Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed.
+Philadelphia: WB Saunders, 1973.)
+Em outras palavras, quanto maior o grau de enchimento do sistema,
+maior é a facilidade do sangue de fluir para o coração. Quanto menor o grau
+de enchimento do sistema, mais dificilmente o sangue flui para o coração.
+Quando o gradiente de pressão para o retorno venoso é zero, não
+há retorno venoso. Quando a pressão do átrio direito sobe para se igualar à
+PES, não há mais diferença de pressão entre os vasos periféricos e o átrio
+direito. Consequentemente, não pode mais haver fluxo sanguíneo dos vasos
+periféricos de volta ao átrio direito. No entanto, quando a pressão atrial direita
+cai progressivamente abaixo da PES, o fluxo sanguíneo para o coração
+aumenta proporcionalmente, como pode ser observado pela análise de
+qualquer uma das curvas de retorno venoso na Figura 20.12. Ou seja, quanto
+maior a diferença entre a PES e a pressão atrial direita, maior será o retorno
+venoso. Portanto, a diferença entre essas duas pressões é chamada de
+gradiente de pressão para o retorno venoso.
+
+--- [Pág. 797] ---
+Resistência ao retorno venoso
+Do mesmo modo que a PES representa uma pressão que empurra o sangue
+venoso da periferia em direção ao coração, também existe resistência a esse
+fluxo de sangue venoso. Isso é chamado de resistência ao retorno venoso. A
+maior parte da resistência ao retorno venoso ocorre nas veias, embora possam
+ocorrer nas arteríolas e também em pequenas artérias.
+Por que a resistência venosa é tão importante na determinação da
+resistência ao retorno venoso? A resposta é que quando a resistência nas veias
+aumenta, o sangue começa a ficar represado, principalmente nas próprias
+veias. No entanto, a pressão venosa aumenta muito pouco, porque as veias são
+altamente distensíveis. Portanto, esse aumento da pressão venosa não é muito
+eficaz para vencer a resistência, e o fluxo sanguíneo para o átrio direito
+diminui drasticamente. Inversamente, quando as resistências arteriolar e das
+pequenas artérias aumentam, o sangue se acumula nas artérias, que têm uma
+capacitância de apenas um trigésimo da das veias. Portanto, mesmo um leve
+acúmulo de sangue nas artérias aumenta muito a pressão – 30 vezes mais do
+que nas veias –, e essa alta de pressão consegue superar grande parte do
+aumento da resistência. Matematicamente, verifica-se que cerca de dois terços
+da chamada resistência ao retorno venoso são determinados pela resistência
+venosa, e cerca de um terço, pela resistência das pequenas artérias e arteríolas.
+O retorno venoso pode ser calculado pela seguinte fórmula:
+em que RV é o retorno venoso, PES é a pressão média de enchimento
+sistêmico, PAD é a pressão do átrio direito e RRV é a resistência ao retorno
+venoso. No adulto saudável, os valores aproximados são os seguintes: RV = 5
+ℓ/min; PES = 7 mmHg; PAD = 0 mmHg e RRV = 1,4 mmHg/ℓ/min de fluxo
+sanguíneo.
+Efeito da resistência ao retorno venoso sobre a curva de retorno
+venoso. A Figura 20.13 demonstra o efeito de diferentes níveis de
+
+--- [Pág. 798] ---
+resistência ao retorno venoso sobre a curva de retorno venoso, mostrando que
+uma diminuição dessa resistência para a metade do normal permite o dobro de
+fluxo sanguíneo e, portanto, gira a curva para cima com inclinação duas
+vezes maior. Inversamente, um aumento na resistência para o dobro do normal
+gira a curva para baixo com metade da inclinação normal.
+Observe também que, quando a pressão atrial direita aumenta para se
+igualar à PES, o retorno venoso é nulo em todos os níveis de resistência ao
+retorno venoso, porque não há gradiente de pressão para provocar o fluxo do
+sangue. Portanto, o nível mais alto que a pressão do átrio direito pode
+alcançar, independentemente de quanto o coração possa falhar, é igual à PES.
+Figura 20.13 Curvas de retorno venoso que mostram o efeito de alterações na
+resistência ao retorno venoso. PES: pressão média de enchimento sistêmico.
+(Modificada de Guyton AC, Jones CE, Coleman TG: Circulatory Physiology: Cardiac
+Output and Its Regulation, 2nd ed. Philadelphia: WB Saunders, 1973.)
+
+--- [Pág. 799] ---
+Combinações de padrões da curva de retorno venoso. A Figura
+20.14 mostra os efeitos sobre a curva de retorno venoso das alterações
+simultâneas na PES e na resistência ao retorno venoso, demonstrando que os
+dois fatores podem operar simultaneamente.
+Figura 20.14 Combinações dos principais padrões das curvas de retorno venoso
+mostrando os efeitos de alterações simultâneas na pressão média de enchimento
+sistêmico (PES) e na resistência ao retorno venoso. (Modificada de Guyton AC,
+Jones CE, Coleman TG: Circulatory Physiology: Cardiac Output and Its Regulation,
+2nd ed. Philadelphia: WB Saunders, 1973.)
+ANÁLISE DO DÉBITO CARDÍACO E DA PRESSÃO
+ATRIAL DIREITA PELO USO SIMULTÂNEO DAS
+CURVAS DE DÉBITO CARDÍACO E DE RETORNO
+VENOSO
+Em todo o sistema circulatório, o coração e a circulação sistêmica precisam
+atuar em conjunto. Esse requisito significa que (1) o retorno venoso da
+
+--- [Pág. 800] ---
+1.
+2.
+3.
+circulação sistêmica deve ser igual ao débito cardíaco e (2) a pressão do átrio
+direito é a mesma no coração e na circulação sistêmica.
+Portanto, é possível prever o débito cardíaco e a pressão atrial direita da
+seguinte maneira:
+Determine a capacidade momentânea de bombeamento do coração e
+descreva na forma de uma curva de débito cardíaco.
+Determine o estado momentâneo de fluxo da circulação sistêmica para o
+coração e descreva o fluxo na forma de curva de retorno venoso.
+Compare as duas curvas, como mostrado na Figura 20.15.
+As curvas na figura representam a curva normal de débito cardíaco
+(linha vermelha) e a curva normal de retorno venoso (linha azul). No gráfico,
+existe apenas um ponto, o ponto A, onde o retorno venoso é igual ao débito
+cardíaco e onde a pressão do átrio direito é a mesma tanto para o coração
+quanto para a circulação sistêmica. Portanto, na circulação normal, a pressão
+do átrio direito, o débito cardíaco e o retorno venoso são todos representados
+pelo ponto A, chamado de ponto de equilíbrio, que fornece um valor normal
+para o débito cardíaco, de 5 ℓ/min, e uma pressão do átrio direito de 0 mmHg.
+
+--- [Pág. 801] ---
+Figura 20.15 As duas curvas sólidas demonstram uma análise do débito cardíaco e
+da pressão atrial direita quando as curvas de débito cardíaco (linha vermelha) e de
+retorno venoso (linha azul) estão normais. A transfusão de sangue equivalente a
+20% do volume sanguíneo faz com que a curva de retorno venoso se desloque para
+a linha tracejada. Como resultado, o débito cardíaco e a pressão do átrio direito se
+deslocam do ponto A para o ponto B. PES: pressão média de enchimento
+sistêmico.
+Efeito do aumento do volume sanguíneo sobre o débito cardíaco.
+Um aumento repentino de cerca de 20% no volume sanguíneo pode aumentar
+o débito cardíaco em aproximadamente 2,5 a 3 vezes o valor normal. A
+análise desse efeito é mostrada na Figura 20.15. Imediatamente após a
+infusão de grande quantidade de sangue adicional, o enchimento aumentado
+do sistema eleva o valor de PES para 16 mmHg, o que desloca a curva de
+retorno venoso para a direita. Ao mesmo tempo, o aumento do volume
+sanguíneo distende a vasculatura, reduzindo a resistência e, portanto,
+reduzindo a resistência ao retorno venoso, que gira a curva para cima. Como
+resultado desses dois efeitos, a curva de retorno venoso da Figura 20.15 é
+deslocada para a direita. Essa nova curva equivale à curva de débito cardíaco
+no ponto B, mostrando que o débito cardíaco e o retorno venoso aumentaram
+
+--- [Pág. 802] ---
+1.
+2.
+3.
+2,5 a 3 vezes e que a pressão atrial direita se elevou para aproximadamente +8
+mmHg.
+Efeitos compensatórios desencadeados em resposta ao aumento
+do volume sanguíneo. O grande aumento no débito cardíaco causado pelo
+aumento do volume sanguíneo dura apenas alguns minutos, porque vários
+efeitos compensatórios são imediatamente iniciados:
+O aumento do débito cardíaco aumenta a pressão capilar, de modo que o
+líquido começa a transudar dos capilares para os tecidos, e com isso o
+volume sanguíneo volta normal.
+O aumento da pressão nas veias faz com que elas continuem se
+distendendo gradativamente pelo mecanismo denominado estresse-
+relaxamento; isso causa a distensão principalmente dos reservatórios de
+sangue venoso, como o fígado e o baço, e, consequentemente, a redução
+da PES.
+O excesso de fluxo sanguíneo através dos tecidos periféricos provoca um
+aumento autorregulatório na resistência vascular periférica, aumentando a
+resistência ao retorno venoso.
+Esses fatores fazem com que a PES retorne ao normal e com que os vasos
+de resistência da circulação sistêmica se contraiam. E assim, gradualmente,
+por um período de 10 a 40 minutos, o débito cardíaco volta praticamente ao
+normal.
+Efeito da estimulação simpática sobre o débito cardíaco. A
+estimulação simpática afeta o coração e a circulação sistêmica: (1) faz o
+coração bombear com mais força; e (2) aumenta a PES na circulação
+sistêmica, por meio da contração dos vasos periféricos, principalmente das
+veias, e aumenta a resistência ao retorno venoso.
+Na Figura 20.16 são representados os valores normais de débito cardíaco
+e curvas de retorno venoso; eles se igualam no ponto A, que representa um
+retorno venoso normal, débito cardíaco de 5 ℓ/min e pressão atrial direita de 0
+mmHg. Observe na figura que, com a máxima estimulação simpática (curvas
+
+--- [Pág. 803] ---
+verdes), a PES aumenta para 17 mmHg (representado pelo ponto em que a
+curva de retorno venoso alcança o nível de retorno venoso zero). A
+estimulação simpática também aumenta a eficácia do bombeamento cardíaco
+em quase 100%. Como resultado, o débito cardíaco sobe do valor normal no
+ponto de equilíbrio A para cerca do dobro no ponto de equilíbrio D e, ainda
+assim, a pressão do átrio direito praticamente não se altera. Assim, diferentes
+graus de estimulação simpática podem aumentar o débito cardíaco
+progressivamente para cerca de duas vezes o normal por curtos períodos, até
+que outros efeitos compensatórios sejam desencadeados, em segundos ou
+minutos, para retornar o débito cardíaco a valores próximos do normal.
+Figura 20.16 Análise do efeito sobre o débito cardíaco de (1) estimulação simpática
+moderada (do ponto A ao ponto C); (2) estimulação simpática máxima (ponto D) e
+(3) inibição simpática provocada por raquianestesia total (ponto B). (Modificada de
+Guyton AC, Jones CE, Coleman TG: Circulatory Physiology: Cardiac Output and Its
+Regulation, 2nd ed. Philadelphia: WB Saunders, 1973.)
+
+--- [Pág. 804] ---
+Efeito da inibição simpática sobre o débito cardíaco. O sistema
+nervoso simpático pode ser bloqueado por raquianestesia total ou pelo uso de
+um fármaco, como o hexametônio, que bloqueia a transmissão de sinais
+nervosos através dos gânglios autônomos. As curvas mais baixas na Figura
+20.16 mostram o efeito da inibição simpática causada pela raquianestesia total,
+demonstrando que: (1) a PES cai para cerca de 4 mmHg; e (2) a eficácia do
+coração como bomba diminui para cerca de 80% do normal. O débito
+cardíaco cai do ponto A para o ponto B, o que representa uma diminuição de
+cerca de 60% do normal.
+Efeito da abertura de uma grande fístula arteriovenosa. A Figura
+20.17 mostra vários estágios de alterações circulatórias que ocorrem após a
+abertura de uma grande fístula AV – isto é, depois do estabelecimento de uma
+ligação direta entre uma grande artéria e uma grande veia.
+Figura 20.17 Análise de alterações sucessivas no débito cardíaco e na pressão
+atrial direita em um ser humano após a abertura repentina de uma grande fístula
+
+--- [Pág. 805] ---
+1.
+2.
+3.
+4.
+arteriovenosa (AV). As etapas da análise, como mostrado pelos pontos de
+equilíbrio, são as seguintes: A, condições normais; B, imediatamente após a
+abertura da fístula AV; C, cerca de 1 minuto após a ativação dos reflexos
+simpáticos; e D, várias semanas após o aumento do volume sanguíneo e o início da
+hipertrofia do coração. (Modificada de Guyton AC, Jones CE, Coleman TG:
+Circulatory Physiology: Cardiac Output and Its Regulation, 2nd ed. Philadelphia: WB
+Saunders, 1973.)
+As duas curvas vermelhas que se cruzam no ponto A mostram a condição
+normal.
+As curvas que se cruzam no ponto B mostram a condição circulatória
+imediatamente após a abertura de uma grande fístula. Os principais
+efeitos são os seguintes: (a) uma rotação súbita e íngreme da curva de
+retorno venoso para cima, causada pela grande diminuição na resistência
+ao retorno venoso, porque o sangue pode fluir, quase sem impedimento,
+diretamente das grandes artérias para o sistema venoso, contornando a
+maioria dos elementos de resistência presentes na circulação periférica; e
+(b) um aumento discreto no nível da curva de débito cardíaco, porque a
+formação da fístula diminui a resistência vascular periférica e permite
+uma queda aguda na pressão arterial, contra a qual o coração pode
+bombear com maior facilidade. O resultado final, representado pelo
+ponto B, é um aumento no débito cardíaco de 5 ℓ/min para 13 ℓ/min e um
+aumento na pressão do átrio direito para aproximadamente +3 mmHg.
+O ponto C representa os efeitos depois de cerca de 1 minuto, após os
+reflexos nervosos simpáticos terem restaurado a pressão arterial
+praticamente ao normal e provocado dois outros efeitos: (a) um aumento
+na PES (devido à constrição de todas as veias e artérias) de 7 a 9 mmHg,
+deslocando assim a curva de retorno venoso 2 mmHg para a direita; e (b)
+elevação adicional da curva de débito cardíaco resultante da excitação
+nervosa simpática do coração. O débito cardíaco agora sobe para quase
+16 ℓ/min, e a pressão atrial direita sobe para cerca de 4 mmHg.
+O ponto D mostra o efeito depois de mais algumas semanas. A essa
+altura, o volume sanguíneo aumentou porque a leve redução na pressão
+
+--- [Pág. 806] ---
+arterial e a estimulação simpática reduziram temporariamente a produção
+de urina pelos rins, provocando retenção de sal e água. Agora, a PES
+aumentou para +12 mmHg, deslocando a curva de retorno venoso outros
+3 mmHg para a direita. Além disso, o aumento prolongado na carga de
+trabalho do coração provocou uma discreta hipertrofia do músculo
+cardíaco, elevando ainda mais o nível da curva de débito cardíaco.
+Portanto, o ponto D mostra um débito cardíaco que é agora de quase 20
+ℓ/min e uma pressão atrial direita de cerca de 6 mmHg.
+Outras análises da regulação do débito cardíaco. No Capítulo 21,
+será apresentada a análise da regulação do débito cardíaco durante o exercício.
+No Capítulo 22, serão discutidas as análises da regulação do débito cardíaco
+em diferentes estágios da insuficiência cardíaca congestiva.
+MÉTODOS PARA MEDIÇÃO DO DÉBITO CARDÍACO
+A avaliação precisa do débito cardíaco é de vital importância na prática
+médica moderna, especialmente em pacientes gravemente enfermos ou de alto
+risco que precisam ser submetidos a uma cirurgia. Em experimentos com
+animais, o débito cardíaco pode ser medido com o uso de um fluxômetro
+eletromagnético ou ultrassônico, que é colocado na aorta ou na artéria
+pulmonar. Nos seres humanos, entretanto, o débito cardíaco geralmente é
+medido por métodos indiretos que não requerem uma intervenção cirúrgica.
+Débito pulsátil do coração medido por ͆ uxômetro eletromagnético ou
+ultrassônico
+A Figura 20.18 mostra o registro em um cão do fluxo sanguíneo na raiz da
+aorta. Esse registro foi feito por um fluxômetro eletromagnético e demonstra
+que o fluxo sanguíneo se eleva rapidamente até o pico durante a sístole e,
+depois, ao final da sístole, reverte por uma fração de segundo. Esse fluxo
+reverso fecha a valva aórtica para que o fluxo volte a zero.
+
+--- [Pág. 807] ---
+Medição do débito cardíaco usando o princípio de Fick para o
+oxigênio. O princípio de Fick é explicado pela Figura 20.19. Essa figura
+mostra que 200 mℓ de oxigênio são absorvidos por minuto dos pulmões para o
+sangue pulmonar. Também mostra que o sangue que chega no coração direito
+tem uma concentração de oxigênio de 160 mℓ por litro de sangue, enquanto o
+sangue que sai do coração esquerdo tem uma concentração de oxigênio de 200
+mℓ por litro de sangue. A partir desses dados, pode-se verificar que, para cada
+litro de sangue que passa pelos pulmões, são absorvidos 40 mℓ de oxigênio.
+Como a quantidade total de oxigênio absorvido por minuto pelo sangue
+nos pulmões é de 200 mℓ; dividindo-se 200 por 40, temos um total de 5 ℓ de
+sangue que devem passar pela circulação pulmonar por minuto para absorver
+essa quantidade de oxigênio. Portanto, a quantidade de sangue que flui por
+minuto pelos pulmões é de 5 ℓ, o que também representa uma medida do
+débito cardíaco. Assim, o débito cardíaco pode ser calculado pela seguinte
+equação:
+Ao aplicar o procedimento de Fick para determinação do débito cardíaco
+em seres humanos, o sangue venoso misto geralmente é obtido através de um
+cateter inserido na veia braquial do antebraço, segue através da veia subclávia,
+alcança o átrio direito e, finalmente, ao ventrículo direito ou artéria pulmonar.
+O sangue arterial sistêmico, portanto, pode ser obtido de qualquer artéria
+sistêmica do corpo. A taxa de absorção de oxigênio pelos pulmões é medida
+pela taxa de consumo do oxigênio do ar respirado, usando qualquer tipo de
+medidor de oxigênio.
+
+--- [Pág. 808] ---
+Figura 20.18 Fluxo sanguíneo pulsátil na raiz da aorta, registrado com um medidor
+de fluxo eletromagnético.
+Figura 20.19 Princípio de Fick para determinação do débito cardíaco.
+Método de diluição do indicador
+Para medir o débito cardíaco por esse método, uma pequena quantidade do
+indicador, que pode ser um corante, é injetada em uma grande veia sistêmica
+ou, de preferência, diretamente no átrio direito. Esse indicador passa
+rapidamente pelo coração direito, depois pelos vasos sanguíneos pulmonares,
+pelo coração esquerdo até, finalmente, alcançar o sistema arterial sistêmico. A
+concentração do corante é registrada à medida que passa por artérias
+periféricas, produzindo uma curva como a mostrada na Figura 20.20. Em
+
+--- [Pág. 809] ---
+cada um desses casos, no tempo zero foram injetados 5 miligramas do corante
+Cardiogreen. No registro superior, nada do corante passa para a árvore arterial
+até cerca de 3 segundos após a injeção, mas então a concentração arterial do
+corante aumenta rapidamente até seu máximo em cerca de 6 a 7 segundos.
+Depois disso, a concentração cai rapidamente, mas, antes de chegar a zero,
+uma parte do corante já circulou por todos os vasos sistêmicos periféricos e
+retornou ao coração pela segunda vez. Consequentemente, a concentração do
+corante na artéria começa a aumentar novamente. Para efeito de cálculo, é
+necessário extrapolar a inclinação inicial da curva até o ponto zero, como
+mostrado pela parte tracejada de cada curva. Desse modo, a curva extrapolada
+tempo-concentração do corante na artéria sistêmica, sem a recirculação, pode
+ser medida em sua primeira porção e estimada com razoável precisão na
+última.
+Figura 20.20 Curvas extrapoladas de concentração de corante usadas para
+calcular dois débitos cardíacos separados pelo método de diluição. As áreas
+retangulares são as concentrações médias calculadas de corante no sangue arterial
+pela duração das respectivas curvas extrapoladas.
+
+--- [Pág. 810] ---
+Uma vez que a curva extrapolada tempo-concentração tenha sido
+determinada, a concentração média de corante no sangue arterial pode ser
+calculada em função da duração da curva. No exemplo de cima da Figura
+20.20, esse cálculo foi feito por meio da medida da área sob toda a curva
+inicial e sob a curva extrapolada e, em seguida, pelo cálculo da concentração
+média de corante para a duração da curva. Pode-se observar, pelo retângulo
+sombreado atrás da curva, no painel superior da figura, que a concentração
+média de corante é de 0,25 mg/d ℓ de sangue e que esse valor médio
+permaneceu constante por 12 segundos. No início do experimento foi injetado
+um total de 5 miligramas de corante. Para que o sangue transporte apenas 0,25
+miligrama de corante a cada 100 mililitros, no intervalo de 12 segundos,
+teriam que passar pelo coração um total de 20 frações de 100 mililitros de
+sangue cada uma, o que representa o mesmo que um débito cardíaco de 2 ℓ/12
+segundos, ou 10 ℓ/min. Deixamos para o leitor a tarefa de calcular o débito
+cardíaco a partir da curva extrapolada, no painel inferior da Figura 20.20.
+Resumindo, o débito cardíaco pode ser determinado pela seguinte equação:
+Ecocardiograͅ a
+O débito cardíaco também pode ser estimado por ecocardiografia, um método
+que usa ondas de ultrassom geradas por um transdutor colocado sobre a parede
+torácica ou passado pelo esôfago do paciente para medir o tamanho das
+câmaras cardíacas e a velocidade do sangue que flui do ventrículo esquerdo
+para a aorta. O volume sistólico pode ser calculado a partir da velocidade do
+sangue que flui para a aorta, e a área de seção transversal da aorta pode ser
+determinada a partir do diâmetro da aorta medido pelo ultrassom. Portanto, o
+
+--- [Pág. 811] ---
+débito cardíaco é calculado pelo produto entre o volume sistólico e a
+frequência cardíaca.
+Método da bioimpedância elétrica do tórax
+A cardiografia por bioimpedância, também conhecida como bioimpedância
+elétrica do tórax, é uma tecnologia não invasiva usada para medir alterações
+na condutividade elétrica total do tórax, para avaliação indireta dos parâmetros
+hemodinâmicos, como, por exemplo, o débito cardíaco. Esse método detecta
+as mudanças de impedância causadas por uma corrente de alta frequência e
+baixa magnitude que flui através do tórax, entre dois pares adicionais de
+eletrodos, localizados fora do segmento medido. Impedância elétrica é a
+resistência que um circuito apresenta à corrente quando uma tensão é aplicada.
+A cada batimento cardíaco, o volume sanguíneo e a velocidade na aorta
+sofrem alterações, e a mudança correspondente na impedância e no tempo são
+medidas e empregadas para estimar o débito cardíaco.
+Embora alguns estudos tenham sugerido que a cardiografia por
+impedância pode fornecer avaliações razoáveis do débito cardíaco em algumas
+condições, esse método também está sujeito a fontes potenciais de erro,
+incluindo interferências elétricas, artefatos de movimento, acúmulo de líquido
+ao redor do coração e dos pulmões e arritmias. Alguns estudos sugerem que a
+margem média de erro com esse método pode alcançar 20 a 40%.
+A medição precisa do débito cardíaco fornece informações sobre a
+função cardíaca e a perfusão dos tecidos, pois essa medida representa a soma
+do fluxo sanguíneo para todos os órgãos e tecidos orgânicos. Por isso, estão
+sendo continuamente desenvolvidos métodos não invasivos, para possibilitar
+medições mais precisas do débito cardíaco para o tratamento de pacientes com
+distúrbios circulatórios.
+Bibliografia
+Berger D, Takala J: Determinants of systemic venous return and the impact of
+positive pressure ventilation. Ann Transl Med 6:350, 2018.
+
+--- [Pág. 812] ---
+Guyton AC: Determination of cardiac output by equating venous return curves with
+cardiac response curves. Physiol Rev 35:123, 1955.
+Guyton AC: The relationship of cardiac output and arterial pressure control.
+Circulation 64:1079, 1981.
+Guyton AC, Jones CE, Coleman TG: Circulatory Physiology: Cardiac Output and Its
+Regulation. Philadelphia: WB Saunders, 1973.
+Hall JE: Integration and regulation of cardiovascular function. Am J Physiol 277:S174,
+1999.
+Hall JE: The pioneering use of systems analysis to study cardiac output regulation.
+Am J Physiol Regul Integr Comp Physiol 287:R1009, 2004.
+Klein I, Danzi S: Thyroid disease and the heart. Circulation 116:1725, 2007.
+Kobe J, Mishra N, Arya VK, Al-Moustadi W, Nates W, Kumar B: Cardiac output
+monitoring: technology and choice. Ann Card Anaesth 22:6, 2019.
+Magder S: Volume and its relationship to cardiac output and venous return. Crit Care
+20:271, 2016.
+Patterson SW, Starling EH: On the mechanical factors which determine the output of
+the ventricles. J Physiol 48:357, 1914.
+Rothe CF: Reflex control of veins and vascular capacitance. Physiol Rev 63:1281,
+1983.
+Rothe CF: Mean circulatory filling pressure: its meaning and measurement. J Appl
+Physiol 74:499, 1993.
+Sarnoff SJ, Berglund E: Ventricular function. 1. Starling’s law of the heart, studied by
+means of simultaneous right and left ventricular function curves in the dog.
+Circulation 9:706, 1953.
+Thiele RH, Bartels K, Gan TJ: Cardiac output monitoring: a contemporary
+assessment and review. Crit Care Med 43:177, 2015.
+Uemura K, Sugimachi M, Kawada T, et al: A novel framework of circulatory
+equilibrium. Am J Physiol Heart Circ Physiol 286:H2376, 2004.
+
+--- [Pág. 813] ---
+___________
+1N.R.C.: O grande aumento do metabolismo produz intensa vasodilatação arterial (que reduz a
+pressão arterial) e venosa (que aumenta o retorno venoso).

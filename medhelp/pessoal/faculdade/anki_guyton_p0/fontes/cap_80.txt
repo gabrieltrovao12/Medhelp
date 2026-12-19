@@ -1,0 +1,1626 @@
+--- [Pág. 3094] ---
+A fisiologia do metabolismo do cálcio e do fósforo, a formação dos ossos e
+dos dentes e a regulação da vitamina D, do paratormônio (PTH) e da
+calcitonina estão todas intimamente interligadas. A concentração
+extracelular de íons cálcio, por exemplo, é determinada pela interação da
+absorção intestinal de cálcio, a excreção renal e a captação/liberação óssea
+desse elemento pelos ossos, sendo cada uma delas regulada pelos
+hormônios aqui mencionados. Como a homeostase do fósforo e a do cálcio
+estão intimamente associadas, serão discutidas juntas neste capítulo.
+VISÃO GERAL DA REGULAÇÃO DE CÁLCIO E FÓSFORO NO
+LÍQUIDO EXTRACELULAR E NO PLASMA
+A concentração de cálcio no líquido extracelular é, normalmente, regulada
+de modo preciso; raramente sobe ou desce mais do que alguns pontos
+percentuais do valor normal em torno de 9,6 mg/dℓ, o que é equivalente a
+2,4 mmol de cálcio por litro. Esse controle preciso é essencial, já que o
+cálcio desempenha um papel fundamental em muitos processos fisiológicos,
+incluindo a contração dos músculos esqueléticos, cardíaco e lisos, a
+coagulação sanguínea e a transmissão de impulsos nervosos, para citar
+apenas alguns. As células excitáveis, como os neurônios, são sensíveis a
+
+--- [Pág. 3095] ---
+alterações das concentrações do cálcio iônico; assim, aumentos acima do
+normal (hipercalcemia) provocam a depressão progressiva do sistema
+nervoso; inversamente, a diminuição dessa concentração (hipocalcemia)
+causa mais excitação desse sistema.
+Uma característica importante da regulação extracelular do cálcio é
+que apenas cerca de 0,1% do cálcio total do corpo encontra-se no líquido
+extracelular, cerca de 1% está nas células e suas organelas, e o restante é
+armazenado nos ossos. Portanto, os ossos podem servir como grandes
+reservatórios, armazenando o excesso de cálcio e liberando cálcio quando a
+concentração no líquido extracelular diminui.
+Aproximadamente 
+85% 
+do 
+fósforo 
+do 
+corpo 
+encontram-se
+armazenados nos ossos, de 14 a 15% estão nas células e menos de 1%, no
+líquido extracelular. Embora a concentração de fósforo no líquido
+extracelular não seja tão bem regulada como a de cálcio, o fósforo
+desempenha diversas funções importantes, sendo controlado por muitos dos
+fatores que regulam o cálcio.
+CÁLCIO NO PLASMA E NO LÍQUIDO INTERSTICIAL
+O cálcio está presente em três formas no plasma, conforme mostrado na
+Figura 80.1: (1) Cerca de 41% (4,0 mg/d ℓ) do cálcio encontram-se
+combinados às proteínas plasmáticas e, nessa forma, não podem difundir-se
+através da membrana dos capilares; (2) cerca de 9% do cálcio (0,8 mg/dℓ)
+são difusíveis através da membrana dos capilares, mas estão combinados às
+substâncias aniônicas do plasma e aos líquidos intersticiais (p. ex., citrato e
+fosfato), de forma que não são ionizados; e (3) os 50% restantes do cálcio
+no plasma apresentam-se como difusíveis através da membrana dos
+capilares e ionizados.
+Assim, o plasma e os líquidos intersticiais mostram uma concentração
+normal do cálcio iônico de cerca de 2,4 mEq/ℓ, que corresponde à metade
+da concentração plasmática total de cálcio. Esse cálcio iônico é a forma
+
+--- [Pág. 3096] ---
+ativa para a maioria das funções do cálcio no corpo, incluindo seu efeito
+sobre o coração, o sistema nervoso e a formação óssea.
+FÓSFORO INORGÂNICO NOS LÍQUIDOS
+EXTRACELULARES
+O fósforo inorgânico no plasma se encontra, principalmente, sob duas
+formas: HPO4
+= e H2PO4
+−. A concentração de HPO4
+= é de cerca 3,2 mg/dℓ, e
+a concentração de H2PO4
+− é de cerca de 0,8 mg/dℓ. Quando a quantidade
+total de fósforo no líquido extracelular aumenta, também se eleva a
+quantidade de cada um desses dois tipos de íons fosfato. Além disso,
+quando o pH do líquido extracelular torna-se mais ácido, há um aumento
+relativo de H2PO4
+− e uma diminuição de HPO4
+=, enquanto o oposto ocorre
+quando o líquido extracelular se torna alcalino. Essas relações foram
+apresentadas na discussão do equilíbrio de acidobásico, no Capítulo 31.
+Figura 80.1 Distribuição de cálcio ionizado (Ca2+) difusível, mas não ionizado,
+unido a ânions; e cálcio não difusível, ligado a proteínas no plasma sanguíneo.
+
+--- [Pág. 3097] ---
+Como é difícil determinar quimicamente as quantidades exatas de
+HPO4
+= e H2PO4
+− no sangue, normalmente a quantidade total de fosfato é
+expressa em miligramas de fósforo por decilitro (100 m ℓ) de sangue. A
+quantidade média total de fósforo inorgânico, representado por ambos os
+íons fosfato, é de cerca de 4 mg/dℓ, variando entre os limites normais de 3 a
+4 mg/dℓ nos adultos e de 4 a 5 mg/dℓ nas crianças.
+EFEITOS FISIOLÓGICOS, NÃO ÓSSEOS, DAS
+ALTERAÇÕES DAS CONCENTRAÇÕES DE CÁLCIO E
+FÓSFORO NOS LÍQUIDOS CORPORAIS
+A variação dos níveis de fósforo, no líquido extracelular, para valores bem
+abaixo do normal até duas a três vezes a mais, não causa grandes efeitos
+imediatos no corpo. Em contraste, mesmo pequenos aumentos ou
+diminuições do íon cálcio no líquido extracelular causam efeitos
+fisiológicos extremos e imediatos. Além disso, a hipocalcemia e a
+hipofosfatemia crônica reduzem muito a mineralização óssea, como será
+explicado posteriormente neste capítulo.
+A hipocalcemia causa a excitação do sistema nervoso e a
+tetania. Quando a concentração de íons cálcio no líquido extracelular cai
+abaixo do normal, o sistema nervoso torna-se progressivamente mais
+excitável, devido ao aumento da permeabilidade da membrana neuronal dos
+íons sódio, permitindo o desencadeamento natural de potenciais de ação.
+Em concentrações plasmáticas de íons cálcio cerca de 50% abaixo do
+normal, as fibras nervosas periféricas tornam-se tão excitáveis que
+começam a induzir descargas espontâneas, desencadeando uma série de
+impulsos nervosos, que são transmitidos para os músculos esqueléticos
+periféricos, provocando a contração muscular tetânica. Consequentemente,
+a hipocalcemia causa tetania. Ocasionalmente, também causa crises
+epilépticas devido a sua ação de aumentar a excitabilidade no cérebro.
+
+--- [Pág. 3098] ---
+A Figura 80.2 mostra tetania na mão, que geralmente ocorre antes do
+desenvolvimento desse quadro em muitas outras partes do corpo. Esse
+evento é chamado de espasmo carpopedal, já que ocorre, majoritariamente,
+nas mãos ou nos pés.
+A tetania normalmente ocorre quando a concentração sanguínea de
+cálcio diminui de seu nível normal de 9,4 mg/dℓ para cerca de 6 mg/dℓ, o
+que corresponde a apenas 35% abaixo do normal; a concentração letal
+costuma ser de aproximadamente 4 mg/dℓ.
+Figura 80.2 Tetania hipocalcêmica na mão, denominada espasmo carpopedal.
+Em animais de laboratório, a hipocalcemia extrema ocasiona outros
+efeitos que raramente são evidentes em pacientes, como dilatação acentuada
+do coração, alterações nas atividades enzimáticas celulares, aumento da
+permeabilidade da membrana em algumas células (além dos neurônios) e
+distúrbio na coagulação sanguínea.
+
+--- [Pág. 3099] ---
+A hipercalcemia deprime o sistema nervoso e a atividade
+muscular. Quando a concentração de cálcio nos líquidos corporais
+aumenta acima do normal, o sistema nervoso fica deprimido, e as atividades
+reflexas do sistema nervoso central ficam alentecidas. Além disso, o
+aumento da concentração de cálcio iônico reduz o intervalo QT do coração
+e provoca falta de apetite e constipação intestinal, provavelmente por causa
+da 
+contratilidade 
+deprimida 
+das 
+paredes 
+musculares 
+do 
+trato
+gastrointestinal.
+Esses efeitos depressores começam a aparecer quando o nível
+sanguíneo do cálcio se eleva acima de 12 mg/dℓ, podendo ser intensificados
+conforme o nível de cálcio passa de 15 mg/dℓ. Quando a concentração de
+cálcio ultrapassa cerca de 17 mg/dℓ no sangue, cristais de fosfato de cálcio
+tendem a precipitar por todo o corpo; essa condição é discutida, adiante, em
+associação à intoxicação paratireóidea.
+ABSORÇÃO E EXCREÇÃO DE CÁLCIO E FÓSFORO
+Absorção intestinal e excreção fecal de cálcio e fósforo. As taxas
+usuais de ingestão são aproximadamente 1.000 mg/dia de cálcio e fósforo, o
+que corresponde às quantidades presentes em 1 ℓ de leite. Normalmente, os
+cátions divalentes, como os íons cálcio, são mal absorvidos pelos intestinos.
+Entretanto, como discutido adiante, a vitamina D promove a absorção de
+cálcio pelos intestinos, e cerca de 35% (350 mg/dia) do cálcio ingerido
+costumam ser absorvidos; o cálcio remanescente no intestino é excretado
+nas fezes. A quantidade adicional de 250 mg/dia de cálcio chega ao
+intestino por meio dos sucos gastrointestinais secretados e pelas células
+descamadas da mucosa. Assim, cerca de 90% (900 mg/dia) da ingestão
+diária de cálcio são excretados nas fezes (ver Figura 80.3).
+A absorção intestinal de fósforo ocorre facilmente. Exceto pela porção
+de fósforo que é excretada nas fezes, em combinação ao cálcio não
+
+--- [Pág. 3100] ---
+absorvido, quase todo o fósforo da dieta é absorvido para o sangue do
+intestino e posteriormente excretado na urina.
+Excreção renal de cálcio e fósforo. Aproximadamente 10% (100
+mg/dia) do cálcio ingerido são excretados na urina. Cerca de 41% do cálcio
+plasmático estão ligados às proteínas plasmáticas e, portanto, não são
+filtrados pelos capilares glomerulares. O restante é combinado aos ânions
+como fosfato (9%) ou ionizado (50%), sendo filtrado pelos glomérulos para
+os túbulos renais.
+Normalmente, os túbulos renais reabsorvem 99% do cálcio filtrado, e
+cerca de 100 mg/dia são excretados na urina (ver Capítulo 30 para uma
+discussão mais aprofundada sobre a excreção renal do cálcio).
+Aproximadamente 90% do cálcio no filtrado glomerular são reabsorvidos
+nos túbulos proximais, alças de Henle e nos túbulos distais iniciais.
+Nos túbulos distais finais e nos ductos coletores iniciais, a reabsorção
+dos 10% remanescentes é mais variável, dependendo da concentração de
+íons cálcio no sangue.
+Quando a concentração de cálcio é baixa, essa reabsorção se mostra
+acentuada; assim, quase nenhum cálcio é perdido na urina. Por outro lado,
+mesmo um aumento insignificante da concentração sanguínea de cálcio
+iônico acima do normal eleva acentuadamente a excreção desse elemento.
+Veremos adiante, neste capítulo, que o fator mais importante que controla
+essa reabsorção de cálcio nas porções distais do néfron, e, portanto, controla
+a taxa de excreção do cálcio, é o PTH.
+A excreção renal de fósforo é controlada por um mecanismo de
+transbordamento, conforme explicado no Capítulo 30. Ou seja, quando a
+concentração de fósforo no plasma está abaixo do valor crítico de cerca de 1
+mEq/ℓ, todo o fósforo no filtrado glomerular é reabsorvido, não ocorrendo
+nenhuma perda pela urina. No entanto, acima dessa concentração crítica, a
+perda de fósforo é diretamente proporcional ao aumento adicional. Assim,
+os rins regulam a concentração de fósforo no líquido extracelular, alterando
+
+--- [Pág. 3101] ---
+a sua taxa da excreção de acordo com a sua concentração plasmática e a
+taxa de filtração de fósforo pelos rins.
+Figura 80.3 Visão geral da troca de cálcio entre os diferentes compartimentos
+teciduais em uma pessoa que ingere 1.000 mg de cálcio por dia. Observe que a
+maior parte do cálcio ingerido é, normalmente, eliminado nas fezes, embora os
+rins tenham a capacidade de excretar grandes quantidades, reduzindo a
+reabsorção tubular de cálcio.
+No entanto, conforme será discutido posteriormente neste capítulo, o
+PTH pode aumentar intensamente a excreção do fósforo pelos rins,
+desempenhando, assim, um papel importante no controle da concentração
+plasmática não só desse elemento, mas também no do cálcio.
+OSSOS E SUA RELAÇÃO COM O CÁLCIO E O FÓSFORO
+EXTRACELULARES
+Existem dois tipos de tecido ósseo: osso cortical (compacto) e osso
+trabecular (esponjoso) (ver Figura 80.4). O osso cortical forma a camada
+
+--- [Pág. 3102] ---
+externa dura (córtex), é muito mais denso do que o osso trabecular e é
+responsável por cerca de 80% da massa óssea total do esqueleto humano. O
+osso cortical é especialmente espesso na haste dos ossos longos, como nas
+pernas, que suportam o peso do corpo inteiro.
+O osso trabecular é responsável por cerca de 20% da massa óssea e é
+encontrado no interior dos ossos do esqueleto. Ele é muito mais poroso do
+que o osso cortical e geralmente está localizado nas extremidades dos ossos
+longos, perto das articulações e no interior de vértebras. O osso trabecular
+contém unidades em forma de rede com espículas ósseas (trabéculas) que
+se ramificam e se unem umas às outras, formando uma rede irregular. Os
+espaços entre as trabéculas são preenchidos com medula óssea vermelha,
+onde ocorre a hematopoese – a produção de células sanguíneas. As taxas de
+síntese e de reabsorção e, portanto, a taxa de renovação óssea são muito
+maiores para o osso trabecular do que para o osso cortical.
+
+--- [Pág. 3103] ---
+Figura 80.4 Osso cortical (compacto) e trabecular (esponjoso).
+O osso é composto por matriz orgânica resistente que é muito
+fortalecida pelos depósitos de sais de cálcio. O osso cortical médio contém,
+por peso, cerca de 30% de matriz e 70% de sais. Já o osso recém-formado
+pode ter uma porcentagem consideravelmente maior de matriz em relação
+aos sais.
+Matriz orgânica do osso. A matriz orgânica do osso apresenta de 90 a
+95% de fibras colágenas, e o restante corresponde a um meio gelatinoso
+homogêneo denominado substância fundamental amorfa. As fibras
+colágenas se estendem, principalmente, ao longo das linhas de força de
+tensão e conferem ao osso sua poderosa resistência à tração.
+
+--- [Pág. 3104] ---
+A substância fundamental é composta de líquido extracelular acrescido
+de proteoglicanos, especialmente sulfato de condroitina e ácido
+hialurônico. Os proteoglicanos ajudam a controlar a deposição de sais de
+cálcio e são importantes no reparo ósseo após uma lesão, embora algumas
+de suas funções ainda não sejam claras.
+Sais ósseos. Os sais cristalinos depositados na matriz orgânica do osso
+são compostos principalmente por cálcio e fósforo. A fórmula do sal
+cristalino principal, conhecido como hidroxiapatita, é a seguinte:
+Ca10(PO4)6(OH)2
+Cada cristal – com cerca de 400 angströms (Å) de comprimento, 10 a
+30 Å de espessura e 100 Å de largura – tem o formato de uma placa longa e
+achatada. A relação relativa cálcio/fósforo pode variar acentuadamente, sob
+diferentes condições nutricionais, e varia entre 1,3 e 2,0.
+Os íons magnésio, sódio, potássio e carbonato também estão presentes
+entre os sais ósseos, embora os estudos de difração por raios X não mostrem
+cristais definidos formados por eles. Portanto, acredita-se que sejam
+conjugados aos cristais de hidroxiapatita, em vez de organizados em cristais
+distintos próprios. Essa habilidade de muitos tipos de íons se conjugarem
+aos cristais ósseos estende-se a muitos íons normalmente estranhos ao osso,
+como estrôncio, urânio, plutônio, os outros elementos transurânicos,
+chumbo, ouro e outros metais pesados. A deposição de substâncias
+radioativas no osso pode causar uma irradiação prolongada dos tecidos
+ósseos, e, se uma quantidade suficiente for depositada, um sarcoma
+osteogênico (câncer ósseo) pode eventualmente se desenvolver.
+Resistência a tração e compressão do osso. Cada fibra colágena de
+osso cortical (compacto) é composta de repetidos segmentos periódicos a
+cada 640 Å ao longo do seu comprimento; os cristais de hidroxiapatita
+ficam adjacentes a cada segmento da fibra, e estão fortemente ligados a ela.
+Essa estreita união evita o cisalhamento do osso quando este é submetido a
+
+--- [Pág. 3105] ---
+tensão, isto é, evita o deslocamento dos cristais e das fibras colágenas, o que
+seria prejudicial para a força do osso. Além disso, os segmentos de fibras de
+colágeno adjacentes se sobrepõem, também fazendo com que os cristais de
+hidroxiapatita se sobreponham como tijolos empilhados em uma parede de
+tijolos.
+As fibras de colágeno do osso, como as dos tendões, têm uma grande
+resistência à tração, enquanto os sais de cálcio apresentam uma grande
+resistência à compressão. Essas propriedades combinadas mais o grau de
+ligação entre as fibras de colágeno e os cristais fornecem uma estrutura
+óssea dotada de extrema resistência à tração, à compressão e ao
+cisalhamento.
+PRECIPITAÇÃO E ABSORÇÃO DE CÁLCIO E
+FÓSFORO NO OSSO | EQUILÍBRIO COM OS
+LÍQUIDOS EXTRACELULARES
+A hidroxiapatita não precipita no líquido extracelular apesar da
+supersaturação dos íons cálcio e fósforo. As concentrações de íons
+cálcio e fósforo no líquido extracelular são, consideravelmente, maiores do
+que as necessárias para causar a precipitação da hidroxiapatita. No entanto,
+os inibidores estão presentes em quase todos os tecidos do corpo, bem como
+no plasma, para evitar a precipitação; um desses inibidores é o pirofosfato.
+Por isso, os cristais de hidroxiapatita não conseguem se precipitar em
+tecidos normais, exceto no osso, apesar do estado de supersaturação iônica.
+Mecanismo da calcificação óssea. A fase inicial da produção óssea é
+a secreção de moléculas de colágeno (chamadas de monômeros de
+colágeno) e de substância fundamental amorfa (constituída principalmente
+por proteoglicanos) por osteoblastos. Os monômeros de colágeno
+polimerizam rapidamente para formar fibras de colágeno; o tecido
+resultante torna-se a chamada matriz osteoide, que é um material
+
+--- [Pág. 3106] ---
+semelhante à cartilagem, mas diferente desta devido a estar sujeita à fácil
+precipitação dos sais de cálcio. No momento em que o osteoide é formado,
+alguns dos osteoblastos se tornam aprisionados no osteoide e quiescentes.
+Nesse estágio, essas células são chamadas de osteócitos.
+Poucos dias após a formação do osteoide, os sais de cálcio começam a
+se precipitar nas superfícies das fibras colágenas. Os precipitados aparecem
+primeiro em intervalos ao longo de cada fibra colágena, formando ninhos
+diminutos, que se multiplicam e se desenvolvem rapidamente ao longo de
+um período de dias a semanas, até formar o produto final, os cristais de
+hidroxiapatita.
+Os sais iniciais de cálcio a serem depositados não são cristais de
+hidroxiapatita, mas compostos amorfos (não cristalinos), uma mistura de
+sais como CaHPO4 × 2H2O, Ca3(PO4)2 × 3H2O e outros. Então, por meio de
+um processo de substituição e adição de átomos, ou reabsorção e nova
+precipitação, esses sais são convertidos em cristais de hidroxiapatita, em
+semanas ou meses. Certa porcentagem pode permanecer permanentemente
+amorfa, o que é importante, porque esses sais amorfos podem ser
+absorvidos rapidamente, quando há necessidade de cálcio extra no líquido
+extracelular.
+Embora o mecanismo indutor da deposição dos sais de cálcio no
+osteoide não seja totalmente compreendido, a regulação desse processo
+parece depender, em grande medida, do pirofosfato, que inibe a
+cristalização da hidroxiapatita e a calcificação do osso. Os níveis de
+pirofosfato, por sua vez, são regulados por pelo menos três outras
+moléculas. Uma das mais importantes é uma substância chamada de
+fosfatase alcalina tecido não específica (TNAP), que quebra o pirofosfato e
+mantém o controle dos seus níveis, para que a calcificação óssea possa
+ocorrer, conforme o necessário. A TNAP é secretada pelos osteoblastos no
+osteoide para neutralizar o pirofosfato e, uma vez neutralizado, a afinidade
+natural das fibras colágenas com os sais de cálcio determina a cristalização
+da hidroxiapatita. A importância da TNAP na mineralização óssea é
+
+--- [Pág. 3107] ---
+ilustrada pela descoberta de que ratos com deficiência genética de TNAP –
+que provoca um aumento excessivo dos níveis de pirofosfato – nascem com
+ossos moles que não estão adequadamente calcificados.
+O osteoblasto também secreta pelo menos duas outras substâncias que
+regulam a calcificação óssea: (1) nucleotídio pirofosfatase/fosfodiesterase 1
+(NPP1), que produz pirofosfato fora das células, e (2) proteína de anquilose
+(ANK), que contribui para a reserva extracelular de pirofosfato,
+transportando-o do interior para a superfície da célula. Deficiências de
+NPP1 ou de ANK originam diminuição do pirofosfato extracelular e
+excessiva calcificação do osso, como esporões ósseos, ou mesmo
+calcificação de outros tecidos, como tendões e ligamentos da coluna, que
+ocorre em pessoas com uma forma de artropatia denominada espondilite
+anquilosante.
+Precipitação do cálcio em tecidos não ósseos sob condições
+anormais. Embora os sais de cálcio geralmente não precipitem em tecidos
+normais além do osso, sob condições anormais, eles podem precipitar. Por
+exemplo, tal precipitação ocorre nas paredes arteriais na arteriosclerose,
+fazendo com que as artérias se tornem tubos semelhantes a ossos. Da
+mesma forma, os sais de cálcio frequentemente se depositam em tecidos em
+processo 
+de 
+degeneração 
+ou 
+nos 
+coágulos 
+sanguíneos 
+antigos.
+Presumivelmente nesses casos, os fatores inibidores, que normalmente
+evitam a deposição de sais de cálcio, desaparecem dos tecidos, permitindo a
+precipitação.
+TROCA DE CÁLCIO ENTRE O OSSO E O LÍQUIDO
+EXTRACELULAR
+Se os sais de cálcio solúveis forem injetados por via intravenosa, a
+concentração do cálcio iônico poderá aumentar imediatamente para níveis
+elevados. No entanto, dentro de 30 a 60 minutos, a concentração de íons
+cálcio volta ao normal. Da mesma forma, se grandes quantidades de íons
+
+--- [Pág. 3108] ---
+cálcio forem removidas dos líquidos corporais circulantes, essa
+concentração de íons cálcio novamente retornará ao normal dentro de 30
+minutos a cerca de 1 hora. Esses efeitos se devem, em grande parte, à
+presença de cálcio do tipo intercambiável na composição óssea, que sempre
+está em equilíbrio com íons cálcio nos líquidos extracelulares.
+Uma pequena porção desse cálcio intercambiável também corresponde
+ao cálcio encontrado em todas as células do tecido, especialmente em tipos
+de células permeáveis, como as do fígado e as do trato gastrointestinal. No
+entanto, a maior parte do cálcio intercambiável está no osso, representando,
+normalmente, um valor em torno de 0,4 a 1% do cálcio ósseo total. Esse
+cálcio é depositado nos ossos em forma de sal prontamente mobilizável,
+como o CaHPO4 e outros sais cálcicos amorfos.
+Esse cálcio intercambiável fornece um mecanismo rápido de
+tamponamento para manter a concentração de cálcio iônico nos líquidos
+extracelulares, evitando sua ascensão a níveis excessivos ou sua queda a
+níveis baixos, em condições transitórias de excesso ou diminuição da
+disponibilidade de cálcio.
+DEPOSIÇÃO E REABSORÇÃO DE OSSO |
+REMODELAGEM (TURNOVER) ÓSSEA
+Deposição de osso pelos osteoblastos. O osso é continuamente
+depositado pelos osteoblastos, e continuamente reabsorvido onde os
+osteoclastos estão ativos (ver Figura 80.5). Os osteoblastos são
+encontrados nas superfícies externas dos ossos e nas cavidades trabeculares
+ósseas. Uma pequena quantidade da atividade osteoblástica ocorre
+continuamente em todos os ossos vivos (em aproximadamente 4% de todas
+as superfícies em determinado momento no adulto), assim, pelo menos, há
+neoformação óssea constante.
+Reabsorção óssea | função dos osteoclastos. O osso também está
+sendo continuamente reabsorvido na presença de osteoclastos – células
+
+--- [Pág. 3109] ---
+grandes, fagocíticas, multinucleadas (contendo até 50 núcleos) –, que são
+derivadas de monócitos ou de células semelhantes a monócitos formadas na
+medula óssea. Os osteoclastos são normalmente ativos em menos de 1% das
+superfícies ósseas do adulto e, como discutido adiante, o PTH controla a
+atividade de reabsorção óssea dos osteoclastos.
+Figura 80.5 Atividade osteoblástica e osteoclástica no mesmo osso.
+Histologicamente, a absorção óssea ocorre imediatamente adjacente
+aos osteoclastos. O mecanismo dessa reabsorção é o seguinte: os
+osteoclastos emitem suas projeções semelhantes a vilosidades em direção
+ao osso, formando uma borda pregueada adjacente ao osso (ver Figura
+80.6). Essas vilosidades secretam dois tipos de substâncias: (1) enzimas
+proteolíticas, liberadas de lisossomos dos osteoclastos, e (2) diversos
+ácidos, incluindo o ácido cítrico e o ácido láctico, liberados das
+mitocôndrias e vesículas secretoras. As enzimas digerem ou dissolvem a
+
+--- [Pág. 3110] ---
+matriz orgânica do osso, enquanto os ácidos provocam a dissolução dos sais
+ósseos. As células osteoclásticas também absorvem minúsculas partículas
+de matriz óssea e cristais por fagocitose, dissolvendo-os e liberando os
+produtos no sangue.
+Como discutido mais adiante, o PTH estimula a atividade dos
+osteoclastos e a reabsorção óssea, mas isso ocorre por meio de um
+mecanismo indireto. As células osteoclásticas de reabsorção óssea não
+apresentam receptores de PTH. Em vez disso, os osteoblastos sinalizam aos
+precursores de osteoclastos para que formem osteoclastos maduros. Duas
+proteínas dos osteoblastos responsáveis por essa sinalização são o ligante
+do receptor ativador do fator nuclear κB (RANKL) e o fator estimulador de
+colônias de macrófagos, ambos necessários para a formação de osteoclastos
+maduros.
+Figura 80.6 Reabsorção óssea por osteoclastos. O paratormônio (PTH) se liga a
+receptores nos osteoblastos, para formar o ligante do receptor ativador do fator
+
+--- [Pág. 3111] ---
+nuclear κB (RANKL) e liberar o fator estimulador de colônias de macrófagos (M-
+CSF). O RANKL se liga ao RANK, e o M-CSF se liga aos seus receptores nas
+células pré-osteoclásticas, causando a sua diferenciação em osteoclastos
+maduros. O PTH diminui também a produção de osteoprotegerina (OPG), que
+inibe a diferenciação dos pré-osteoclastos em osteoclastos maduros por ligação
+ao RANKL, impedindo-o de interagir com seu receptor nos pré-osteoclastos. Os
+osteoclastos maduros desenvolvem uma borda pregueada e liberam enzimas
+dos lisossomos, bem como ácidos que promovem a reabsorção óssea.
+Osteócitos são osteoblastos que ficaram presos na matriz óssea, durante a
+produção do tecido ósseo; os osteócitos formam um sistema de células
+interligadas que se espalham por todo o osso.
+O PTH se liga a receptores nos osteoblastos adjacentes, estimulando a
+síntese de RANKL, que também é chamado de ligante de osteoprotegerina
+(OPGL). O RANKL se liga a seus receptores (RANK) nos pré-osteoclastos,
+diferenciando-os em osteoclastos multinucleados maduros. Os osteoclastos
+maduros, então, desenvolvem uma borda pregueada e liberam enzimas e
+ácidos que promovem a reabsorção óssea.
+Os osteoblastos também produzem osteoprotegerina (OPG), às vezes
+chamada de fator inibidor da osteoclastogênese, uma citocina que inibe a
+reabsorção óssea. A OPG atua como uma “isca”, ligando-se ao RANKL e
+impedindo-o de interagir com seu receptor, inibindo, assim, a diferenciação
+de pré-osteoclastos em osteoclastos maduros que reabsorvem o osso. A
+OPG se opõe à atividade de reabsorção óssea do PTH, e camundongos com
+deficiência genética de OPG apresentam diminuição grave na massa óssea,
+em comparação aos camundongos que apresentam OPG normal.
+Embora os fatores que regulem a OPG não sejam bem compreendidos,
+a vitamina D e o PTH parecem estimular a produção de osteoclastos
+maduros por meio da dupla ação de inibir a produção de OPG e de
+estimular a formação de RANKL. Os glicocorticoides também promovem a
+atividade dos osteoclastos e a reabsorção óssea, aumentando a produção de
+RANKL e reduzindo a formação de OPG. Por outro lado, o hormônio
+estrogênio estimula a produção de OPG. O equilíbrio de OPG e RANKL
+
+--- [Pág. 3112] ---
+produzidos por osteoblastos, portanto, desempenha um papel importante na
+determinação da atividade osteoclástica e na reabsorção óssea.
+A importância terapêutica da via OPG-RANKL está sendo explorada
+atualmente. Novos fármacos que imitam a ação de OPG, bloqueando a
+interação de RANKL com seu receptor, parecem ser úteis para o tratamento
+da perda óssea em mulheres na pós-menopausa e em alguns pacientes com
+câncer ósseo.
+A deposição e a reabsorção óssea estão normalmente em
+equilíbrio. Exceto em ossos em crescimento, as taxas de deposição e as de
+reabsorção óssea são normalmente iguais; assim, a massa óssea total
+permanece constante. Os osteoclastos geralmente formam massas pequenas,
+mas concentradas, e, uma vez que comecem a se desenvolver, geralmente
+reabsorvem o osso por cerca de 3 semanas, criando um túnel que varia em
+diâmetro de 0,2 a 1 mm e vários milímetros de comprimento. Ao final desse
+período, os osteoclastos desaparecem, o túnel é invadido por osteoblastos, e
+o osso novo começa a se desenvolver. A deposição óssea continua por
+vários meses, com o novo osso sendo depositado em sucessivas camadas de
+círculos concêntricos (lamelas) nas superfícies internas da cavidade, até que
+o túnel seja preenchido. Essa deposição de novo tecido ósseo cessa quando
+o osso começa a invadir os vasos sanguíneos que abastecem a área. O canal
+de passagem desses vasos, chamado de canal de Havers, é tudo o que resta
+da cavidade original. Cada nova área de osso depositado dessa forma é
+chamada de ósteon, como mostrado na Figura 80.7.
+Importância da remodelagem óssea contínua. A deposição e a
+reabsorção de osso apresentam funções importantes. Primeiro, o osso
+normalmente ajusta sua resistência proporcionalmente à intensidade do
+estresse ósseo. Consequentemente, os ossos apresentam espessamento
+quando submetidos a cargas pesadas. Segundo, até mesmo a forma do osso
+pode ser reorganizada para suportar forças mecânicas por meio da
+deposição e da reabsorção óssea, de acordo com padrões de estresse.
+Terceiro, como o osso antigo torna-se relativamente quebradiço e fraco, a
+
+--- [Pág. 3113] ---
+deposição de nova matriz orgânica é necessária, à medida que a matriz
+orgânica velha se degenera. Dessa forma, a resistência normal do osso é
+mantida. De fato, os ossos de crianças, cujas taxas de deposição e
+reabsorção são rápidas, mostram pouca fragilidade, em comparação com os
+ossos dos idosos, nos quais as taxas de deposição e reabsorção são lentas.
+Controle da taxa de deposição do osso por “estresse” ósseo. O
+osso é depositado em proporção à carga de compressão que deve suportar.
+Por exemplo, os ossos dos atletas tornam-se consideravelmente mais
+pesados do que os de não atletas. Além disso, se uma pessoa tem uma perna
+engessada, mas continua a andar na perna oposta, o osso da perna
+imobilizada torna-se fino e até 30% descalcificado dentro de algumas
+semanas, enquanto o osso oposto permanece espesso e normalmente
+calcificado. Portanto, o estresse físico contínuo estimula a deposição
+osteoblástica e a calcificação óssea.
+
+--- [Pág. 3114] ---
+Figura 80.7 Estrutura do osso cortical.
+Sob certas circunstâncias, o estresse ósseo também determina o
+formato dos ossos. Por exemplo, em caso de fratura de um osso longo na
+região central e posterior e consolidação angular, o estresse da compressão
+na face interna do ângulo causa aumento da deposição óssea. Em
+contrapartida, há um aumento da reabsorção óssea na face externa do
+ângulo em que o osso não está sendo comprimido. Após muitos anos de
+aumento da deposição na face interna do osso angulado e da reabsorção no
+lado externo, o osso pode ficar quase reto, especialmente em crianças,
+devido à rápida remodelagem óssea em indivíduos mais jovens.
+
+--- [Pág. 3115] ---
+O reparo de uma fratura ativa os osteoblastos. A fratura de um osso,
+de alguma forma, ativa ao máximo todos os osteoblastos periosteais e
+intraósseos envolvidos na fratura. Além disso, inúmeros novos
+osteoblastos são formados, quase que imediatamente, a partir de células
+osteoprogenitoras, que são células-tronco ósseas no tecido superͅ cial que
+reveste o osso, chamadas de “membrana óssea”. Portanto, em pouco
+tempo, uma grande protuberância de tecido osteoblástico e uma nova
+matriz óssea orgânica desenvolvem-se entre as duas pontas quebradas do
+osso, seguidas pela deposição de sais de cálcio. Essa área é chamada de
+calo ósseo.
+Muitos cirurgiões ortopédicos empregam o fenômeno de estresse
+ósseo para acelerar a consolidação da fratura. Essa aceleração é alcançada
+por meio do uso de aparelhos especiais de ͅ xação mecânica para manter
+unidas as extremidades do osso fraturado, para que o paciente possa usar
+o osso imediatamente. Isso provoca um estresse nas extremidades opostas
+dos ossos, o que acelera a atividade osteoblástica na fratura e, muitas
+vezes, abrevia a convalescença.
+VITAMINA D
+A vitamina D tem efeito potente para aumentar a absorção de cálcio no trato
+intestinal; além disso, apresenta efeitos importantes na deposição e
+reabsorção óssea, como discutido adiante. No entanto, a vitamina D, em si,
+não é a substância ativa que realmente induz esses efeitos. Em vez disso, a
+vitamina D deve primeiro ser convertida por meio de uma sucessão de
+reações no fígado e nos rins, para o produto ativo final, 1,25-di-
+hidroxicolecalciferol, também chamado de 1,25(OH)2D3. A Figura 80.8
+
+--- [Pág. 3116] ---
+mostra as etapas sucessivas que levam à formação dessa substância a partir
+da vitamina D.
+O colecalciferol (vitamina D3) é formado na pele. Vários
+compostos derivados de esteróis pertencem à família da vitamina D, e todos
+desempenham funções semelhantes. A vitamina D3 (também chamada de
+colecalciferol) é a mais importante desses compostos, sendo formada na
+pele como resultado da irradiação do 7-deidrocolesterol pelos raios
+ultravioleta do Sol. O 7-deidrocolesterol é uma substância presente
+normalmente na pele. Consequentemente, a exposição adequada ao sol evita
+a deficiência de vitamina D. Os compostos adicionais de vitamina D que
+ingerimos nos alimentos são idênticos ao colecalciferol formado na pele,
+exceto pela substituição de um ou mais átomos que não afetam sua função.
+
+--- [Pág. 3117] ---
+Figura 80.8 Ativação da vitamina D3 para formar 1,25-di-hidroxicolecalciferol e o
+papel da vitamina D no controle da concentração plasmática de cálcio.
+O colecalciferol é convertido em 25-hidroxicolecalciferol no
+fígado. A primeira etapa na ativação do colecalciferol é convertê-lo em 25-
+hidroxicolecalciferol, o que ocorre no fígado. O processo é limitado, porque
+o 25-hidroxicolecalciferol tem um efeito inibitório por feedback nas reações
+de conversão. Esse efeito de feedback é extremamente importante por duas
+razões.
+
+--- [Pág. 3118] ---
+Primeiro, o mecanismo de feedback regula com precisão a
+concentração de 25-hidroxicolecalciferol no plasma, um efeito que é
+mostrado na Figura 80.9. Observe que a ingestão de vitamina D3 pode
+aumentar muitas vezes, e, ainda assim, a concentração de 25-
+hidroxicolecalciferol permanece quase normal. Esse alto grau de controle de
+feedback impede a ação excessiva da vitamina D, quando a ingestão de
+vitamina D3 está alterada dentro de uma ampla faixa.
+Segundo, essa conversão controlada de vitamina D3 em 25-
+hidroxicolecalciferol conserva a vitamina D armazenada no fígado para uso
+futuro. Uma vez que a vitamina D3 seja convertida, o 25-
+hidroxicolecalciferol persiste no corpo por apenas algumas semanas,
+enquanto na forma de vitamina D pode ser armazenado no fígado por
+muitos meses.
+Formação de 1,25-di-hidroxicolecalciferol nos rins e seu
+controle pelo paratormônio. A Figura 80.8 também mostra a
+conversão do 25-hidroxicolecalciferol em 1,25-di-hidroxicolecalciferol
+(calcitriol) nos túbulos proximais dos rins. Essa última substância é, sem
+dúvida, a forma mais ativa da vitamina D, pois os produtos anteriores,
+mostrados no esquema da Figura 80.8, apresentam menos de 1/1.000 do
+efeito da vitamina D. Portanto, a vitamina D perde quase toda a sua eficácia
+na ausência dos rins.
+
+--- [Pág. 3119] ---
+Figura 80.9 Efeito do aumento da ingestão de vitamina D3 na concentração
+plasmática de 25-hidroxicolecalciferol. Esta figura mostra que aumentos na
+ingestão de vitamina D, até 2,5 vezes a quantidade normal, têm pouco efeito
+sobre a quantidade final de vitamina D ativada. A deficiência de vitamina D
+ativada ocorre apenas em níveis muito baixos de ingestão de vitamina D.
+Observe também na Figura 80.8 que a conversão do 25-
+hidroxicolecalciferol em 1,25-di-hidroxicolecalciferol requer PTH. Na
+ausência de PTH, quase não se forma o 1,25-di-hidroxicolecalciferol.
+Portanto, o PTH exerce uma influência potente na determinação dos efeitos
+funcionais da vitamina D no organismo.
+A concentração de íons cálcio controla a formação de 1,25-di-
+hidroxicolecalciferol. A Figura 80.10 demonstra que a concentração
+plasmática de 1,25-di-hidroxicolecalciferol é inversamente influenciada
+pela concentração de cálcio no plasma. Existem duas razões para esse
+efeito. Primeiro, o cálcio iônico tem um leve efeito de impedir a conversão
+de 25-hidroxicolecalciferol em 1,25-di-hidroxicolecalciferol. Segundo, e
+ainda mais importante, como discutido adiante neste capítulo, a secreção do
+PTH é muito suprimida quando a concentração plasmática do cálcio iônico
+sobe acima de 9 a 10 mg/100 mℓ. Portanto, em concentrações de cálcio
+
+--- [Pág. 3120] ---
+abaixo desse nível, o PTH promove a conversão de 25-hidroxicolecalciferol
+em 1,25-di-hidroxicolecalciferol nos rins. Em concentrações mais elevadas
+do cálcio ao suprimir o PTH, o 25-hidroxicolecalciferol é convertido em um
+composto diferente – o 24,25-di-hidroxicolecalciferol – que tem efeito
+quase nulo de vitamina D.
+Quando a concentração plasmática do cálcio já for muito alta, a
+formação de 1,25-di-hidroxicolecalciferol é muito deprimida. A ausência de
+1,25-di-hidroxicolecalciferol, por sua vez, diminui a absorção de cálcio
+pelos intestinos, ossos e túbulos renais, levando, assim, a queda do nível de
+cálcio iônico para seu nível normal.
+AÇÕES DA VITAMINA D
+A forma ativa da vitamina D, o 1,25-di-hidroxicolecalciferol (calcitriol),
+apresenta diversos efeitos nos intestinos, rins e ossos, como o aumento da
+absorção de cálcio e fósforo para o líquido extracelular e a contribuição
+com a regulação dessas substâncias por feedback.
+Figura 80.10 Efeito da concentração plasmática de cálcio sobre a concentração
+plasmática de 1,25-di-hidroxicolecalciferol. Esta figura demonstra que uma ligeira
+queda na concentração de plasma abaixo do nível normal provoca aumento na
+
+--- [Pág. 3121] ---
+formação de vitamina D, o que, por sua vez, leva a grande elevação na absorção
+de cálcio no intestino.
+Os receptores de vitamina D estão presentes na maioria das células do
+corpo e estão localizados, principalmente, no núcleo das células-alvo.
+Semelhante aos receptores de esteroides e de hormônios da tireoide, o
+receptor da vitamina D apresenta domínios de ligação ao DNA e a
+hormônios. O receptor da vitamina D forma um complexo com outro
+receptor intracelular, o receptor de retinoide-X, e esse complexo se liga ao
+DNA e ativa a transcrição na maioria dos casos. Em alguns casos, no
+entanto, a vitamina D suprime a transcrição. Embora o receptor de vitamina
+D se ligue a várias formas de colecalciferol, sua afinidade com o 1,25-di-
+hidroxicolecalciferol é cerca de 1.000 vezes maior do que com o 25-
+hidroxicolecalciferol, o que explica sua relativa potência biológica.
+Efeito “hormonal” da vitamina D para promover a absorção
+intestinal de cálcio. O 1,25-di-hidroxicolecalciferol atua como um
+hormônio para promover a absorção intestinal de cálcio, aumentando
+principalmente, ao longo de um período de cerca de 2 dias, a formação de
+calbindina, uma proteína ligante do cálcio, nas células epiteliais intestinais.
+Essa proteína atua na borda em escova dessas células para transportar o
+cálcio para o citoplasma celular. O cálcio, então, move-se através da
+membrana basolateral da célula por meio de difusão facilitada. A absorção
+de cálcio é diretamente proporcional à quantidade dessa proteína ligante.
+Além disso, essa proteína permanece nas células por várias semanas, após a
+remoção do 1,25-di-hidroxicolecalciferol do corpo, causando um efeito
+prolongado de absorção do cálcio.
+Outros 
+efeitos 
+do 
+1,25-di-hidroxicolecalciferol 
+que 
+podem
+desempenhar um papel na promoção da absorção de cálcio incluem a
+formação de (1) trifosfatase de adenosina estimulada pelo cálcio na borda
+em escova das células epiteliais; e (2) fosfatase alcalina nas células
+epiteliais. Os detalhes precisos de todos esses efeitos não estão esclarecidos.
+
+--- [Pág. 3122] ---
+A vitamina D promove a absorção de fósforo pelos intestinos.
+Embora o fósforo geralmente seja absorvido com facilidade, o fluxo de
+fósforo através do epitélio gastrointestinal é intensificado pela vitamina D.
+Acredita-se que esse aumento resulte de um efeito direto do 1,25-di-
+hidroxicolecalciferol, mas é possível que ocorra secundariamente à ação
+desse hormônio na absorção de cálcio, pois esse elemento atua como um
+mediador de transporte para o fósforo.
+A vitamina D diminui a excreção renal de cálcio e fósforo. A
+vitamina D também aumenta a reabsorção de cálcio e fósforo pelas células
+epiteliais dos túbulos renais, tendendo, assim, a diminuir a excreção de tais
+substâncias na urina. No entanto, esse efeito é fraco e, provavelmente, sem
+grande importância para a regulação da concentração dessas substâncias no
+líquido extracelular.
+Efeito da vitamina D no osso e sua relação com a atividade do
+paratormônio. A vitamina D desempenha importantes papéis na
+reabsorção e deposição ósseas. A administração de quantidades extremas de
+vitamina D causa a reabsorção óssea. Na ausência dessa vitamina, o efeito
+do PTH na indução da reabsorção óssea (discutido na próxima seção) é
+bastante reduzido ou mesmo impedido. O mecanismo dessa ação da
+vitamina D não é totalmente compreendido, mas acredita-se que ele seja o
+resultado do efeito do 1,25-di-hidroxicolecalciferol de aumentar o
+transporte de cálcio através das membranas celulares.
+A vitamina D em quantidades menores promove a calcificação óssea.
+Uma das maneiras de promover essa calcificação é aumentar a absorção de
+cálcio e fósforo pelos intestinos. No entanto, mesmo na ausência de tal
+aumento, a vitamina D é capaz de intensificar a mineralização óssea. Mais
+uma vez, o mecanismo desse efeito não é conhecido, mas provavelmente
+resulta da capacidade do 1,25-di-hidroxicolecalciferol de provocar o
+transporte de íons cálcio através das membranas celulares – nesse caso,
+entretanto, talvez ocorra na direção oposta, através das membranas celulares
+de osteoblastos e osteócitos.
+
+--- [Pág. 3123] ---
+PARATORMÔNIO
+O paratormônio (PTH) promove um mecanismo poderoso para controlar as
+concentrações extracelulares de cálcio e fósforo, regulando a reabsorção
+intestinal, a excreção renal e a troca desses íons entre o líquido extracelular
+e o osso. O excesso de atividade da glândula paratireoide causa a liberação
+rápida de sais de cálcio dos ossos, com a consequente hipercalcemia no
+líquido extracelular; por outro lado, a hipofunção das glândulas
+paratireoides causa hipocalcemia, frequentemente resultando em tetania.
+Anatomia e ͅ siologia das glândulas paratireoides. Normalmente,
+os seres humanos têm quatro glândulas paratireoides, situadas
+imediatamente atrás da glândula tireoide – cada uma atrás de cada polo
+superior e inferior da tireoide. Cada glândula paratireoide tem,
+aproximadamente, cerca de 6 milímetros de comprimento, 3 milímetros
+de largura e 2 milímetros de espessura, apresentando um aspecto
+macroscópico semelhante à gordura, de coloração marrom-escura. As
+glândulas paratireoides são de difícil localização durante as cirurgias na
+tireoide, pois parecem apenas mais um lóbulo da glândula tireoide. Por
+essa razão, antes do reconhecimento da importância dessas glândulas,
+geralmente a tireoidectomia total ou subtotal resultava na remoção
+também das glândulas paratireoides.
+A remoção de metade das glândulas paratireoides geralmente não
+causa importantes anormalidades ͅ siológicas. Entretanto, a remoção de
+três das quatro glândulas normais causa hipoparatireoidismo transitório.
+Mas até mesmo uma pequena quantidade de tecido paratireóideo
+remanescente é, em geral, capaz de hipertroͅ ar de forma satisfatória, a
+ponto de cumprir a função de todas as glândulas.
+
+--- [Pág. 3124] ---
+A glândula paratireoide do ser humano adulto, mostrada na Figura
+80.11, contém principalmente células principais e um número pequeno a
+moderado de células oxifílicas, mas estas últimas estão ausentes em
+muitos animais e em seres humanos jovens. Acredita-se que as células
+principais secretem grande parte do PTH, se não todo. A função das
+células oxifílicas não está esclarecida, mas acredita-se que sejam células
+principais modiͅ cadas ou depletadas que não secretem mais o hormônio.
+
+--- [Pág. 3125] ---
+Figura 80.11 As quatro glândulas paratireoides estão imediatamente atrás da
+glândula tireoide. Quase todo o paratormônio (PTH) é sintetizado e secretado
+pelas células principais. A função das células oxifílicas é incerta, mas podem ser
+células principais modificadas ou depletadas que não secretam mais o PTH.
+Química do paratormônio. O PTH é primeiramente sintetizado nos
+ribossomos na forma de um pré-pró-hormônio, uma cadeia polipeptídica
+de 110 aminoácidos. O retículo endoplasmático e o complexo de Golgi,
+primeiro, clivam esse pré-pró-hormônio para um pró-hormônio com 90
+aminoácidos e, em seguida, para o hormônio com 84 aminoácidos, eͅ
+nalmente é armazenado em grânulos secretores no citoplasma das
+células. A forma ͅ nal do hormônio tem um peso molecular de cerca de
+9.500. Compostos menores com apenas 34 aminoácidos adjacentes à
+porção N-terminal da molécula também foram isolados a partir das
+glândulas paratireoides que exibem plena atividade de PTH. Na verdade,
+como os rins promovem rapidamente a remoção de todo o hormônio com
+84 aminoácido em minutos, mas não conseguem remover muitos dos
+fragmentos durante horas, grande parte da atividade hormonal é causada
+pelos fragmentos.
+EFEITOS DO PARATORMÔNIO NAS
+CONCENTRAÇÕES DE CÁLCIO E DE FÓSFORO NO
+LÍQUIDO EXTRACELULAR
+A Figura 80.12 mostra os efeitos aproximados da infusão súbita e contínua
+do PTH nas concentrações sanguíneas de cálcio e fósforo em um animal por
+várias horas. Observe que, no início da infusão, a concentração do cálcio
+iônico começa a aumentar e atinge um platô em cerca de 4 horas. No
+
+--- [Pág. 3126] ---
+entanto, a concentração do fósforo cai mais rapidamente do que a elevação
+do cálcio e atinge um nível reduzido dentro de 1 ou 2 horas. O aumento da
+concentração do cálcio é ocasionado, principalmente, por dois efeitos do
+PTH: (1) aumenta a absorção de cálcio e de fósforo do osso, e (2) diminui
+com rapidez a excreção de cálcio pelos rins. A redução da concentração de
+fósforo é provocada por um forte efeito do PTH em elevar a excreção renal
+de fósforo, um efeito que geralmente é grande o suficiente para superar o
+aumento da absorção óssea de fósforo.
+O paratormônio mobiliza cálcio e fósforo do osso
+O PTH apresenta dois efeitos para mobilizar o cálcio e o fósforo no osso.
+Um deles corresponde à fase rápida que começa em minutos e aumenta
+progressivamente por várias horas. Essa fase resulta da ativação das células
+ósseas já existentes (principalmente os osteócitos), para promover a
+liberação de cálcio e fósforo. A segunda fase é muito mais lenta, exigindo
+alguns dias ou mesmo semanas para seu desenvolvimento pleno; tal fase
+resulta da proliferação dos osteoclastos, seguida pela reabsorção
+osteoclástica muito acentuada do próprio osso, não apenas da liberação de
+sais de fosfato de cálcio do osso.
+Figura 80.12 Alterações aproximadas nas concentrações de cálcio e fósforo
+durante as primeiras 5 horas de infusão do paratormônio com intensidade
+
+--- [Pág. 3127] ---
+moderada.
+Fase rápida da mobilização de cálcio e fósforo do osso |
+Osteólise. Quando grandes quantidades de PTH são injetadas, a
+concentração do cálcio iônico no sangue começa a subir em minutos, muito
+antes que seja possível o desenvolvimento de quaisquer novas células
+ósseas. Os estudos histológicos e fisiológicos demonstraram que o PTH
+causa a remoção dos sais ósseos de duas áreas: (1) da matriz óssea nas
+proximidades dos osteócitos situados no osso e (2) nas proximidades de
+osteoblastos presentes ao longo da superfície óssea.
+Em geral, não se considera que os osteoblastos ou os osteócitos atuem
+na mobilização dos sais ósseos, porque ambos os tipos de células são de
+natureza osteoblástica e, normalmente, estão associados à deposição óssea e
+à sua calcificação. No entanto, os osteoblastos e os osteócitos formam um
+sistema de células interconectadas que se distribuem por todo o osso e por
+todas as superfícies ósseas, exceto nas pequenas áreas superficiais
+adjacentes aos osteoclastos (ver Figura 80.6). Na verdade, processos longos
+e delgados se estendem de osteócito a osteócito por toda a estrutura óssea, e
+se unem aos osteócitos e aos osteoblastos da superfície. Esse extenso
+sistema é chamado de sistema da membrana osteocítica, e acredita-se que
+ele produza uma membrana que separa o osso do líquido extracelular.
+Entre a membrana osteocítica e o osso, existe uma pequena quantidade
+de líquido ósseo. Experimentos sugerem que essa membrana osteocítica
+promova o bombeamento dos íons cálcio do líquido ósseo para o líquido
+extracelular, gerando a concentração de apenas um terço do cálcio iônico
+nesse líquido ósseo, em comparação com o líquido extracelular. Quando a
+bomba osteocítica torna-se excessivamente ativada, a concentração de
+cálcio no líquido ósseo declina ainda mais, e então os sais de fosfato de
+cálcio são liberados do osso. Esse efeito é chamado de osteólise, e ocorre
+sem a reabsorção da matriz fibrosa gelatinosa do osso. Quando a bomba é
+
+--- [Pág. 3128] ---
+inativada, a concentração de cálcio no líquido ósseo sobe ainda mais, e sais
+de fosfato de cálcio são redepositados na matriz.
+Contudo, onde o PTH se encaixa nesse quadro? Primeiro, as
+membranas celulares, tanto dos osteoblastos como dos osteócitos, têm
+receptores de PTH. O PTH ativa a bomba de cálcio intensamente, causando
+a rápida remoção dos sais de fosfato de cálcio dos cristais ósseos amorfos,
+situados perto das células. Acredita-se que o PTH estimule essa bomba por
+meio do aumento da permeabilidade do cálcio da fração do líquido ósseo da
+membrana osteocítica, permitindo, assim, a difusão dos íons cálcio até as
+membranas celulares do líquido ósseo. Em seguida, a bomba de cálcio,
+presente do outro lado da membrana celular, transfere os íons cálcio para o
+líquido extracelular no restante do percurso.
+Fase lenta da reabsorção óssea e liberação do fosfato de cálcio
+| Ativação dos osteoclastos. Efeito muito mais conhecido e evidente
+do PTH consiste na ativação dos osteoclastos. No entanto, os osteoclastos
+não têm receptores proteicos em suas membranas para PTH. Em vez disso,
+os osteoblastos e os osteócitos ativados enviam “sinais” secundários para os
+osteoclastos. Como já discutido, um sinal secundário importante é o
+RANKL, que ativa os receptores nos pré-osteoclastos e os transforma em
+osteoclastos maduros, que começam sua tarefa habitual de englobamento do
+osso durante um período de semanas ou meses.
+A ativação do sistema osteoclástico ocorre em dois estágios: (1)
+ativação imediata dos osteoclastos já formados e (2) formação de novos
+osteoclastos. Vários dias de PTH em excesso geralmente costumam levar ao
+desenvolvimento satisfatório do sistema osteoclástico, mas esse crescimento
+pode continuar durante meses sob a influência de intensa estimulação por
+tal hormônio.
+Após alguns meses de excesso de PTH, a reabsorção osteoclástica
+pode levar ao enfraquecimento ósseo e à estimulação secundária dos
+osteoblastos, na tentativa de corrigir o estado enfraquecido do osso.
+Portanto, o efeito tardio consiste, na verdade, na intensificação das
+
+--- [Pág. 3129] ---
+atividades osteoblástica e osteoclástica. Ainda, mesmo nos estágios tardios,
+há mais reabsorção do que deposição óssea na presença de um excesso
+contínuo de PTH.
+O osso contém grandes quantidades de cálcio em comparação à
+quantidade total em todos os líquidos extracelulares (cerca de 1.000 vezes
+mais). Mesmo quando o PTH provoca um grande aumento da concentração
+do cálcio nos líquidos, fica impossível discernir qualquer efeito imediato
+nos ossos. A administração ou a secreção excessiva do PTH – durante um
+período de muitos meses ou anos – resulta, finalmente, em uma reabsorção
+muito evidente em todos os ossos e, até mesmo, no desenvolvimento de
+amplas cavidades preenchidas com grandes osteoclastos multinucleados.
+O paratormônio diminui a excreção de cálcio e aumenta a excreção
+de fósforo pelos rins
+A administração de PTH causa a rápida perda de fósforo na urina, devido ao
+efeito do hormônio de reduzir a reabsorção tubular proximal dos íons
+fosfato.
+O PTH também aumenta a reabsorção tubular renal do cálcio, ao
+mesmo tempo que diminui a reabsorção de fósforo (ver Capítulo 30). Além
+disso, aumenta a reabsorção de íons magnésio e hidrogênio, enquanto reduz
+a reabsorção de íons sódio, potássio e aminoácidos, da mesma maneira que
+influencia o fósforo. O aumento da reabsorção de cálcio ocorre
+principalmente na alça ascendente de Henle e nos túbulos distais.
+Não fosse o efeito do PTH sobre os rins, para aumentar a reabsorção
+de cálcio, a perda contínua de cálcio na urina acabaria em sua consequente
+depleção no líquido extracelular e nos ossos.
+O paratormônio aumenta a absorção intestinal de cálcio e de fósforo
+
+--- [Pág. 3130] ---
+Nesse ponto, devemos recordar que o PTH eleva muito a absorção de cálcio
+e de fósforo dos intestinos, aumentando a formação nos rins de 1,25-di-
+hidroxicolecalciferol a partir da vitamina D, conforme discutido no início
+do capítulo.
+O monofosfato de adenosina cíclico medeia os efeitos do
+paratormônio. Uma grande parte do efeito do PTH em seus órgãos-alvo é
+mediada pelo mecanismo de segundo mensageiro do monofosfato de
+adenosina cíclico (AMPc). Dentro de alguns minutos, após a administração
+de PTH, a concentração de AMPc aumenta nos osteócitos, nos osteoclastos
+e em outras células-alvo. Esse AMPc, por sua vez, é provavelmente
+responsável por funções, tais como a secreção osteoclástica de enzimas e
+ácidos que causa a reabsorção óssea e a formação do 1,25-di-
+hidroxicolecalciferol nos rins. Outros efeitos diretos do PTH possivelmente
+atuam de forma independente do mecanismo de segundo mensageiro.
+CONTROLE DA SECREÇÃO DA PARATIREOIDE PELA
+CONCENTRAÇÃO DE ÍONS CÁLCIO
+Até mesmo a mais insignificante redução da concentração de íons cálcio no
+líquido extracelular faz com que as glândulas paratireoides aumentem sua
+secreção dentro de minutos; em caso de persistência do declínio da
+concentração de cálcio, as glândulas passarão por hipertrofia, atingindo um
+tamanho até cinco vezes superior ou mais. Por exemplo, as glândulas
+paratireoides aumentam muito em pessoas com raquitismo, em que o nível
+do cálcio costuma estar um pouco deprimido. Essas glândulas também
+ficam bastante aumentadas durante a gestação, embora a diminuição da
+concentração de íons cálcio no líquido extracelular da mãe dificilmente seja
+mensurável. Estão também muito aumentadas durante a lactação, já que o
+cálcio é utilizado para a formação do leite.
+Por outro lado, as condições que aumentam a concentração de cálcio
+iônico acima do normal provocam a diminuição da atividade e do volume
+
+--- [Pág. 3131] ---
+das glândulas paratireoides. Tais condições incluem (1) quantidades
+excessivas de cálcio na dieta, (2) teor elevado de vitamina D na dieta e (3)
+reabsorção óssea causada por fatores diferentes do PTH (p. ex., desuso dos
+ossos).
+As alterações na concentração de íons cálcio no líquido extracelular
+são detectadas por um receptor sensível ao cálcio (CaSR) em membranas
+celulares da paratireoide. O receptor sensível ao cálcio é um receptor
+acoplado à proteína G, que, quando estimulado por íons cálcio, ativa a
+fosfolipase C e aumenta o inositol 1,4,5-trifosfato intracelular e a formação
+de diacilglicerol. Essa atividade estimula a liberação de cálcio de estoques
+intracelulares, o que, por sua vez, diminui a secreção de PTH. Por outro
+lado, a diminuição do cálcio do líquido extracelular inibe essas vias e
+estimula a secreção de PTH. Esse processo contrasta com o de muitos
+tecidos endócrinos, nos quais a secreção hormonal é estimulada quando
+essas vias são ativadas.
+A Figura 80.13 mostra a relação aproximada entre a concentração
+plasmática do cálcio e a do PTH. A curva vermelha contínua mostra o efeito
+agudo quando a concentração de cálcio sofre modificações ao longo de um
+período de algumas horas. Isso revela que até reduções pequenas na
+concentração de cálcio de seu valor normal podem dobrar ou triplicar o
+PTH plasmático. O efeito crônico aproximado quando a concentração de
+íons cálcio muda ao longo de um período de muitas semanas, permitindo
+uma intensa hipertrofia glandular, é mostrado pela linha vermelha tracejada,
+o que demonstra que uma diminuição de apenas uma fração de um
+miligrama por decilitro na concentração de cálcio plasmático pode dobrar a
+secreção de PTH. Essa é a base do extremamente potente sistema de
+feedback corporal para o controle a longo prazo da concentração plasmática
+do cálcio iônico.
+RESUMO DOS EFEITOS DO PARATORMÔNIO
+
+--- [Pág. 3132] ---
+A Figura 80.14 resume os principais efeitos do aumento da secreção de
+PTH, em resposta à diminuição da concentração de íons cálcio no líquido
+extracelular: (1) o PTH estimula a reabsorção óssea, causando liberação de
+cálcio no líquido extracelular; (2) o PTH aumenta a reabsorção de cálcio e
+diminui a reabsorção de fósforo pelos túbulos renais, levando à diminuição
+da excreção de cálcio e ao aumento da excreção de fósforo; e (3) o PTH é
+necessário para a conversão de 25-hidroxicolecalciferol em 1,25-di-
+hidroxicolecalciferol, que, por sua vez, aumenta a absorção de cálcio pelos
+intestinos. Essas ações em conjunto fornecem meios potentes de regulação
+da concentração do cálcio extracelular.
+Figura 80.13 Efeito aproximado da concentração plasmática de cálcio nas
+concentrações 
+plasmáticas 
+de 
+paratormônio 
+e 
+calcitonina. 
+Observe,
+especialmente, que as mudanças a longo prazo na concentração do cálcio, em
+apenas alguns pontos percentuais, podem causar até 100% de mudança na
+concentração do paratormônio.
+
+--- [Pág. 3133] ---
+Figura 80.14 Resumo dos efeitos do paratormônio (PTH) no osso, nos rins e no
+intestino, em resposta à diminuição da concentração de íons cálcio no líquido
+extracelular. CaSR: receptor sensível ao cálcio.
+CALCITONINA
+A calcitonina, um hormônio peptídico secretado pela glândula tireoide,
+tende a diminuir a concentração plasmática de cálcio e, em geral, tem
+efeitos opostos aos do PTH. No entanto, o papel quantitativo da calcitonina
+em seres humanos é bem menor do que o PTH na regulação da
+concentração dos íons cálcio.
+
+--- [Pág. 3134] ---
+1.
+A síntese e a secreção da calcitonina ocorrem nas células
+parafoliculares, ou células C, situadas no líquido intersticial entre os
+folículos da glândula tireoide. Essas células constituem apenas cerca de
+0,1% da glândula tireoide humana e representam os restos das glândulas
+ultimobranquiais de peixes, anfíbios, répteis e aves. A calcitonina é um
+peptídio com 32 aminoácidos e peso molecular de aproximadamente de
+3.400.
+O aumento da concentração plasmática do cálcio estimula a
+secreção de calcitonina. O principal estímulo para a secreção de
+calcitonina é a elevação da concentração de cálcio iônico no líquido
+extracelular. Em contraste, a secreção do PTH é estimulada pela diminuição
+da concentração de cálcio.
+Em animais jovens, mas muito menos em animais mais velhos e em
+seres humanos, o aumento da concentração plasmática do cálcio em cerca
+de 10% causa um aumento imediato de duas vezes ou mais na secreção de
+calcitonina, o que é mostrado pela linha azul na Figura 80.13. Esse
+aumento fornece um segundo mecanismo de feedback hormonal para
+controlar a concentração plasmática do cálcio iônico, mas esse mecanismo é
+relativamente fraco e atua de forma oposta ao sistema PTH.
+A calcitonina diminui a concentração plasmática de cálcio. Em
+alguns animais jovens, a calcitonina diminui a concentração sanguínea do
+cálcio iônico com rapidez, começando dentro de minutos após a injeção da
+calcitonina, de pelo menos duas formas.
+O efeito imediato consiste na redução das atividades absortivas dos
+osteoclastos e possivelmente do efeito osteolítico da membrana
+osteocítica em todo o osso, desviando o equilíbrio em favor da
+deposição de cálcio nos sais de cálcio. Esse efeito é particularmente
+significativo em animais jovens, por causa do rápido intercâmbio de
+cálcio absorvido e depositado.
+
+--- [Pág. 3135] ---
+2.
+O segundo e mais prolongado efeito da calcitonina baseia-se na
+diminuição da formação de novos osteoclastos. Além disso, como a
+reabsorção osteoclástica do osso conduz secundariamente à atividade
+osteoblástica, a diminuição da quantidade de osteoclastos é seguida por
+diminuição do número de osteoblastos. Portanto, o resultado efetivo,
+durante um longo período, é a redução da atividade osteoclástica e
+osteoblástica, e, consequentemente, o efeito pouco prolongado na
+concentração plasmática do cálcio iônico. Ou seja, o efeito no cálcio
+plasmático é principalmente transitório, durando de algumas horas a
+alguns dias, no máximo.
+A calcitonina tem efeitos secundários menores no uso do cálcio nos
+túbulos renais e nos intestinos. Mais uma vez, os efeitos são opostos aos do
+PTH, mas parecem ser de pouca importância, sendo raramente
+considerados.
+A calcitonina tem um efeito fraco na concentração plasmática
+do cálcio em seres humanos adultos. Dois motivos explicam o fraco
+efeito da calcitonina no cálcio plasmático. Primeiro, qualquer redução
+inicial da concentração de íons cálcio causada pela calcitonina leva a um
+poderoso estímulo da secreção de PTH em poucas horas, o que acaba quase
+que anulando o efeito da calcitonina. Quando a glândula tireoide é
+removida, e a calcitonina não é mais secretada, a concentração sanguínea do
+cálcio iônico não tem uma alteração mensurável a longo prazo, o que
+novamente demonstra o efeito predominante do sistema de controle do
+PTH.
+Segundo, as taxas diárias de absorção e deposição do cálcio no ser
+humano adulto são pequenas, e, mesmo após o retardo da velocidade de
+absorção pela calcitonina, isso se reflete como um efeito muito leve na
+concentração plasmática de íons cálcio. O efeito da calcitonina em crianças
+é muito maior, porque a remodelagem óssea ocorre mais rapidamente em
+crianças, com absorção e deposição do cálcio de até 5 gramas ou mais por
+
+--- [Pág. 3136] ---
+dia – o equivalente a 5 a 10 vezes a quantidade total desse elemento em
+todo o líquido extracelular. Além disso, em certas doenças ósseas, como a
+doença de Paget, em que a atividade osteoclástica é muito acelerada, a
+calcitonina apresenta um efeito muito mais potente de redução na absorção
+de cálcio.
+RESUMO DO CONTROLE DA CONCENTRAÇÃO DE CÁLCIO
+IÔNICO
+Às vezes, a quantidade de cálcio absorvida ou perdida nos líquidos
+corporais equivale a 0,3 grama por hora. Por exemplo, em casos de diarreia,
+alguns gramas de cálcio podem ser secretados nos líquidos intestinais,
+deslocados pelo trato intestinal e perdidos nas fezes todos os dias.
+Por outro lado, após a ingestão de grandes quantidades de cálcio,
+particularmente quando também há atividade excessiva de vitamina D, a
+pessoa pode absorver até 0,3 grama em 1 h. Esse número se compara com a
+quantidade total de cálcio em todo o líquido extracelular de
+aproximadamente 1 grama. Sendo assim, o acréscimo ou a subtração de 0,3
+grama nessa pequena quantidade de cálcio no líquido extracelular causaria
+hipercalcemia grave ou hipocalcemia. Contudo, existe uma primeira linha
+de defesa para evitar que isso ocorra antes mesmo que os sistemas de
+feedback hormonal do paratormônio e da calcitonina tenham a oportunidade
+de agir.
+Função de tamponamento do cálcio intercambiável nos ossos |
+Primeira linha de defesa. Os sais de cálcio intercambiáveis nos ossos,
+discutidos no início deste capítulo, são compostos por fosfato de cálcio
+amorfos, provavelmente, e em maior parte, de CaHPO4 ou de algum
+composto semelhante frouxamente ligado ao osso e em equilíbrio reversível
+com os íons cálcio e fósforo no líquido extracelular.
+A quantidade disponível desses sais para a troca é de cerca de 0,5 a 1%
+do total de sais de cálcio do osso, no total de 5 a 10 gramas de cálcio. Por
+
+--- [Pág. 3137] ---
+causa da facilidade de deposição desses sais intercambiáveis e da sua
+facilidade de resolubilidade, o aumento nas concentrações dos íons cálcio e
+fósforo do líquido extracelular acima dos valores normais provoca a
+deposição imediata do sal intercambiável. Essa reação é rápida, visto que os
+cristais amorfos do osso são extremamente pequenos e sua área de
+superfície total exposta aos líquidos ósseos é grande – talvez 1 acre (4.046,9
+m2) ou mais.
+Além disso, cerca de 5% de todo o sangue fluem através dos ossos a
+cada minuto, ou seja, cerca de 1% de todo o líquido extracelular a cada
+minuto. Portanto, cerca da metade de qualquer excesso de cálcio que
+apareça no líquido extracelular é removida por essa função tampão dos
+ossos, em cerca de 70 minutos.
+Além da função de tamponamento dos ossos, as mitocôndrias de
+muitos dos tecidos corporais, em particular do fígado e do intestino, contêm
+uma significativa quantidade de cálcio intercambiável (cerca de 10 gramas
+em todo corpo), o que fornece um sistema adicional de tamponamento para
+ajudar a manter a constância da concentração do cálcio iônico no líquido
+extracelular.
+Controle hormonal da concentração de cálcio iônico | Segunda
+linha de defesa. Simultaneamente ao “tamponamento” do cálcio no
+líquido extracelular pelo mecanismo constituído pela troca desse mineral
+nos ossos, os dois sistemas hormonais representados pelo paratormônio e
+pela calcitonina dão início à sua atuação. Dentro de 3 a 5 minutos após um
+aumento agudo da concentração de íons cálcio, a taxa de secreção de PTH
+diminui. Como já explicado, isso envolve a ação de vários mecanismos para
+reduzir a concentração de íons cálcio de volta ao seu nível normal.
+Ao mesmo tempo que o PTH diminui, a calcitonina aumenta. Em
+animais jovens e possivelmente em crianças pequenas (mas provavelmente
+em menor extensão em adultos), a calcitonina causa uma rápida deposição
+de cálcio nos ossos, e talvez em algumas células de outros tecidos. Portanto,
+em muito animais jovens, o excesso de calcitonina pode fazer com que uma
+
+--- [Pág. 3138] ---
+alta concentração do cálcio iônico retorne ao normal, de modo
+consideravelmente mais rápido do que pode ser alcançado pelo mecanismo
+de tamponamento do cálcio intercambiável.
+Em caso de deficiência ou de excesso prolongado de cálcio, apenas o
+mecanismo do PTH parece ser realmente importante na manutenção da
+concentração plasmática normal dos íons cálcio. Quando a pessoa apresenta
+uma deficiência contínua de cálcio na dieta, o PTH pode, frequentemente,
+estimular a absorção óssea desse elemento, o suficiente para manter a
+concentração plasmática normal do cálcio iônico por 1 ano ou mais; porém
+eventualmente, até mesmo os ossos ficarão sem cálcio. Por isso, na verdade,
+os ossos são um grande reservatório-tampão de cálcio que pode ser
+controlado pelo PTH. No entanto, quando o reservatório ósseo ou fica sem
+cálcio ou, alternativamente, torna-se saturado dele, o controle da
+concentração do cálcio iônico extracelular a longo prazo conta quase que
+inteiramente com as participações do PTH e da vitamina D para controlar a
+absorção intestinal e a excreção do cálcio na urina.
+Fisiopatologia do paratormônio, vitamina D e doença óssea
+Hipoparatireoidismo
+Quando as glândulas paratireoides não secretam PTH suͅ ciente, a
+reabsorção osteocítica do cálcio intercambiável diminui, e os osteoclastos
+tornam-se quase totalmente inativos. Como resultado, a liberação de
+cálcio dos ossos é tão deprimida que o nível de cálcio nos líquidos
+corporais diminui. Ainda, como o cálcio e os fosfatos não estão sendo
+liberados do osso, o osso geralmente permanece resistente.
+Quando as glândulas paratireoides são removidas repentinamente, o
+nível de cálcio no sangue cai de 9,4 mg/dℓ para 6 a 7 mg/dℓ dentro de 2 a
+3 dias, enquanto a concentração sanguínea de fósforo pode dobrar.
+
+--- [Pág. 3139] ---
+Quando esse baixo nível de cálcio é atingido, desenvolvem-se os sinais
+habituais de tetania. Entre os músculos do corpo especialmente sensíveis
+ao espasmo tetânico estão os músculos da laringe. O espasmo desses
+músculos obstrui a respiração, o que representa a causa habitual de óbito
+nas pessoas com tetania, a menos que o tratamento apropriado seja
+realizado.
+Tratamento do hipoparatireoidismo com PTH e vitamina D.
+Ocasionalmente, o PTH é utilizado para tratar o hipoparatireoidismo.
+Contudo, o hipoparatireoidismo não é geralmente tratado com PTH devido
+ao custo, por causa de seus efeitos que duram apenas algumas horas no
+máximo, além da tendência de o corpo desenvolver anticorpos contra o
+PTH, o que o torna progressivamente menos eͅ caz. Na maioria dos
+pacientes com hipoparatireoidismo, a administração de quantidades
+extremamente grandes de vitamina D, junto com a ingestão de 1 a 2
+gramas de cálcio, mantém a concentração de íons cálcio no seu limite
+normal. Às vezes, pode ser necessário administrar 1,25-di-
+hidroxicolecalciferol em vez da forma não ativada da vitamina D, porque
+sua ação é muito mais potente e muito mais rápida. No entanto, a
+administração de 1,25-di-hidroxicolecalciferol também pode causar
+efeitos indesejáveis, porque às vezes é difícil evitar a hiperatividade por
+essa forma ativada de vitamina D.
+Hiperparatireoidismo primário
+No hiperparatireoidismo primário, uma anormalidade das glândulas
+paratireoides provoca a secreção excessiva e inadequada de PTH. A causa
+do hiperparatireoidismo primário normalmente é o tumor de uma das
+glândulas paratireoides; tais tumores afetam mais mulheres do que
+homens ou crianças, principalmente porque as glândulas paratireoides
+
+--- [Pág. 3140] ---
+são estimuladas pela gravidez e lactação, que, portanto, predispõem ao
+desenvolvimento de tal tumor.
+O hiperparatireoidismo causa atividade osteoclástica extrema nos
+ossos, o que eleva a concentração de íons cálcio no líquido extracelular,
+embora geralmente deprima a concentração dos íons fósforo pelo
+aumento de sua excreção renal.
+Doença óssea no hiperparatireoidismo. Em pessoas com
+hiperparatireoidismo leve, novo osso pode ser depositado rapidamente, o
+suͅ ciente para compensar o aumento da reabsorção osteoclástica de osso.
+No entanto, no hiperparatireoidismo grave, a reabsorção osteoclástica
+supera em muito a deposição osteoblástica, e o osso pode ser destruído
+quase que inteiramente. De fato, um osso fraturado é muitas vezes o
+motivo pelo qual uma pessoa com hiperparatireoidismo procura
+atendimento médico. As radiograͅ as do osso, tipicamente, mostram
+extensas áreas de descalciͅ cação e, ocasionalmente, grandes áreas
+císticas que são preenchidas com osteoclastos, na forma dos chamados
+“tumores” de células gigantes. Múltiplas fraturas dos ossos enfraquecidos
+podem ser resultado de apenas um traumatismo leve, especialmente
+onde se desenvolvem cistos. A osteopatia cística do hiperparatireoidismo
+recebe o nome de osteíte ͅ brosa cística.
+A atividade osteoblástica nos ossos também aumenta muito em uma
+tentativa vã de produzir quantidade suͅ ciente de tecido ósseo novo para
+compensar o osso antigo absorvido pela atividade osteoclástica. Quando
+os osteoblastos se tornam ativos, secretam grandes quantidades de
+fosfatase alcalina. Portanto, um dos importantes achados diagnósticos no
+hiperparatireoidismo é a presença de alto nível da fosfatase alcalina
+plasmática.
+
+--- [Pág. 3141] ---
+Efeitos da hipercalcemia no hiperparatireoidismo. Ocasionalmente,
+o hiperparatireoidismo pode fazer com que o nível plasmático do cálcio se
+eleve para 12 a 15 mg/dℓ e, raramente, ainda mais. Os efeitos desses
+níveis elevados de cálcio, conforme detalhado anteriormente neste
+capítulo, incluem depressão dos sistemas nervosos central e periférico,
+fraqueza muscular, constipação intestinal, dor abdominal, úlcera péptica,
+falta de apetite e depressão do relaxamento do coração durante a
+diástole.
+Intoxicação paratireóidea e calciͅ cação metastática. Quando, em
+raras ocasiões, quantidades extremas de PTH são secretadas, o nível de
+cálcio nos líquidos corporais aumenta rapidamente. Até mesmo a
+concentração de fósforo no líquido extracelular, muitas vezes, sobe
+acentuadamente em vez de cair, como geralmente é o caso,
+provavelmente porque os rins não podem excretar, com rapidez suͅ ciente,
+todo o fósforo absorvido do osso. Portanto, o cálcio e o fósforo nos líquidos
+corporais tornam-se supersaturados, e, assim os cristais de fosfato de
+cálcio (CaHPO4) começam a se depositar nos alvéolos pulmonares, nos
+túbulos renais, na glândula tireoide, na área da mucosa gástrica produtora
+de ácido e nas paredes das artérias em todo o corpo. Essa extensa
+deposição metastática de fosfato de cálcio pode se desenvolver dentro de
+alguns dias.
+Normalmente, o nível de cálcio no sangue deve aumentar acima de
+17 mg/d ℓ antes que ocorra o perigo de intoxicação paratireóidea;
+entretanto, o desenvolvimento desse aumento, junto com a elevação do
+fósforo, pode levar ao óbito em apenas alguns dias.
+Formação de cálculos renais no hiperparatireoidismo. A maioria
+dos pacientes com hiperparatireoidismo leve mostra poucos sinais de
+osteopatia e poucas anormalidades gerais como níveis elevados de cálcio,
+
+--- [Pág. 3142] ---
+mas apresentam uma tendência extrema para formar cálculos renais. A
+razão para essa tendência se deve ao fato de que o excesso de cálcio e
+fósforo, absorvidos pelos intestinos ou mobilizados a partir dos ossos no
+hiperparatireoidismo, eventualmente, será excretado pelo rins, causando
+um aumento proporcional nas concentrações dessas substâncias na urina.
+Como resultado, os cristais de fosfato de cálcio tendem a precipitar no rim,
+formando cálculos de fosfato de cálcio. Além disso, pode ocorrer a
+formação de cálculos de oxalato de cálcio, pois até mesmo níveis normais
+de oxalato causam precipitação com níveis elevados de cálcio.
+Como a solubilidade da maioria dos cálculos renais é leve em meios
+alcalinos, a tendência de formação de cálculos renais é consideravelmente
+maior na urina alcalina do que na urina ácida. Por essa razão, as dietas
+acidóticas e os fármacos ácidos são, frequentemente, utilizados para tratar
+os cálculos renais.
+Hiperparatireoidismo secundário
+No hiperparatireoidismo secundário, ocorrem altos níveis de PTH como
+uma forma de compensação para a hipocalcemia, e não como
+anormalidade primária das glândulas paratireoides. Em contraste, o
+hiperparatireoidismo primário está associado à hipercalcemia.
+O hiperparatireoidismo secundário pode ser causado por deͅ ciência
+da vitamina de D ou por doença renal crônica, em que os rins são
+incapazes de produzir quantidades suͅ cientes da forma ativa de vitamina
+D, o 1,25-di-hidroxicolecalciferol. Como discutido em mais detalhes na
+próxima seção, a deͅ ciência de vitamina D leva à osteomalacia
+(mineralização inadequada dos ossos), e altos níveis de PTH provocam a
+absorção dos ossos.
+Raquitismo causado pela deͅ ciência de vitamina D
+
+--- [Pág. 3143] ---
+O raquitismo ocorre principalmente em crianças. É o resultado da
+deͅ ciência do cálcio ou fósforo no líquido extracelular, causada,
+geralmente, pela falta de vitamina D. Se a criança for adequadamente
+exposta à luz solar, o 7-deidrocolesterol na pele torna-se ativado pelos
+raios ultravioleta e forma a vitamina D3, que previne o raquitismo ao
+promover a absorção intestinal de cálcio e de fósforo, conforme discutido
+anteriormente neste capítulo.
+Em geral, crianças que permanecem dentro de casa durante o
+inverno não recebem quantidades adequadas de vitamina D sem alguma
+suplementação na dieta. O raquitismo tende a ocorrer especialmente nos
+meses de primavera, porque a vitamina D formada durante o verão
+anterior é armazenada no fígado e está disponível para uso durante os
+primeiros meses de inverno. Além disso, a mobilização óssea de cálcio e
+fósforo pode evitar sinais clínicos do raquitismo nos primeiros meses de
+deͅ ciência de vitamina D.
+Diminuição das concentrações plasmáticas de cálcio e fósforo no
+raquitismo. A concentração plasmática do cálcio no raquitismo
+apresenta apenas uma depressão ligeira, mas o nível de fósforo está muito
+deprimido. Esse fenômeno ocorre porque as glândulas paratireoides
+evitam que o nível de cálcio caia, promovendo a reabsorção óssea sempre
+que o nível de cálcio começa a cair. No entanto, não existe um bom
+sistema regulatório para impedir a queda do nível de fósforo, e, na
+verdade, a atividade elevada das paratireoides aumenta sua excreção na
+urina.
+O raquitismo enfraquece os ossos. Durante os casos prolongados de
+raquitismo, o aumento compensatório acentuado da secreção do PTH
+causa a reabsorção óssea osteoclástica extrema. Isso, por sua vez, faz com
+que o osso se torne progressivamente mais fraco e impõe um forte
+
+--- [Pág. 3144] ---
+estresse físico sobre o osso, resultando também em uma rápida atividade
+osteoblástica. Os osteoblastos depositam uma grande quantidade de
+osteoide, que não se calciͅ ca devido à insuͅ ciência de íons cálcio e
+fósforo. Consequentemente, o osteoide recém-formado, não calciͅ cado e
+fraco, gradualmente ocupa o lugar do osso mais antigo que está sendo
+reabsorvido.
+Tetania no raquitismo. Nos estágios iniciais do raquitismo, quase nunca
+ocorre tetania, pois as glândulas paratireoides continuamente estimulam
+a reabsorção osteoclástica do osso e, portanto, mantêm um nível quase
+normal de cálcio no líquido extracelular. No entanto, quando os ossosͅ
+nalmente chegam à exaustão de cálcio, o nível desse elemento pode cair
+rapidamente. À medida que o nível de cálcio no sangue cai abaixo de 7
+mg/d ℓ, os sinais usuais de tetania se desenvolvem, e a criança pode
+morrer por espasmo respiratório tetânico, a menos que o cálcio seja
+administrado por via intravenosa, o que alivia imediatamente a tetania.
+Tratamento do raquitismo. O tratamento do raquitismo envolve a
+suplementação adequada de cálcio e fósforo na dieta e, igualmente
+importante, a administração de grandes quantidades de vitamina D. Se a
+vitamina D não for administrada, apenas uma pequena quantidade de
+cálcio e fósforo será absorvida pelo intestino.
+Osteomalacia: “raquitismo do adulto”. Adultos raramente têm uma
+deͅ ciência dietética grave de vitamina D ou cálcio, porque grandes
+quantidades de cálcio não são necessárias para o crescimento ósseo, como
+é o caso das crianças. No entanto, deͅ ciências graves de vitamina D e de
+cálcio ocorrem, ocasionalmente, como resultado de esteatorreia (falha na
+absorção de gordura), porque a vitamina D é lipossolúvel, e o cálcio tende
+a formar sabões insolúveis com gordura; consequentemente, na
+esteatorreia, a vitamina D e o cálcio tendem a ser eliminados pelas fezes.
+
+--- [Pág. 3145] ---
+Nessas condições, o adulto pode apresentar uma absorção deͅ ciente de
+cálcio e fósforo, com possível ocorrência de raquitismo. A osteomalacia em
+adultos quase nunca avança para o estágio de tetania, mas muitas vezes
+pode ser uma causa de grave de deͅ ciência óssea.
+Osteomalacia e raquitismo causados por doença renal. O
+“raquitismo renal”, ou a osteodistroͅ a urêmica, é o tipo de osteomalacia
+que se origina de danos prolongados nos rins. A causa dessa condição
+consiste, principalmente, na falha dos rins daniͅ cados em formar 1,25-di-
+hidroxicolecalciferol, a forma ativa da vitamina D. Em pacientes cujos rins
+foram removidos ou destruídos e tratados com hemodiálise, o problema
+do raquitismo renal pode ser grave.
+Outro tipo de doença renal que leva ao raquitismo e à osteomalacia é
+representado pela hipofosfatemia congênita, resultando da reabsorção
+reduzida de fosfatos pelos túbulos renais. Esse tipo de raquitismo deve ser
+tratado com compostos à base de fósforo, e não com cálcio e vitamina D;
+por essa razão, esse quadro recebe o nome de raquitismo resistente à
+vitamina D.
+Osteoporose: matriz óssea diminuída
+A osteoporose é a mais comum de todas as osteopatias em adultos,
+principalmente na velhice. É diferente da osteomalacia e do raquitismo
+porque resulta da diminuição da matriz óssea orgânica, e não da
+deͅ ciência da calciͅ cação óssea. Nas pessoas com osteoporose, a
+atividade osteoblástica no osso costuma estar abaixo do normal, e,
+geralmente, menor do que o normal, e, consequentemente, a deposição
+de osteoide é reduzida. Ocasionalmente, no entanto, como ocorre no
+hiperparatireoidismo, a causa da diminuição óssea é o excesso de
+atividade osteoclástica.
+
+--- [Pág. 3146] ---
+As causas mais comuns da osteoporose são: (1) falta de estresse físico
+sobre os ossos em função de inatividade; (2) desnutrição em grau
+suͅ ciente, a ponto de impedir a formação da matriz proteica; (3)
+deͅ ciência de vitamina C, necessária para a secreção de substâncias
+intercelulares por todas as células, inclusive para a formação de osteoide
+pelos osteoblastos; (4) falta de secreção de estrogênio na pós-menopausa,
+já que esse hormônio reduz o número e a atividade dos osteoclastos; (5)
+idade avançada, com redução notável do hormônio de crescimento e de
+outros fatores de crescimento, além do fato de que muitas das funções
+anabólicas da proteína também se deterioram com a idade, então a
+matriz óssea não pode ser depositada adequadamente; e (6) síndrome de
+Cushing, pois as quantidades maciças de glicocorticoides, secretadas nessa
+doença, provocam a redução da deposição proteica por todo o organismo
+e o aumento do catabolismo proteico, além de terem o efeito especíͅ co de
+deprimir a atividade osteoblástica. Por isso, muitos distúrbios de
+deͅ ciência do metabolismo de proteínas podem causar osteoporose.
+FISIOLOGIA DOS DENTES
+Os dentes cortam, trituram e misturam o alimento a ser ingerido. Para
+executar essas funções, os maxilares têm músculos potentes, capazes de
+fornecer uma força oclusiva entre os dentes anteriores de 22 a 45 kgf e para
+os dentes posteriores, de 68 a 91 kgf. Além disso, os dentes superiores e os
+inferiores apresentam faces que se conectam, de forma que os dentes
+superiores se encaixam nos inferiores. Esse encaixe é chamado de oclusão e
+permite a apreensão e a trituração até mesmo de pequenas partículas de
+alimento entre as superfícies dentárias.
+FUNÇÃO DAS DIFERENTES PARTES DOS DENTES
+
+--- [Pág. 3147] ---
+A Figura 80.15 ilustra uma seção sagital de um dente, demonstrando suas
+principais partes funcionais: esmalte, dentina, cemento e polpa. O dente
+também pode ser dividido em coroa, que é a parte que se projeta da gengiva
+para a boca; e raiz, que é a porção que se encontra no osso alveolar dos
+maxilares. A depressão existente entre a coroa e a raiz, onde o dente é
+circundado pela gengiva, é chamada de colo.
+Esmalte. A superfície externa do dente é revestida por uma camada de
+esmalte que se forma antes da erupção dentária por células epiteliais
+especiais, denominadas ameloblastos. Uma vez que o dente tenha
+irrompido, não ocorre mais a formação de esmalte. O esmalte é composto
+por grandes e densos cristais de hidroxiapatita com carbonato, magnésio,
+sódio, potássio e outros íons adsorvidos e embebidos em uma delicada rede
+de fibras proteicas resistentes e quase insolúveis, que são semelhantes em
+características físicas (mas não quimicamente idênticas) à queratina do
+cabelo.
+
+--- [Pág. 3148] ---
+Figura 80.15 As partes funcionais de um dente.
+A estrutura cristalina dos sais torna o esmalte extremamente duro,
+muito mais do que a dentina. Além disso, a rede fibrosa proteica especial,
+embora constituída por apenas cerca de 1% da massa do esmalte, torna o
+esmalte resistente a ácidos, a enzimas e a outros agentes corrosivos, pois
+essa proteína é uma das proteínas conhecidas mais insolúveis e resistentes.
+Dentina. A principal parte do dente é composta pela dentina, que apresenta
+uma robusta estrutura óssea. A dentina é constituída principalmente por
+cristais de hidroxiapatita semelhantes aos do osso, mas muito mais densos.
+Esses cristais estão entremeados em uma forte rede de fibras colágenas.
+Assim, os principais constituintes da dentina são muito semelhantes aos do
+
+--- [Pág. 3149] ---
+osso. A principal diferença está em sua organização histológica, pois a
+dentina não contém osteoblastos, osteócitos, osteoclastos, ou espaços para
+vasos sanguíneos ou nervos. Em vez disso, a dentina é depositada e nutrida
+por uma camada de células chamadas de odontoblastos, que revestem sua
+superfície interna ao longo da parede da cavidade pulpar.
+Os sais de cálcio na dentina a tornam extremamente resistente às
+forças de compressão, enquanto as fibras de colágeno a tornam forte e
+resistente às forças tensionais, que podem ter origem quando os dentes são
+impactados por objetos sólidos.
+Cemento. O cemento é uma substância óssea secretada por células da
+membrana periodontal, que reveste o alvéolo dentário. Muitas fibras
+colágenas passam diretamente do osso dos maxilares, através da membrana
+periodontal, e então para o cemento. Essas fibras de colágeno e o cemento
+são responsáveis pela manutenção do dente no lugar. Quando os dentes são
+expostos à tensão excessiva, a camada de cemento torna-se mais espessa e
+mais forte. Além disso, o cemento aumenta em espessura e resistência com
+a idade, fazendo com que os dentes se tornem mais firmemente fixos nos
+maxilares a partir da idade adulta.
+Polpa. A cavidade pulpar de cada dente é preenchida pela polpa, que é
+composta por tecido conjuntivo com um abundante suprimento de fibras
+nervosas, vasos sanguíneos e linfáticos. As células que revestem a
+superfície da cavidade pulpar são os odontoblastos, que, durante os anos de
+formação do dente, formam a dentina, mas, ao mesmo tempo, invadem cada
+vez mais e mais a cavidade pulpar, tornando-a menor. Posteriormente, a
+dentina para de crescer, e o tamanho da cavidade pulpar permanece
+basicamente constante. No entanto, os odontoblastos ainda continuam
+viáveis e emitem projeções a pequenos túbulos dentinários, que penetram
+em toda a dentina; esses túbulos são importantes para a troca de cálcio,
+fósforo e outros minerais com a dentina.
+
+--- [Pág. 3150] ---
+Dentição. Os seres humanos e a maioria dos outros mamíferos
+desenvolvem dois conjuntos de dentes durante sua vida. Os primeiros
+dentes são chamados de dentes decíduos, ou dentes de leite, e são 20 em
+seres humanos. Eles irrompem entre o sétimo mês e o segundo ano de vida,
+e permanecem na cavidade oral dos 6 aos 13 anos. Após a perda de cada
+dente decíduo, um dente permanente o substitui, e mais 8 a 12 molares
+aparecem posteriormente nos maxilares, chegando ao número total de 28 a
+32 dentes permanentes, dependendo da existência dos quatro terceiros
+molares (dentes do siso), o que não ocorre em todas as pessoas.
+Formação dos dentes. A Figura 80.16 mostra a formação e a erupção
+dos dentes. A Figura 80.16 A mostra a invaginação do epitélio oral na
+lâmina dentária, seguida pelo desenvolvimento do órgão dentário. As
+células epiteliais superiores formam os ameloblastos, que constituem o
+esmalte da face externa do dente. As células epiteliais inferiores invaginam
+em direção ascendente à porção média do dente, compondo a cavidade
+pulpar e os odontoblastos secretores de dentina. Assim, o esmalte é formado
+na face externa do dente, enquanto a dentina é formada internamente, dando
+origem ao germe dentário, conforme mostrado na Figura 80.16 B.
+Erupção de dentes. Durante a primeira infância, os dentes começam a se
+projetar para fora do osso através do epitélio oral. A causa da “erupção” é
+desconhecida, embora a explicação mais provável seja que o crescimento da
+raiz do dente e do osso abaixo do dente progressivamente o empurre,
+levando à erupção.
+
+--- [Pág. 3151] ---
+Figura 80.16 A. Órgão dentário primordial. B. Desenvolvimento dentário. C.
+Dente em erupção.
+Desenvolvimento dos dentes permanentes. Durante a vida
+embrionária, o órgão dentário também se desenvolve na parte mais
+profunda da lâmina dentária para cada dente permanente que se formará
+depois que os dentes decíduos forem exfoliados. Os órgãos dentários
+lentamente formam os dentes permanentes durante os primeiros 6 a 20 anos
+
+--- [Pág. 3152] ---
+de vida. Quando cada dente permanente está totalmente formado, ele
+irrompe através do osso, de modo semelhante aos dentes decíduos. Ao fazer
+isso, ele corrói a raiz do dente decíduo e, finalmente, faz com que este se
+solte e caia. Logo após, o dente permanente irrompe para substituir o
+decíduo.
+Fatores metabólicos influenciam o desenvolvimento dos
+dentes. A taxa de desenvolvimento e a velocidade de erupção dos dentes
+podem ser aceleradas pelos hormônios da tireoide e de crescimento. Além
+disso, a deposição de sais na formação inicial dos dentes é afetada,
+consideravelmente, por vários fatores do metabolismo, como a
+disponibilidade de cálcio e fósforo na dieta, a quantidade de vitamina D
+presente e a secreção de PTH. Quando todos esses fatores permanecem
+normais, a dentina e o esmalte serão correspondentemente sadios, mas,
+quando deficientes, a calcificação dos dentes também pode ser defeituosa, e
+os dentes permanecerão anormais durante toda a vida.
+Troca de minerais nos dentes. Os sais dos dentes, como aqueles do
+osso, são compostos por hidroxiapatita com carbonatos adsorvidos e
+diversos cátions unidos por uma substância cristalina dura. Além disso,
+novos sais estão constantemente sendo depositados enquanto os sais antigos
+são absorvidos dos dentes, como ocorre no osso. A deposição e a absorção
+ocorrem principalmente na dentina e no cemento, e, de forma limitada, no
+esmalte. No esmalte, esses processos ocorrem principalmente por meio da
+difusão de minerais com a saliva, e não com os líquidos da cavidade pulpar.
+A taxa de absorção e deposição de minerais no cemento é quase
+equivalente à do osso maxilar adjacente, enquanto na dentina corresponde a
+apenas um terço da do osso. O cemento tem características quase idênticas
+àquelas do osso normal, incluindo a presença de osteoblastos e osteoclastos,
+enquanto a dentina não tem essas características, conforme explicado
+anteriormente. Essa diferença sem dúvida explica as diferentes taxas de
+troca de minerais.
+
+--- [Pág. 3153] ---
+Em resumo, a troca mineral contínua ocorre na dentina e no cemento
+dos dentes, embora o mecanismo dessa troca na dentina não esteja
+esclarecido. No entanto, o esmalte exibe trocas minerais extremamente
+lentas, por isso mantém a maior parte de seu complemento mineral original
+ao longo da vida.
+Anormalidades dentárias
+As duas patologias dentárias mais comuns são as cáries e a má oclusão. As
+cáries se referem à erosão dos dentes, enquanto a má oclusão corresponde
+à falha do encaixe dos dentes superiores nos inferiores.
+Cáries e papel das bactérias e dos carboidratos ingeridos. A cárie
+resulta da ação das bactérias nos dentes, sendo o agente bacteriano mais
+comum o Streptococcus mutans. O primeiro evento no desenvolvimento de
+cárie é o depósito de uma placa, uma película de produtos precipitados de
+saliva e alimento sobre os dentes. Grande quantidade de bactérias habita
+essa placa, estando prontamente disponíveis para causar cáries. Essas
+bactérias dependem, em grande escala, dos carboidratos para sua
+alimentação. Quando carboidratos estão disponíveis, os sistemas
+metabólicos das bactérias são fortemente ativados, proporcionando a sua
+multiplicação. Além disso, elas produzem ácidos (particularmente o ácido
+láctico) e enzimas proteolíticas. Os ácidos são os principais culpados pela
+indução das cáries, pois os sais de cálcio dos dentes são dissolvidos
+lentamente em um meio altamente ácido. Uma vez que os sais tenham
+sido absorvidos, a matriz orgânica restante é rapidamente digerida pelas
+enzimas proteolíticas.
+O esmalte dentário é a principal barreira primária ao
+desenvolvimento das cáries. O esmalte é muito mais resistente à
+desmineralização por ácidos do que a dentina, principalmente porque os
+
+--- [Pág. 3154] ---
+cristais de esmalte são densos, mas também porque cada cristal de
+esmalte é cerca de 200 vezes maior em volume que cada cristal da
+dentina. Uma vez que o processo carioso tenha passado do esmalte para a
+dentina, ele evolui com muito mais rapidez, devido ao alto grau de
+solubilidade dos sais de dentina.
+Em virtude de as bactérias responsáveis pela cárie dependerem dos
+carboidratos para sua nutrição, frequentemente tem sido ensinado que o
+consumo de dieta rica em carboidratos levará ao desenvolvimento
+excessivo de cáries. Contudo, não é a quantidade de carboidrato ingerido,
+mas a frequência de seu consumo que é importante. Se os carboidratos
+forem ingeridos em pequena quantidade ao longo do dia, como na forma
+de doces, as bactérias permanecem abastecidas com seu substrato
+metabólico preferencial, por muitas horas do dia, aumentando
+intensamente o desenvolvimento das cáries.
+Papel do ͆ úor na prevenção da cárie. Os dentes formados em crianças
+que bebem água que contenha pequenas quantidades de ͆
+úor
+desenvolvem esmaltes mais resistentes à cárie do que o esmalte em
+crianças que bebem água não ͆ uoretada. O ͆ úor não torna o esmalte
+mais duro do que o normal, mas os íons ͆ úor substituem muitos dos íons
+hidroxila nos cristais de hidroxiapatita, que, por sua vez, tornam o esmalte
+muitas vezes menos solúvel. O ͆ úor também pode ser tóxico para as
+bactérias. Finalmente, quando pequenas cavidades se desenvolvem no
+esmalte, acredita-se que o ͆ úor promova a deposição de fosfato de cálcio
+para “curar” a superfície do esmalte. Independentemente dos meios
+exatos pelo qual o ͆ úor protege os dentes, sabe-se que pequenas
+quantidades de ͆ úor depositadas no esmalte os tornam cerca de três
+vezes mais resistentes à cárie do que os dentes não expostos ao ͆ úor.
+
+--- [Pág. 3155] ---
+Má oclusão. A má oclusão geralmente é causada por anormalidade
+hereditária, que faz com que os dentes de um dos maxilares cresçam em
+uma posição anormal. Na má oclusão, os dentes não se encaixam
+corretamente, e, portanto, não podem executar sua ação normal de
+trituração e de corte do alimento de forma adequada. Ocasionalmente, a
+má oclusão também resulta do deslocamento anormal da mandíbula em
+relação à maxila, causando efeitos indesejáveis, como dor na articulação
+temporomandibular e desgaste dos dentes.
+Em geral, o ortodontista pode corrigir a má oclusão pela aplicação de
+força suave e prolongada contra os dentes, com a utilização de aparelhos
+ortodônticos apropriados. Essa força suave provoca a reabsorção do osso
+alveolar sobre a face dentária de compressão, e deposição de novo osso no
+lado tensional do dente. Dessa forma, o dente move-se gradualmente
+para uma nova posição, conforme direcionado pela pressão aplicada.
+Bibliografia
+Bilezikian JP, Bandeira L, Khan A, Cusano NE: Hyperparathyroidism. Lancet
+391:168, 2018.
+Chande S, Bergwitz C: Role of phosphate sensing in bone and mineral
+metabolism. Nat Rev Endocrinol 14:637, 2018.
+Christakos S, Dhawan P, Verstuyf A, et al: Vitamin D: metabolism, molecular
+mechanism of action, and pleiotropic effects. Physiol Rev 96:365, 2016.
+Compston JE, McClung MR, Leslie WD: Osteoporosis. Lancet 393:364, 2019.
+Elefteriou F: Impact of the autonomic nervous system on the skeleton. Physiol Rev
+98:1083, 2018.
+Gafni RI, Collins MT: Hypoparathyroidism. N Engl J Med 380:1738, 2019.
+Hannan FM, Kallay E, Chang W, et al: The calcium-sensing receptor in physiology
+and in calcitropic and noncalcitropic diseases. Nat Rev Endocrinol 15:33, 2018.
+Hernando N, Wagner CA: Mechanisms and regulation of intestinal phosphate
+absorption. Compr Physiol 8:1065, 2018.
+
+--- [Pág. 3156] ---
+Imai Y, Youn MY, Inoue K, et al: Nuclear receptors in bone physiology and
+diseases. Physiol Rev 93:481, 2013.
+Insogna KL: Primary hyperparathyroidism. N Engl J Med 379:1050, 2018
+Khairallah P, Nickolas TL: Management of osteoporosis in CKD. Clin J Am Soc
+Nephrol 13:962, 2018.
+Khosla S, Farr JN, Kirkland JL: Inhibiting cellular senescence: a new therapeutic
+paradigm for age-related osteoporosis. J Clin Endocrinol Metab 103:1282, 2018.
+Khundmiri SJ, Murray RD, Lederer E: PTH and vitamin D. Compr Physiol 6:561,
+2016.
+Lacruz RS, Habelitz S, Wright JT, Paine ML: Dental enamel formation and
+implications for oral health and disease. Physiol Rev 97:939, 2017.
+Levi M, Gratton E, Forster IC, et al: Mechanisms of phosphate transport. Nat Rev
+Nephrol 15:482, 2019.
+Moe SM: Calcium homeostasis in health and in kidney disease. Compr Physiol
+6:1781, 2016.
+Naot D, Musson DS, Cornish J: The activity of peptides of the calcitonin family in
+bone. Physiol Rev 99:781, 2019.
+Pagnotti GM, Styner M, Uzer G, et al: Combating osteoporosis and obesity with
+exercise: leveraging cell mechanosensitivity. Nat Rev Endocrinol 15:339, 2019.
+Walker MD, Silverberg SJ: Primary hyperparathyroidism. Nat Rev Endocrinol
+14:115, 2018.
+Zaidi M, Yuen T, Sun L, Rosen CJ: Regulation of skeletal homeostasis. Endocr
+Rev 39:701, 2018.

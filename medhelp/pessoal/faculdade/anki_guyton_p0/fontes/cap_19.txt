@@ -1,0 +1,1359 @@
+--- [Pág. 716] ---
+Além dos mecanismos de ação rápida para a regulação da pressão arterial
+discutidos no Capítulo 18, o organismo também apresenta potentes
+mecanismos para regular a pressão arterial semana após semana, mês após
+mês. Esse controle a longo prazo da pressão arterial está intimamente
+vinculado à homeostase do volume de líquido corporal, que é determinada
+pelo equilíbrio entre a ingestão e a eliminação de líquidos. Para a
+sobrevivência a longo prazo, a ingestão e a eliminação de líquidos devem ser
+precisamente balanceadas, uma tarefa que é realizada por múltiplos controles
+nervosos e hormonais e por sistemas de controle local nos rins, que regulam
+a excreção de sal e água. Neste capítulo, discutiremos os mecanismos que
+desempenham um papel importante na regulação da pressão arterial a longo
+prazo.
+SISTEMA RIM-VOLUME PLASMÁTICO PARA O CONTROLE
+DA PRESSÃO ARTERIAL
+O sistema rim-volume plasmático para controle da pressão arterial atua
+lenta, mas vigorosamente, da seguinte maneira: se o volume de sangue
+(volume plasmático) aumentar e a capacitância vascular não for alterada, a
+pressão arterial também aumentará. O aumento da pressão, por sua vez, faz
+
+--- [Pág. 717] ---
+com que os rins excretem o excesso de volume, retornando a pressão ao
+valor normal.
+Na história filogenética do desenvolvimento animal, esse sistema rim-
+volume para controle de pressão é primitivo. É totalmente operacional em
+um dos pseudovertebrados mais primitivos, o peixe mixina (feiticeira ou
+peixe-bruxa). Esse animal tem pressão arterial baixa, de apenas 8 a 14
+mmHg, e essa pressão aumenta quase que diretamente na proporção de seu
+volume de sangue. A mixina ingere continuamente a água do mar, que é
+absorvida pelo sangue, aumentando o volume plasmático e a pressão arterial.
+No entanto, quando a pressão aumenta muito, o rim excreta o excesso de
+volume na urina e alivia a pressão. Em baixa pressão, o rim excreta menos
+líquido do que o ingerido. Portanto, como a mixina continua a beber, o
+volume do líquido extracelular, o volume do sangue e a pressão aumentam
+novamente para níveis mais elevados.
+Esse mecanismo primitivo de controle de pressão sobreviveu ao longo
+dos tempos, mas com a adição de múltiplos sistemas nervosos, hormonais e
+sistemas locais de controle, que também contribuem para a regulação da
+excreção de sal e água. Nos seres humanos, o débito urinário de água e sal é
+tão sensível – se não mais – às mudanças de pressão quanto na mixina. De
+fato, um aumento na pressão arterial de apenas alguns milímetros de Hg
+pode dobrar o débito renal de água, um fenômeno chamado diurese por
+pressão, bem como dobrar a eliminação de sal, chamada natriurese por
+pressão.
+Nos seres humanos, assim como no peixe-bruxa, o sistema rim-volume
+para o controle da pressão arterial é um mecanismo fundamental para o
+controle da pressão arterial a longo prazo. No entanto, durante os estágios
+evolucionários, ocorreram vários aperfeiçoamentos para tornar o controle
+desse sistema muito mais preciso. Uma melhoria especialmente importante,
+que será discutida mais adiante, foi a adição do mecanismo renina-
+angiotensina.
+
+--- [Pág. 718] ---
+QUANTIFICAÇÃO DA DIURESE POR PRESSÃO
+COMO BASE PARA O CONTROLE DA PRESSÃO
+ARTERIAL
+A Figura 19.1 mostra o efeito médio aproximado de diferentes níveis de
+pressão arterial sobre o débito renal de sal e água por um rim isolado,
+demonstrando um aumento acentuado na produção de urina à medida que a
+pressão aumenta. Esse aumento do débito urinário é o fenômeno conhecido
+como diurese por pressão. A curva nessa figura é chamada de curva de
+débito urinário renal ou curva da função renal. Nos seres humanos, com
+uma pressão arterial de 50 mmHg, o débito urinário é essencialmente zero. A
+100 mmHg, é normal e, a 200 mmHg, é 4 a 6 vezes o valor normal. Além
+disso, a elevação da pressão arterial não apenas aumenta o volume do débito
+urinário, mas também causa um aumento aproximadamente igual na
+eliminação de sódio, que é o fenômeno conhecido como natriurese por
+pressão.
+Experimento que demonstra o sistema rim-volume para controle
+de pressão arterial. A Figura 19.2 mostra o resultado de um experimento
+com cães em que todos os mecanismos de reflexo nervoso para o controle da
+pressão arterial foram bloqueados pela primeira vez. Então, a pressão arterial
+foi subitamente elevada pela infusão de cerca de 400 mℓ de sangue por via
+intravenosa. Observe o rápido aumento no débito cardíaco para cerca do
+dobro do normal e o aumento na pressão arterial média para 205 mmHg, 115
+mmHg acima do nível de repouso. A curva do meio mostra o efeito dessa
+elevação da pressão arterial sobre o débito urinário, que aumentou 12 vezes.
+Juntamente com essa enorme perda de líquido pela urina, tanto o débito
+cardíaco quanto a pressão arterial voltaram ao normal durante a hora
+seguinte. Assim, é possível perceber que os rins têm uma capacidade
+extrema de eliminar o excesso de volume de líquidos do corpo em resposta à
+alta pressão arterial e, ao fazê-lo, permitem o retorno da pressão arterial ao
+normal.
+
+--- [Pág. 719] ---
+Figura 19.1 Curva típica de pressão arterial-débito urinário renal medida em um
+rim isolado perfundido, mostrando diurese por pressão quando a pressão arterial
+se eleva acima do normal (ponto A) para aproximadamente 150 mmHg (ponto B).
+O ponto de equilíbrio A descreve o nível em que a pressão arterial será regulada
+se a ingestão não for alterada. (Observe que a pequena porção da ingestão total
+de sal e água que é perdida por vias não renais é ignorada nesta e em outras
+figuras semelhantes neste capítulo.)
+O mecanismo rim-volume fornece ganho quase infinito por
+feedback para controle de pressão arterial a longo prazo. A
+Figura 19.1 mostra a seguinte relação: (1) a curva de débito renal para água
+e sal em resposta ao aumento da pressão arterial; e (2) a linha que representa
+a ingestão total de água e sal. Por um longo período, o débito de água e sal
+deve ser igual à ingestão. Além disso, o único ponto no gráfico da Figura
+19.1 em que o débito é igual ao consumo é na interseção das duas curvas, no
+chamado ponto de equilíbrio (ponto A). Vejamos o que acontece se a pressão
+arterial subir ou ficar abaixo do ponto de equilíbrio.
+Primeiro, suponha que a pressão arterial suba para 150 mmHg (ponto
+B). Nesse nível, o débito renal de água e sal é quase três vezes maior do que
+
+--- [Pág. 720] ---
+a ingestão. Portanto, o corpo perde líquido, o volume plasmático diminui e a
+pressão arterial diminui. Além disso, esse equilíbrio negativo de líquido não
+será interrompido até que a pressão diminua exatamente até o nível de
+equilíbrio. Mesmo quando a pressão arterial é apenas alguns mmHg maior
+do que o nível de equilíbrio, a perda de água e sal ainda é maior do que a
+ingestão, de modo que a pressão continua a cair nos últimos mmHg, até que
+a pressão finalmente retorne ao ponto de equilíbrio.
+Figura 19.2 Aumentos no débito cardíaco, débito urinário e pressão arterial
+causados pelo aumento de volume plasmático em cães cujos mecanismos
+nervosos de controle da pressão foram bloqueados. Esta figura mostra o retorno
+
+--- [Pág. 721] ---
+1.
+2.
+da pressão arterial ao normal após cerca de 1 hora de perda de líquido pela urina.
+(Cortesia do Dr. William Dobbs.)
+Se a pressão arterial estiver abaixo do ponto de equilíbrio, a ingestão de
+água e sal será maior do que a eliminação. Portanto, o volume de líquido
+corporal aumenta, o volume plasmático aumenta e a pressão arterial sobe até
+que retorne ao ponto de equilíbrio. Esse retorno constante da pressão
+arterial ao ponto de equilíbrio é conhecido como o princípio de ganho
+quase infinito por feedback para o controle da pressão arterial pelo
+mecanismo rim-volume.
+Dois determinantes do nível de pressão arterial a longo prazo.
+Na Figura 19.1, também se pode observar que dois fatores básicos a longo
+prazo determinam o nível de pressão arterial a longo prazo. Contanto que as
+duas curvas que representam o débito renal de sal e água e a ingestão de sal e
+água permaneçam exatamente como são mostradas na Figura 19.1, o nível
+médio de pressão arterial acabará se reajustando para 100 mmHg, que é o
+nível de pressão representado pelo ponto de equilíbrio desta figura. Além
+disso, existem apenas duas maneiras pelas quais a pressão desse ponto de
+equilíbrio pode ser alterada a partir do nível de 100 mmHg. A primeira é
+pelo deslocamento do nível de pressão da curva de débito renal para sal e
+água, e a outra é pela modificação do nível da curva de ingestão de água e
+sal. Portanto, expresso de forma simples, os dois determinantes primários do
+nível de pressão arterial a longo prazo estão a seguir.
+O grau de deslocamento da curva de pressão de débito renal para água e
+sal.
+O nível de ingestão de água e sal.
+O modo de operação desses dois determinantes do controle da pressão
+arterial é demonstrado na Figura 19.3. Na Figura 19.3 A, uma
+anormalidade nos rins fez com que a curva de débito renal se deslocasse 50
+mmHg na direção de pressão alta (para a direita). Observe que o ponto de
+
+--- [Pág. 722] ---
+equilíbrio também se deslocou 50 mmHg acima do normal. Portanto, pode-
+se afirmar que se a curva de débito renal se deslocar para um novo nível de
+pressão, a pressão arterial alcançará esse novo nível de pressão em poucos
+dias.
+A Figura 19.3 B mostra como uma mudança no nível de ingestão de sal
+e água também pode alterar a pressão arterial. Nesse caso, o nível de
+ingestão quadruplicou e o ponto de equilíbrio se deslocou para um nível de
+pressão de 160 mmHg, 60 mmHg acima do nível normal. Por outro lado,
+uma diminuição no nível de ingestão reduziria a pressão arterial.
+Assim, é impossível alterar o nível médio de pressão arterial a longo
+prazo para um novo valor sem alterar um ou os dois determinantes básicos
+do nível da pressão arterial a longo prazo, (1) o nível de ingestão de sal e
+água ou (2) o grau de desvio da curva de função renal ao longo do eixo de
+pressão. No entanto, se qualquer um deles for alterado, verificar-se-á que a
+pressão arterial é posteriormente regulada para um novo nível de pressão, a
+pressão arterial indicada pela interseção das duas novas curvas.
+
+--- [Pág. 723] ---
+Figura 19.3 Duas maneiras pelas quais a pressão arterial pode ser elevada. A.
+Deslocando a curva de débito renal para a direita, em direção a um nível de
+pressão mais alto. B. Aumentando o nível de ingestão de sal e água.
+Na maioria das pessoas, entretanto, a curva da função renal é muito
+mais íngreme do que a mostrada na Figura 19.3, e as mudanças na ingestão
+de sal têm apenas um efeito discreto sobre a pressão arterial, como será
+discutido na próxima seção.
+A curva de débito renal crônico é muito mais íngreme do que a
+curva aguda. Uma característica importante da natriurese por pressão (e
+da diurese por pressão) é que mudanças crônicas na pressão arterial, com
+
+--- [Pág. 724] ---
+duração de dias ou meses, têm um efeito muito maior no débito renal de sal e
+água do que o observado durante mudanças agudas na pressão (ver Figura
+19.4). Assim, quando os rins estão funcionando normalmente, a curva
+crônica de débito renal é muito mais íngreme do que a curva aguda.
+Os poderosos efeitos dos aumentos crônicos da pressão arterial sobre o
+débito urinário ocorrem porque o aumento da pressão tem não apenas os
+efeitos hemodinâmicos diretos sobre o rim para aumentar a excreção, mas
+também tem efeitos indiretos mediados por alterações nervosas e hormonais
+que se desenvolvem quando a pressão arterial é aumentada. Por exemplo, o
+aumento da pressão arterial diminui a atividade do sistema nervoso
+simpático, em parte por meio dos mecanismos reflexos dos barorreceptores
+discutidos no Capítulo 18, mas também pela redução na produção de vários
+hormônios, como angiotensina II e aldosterona, que tendem a reduzir a
+excreção de sal e água pelos rins. A atividade reduzida desses sistemas
+antinatriuréticos, portanto, amplifica a efetividade da natriurese e da diurese
+por pressão para aumentar a excreção de sal e água durante elevações
+crônicas da pressão arterial (ver Capítulos 28 e 30 para maiores detalhes).
+Figura 19.4 Curvas de débito renal agudas e crônicas. Em condições estáveis, o
+débito renal de sal e água é igual à ingestão. A e B representam os pontos de
+equilíbrio para a regulação a longo prazo da pressão arterial, quando a ingestão
+
+--- [Pág. 725] ---
+de sal é normal ou seis vezes o normal, respectivamente. Por causa da inclinação
+da curva de débito renal crônico, o aumento da ingestão de sal normalmente
+causa apenas pequenas alterações na pressão arterial. Em pessoas com
+insuficiência renal, a inclinação da curva de débito renal pode diminuir,
+semelhante à curva aguda, resultando em aumento da sensibilidade da pressão
+arterial às alterações na ingestão de sal.
+Por outro lado, quando a pressão arterial é reduzida, o sistema nervoso
+simpático é ativado e aumenta a produção de hormônios antinatriuréticos,
+somando-se aos efeitos diretos da redução da pressão para diminuir o débito
+renal de sal e água. Essa combinação de efeitos diretos da pressão sobre os
+rins com efeitos indiretos sobre o sistema nervoso simpático e vários
+sistemas hormonais tornam a natriurese e a diurese por pressão fatores
+extremamente potentes para o controle a longo prazo da pressão arterial e do
+volume de líquidos corporais.
+A importância da influência nervosa e hormonal na natriurese por
+pressão fica especialmente evidente durante alterações crônicas na ingestão
+de sódio. Se os rins e os mecanismos nervosos e hormonais estiverem
+funcionando normalmente, aumentos crônicos de até seis vezes na ingestão
+de sal e água geralmente estão associados a pouco efeito sobre a pressão
+arterial. Observe que o ponto B de equilíbrio da pressão arterial na curva é
+quase o mesmo que o ponto A, o ponto de equilíbrio na ingestão normal de
+sal. Por outro lado, reduções de até um sexto na ingestão de sal e água
+geralmente têm pouco efeito sobre a pressão arterial. Assim, dizem que
+muitas pessoas são insensíveis ao sal porque mesmo grandes variações na
+ingestão de sal não alteram a pressão arterial mais do que alguns mmHg.
+Pessoas com lesão renal ou secreção excessiva de hormônios
+antinatriuréticos, como angiotensina II ou aldosterona, no entanto, podem ser
+sensíveis ao sal, com uma curva de débito renal atenuada, semelhante à
+curva aguda mostrada na Figura 19.4. Nesses casos, mesmo aumentos
+moderados na ingestão de sal podem causar uma elevação significativa da
+pressão arterial.
+
+--- [Pág. 726] ---
+Alguns dos fatores que tornam a pressão arterial sensível ao sal incluem
+perda de néfrons funcionais, decorrente da lesão renal, e produção excessiva
+de hormônios antinatriuréticos, como angiotensina II ou aldosterona. Por
+exemplo, a redução cirúrgica de massa renal ou uma lesão renal devida a
+hipertensão, diabetes ou várias outras patologias renais fazem com que a
+pressão arterial seja mais sensível às mudanças na ingestão de sal. Nesses
+casos, são necessários aumentos maiores do que o normal na pressão arterial
+para aumentar o débito renal o suficiente para manter um equilíbrio entre a
+ingestão e a eliminação de sal e água.
+Existem evidências de que a alta ingestão de sal a longo prazo, com
+duração de anos, pode realmente causar danos aos rins e, eventualmente,
+tornar a pressão arterial mais sensível ao sal. A sensibilidade da pressão
+arterial ao sal em pacientes com hipertensão será discutida posteriormente
+neste capítulo.
+Incapacidade da resistência vascular periférica total aumentada em
+elevar o nível de pressão arterial a longo prazo, se a ingestão de
+líquidos e a função renal não se alterarem
+Relembrando a equação básica da pressão arterial – a pressão arterial é igual
+ao débito cardíaco vezes a resistência vascular periférica total – fica claro
+que um aumento na resistência vascular periférica total deve elevar a pressão
+arterial. De fato, quando a resistência vascular periférica total aumenta
+agudamente, a pressão arterial aumenta imediatamente. No entanto, se os
+rins continuarem a funcionar normalmente, o aumento agudo da pressão
+arterial geralmente não é sustentado. Em vez disso, a pressão arterial retorna
+ao normal em cerca de 1 ou 2 dias. Por quê?
+A razão para esse fenômeno é que o aumento da resistência vascular em
+todas as outras partes do corpo, exceto nos rins, não altera o ponto de
+equilíbrio para o controle da pressão arterial que é ditado pelos rins (ver
+Figuras 19.1 e 19.3).
+
+--- [Pág. 727] ---
+Em vez disso, os rins começam a responder imediatamente à elevação
+da pressão arterial, provocando diurese por pressão e natriurese por pressão.
+Em poucas horas, grandes quantidades de sal e água são eliminadas do
+corpo; esse processo continua até que a pressão arterial retorne ao nível de
+pressão de equilíbrio. Nesse ponto, a pressão arterial está normalizada e o
+volume de líquido extracelular e o volume de sangue diminuem para níveis
+abaixo do normal.
+A Figura 19.5 mostra os débitos cardíacos e pressões arteriais
+aproximados em diferentes condições clínicas, nas quais a resistência
+vascular periférica total a longo prazo é muito menor ou muito maior do
+que o normal, mas a excreção renal de sal e água é normal. Observe que, em
+todas essas diferentes condições clínicas, a pressão arterial também está
+normal.
+Figura 19.5 Relações entre a resistência vascular periférica total e os níveis a
+longo prazo da pressão arterial e do débito cardíaco em diferentes anormalidades
+
+--- [Pág. 728] ---
+clínicas. Nessas condições, os rins funcionavam normalmente. Observe que a
+alteração da resistência vascular periférica total por todo o organismo causou
+alterações iguais e opostas no débito cardíaco, mas, em todos os casos, não teve
+efeito sobre a pressão arterial. AV, arteriovenoso. (Modificada de Guyton AC:
+Arterial Pressure and Hypertension. Philadelphia: WB Saunders, 1980.)
+Uma palavra de cautela é necessária neste ponto de nossa discussão.
+Muitas vezes, quando a resistência vascular periférica total aumenta, a
+resistência vascular intrarrenal aumenta simultaneamente, o que altera a
+função renal e pode causar hipertensão, deslocando a curva da função renal
+para um nível de pressão mais alto, como mostrado na Figura 19.3 A.
+Veremos um exemplo desse mecanismo posteriormente neste capítulo,
+quando discutirmos a hipertensão causada por mecanismos vasoconstritores.
+No entanto, o responsável é o aumento da resistência renal, e não o aumento
+da resistência vascular periférica total – uma distinção importante.
+O aumento do volume de líquido pode elevar a pressão arterial por
+aumentar o débito cardíaco ou a resistência vascular periférica total
+O mecanismo geral pelo qual o aumento do volume de líquido extracelular
+pode elevar a pressão arterial, se a capacidade vascular não for aumentada
+simultaneamente, é mostrado na Figura 19.6. A sequência de eventos é a
+seguinte: (1) aumento do volume de líquido extracelular, que (2) aumenta o
+volume plasmático, que (3) aumenta a pressão média de enchimento
+circulatória, que (4) aumenta o retorno venoso de sangue ao coração, que (5)
+aumenta o débito cardíaco, que (6) aumenta a pressão arterial. A pressão
+arterial elevada, por sua vez, aumenta a excreção renal de sal e água e pode
+fazer retornar quase ao normal o volume de líquido extracelular, se a função
+renal estiver normal e a capacidade vascular estiver inalterada.
+
+--- [Pág. 729] ---
+Figura 19.6 Etapas sequenciais pelas quais o aumento do volume de líquido
+extracelular aumenta a pressão arterial. Observe especialmente que o aumento
+do débito cardíaco tem um efeito direto para aumentar a pressão arterial e um
+efeito indireto, aumentando primeiro a resistência vascular periférica total.
+Observe, neste caso especialmente, as duas maneiras pelas quais um
+aumento no débito cardíaco pode aumentar a pressão arterial. Uma delas é o
+efeito direto do aumento do débito cardíaco para aumentar a pressão e o
+outro é um efeito indireto para aumentar a resistência vascular periférica
+
+--- [Pág. 730] ---
+total por meio da autorregulação do fluxo sanguíneo. O segundo efeito será
+explicado a seguir.
+Voltando ao Capítulo 17, lembraremos que, sempre que uma quantidade
+excessiva de sangue flui através de um tecido, a vasculatura tecidual local se
+contrai e reduz o fluxo sanguíneo de volta ao normal. Esse fenômeno é
+chamado de autorregulação, que significa simplesmente a regulação do
+fluxo sanguíneo pelo próprio tecido. Quando o volume plasmático
+aumentado eleva o débito cardíaco, o fluxo sanguíneo tende a aumentar em
+todos os tecidos do corpo; se o aumento do fluxo sanguíneo excede as
+necessidades metabólicas dos tecidos, os mecanismos de autorregulação
+contraem os vasos sanguíneos de todo o corpo, o que, por sua vez, aumenta a
+resistência vascular periférica total.
+Finalmente, como a pressão arterial é igual ao débito cardíaco vezes a
+resistência vascular periférica total, o aumento secundário na resistência
+vascular periférica total que resulta do mecanismo de autorregulação ajuda a
+elevar a pressão arterial. Por exemplo, um aumento de apenas 5 a 10% no
+débito cardíaco pode elevar a pressão arterial do valor médio normal de 100
+mmHg para 150 mmHg quando acompanhado por um aumento na
+resistência vascular periférica total devido à autorregulação do fluxo
+sanguíneo do tecido ou outros fatores que causam vasoconstrição. O discreto
+aumento do débito cardíaco geralmente não é mensurável.
+Importância do sal (NaCl) no mecanismo rim-volume na regulação da
+pressão arterial
+Embora as discussões até aqui tenham enfatizado a importância do volume
+na regulação da pressão arterial, estudos experimentais mostraram que um
+aumento na ingestão de sal tem maior probabilidade de elevar a pressão
+arterial, especialmente em pessoas que são sensíveis ao sal, do que um
+aumento na ingestão de água. O motivo é que a água pura é normalmente
+excretada pelos rins quase tão rapidamente quanto é ingerida, mas o sal não
+
+--- [Pág. 731] ---
+1.
+2.
+é eliminado tão facilmente. À medida que o sal se acumula no corpo,
+também aumenta indiretamente o volume do líquido extracelular por dois
+motivos básicos:
+Embora uma quantidade adicional de sódio possa ser armazenada nos
+tecidos quando o sal se acumula no corpo, o excesso de sal no líquido
+extracelular aumenta a osmolaridade do líquido. O aumento da
+osmolaridade estimula o centro da sede no cérebro, fazendo com que a
+pessoa beba mais água para fazer voltar ao normal a concentração
+extracelular de sal e aumentando o volume de líquido extracelular.
+O aumento da osmolaridade causado pelo excesso de sal no líquido
+extracelular também estimula o mecanismo de secreção hipotálamo-
+hipófise posterior a secretar maiores quantidades de hormônio
+antidiurético (ver Capítulo 29). O hormônio antidiurético faz com que
+os rins reabsorvam quantidades muito maiores de água do líquido
+tubular renal, diminuindo, assim, o volume excretado pela urina, mas
+aumentando o volume de líquido extracelular.
+Desse modo, a quantidade de sal que se acumula no corpo é um
+importante determinante do volume de líquido extracelular. Aumentos
+relativamente pequenos no líquido extracelular e no volume plasmático
+muitas vezes podem aumentar a pressão arterial substancialmente.
+Entretanto, isso só acontece se o acúmulo de sal levar a um aumento do
+volume 
+plasmático, 
+e 
+se 
+a 
+capacidade 
+vascular 
+não 
+aumentar
+simultaneamente. Como discutido anteriormente, aumentar a ingestão de sal
+quando não existe comprometimento da função renal ou produção excessiva
+de hormônios antinatriuréticos, em geral, não aumenta muito a pressão
+arterial, porque os rins eliminam rapidamente o excesso de sal, e o volume
+plasmático dificilmente é alterado.
+
+--- [Pág. 732] ---
+1.
+2.
+3.
+HIPERTENSÃO CRÔNICA (PRESSÃO SANGUÍNEA
+ELEVADA) CAUSADA PELO COMPROMETIMENTO
+DA FUNÇÃO RENAL
+Quando se diz que uma pessoa tem hipertensão crônica (ou pressão alta),
+isso significa que sua pressão arterial média é maior do que o limite
+superior da medida aceita como normal. Uma pressão arterial média superior
+a 110 mmHg (o valor normal é ≈90 mmHg) é considerada hipertensão. (Esse
+nível de pressão média ocorre quando a pressão arterial diastólica é maior
+que ≈90 mmHg e a pressão sistólica é maior que ≈135 mmHg.) Em pessoas
+com hipertensão grave, a pressão arterial média pode aumentar para 150 a
+170 mmHg, com a pressão diastólica tão alta quanto 130 mmHg e pressão
+sistólica ocasionalmente tão alta quanto 250 mmHg.
+Mesmo uma elevação moderada da pressão arterial resulta na redução
+da expectativa de vida. Com pressões extremamente altas – pressões arteriais
+médias 50% ou mais acima do normal – a expectativa de vida é de poucos
+anos, a menos que a pessoa seja tratada adequadamente. Os efeitos letais da
+hipertensão são causados principalmente de três maneiras:
+A carga de trabalho excessiva do coração leva a insuficiência cardíaca
+precoce e doença coronariana, muitas vezes causando a morte como
+resultado de um ataque cardíaco.
+A alta pressão frequentemente danifica um grande vaso sanguíneo no
+cérebro, seguido pela morte de grande parte do tecido cerebral; essa
+ocorrência é chamada de infarto cerebral. Clinicamente, é denominada
+acidente vascular cerebral (AVC). Dependendo de que parte do cérebro
+está envolvida, um AVC pode ser fatal ou causar paralisia, demência,
+cegueira e vários outros distúrbios cerebrais graves.
+A alta pressão quase sempre causa lesões nos rins, produzindo muitas
+áreas de destruição do tecido renal e, eventualmente, insuficiência
+renal, uremia e morte.
+
+--- [Pág. 733] ---
+As lições aprendidas com o tipo de hipertensão denominada
+hipertensão por sobrecarga de volume foram cruciais para a compreensão do
+papel do mecanismo rim-volume na regulação da pressão arterial.
+Hipertensão por sobrecarga de volume significa que a hipertensão é causada
+pelo acúmulo excessivo de líquido extracelular no corpo, como nos
+exemplos a seguir.
+Figura 19.7 Efeito médio sobre a pressão arterial ao ingerir soro fisiológico (NaCl
+a 0,9%) em vez de água, em cães com 70% do tecido renal removido. (Modificada
+de Langston JB, Guyton AC, Douglas BH et al.: Effect of changes in salt intake on
+arterial pressure and renal function in partially nephrectomized dogs. Circ Res
+12:508, 1963.)
+Hipertensão experimental por sobrecarga de volume causada
+pela redução da massa renal e pelo aumento na ingestão de sal.
+A Figura 19.7 mostra um experimento típico que demonstra a hipertensão
+por sobrecarga de volume em um grupo de cães com 70% de sua massa renal
+
+--- [Pág. 734] ---
+removida. No primeiro ponto circulado da curva, os dois polos de um dos
+rins foram retirados e, no segundo ponto circulado, todo o rim oposto foi
+retirado, deixando os animais com apenas 30% de sua massa renal normal.
+Observe que a remoção dessa quantidade de massa renal aumentou a pressão
+arterial, em média, apenas 6 mmHg. Em seguida, os cães receberam uma
+solução salina para beber, em vez de água. Como a solução salina não
+consegue matar a sede, os cães beberam duas a quatro vezes o volume que
+beberiam de água pura e, em poucos dias, sua pressão média arterial subiu
+para cerca de 40 mmHg acima do normal. Após 2 semanas, os cães
+receberam água pura novamente, em vez de solução salina; a pressão voltou
+ao normal em 2 dias. Por fim, na conclusão do experimento, os cães
+receberam novamente uma solução salina e, dessa vez, a pressão subiu muito
+mais rapidamente, demonstrando outra vez a hipertensão por sobrecarga de
+volume.
+Se considerarmos novamente os determinantes básicos da regulação da
+pressão arterial a longo prazo, podemos entender por que ocorreu
+hipertensão no experimento de sobrecarga de volume ilustrado na Figura
+19.7. Primeiro, a redução da massa renal para 30% do normal reduziu muito
+a capacidade dos rins de excretar sal e água. Assim, houve o acúmulo de sal
+e água no corpo que, em poucos dias, elevaram a pressão arterial até o ponto
+de excretar o excesso de sal e água ingeridos.
+Alterações sequenciais na função circulatória durante o
+desenvolvimento de hipertensão por sobrecarga de volume. É
+especialmente instrutivo estudar as alterações sequenciais na função
+circulatória durante o desenvolvimento progressivo da hipertensão por
+sobrecarga de volume (ver Figura 19.8). Cerca de 1 semana antes do ponto
+marcado como dia “0”, a massa renal já havia diminuído para apenas 30%
+do normal. Então, nesse ponto, a ingestão de sal e água foi aumentada para
+cerca de seis vezes o normal e mantida alta a partir de então. O efeito agudo
+foi aumentar o volume do líquido extracelular, o volume plasmático e o
+débito cardíaco para 20 a 40% acima do normal. Simultaneamente, a pressão
+
+--- [Pág. 735] ---
+arterial começou a subir, mas inicialmente, não tanto quanto o volume de
+líquido e o débito cardíaco. A razão para esse aumento mais lento na pressão
+pode ser entendida pela análise da curva de resistência vascular periférica
+total, que mostra uma diminuição inicial na resistência vascular periférica
+total. Essa diminuição foi causada pelo mecanismo barorreceptor, discutido
+no Capítulo 18, que atenuou temporariamente o aumento da pressão. No
+entanto, após 2 a 4 dias, os barorreceptores se adaptaram (reinicializaram) e
+não foram mais capazes de evitar o aumento da pressão. Nesse ponto, a
+pressão arterial havia subido ao máximo, devido ao aumento do débito
+cardíaco, embora a resistência vascular periférica total ainda estivesse quase
+no nível normal.
+
+--- [Pág. 736] ---
+Figura 19.8 Mudanças progressivas em variáveis importantes do sistema
+circulatório durante as primeiras semanas de hipertensão por sobrecarga de
+volume. Observe especialmente o aumento inicial do débito cardíaco como causa
+básica da hipertensão. Na sequência, o mecanismo de autorregulação retorna o
+débito cardíaco quase ao normal, ao mesmo tempo que provoca um aumento
+secundário na resistência vascular periférica total. (Modificada de Guyton AC:
+Arterial Pressure and Hypertension. Philadelphia: WB Saunders, 1980.).
+
+--- [Pág. 737] ---
+1.
+2.
+3.
+Após essas mudanças agudas precoces nas variáveis circulatórias,
+ocorreram mudanças secundárias mais prolongadas durante as semanas
+seguintes. Especialmente importante foi o aumento progressivo na
+resistência vascular periférica total, simultâneo à redução do débito
+cardíaco, que retornou ao normal, em parte como resultado do mecanismo
+de autorregulação a longo prazo do fluxo sanguíneo discutido no Capítulo
+17 e anteriormente neste capítulo. Ou seja, depois da grande elevação do
+débito cardíaco que desencadeou a hipertensão, o fluxo sanguíneo excessivo
+através dos tecidos causou constrição progressiva das arteríolas locais,
+devolvendo o fluxo sanguíneo local aos tecidos e também o débito cardíaco
+em direção ao normal, provocando, simultaneamente, um aumento
+secundário na resistência vascular periférica total.
+Observe que o volume de líquido extracelular e o volume plasmático
+também voltaram ao normal, juntamente com a diminuição do débito
+cardíaco. Isso resultou de dois fatores. Primeiro, o aumento da resistência
+arteriolar diminuiu a pressão capilar, o que permitiu que o líquido nos
+espaços teciduais fosse reabsorvido pelo sangue. Segundo, a pressão arterial
+elevada fez com que os rins excretassem o excesso de volume de líquido que
+inicialmente se acumulara no corpo.
+Várias semanas após a manifestação inicial da sobrecarga de volume,
+foram observados os seguintes efeitos:
+Hipertensão.
+Aumento acentuado na resistência vascular periférica total.
+Retorno quase completo do volume de líquido extracelular, do volume
+plasmático e do débito cardíaco ao normal.
+Portanto, podemos dividir a hipertensão por sobrecarga de volume em
+dois estágios sequenciais. O primeiro estágio resulta do aumento do volume
+de líquido, que provoca o aumento do débito cardíaco. Esse aumento no
+débito cardíaco atua como mediador da hipertensão. O segundo estágio da
+
+--- [Pág. 738] ---
+hipertensão por sobrecarga de volume é caracterizado por alta pressão
+arterial e alta resistência vascular periférica total, com retorno do débito
+cardíaco para níveis tão próximos do normal, que as técnicas de medição
+usuais muitas vezes não são capazes de detectar um débito cardíaco
+anormalmente elevado.
+Assim, na hipertensão por sobrecarga de volume, o aumento da
+resistência vascular periférica total ocorre após o desenvolvimento da
+hipertensão; portanto, é um efeito dela, e não sua causa.
+Hipertensão por sobrecarga de volume em pacientes sem os rins, mas
+mantidos com um rim artiͅ cial
+Quando o paciente é mantido por um rim artificial, é especialmente
+importante manter seu volume de líquido corporal em um nível normal,
+removendo a quantidade adequada de água e sal cada vez que o paciente é
+submetido a diálise. Se essa etapa não for realizada, permitindo o aumento
+do volume de líquido extracelular, quase sempre o paciente desenvolve
+hipertensão, exatamente como mostrado na Figura 19.8. Ou seja,
+inicialmente, o débito cardíaco aumenta e causa hipertensão. Então, o
+mecanismo de autorregulação retorna o débito cardíaco ao normal, enquanto
+provoca o aumento secundário da resistência vascular periférica total.
+Assim, no final, a hipertensão parece ser um tipo de hipertensão com alta
+resistência vascular periférica, embora a causa inicial seja o acúmulo
+excessivo de volume.
+Hipertensão causada por excesso de aldosterona
+Outro tipo de hipertensão por sobrecarga de volume é causado por excesso
+de aldosterona no corpo ou, ocasionalmente, pelo excesso de outros tipos de
+esteroides. Um pequeno tumor presente em uma das glândulas adrenais
+ocasionalmente secreta grandes quantidades de aldosterona; essa condição é
+chamada de hiperaldosteronismo primário. Conforme discutido nos
+
+--- [Pág. 739] ---
+Capítulos 28 e 30, a aldosterona aumenta a taxa de reabsorção de sal e água
+pelos túbulos renais, aumentando, assim, o volume plasmático, o volume do
+líquido extracelular e a pressão arterial. Se a ingestão de sal for aumentada
+ao mesmo tempo, a hipertensão tornar-se-á ainda maior. Além disso, se o
+quadro persistir por meses ou anos, o excesso de pressão arterial costuma
+causar alterações patológicas, que fazem os rins reterem ainda mais sal e
+água, além do efeito direto da aldosterona. Assim, a hipertensão muitas
+vezes fica tão grave que pode ser fatal.
+Aqui, novamente, nos estágios iniciais desse tipo de hipertensão, o
+débito cardíaco está frequentemente aumentado, mas, em estágios
+posteriores, ele geralmente retorna quase ao normal, enquanto a resistência
+vascular periférica total se torna secundariamente elevada, conforme
+explicado anteriormente neste capítulo para casos de hipertensão primária
+por sobrecarga de volume.
+PAPEL DO SISTEMA RENINA-ANGIOTENSINA NO CONTROLE
+DA PRESSÃO ARTERIAL
+Além da capacidade renal de controlar a pressão arterial por meio de
+alterações no volume de líquido extracelular, os rins também possuem outro
+potente mecanismo de controle, o sistema renina-angiotensina.
+A renina é uma enzima proteica liberada pelos rins quando a pressão
+arterial cai muito. Por sua vez, aumenta a pressão arterial de diferentes
+maneiras, ajudando a corrigir a queda inicial da pressão.
+COMPONENTES DO SISTEMA RENINA-
+ANGIOTENSINA
+A Figura 19.9 mostra as principais etapas funcionais pelas quais o sistema
+renina-angiotensina ajuda a regular a pressão arterial. A renina é sintetizada
+e armazenada nas células justaglomerulares (células JG) dos rins. São
+
+--- [Pág. 740] ---
+1.
+2.
+3.
+células de musculatura lisa modificada, localizadas principalmente nas
+paredes das arteríolas aferentes imediatamente proximais aos glomérulos.
+Diversos fatores controlam a secreção de renina, incluindo o sistema nervoso
+simpático, vários hormônios e autacoides locais, como prostaglandinas,
+óxido nítrico e endotelina. Quando a pressão arterial cai, as células JG
+liberam renina por meio de pelo menos três mecanismos principais:
+Os barorreceptores sensíveis à pressão nas células JG respondem à
+diminuição da pressão arterial com o aumento da liberação de renina.
+A diminuição da oferta de cloreto de sódio para as células da mácula
+densa no início do túbulo distal estimula a liberação de renina (ver
+Capítulo 27)
+O aumento da atividade do sistema nervoso simpático estimula a
+liberação de renina ao ativar os receptores beta-adrenérgicos nas células
+JG. A estimulação simpática também ativa os receptores alfa-
+adrenérgicos, que podem aumentar a reabsorção renal de cloreto de
+sódio e reduzir a taxa de filtração glomerular em casos de forte ativação
+simpática. A elevada atividade simpática renal também aumenta a
+sensibilidade do barorreceptor renal e dos mecanismos da mácula densa
+para a liberação de renina.
+A maior parte da renina é liberada no sangue que perfunde os rins para,
+em seguida, circular por todo o corpo. No entanto, pequenas quantidades de
+renina permanecem nos líquidos locais dos rins e exercem várias funções
+intrarrenais.
+
+--- [Pág. 741] ---
+Figura 19.9 Mecanismo vasoconstritor renina-angiotensina para controle da
+pressão arterial.
+A renina é uma enzima, não uma substância vasoativa. Como mostrado
+na Figura 19.9, a renina atua enzimaticamente sobre outra proteína
+plasmática, 
+uma 
+globulina 
+chamada 
+substrato 
+de 
+renina 
+(ou
+angiotensinogênio), para liberar um peptídeo de 10 aminoácidos, a
+angiotensina I. A angiotensina I tem algumas propriedades vasoconstritoras,
+mas não fortes o suficiente para provocar alterações significativas na função
+
+--- [Pág. 742] ---
+circulatória. A renina persiste no sangue por 30 a 60 minutos e continua a
+provocar a formação de quantidades adicionais de angiotensina I durante
+todo o período.
+Em um intervalo que varia de alguns segundos a minutos após a
+formação da angiotensina I, dois aminoácidos adicionais são removidos da
+angiotensina I para formar um peptídeo de 8 aminoácidos, a angiotensina II.
+Essa conversão ocorre em grande parte nos pulmões, enquanto o sangue flui
+através dos pequenos vasos pulmonares, catalisada por uma enzima chamada
+enzima conversora de angiotensina (ECA), presente no endotélio da
+vasculatura pulmonar. Outros tecidos, como os rins e os vasos sanguíneos,
+também contêm ECA e, portanto, conseguem formar a angiotensina II
+localmente.
+A angiotensina II é um vasoconstritor extremamente potente, além de
+também afetar a função circulatória de outras maneiras. No entanto,
+permanece no sangue apenas por 1 ou 2 minutos, porque é rapidamente
+inativada por várias enzimas sanguíneas e teciduais chamadas coletivamente
+de angiotensinases.
+A angiotensina II tem dois efeitos principais que podem elevar a
+pressão arterial. O primeiro, a vasoconstrição em muitas áreas do corpo,
+ocorre rapidamente. A vasoconstrição ocorre intensamente nas arteríolas e
+menos nas veias. A constrição das arteríolas aumenta a resistência vascular
+periférica total, elevando, assim, a pressão arterial, como mostrado na parte
+inferior da Figura 19.9. Além disso, a leve constrição das veias promove um
+aumento do retorno venoso, ajudando o coração a bombear contra o aumento
+da pressão.
+O segundo meio principal pelo qual a angiotensina II aumenta a pressão
+arterial é pela diminuição da excreção de sal e água pelos rins, devido tanto
+à estimulação da secreção de aldosterona, como de efeitos diretos. A
+retenção de sal e água pelos rins aumenta lentamente o volume de líquido
+extracelular, que então aumenta a pressão arterial durante as horas e os dias
+subsequentes. Esse efeito a longo prazo, por meio de ações diretas e indiretas
+
+--- [Pág. 743] ---
+da angiotensina II sobre os rins, é ainda mais poderoso do que o mecanismo
+agudo de vasoconstrição na eventual elevação da pressão.
+Rapidez e intensidade da resposta da pressão vasoconstritora ao
+sistema renina-angiotensina
+A Figura 19.10 mostra um experimento que demonstra o efeito de uma
+hemorragia sobre a pressão arterial em duas condições distintas: (1) com o
+funcionamento do sistema renina-angiotensina; e (2) após o bloqueio do
+sistema por um anticorpo bloqueador de renina. Observe que após a
+hemorragia – sangramento suficiente para causar uma diminuição aguda da
+pressão arterial para 50 mmHg – a pressão arterial voltou a subir para 83
+mmHg, quando o sistema renina-angiotensina estava funcional. Por outro
+lado, a pressão subiu para apenas 60 mmHg quando o sistema renina-
+angiotensina foi bloqueado. Esse fenômeno mostra que o sistema renina-
+angiotensina é potente o suficiente para elevar a pressão arterial, no mínimo,
+até a metade do valor normal alguns minutos após uma hemorragia grave.
+Portanto, esse sistema pode salvar a vida do paciente, especialmente nos
+casos de choque circulatório.
+Figura 19.10 Efeito compensador de pressão do sistema vasoconstritor renina-
+angiotensina após hemorragia grave. (Extraída de experimentos do Dr. Royce
+
+--- [Pág. 744] ---
+1.
+2.
+Brough.)
+Observe também que o sistema vasoconstritor renina-angiotensina
+requer cerca de 20 minutos para ficar totalmente ativo. Portanto, é um pouco
+mais lento do que os reflexos nervosos e o sistema simpático noradrenalina-
+adrenalina.
+A angiotensina II provoca retenção renal de sal e água – um
+mecanismo importante para o controle a longo prazo da pressão
+arterial
+A angiotensina II faz com que os rins retenham sal e água de duas maneiras
+principais:
+A angiotensina II atua diretamente nos rins, provocando retenção de sal
+e água.
+A angiotensina II estimula as glândulas adrenais a secretar aldosterona,
+e a aldosterona, por sua vez, aumenta a reabsorção de sal e água pelos
+túbulos renais. Assim, quando quantidades excessivas de angiotensina
+II circulam no sangue, todo o mecanismo a longo prazo rim-volume
+para o controle da pressão arterial é automaticamente ajustado para
+manter a pressão arterial em níveis mais altos do que o normal.
+Mecanismo dos efeitos diretos da angiotensina II sobre os rins
+para provocar a retenção renal de sal e água. A angiotensina tem
+vários efeitos diretos que fazem os rins reterem sal e água. Um dos
+principais efeitos é a constrição das arteríolas renais, especialmente as
+arteríolas eferentes glomerulares, que diminui o fluxo sanguíneo renal. O
+fluxo lento do sangue reduz a pressão sobre os capilares peritubulares, o que
+aumenta a reabsorção de líquido pelos túbulos. A angiotensina II também
+tem ações diretas importantes sobre as células tubulares para aumentar a
+reabsorção tubular de sódio e água, como discutido no Capítulo 28. Muitas
+
+--- [Pág. 745] ---
+vezes, os efeitos combinados da angiotensina II podem diminuir a produção
+de urina para menos de um quinto do volume normal.
+A angiotensina II aumenta a retenção renal de sal e água pela
+estimulação de aldosterona. A angiotensina II é também um dos
+estimuladores mais potentes de secreção de aldosterona pelas glândulas
+adrenais, como discutiremos na seção sobre a regulação dos líquidos
+corporais no Capítulo 30 e na seção sobre função da glândula adrenal no
+Capítulo 78. Portanto, quando o sistema renina-angiotensina é ativado, a
+taxa de secreção de aldosterona geralmente também aumenta; uma
+importante função subsequente da aldosterona é provocar um aumento
+acentuado na reabsorção de sódio pelos túbulos renais, elevando sua
+concentração total no líquido extracelular e, como já explicado, o volume de
+líquido extracelular. Assim, tanto o efeito direto da angiotensina II sobre os
+rins quanto o efeito por meio da aldosterona são importantes no controle da
+pressão arterial a longo prazo.
+Análise quantitativa de alterações na pressão arterial causadas
+pela angiotensina II. A Figura 19.11 mostra uma análise quantitativa
+do efeito da angiotensina no controle da pressão arterial. Mostra também
+duas curvas de função renal, bem como uma linha que descreve o nível
+normal de ingestão de sódio. A curva da função renal à esquerda foi
+medida em cães cujo sistema renina-angiotensina foi bloqueado por um
+inibidor de ECA, que bloqueia a conversão da angiotensina I em
+angiotensina II. A curva à direita foi medida em cães com infusão contínua
+de angiotensina II em um nível cerca de 2,5 vezes a taxa normal de
+formação de angiotensina no sangue. Observe a mudança da curva de
+débito renal em direção a níveis de pressão mais elevados sob a in͆ uência
+da angiotensina II. Esse deslocamento é causado pelo efeito direto da
+
+--- [Pág. 746] ---
+angiotensina II sobre o rim e por efeito indireto, por meio da secreção de
+aldosterona, conforme explicado anteriormente.
+Finalmente, observe os dois pontos de equilíbrio, um para
+angiotensina zero, mostrando um nível de pressão arterial de 75 mmHg, e
+um para angiotensina elevada, mostrando um nível de pressão de 115
+mmHg. Portanto, o fato de a angiotensina causar retenção renal de sal e
+água pode ter um efeito poderoso na promoção da elevação crônica da
+pressão arterial.
+Figura 19.11 Efeito de dois níveis de angiotensina II no sangue sobre a curva de
+débito renal, mostrando a regulação da pressão arterial em um ponto de equilíbrio
+de 75 mmHg, quando o nível de angiotensina II está baixo, e em 115 mmHg,
+quando o nível de angiotensina II é alto.
+
+--- [Pág. 747] ---
+Papel do sistema renina-angiotensina na manutenção de uma
+pressão arterial normal, apesar das grandes variações na ingestão de
+sal
+Uma das funções mais importantes do sistema renina-angiotensina é permitir
+que uma pessoa possa ingerir quantidades muito pequenas ou muito grandes
+de sal, sem que isso provoque grandes alterações no volume de líquido
+extracelular ou na pressão arterial. Essa função é explicada pela Figura
+19.12, que mostra que o efeito inicial do aumento na ingestão de sal é elevar
+o volume de líquido extracelular, o que tende a elevar a pressão arterial. Os
+diversos efeitos do aumento da ingestão de sal, incluindo pequenos
+aumentos na pressão arterial e efeitos independentes da pressão, reduzem a
+taxa de secreção de renina e a formação de angiotensina II, o que ajuda a
+eliminar o sal adicional com aumentos mínimos no volume de líquido
+extracelular ou na pressão arterial. Assim, o sistema renina-angiotensina é
+um mecanismo de feedback automático que ajuda a manter a pressão arterial
+no nível normal ou próximo dele, mesmo quando a ingestão de sal é
+aumentada. Quando a ingestão de sal fica abaixo do normal, ocorrem efeitos
+exatamente opostos.
+
+--- [Pág. 748] ---
+Figura 19.12 Eventos sequenciais em que o aumento da ingestão de sal eleva a
+pressão arterial, mas a diminuição do feedback na atividade do sistema renina-
+angiotensina retorna a pressão arterial praticamente ao normal.
+Para enfatizar a eficácia do sistema renina-angiotensina no controle da
+pressão arterial, quando o sistema funciona normalmente, a pressão, em
+geral, não aumenta mais do que 4 a 6 mmHg em resposta a um aumento de
+até 100 vezes na ingestão de sal (ver Figura 19.13). Por outro lado, quando
+a supressão usual da formação de angiotensina é impedida por meio de
+infusão contínua de pequenas quantidades de angiotensina II para que os
+níveis sanguíneos não possam diminuir, o mesmo aumento na ingestão de sal
+pode fazer com que a pressão aumente em 40 mmHg ou mais (ver Figura
+19.13). Quando a ingestão de sal é reduzida a um décimo do normal, a
+pressão arterial praticamente não sofre alteração, desde que o sistema renina-
+
+--- [Pág. 749] ---
+angiotensina funcione normalmente. No entanto, quando a formação da
+angiotensina II é bloqueada por um inibidor de ECA, a pressão arterial
+diminui acentuadamente à medida que a ingestão de sal é reduzida (ver
+Figura 19.13). Assim, o sistema renina-angiotensina talvez seja o mais
+potente no organismo para acomodar grandes variações na ingestão de sal
+com alterações mínimas na pressão arterial.
+Figura 19.13 Alterações na pressão arterial média durante mudanças crônicas na
+ingestão de sódio, em cães de controle normais e em cães tratados com um
+inibidor da enzima conversora de angiotensina (ECA) para bloquear a formação
+de angiotensina II (Ang II); ou infundidos com Ang II para impedir a supressão de
+Ang II. A ingestão de sódio foi aumentada por etapas, de um nível baixo de 5
+mmol/dia para 80, 240 e 500 mmol/dia durante 8 dias em cada nível. (Modificada
+de Hall JE, Guyton AC, Smith MJ Jr et al.: Blood pressure and renal function
+during chronic changes in sodium intake: role of angiotensin. Am J Physiol
+239:F271, 1980.)
+
+--- [Pág. 750] ---
+1.
+2.
+HIPERTENSÃO CAUSADA POR TUMOR SECRETOR
+DE RENINA OU POR ISQUEMIA RENAL
+Ocasionalmente, ocorre um tumor das células JG secretoras de renina, que
+passa a produzir grandes quantidades de renina, causando a formação de
+grandes quantidades de angiotensina II. Em todos os pacientes nos quais esse
+fenômeno ocorreu, desenvolveu-se um quadro de hipertensão grave. Além
+disso, quando grandes quantidades de angiotensina II são infundidas
+continuamente em animais durante dias ou semanas, também se desenvolve
+grave hipertensão a longo prazo.
+Já observamos que a angiotensina II pode aumentar a pressão arterial de
+duas maneiras:
+Por contração das arteríolas em todo o corpo, de modo a aumentar a
+resistência vascular periférica total e a pressão arterial; esse efeito
+ocorre segundos após o início da infusão de grandes quantidades de
+angiotensina II.
+Por retenção de sal e água pelos rins; ao longo de alguns dias, mesmo
+quantidades moderadas de angiotensina II podem causar hipertensão
+por meio de suas ações renais, sendo a principal causa da elevação da
+pressão arterial a longo prazo.
+Hipertensão de rim único de Goldblatt. Quando um dos rins é
+removido e se coloca um grampo constritor na artéria renal do rim
+remanescente, como mostrado na Figura 19.14, o efeito imediato é uma
+grande redução na pressão da artéria renal além do grampo constritor, como
+demonstrado pela curva tracejada na figura. Então, em segundos ou minutos,
+a pressão arterial sistêmica começa a subir e continua a aumentar por vários
+dias. Em geral, a pressão aumenta rapidamente durante a primeira hora, e
+esse efeito é seguido por um aumento adicional mais lento durante os dias
+seguintes. Quando a pressão arterial sistêmica alcança seu novo nível de
+pressão estável, a pressão arterial renal distal à constrição (curva tracejada
+
+--- [Pág. 751] ---
+na figura) terá retornado quase totalmente ao normal. A hipertensão
+produzida dessa forma é chamada de hipertensão de rim único de Goldblatt
+em homenagem a Harry Goldblatt, que foi o primeiro a pesquisar as
+importantes características quantitativas da hipertensão causada pela
+constrição da artéria renal.
+
+--- [Pág. 752] ---
+Figura 19.14 Efeito da colocação de um grampo de constrição na artéria renal de
+um rim após a remoção do outro. Observe as alterações na pressão arterial
+
+--- [Pág. 753] ---
+sistêmica, pressão arterial renal distal ao grampo e taxa de secreção de renina. A
+hipertensão resultante é chamada de hipertensão de rim único de Goldblatt.
+O aumento precoce da pressão arterial na hipertensão de Goldblatt é
+causado pelo mecanismo vasoconstritor renina-angiotensina. Ou seja, como
+o fluxo sanguíneo através do rim é insuficiente após a constrição aguda da
+artéria renal, são secretadas grandes quantidades de renina, como
+demonstrado pela curva inferior da Figura 19.14, e esta ação aumenta os
+níveis sanguíneos de angiotensina II e aldosterona. A angiotensina II, por
+sua vez, eleva agudamente a pressão arterial. A secreção de renina atinge o
+pico em cerca de 1 ou 2 horas, mas retorna praticamente ao normal em 5 a 7
+dias, porque a pressão arterial renal, a essa altura, também voltou ao normal,
+de modo que o rim não está mais isquêmico.
+O segundo aumento da pressão arterial é causado pela retenção de sal e
+água pelo rim contraído, que também é estimulado pela angiotensina II e
+aldosterona. Em 5 a 7 dias, o volume plasmático aumenta o suficiente para
+elevar a pressão arterial ao um novo nível sustentado. O valor quantitativo
+deste nível de pressão é determinado pelo grau de constrição da artéria renal.
+Ou seja, a pressão aórtica deve aumentar o suficiente para que a pressão
+arterial renal, distal ao grampo constritor, seja alta o suficiente para manter
+um débito urinário normal.
+Um cenário semelhante se desenvolve em pacientes com estenose da
+artéria renal do rim remanescente, como pode ocorrer com pessoas que
+recebem um transplante renal. Além disso, aumentos funcionais ou
+patológicos na resistência das arteríolas renais, como resultado de
+aterosclerose ou de níveis excessivos de vasoconstritores, podem provocar
+hipertensão pelos mesmos mecanismos que atuam na constrição da artéria
+renal principal.
+Hipertensão de dois rins de Goldblatt. A hipertensão também pode se
+desenvolver quando a artéria de apenas um rim está contraída, enquanto a do
+outro rim está normal. O rim contraído secreta renina e também retém sal e
+
+--- [Pág. 754] ---
+água devido à diminuição da pressão arterial renal nesse rim. Então, o rim
+contralateral “normal” retém sal e água por causa da renina produzida pelo
+rim isquêmico. Essa renina aumenta a produção de angiotensina II e
+aldosterona, que circulam para o rim contralateral e também fazem com que
+ele retenha sal e água. Assim, os dois rins – mas por motivos diferentes –
+passam a reter sal e água. Consequentemente, se desenvolve um quadro
+hipertensivo.
+A contrapartida clínica da hipertensão de dois rins de Goldblatt é a
+hipertensão renovascular, que ocorre quando há estenose de uma única
+artéria renal – por exemplo, causada por aterosclerose – em uma pessoa com
+os dois rins.
+Hipertensão causada por doenças renais que secretam renina
+cronicamente. Frequentemente, áreas irregulares de um ou ambos os rins
+estão doentes e tornam-se isquêmicas devido a constrições vasculares locais
+ou a infartos, enquanto outras áreas dos rins são normais. Em uma situação
+como essa, ocorrem efeitos quase idênticos aos dos dois tipos de hipertensão
+de Goldblatt. Ou seja, o tecido renal isquêmico irregular secreta renina, que,
+por sua vez – por agir na formação de angiotensina II – faz com que a massa
+renal remanescente também retenha sal e água. Uma das causas mais
+comuns de hipertensão renal, especialmente em pessoas idosas, é a doença
+renal isquêmica focal.
+Outros tipos de hipertensão causada por combinações de
+sobrecarga de volume e vasoconstrição
+Hipertensão na parte superior do corpo causada por coarctação da
+aorta. Um em cada poucos milhares de bebês nasce com constrição
+patológica ou com bloqueio da aorta em um ponto além dos ramos
+arteriais aórticos na cabeça e nos braços, mas próximo às artérias renais,
+uma condição chamada coarctação da aorta. Quando isso ocorre, o ͆ uxo
+
+--- [Pág. 755] ---
+sanguíneo para a parte inferior do corpo é transportado por várias
+pequenas artérias colaterais na parede corporal, com muita resistência
+vascular entre a aorta superior e a aorta inferior. Como consequência, a
+pressão arterial na parte superior do corpo pode ser 40 a 50% maior do que
+na parte inferior.
+O mecanismo dessa hipertensão da parte superior do corpo é quase
+idêntico ao da hipertensão de rim único de Goldblatt. Ou seja, quando um
+grampo constritor é colocado na aorta acima das artérias renais, a pressão
+arterial em ambos os rins cai inicialmente, a renina é secretada, a
+angiotensina e a aldosterona são formadas e a hipertensão ocorre na parte
+superior do corpo. A pressão arterial na parte inferior do corpo, no nível dos
+rins, aumenta quase até o normal, mas a pressão alta persiste na parte
+superior do corpo. Os rins não estão mais isquêmicos e, portanto, a
+secreção de renina e a formação de angiotensina e aldosterona voltam
+quase ao normal. Da mesma forma, na coarctação da aorta, a pressão
+arterial na parte inferior do corpo costuma ser praticamente normal,
+enquanto a pressão na parte superior do corpo é muito mais alta do que o
+normal.
+Papel da autorregulação do ͆ uxo na hipertensão causada pela
+coarctação da aorta. Uma característica importante da hipertensão
+causada pela coarctação da aorta é que o ͆ uxo sanguíneo nos braços, onde
+a pressão pode estar 40 a 60% acima do normal, é praticamente normal.
+Da mesma maneira, o ͆ uxo sanguíneo nas pernas, onde a pressão não é
+elevada, também é praticamente normal. Como isso pode ocorrer, já que a
+pressão na parte superior do corpo é 40 a 60% maior do que na parte
+inferior? Não existem diferenças nas substâncias vasoconstritoras presentes
+no sangue das partes superior e inferior do corpo, porque o mesmo sangue͆
+ui nas duas áreas. Da mesma forma, o sistema nervoso inerva ambas as
+
+--- [Pág. 756] ---
+áreas da circulação de forma semelhante, então não há razão para
+acreditar que a explicação esteja em uma diferença no controle nervoso
+dos vasos sanguíneos. A principal razão é que a autorregulação do ͆ uxo se
+desenvolve tão plenamente que os mecanismos de controle do ͆ uxo
+sanguíneo local compensam quase 100% das diferenças de pressão. O
+resultado é que, tanto na área de alta pressão quanto na área de baixa
+pressão, o ͆
+uxo sanguíneo local é controlado por mecanismos
+autorregulatórios locais, de acordo com as necessidades do tecido e não de
+acordo com o nível de pressão.
+Hipertensão na pré-eclâmpsia (toxemia gravídica). Uma síndrome
+chamada pré-eclâmpsia (também chamada de toxemia gravídica) se
+desenvolve em aproximadamente 5 a 10% das gestantes. Uma das
+manifestações da pré-eclâmpsia é a hipertensão que geralmente cede após
+o parto. Embora as causas precisas da pré-eclâmpsia não sejam totalmente
+compreendidas, acredita-se que a isquemia da placenta e a liberação
+subsequente de fatores tóxicos participem na origem de muitas das
+manifestações desse distúrbio, incluindo a hipertensão materna. As
+substâncias liberadas pela placenta isquêmica, por sua vez, provocam
+disfunção das células endoteliais vasculares por todo o organismo,
+incluindo os vasos sanguíneos renais. Essa disfunção endotelial diminui a
+liberação de óxido nítrico e outras substâncias vasodilatadoras, causando
+vasoconstrição, diminuição da taxa de ͅ ltração de líquido pelos glomérulos
+para os túbulos renais, comprometimento da natriurese de pressão renal e
+desenvolvimento de hipertensão.
+Outra anormalidade patológica que pode contribuir para a
+hipertensão na pré-eclâmpsia é o espessamento das membranas
+glomerulares renais (causado provavelmente por um processo autoimune),
+que também reduz a taxa de ͅ ltração glomerular de líquidos. Por motivos
+
+--- [Pág. 757] ---
+óbvios, o nível de pressão arterial necessário para provocar a formação
+normal de urina torna-se elevado, e o nível de pressão arterial a longo
+prazo torna-se correspondentemente elevado. Essas pacientes apresentam
+propensão especial para o desenvolvimento de graus extras de hipertensão
+quando ingerem sal em excesso.
+Hipertensão neurogênica. A hipertensão neurogênica aguda pode ser
+causada por forte estimulação do sistema nervoso simpático. Por exemplo,
+quando uma pessoa ͅ ca excitada por qualquer razão ou durante estados
+de ansiedade, o sistema simpático ͅ ca excessivamente estimulado, ocorre
+vasoconstrição periférica em todo o organismo, seguido de hipertensão
+aguda.
+Outro tipo de hipertensão neurogênica aguda ocorre quando os
+nervos que partem dos barorreceptores são cortados ou quando o trato
+solitário é destruído em cada lado do bulbo raquidiano. Essas são as áreas
+onde os nervos dos barorreceptores carotídeos e aórticos se conectam ao
+tronco encefálico. A interrupção repentina dos sinais nervosos normais dos
+barorreceptores tem o mesmo efeito sobre os mecanismos de controle da
+pressão nervosa que uma súbita redução da pressão arterial na aorta e nas
+artérias carótidas. Ou seja, a perda do efeito inibitório normal no centro
+vasomotor causada por sinais nervosos barorreceptores normais permite
+que o centro vasomotor repentinamente se torne extremamente ativo e a
+pressão arterial média aumente de 100 mmHg para até 160 mmHg. A
+pressão volta ao normal em cerca de 2 dias, porque a resposta do centro
+vasomotor ao sinal do barorreceptor ausente se dissipa, o que é chamado
+de reajuste central do mecanismo de controle barorreceptor da pressão.
+Portanto, a hipertensão neurogênica causada pela secção dos nervos
+barorreceptores é principalmente um tipo de hipertensão aguda, não um
+tipo crônico.
+
+--- [Pág. 758] ---
+O sistema nervoso simpático também desempenha um papel
+importante em algumas formas de hipertensão crônica, em grande parte
+pela ativação dos nervos simpáticos renais. Por exemplo, o ganho excessivo
+de peso e a obesidade frequentemente levam à ativação do sistema
+nervoso simpático, que por sua vez estimula os nervos simpáticos renais,
+prejudica a natriurese de pressão renal e causa hipertensão crônica. Essas
+anormalidades parecem ter um papel importante em grande parte dos
+pacientes com hipertensão primária (essencial), como será discutido
+posteriormente.
+Causas genéticas da hipertensão. Hipertensão hereditária espontânea
+foi observada em várias linhagens de animais, incluindo diferentes
+linhagens de ratos e coelhos e pelo menos uma linhagem de cães. Na cepa
+de ratos que foi mais estudada, a cepa Okamoto, espontaneamente
+hipertensa, há evidências de que, no desenvolvimento inicial da
+hipertensão, o sistema nervoso simpático seja consideravelmente mais
+ativo do que, em ratos normais. Nos estágios mais avançados desse tipo de
+hipertensão, têm sido observadas alterações estruturais nos néfrons renais:
+(1) aumento da resistência arterial renal pré-glomerular; e (2) diminuição
+da permeabilidade das membranas glomerulares. Essas alterações
+estruturais também podem contribuir para a continuidade da hipertensão
+a longo prazo. Em outras cepas de ratos hipertensos, também foi
+observada insuͅ ciência renal.
+Nos seres humanos, foram identiͅ cadas várias mutações genéticas
+diferentes que podem causar hipertensão. Essas formas de hipertensão são
+chamadas de hipertensão monogênica porque são causadas pela mutação
+de um único gene. Uma característica interessante desses distúrbios
+genéticos é que todos eles causam comprometimento da função renal, seja
+pelo aumento da resistência das arteríolas renais ou pela reabsorção
+
+--- [Pág. 759] ---
+excessiva de sal e água pelos túbulos renais. Em alguns casos, o aumento
+da reabsorção se deve a mutações gênicas que aumentam diretamente o
+transporte de sódio ou cloreto nas células epiteliais tubulares renais. Em
+outros casos, as mutações genéticas causam aumento da síntese ou da
+atividade de hormônios que estimulam a reabsorção tubular renal de sal e
+água. Assim, em todos os distúrbios hipertensivos monogênicos
+descobertos até agora, a via ͅ nal comum para a hipertensão parece ser o
+comprometimento da função renal. A hipertensão monogênica,
+entretanto, é rara, e todas as formas conhecidas respondem por menos de
+1% dos casos de hipertensão humana.
+HIPERTENSÃO PRIMÁRIA (ESSENCIAL)
+Acredita-se que cerca de 90 a 95% de todos os pacientes hipertensos tenham
+hipertensão primária, também chamada de hipertensão essencial. Esses
+termos significam simplesmente que a hipertensão é de origem
+desconhecida, em contraste com as formas de hipertensão que são
+secundárias a causas conhecidas, como estenose da artéria renal ou formas
+monogênicas de hipertensão.
+Na maioria dos pacientes, o ganho de peso excessivo e um estilo de
+vida sedentário parecem desempenhar um papel importante na causa da
+hipertensão primária. A maioria dos pacientes com hipertensão está acima
+do peso, e estudos com diferentes populações sugeriram que o excesso de
+adiposidade pode ser responsável por 65 a 75% do risco de desenvolver
+hipertensão primária. Estudos clínicos mostraram claramente a importância
+da perda de peso na redução da pressão arterial da maioria dos pacientes
+hipertensos, e as diretrizes clínicas para o tratamento da hipertensão
+recomendam o aumento da atividade física e a perda de peso como primeiras
+etapas no tratamento da maioria dos pacientes.
+
+--- [Pág. 760] ---
+1.
+2.
+3.
+4.
+As seguintes características da hipertensão primária, entre outras, são
+causadas por excesso de ganho de peso e obesidade:
+O débito cardíaco aumenta em parte devido ao fluxo sanguíneo
+adicional necessário para irrigar o tecido adiposo extra. No entanto, o
+fluxo sanguíneo no coração, rins, sistema digestório e musculatura
+esquelética também aumenta com o ganho de peso, devido ao aumento
+da taxa metabólica e do crescimento dos órgãos e tecidos em resposta
+ao crescimento das demandas metabólicas. Como a hipertensão se
+mantém por muitos meses e até anos, a resistência vascular periférica
+total pode estar aumentada.
+A atividade nervosa simpática, especialmente nos rins, está aumentada
+em pacientes com sobrepeso. As causas do aumento da atividade
+simpática em pessoas obesas não são totalmente compreendidas, mas
+estudos sugerem que hormônios como a leptina, que são liberados das
+células de gordura, podem estimular diretamente diferentes regiões do
+hipotálamo, que por sua vez têm uma influência excitatória nos centros
+vasomotores do bulbo. Também há evidências de sensibilidade reduzida
+dos barorreceptores arteriais para tamponar a elevação da pressão
+arterial, bem como a ativação de quimiorreceptores em pessoas obesas,
+especialmente naquelas que também têm apneia obstrutiva do sono.
+Os níveis de angiotensina II e aldosterona estão aumentados em muitos
+pacientes obesos. Isso pode ser causado em parte pelo aumento da
+estimulação do nervo simpático, que aumenta a liberação de renina
+pelos rins e, portanto, a formação de angiotensina II, que por sua vez
+estimula a glândula adrenal a secretar aldosterona.
+O mecanismo de natriurese por pressão renal fica comprometido, e os
+rins não excretam quantidades adequadas de sal e água, a menos que a
+pressão arterial esteja alta ou que a função renal melhore de alguma
+forma. Se a pressão arterial média no paciente com hipertensão
+essencial for de 150 mmHg, a redução aguda da pressão arterial média
+para o valor normal de 100 mmHg (mas sem alterar de outra forma a
+
+--- [Pág. 761] ---
+função renal, exceto pela diminuição da pressão) causará anúria quase
+total. A pessoa passa a reter sal e água até que a pressão volte ao valor
+elevado de 150 mmHg. Reduções crônicas da pressão arterial com
+terapias anti-hipertensivas efetivas, entretanto, geralmente não causam
+retenção acentuada de sal e água pelos rins porque essas terapias
+também melhoram a natriurese por pressão renal, como será discutido
+posteriormente.
+Estudos experimentais com animais e pacientes obesos sugerem que a
+redução da natriurese da pressão renal na hipertensão associada à obesidade
+é causada principalmente pelo aumento da reabsorção tubular renal de sal e
+água, devido ao aumento da atividade nervosa simpática e dos níveis
+elevados de angiotensina II e aldosterona. No entanto, se a hipertensão não
+for tratada de modo efetivo, também poderá resultar em dano vascular nos
+rins, o que poderá reduzir a taxa de filtração glomerular e aumentar a
+gravidade da hipertensão. Eventualmente, a hipertensão não controlada
+associada à obesidade e outros distúrbios metabólicos pode resultar em
+lesões vasculares graves e perda completa da função renal.
+Análise gráfica do controle da pressão arterial na hipertensão
+essencial. A Figura 19.15 apresenta uma análise gráfica da hipertensão
+essencial. As curvas dessa figura são chamadas de curvas de função renal
+por sobrecarga de sódio porque a pressão arterial em cada caso aumenta
+muito lentamente, ao longo de muitos dias ou semanas, pela elevação do
+nível de ingestão de sódio. O tipo de curva por sobrecarga de sódio pode ser
+determinado aumentando o nível de ingestão de sódio para um novo nível a
+cada poucos dias e, em seguida, aguardando que a produção renal de sódio
+entre em equilíbrio com a ingestão e, ao mesmo tempo, registrando as
+mudanças na pressão arterial.
+
+--- [Pág. 762] ---
+Figura 19.15 Análise da regulação da pressão arterial em (1) hipertensão
+essencial insensível ao sal e (2) sensível ao sal. (Modificada de Guyton AC,
+Coleman TG, Young DB et al.: Salt balance and long-term blood pressure control.
+Annu Rev Med 31:15, 1980.)
+Quando esse procedimento é realizado em pacientes com hipertensão
+essencial, podem ser registrados dois tipos de curvas, mostrados à direita na
+Figura 19.15; uma é chamada de (1) hipertensão insensível ao sal e a outra
+(2) hipertensão sensível ao sal. Observe que nos dois casos as curvas são
+deslocadas para a direita, para um nível de pressão mais alto do que para
+pessoas com pressão arterial normal. No caso da pessoa com hipertensão
+essencial insensível ao sal, a pressão não aumenta significativamente ao
+passar de uma ingestão normal de sal para uma ingestão elevada de sal. No
+entanto, em pacientes com hipertensão essencial sensível ao sal, o aumento
+na ingestão de sal agrava significativamente a hipertensão.
+Dois pontos adicionais devem ser enfatizados. Primeiro, a sensibilidade
+da pressão arterial ao sal não é uma característica do tipo tudo ou nada – é
+quantitativa, com alguns indivíduos sendo mais sensíveis ao sal do que
+
+--- [Pág. 763] ---
+outros. Em segundo lugar, a sensibilidade da pressão arterial ao sal não é
+uma característica fixa; ao contrário, a pressão arterial em geral se torna mais
+sensível ao sal à medida que a pessoa envelhece, especialmente após os 50
+ou 60 anos de idade, quando o número de unidades funcionais (néfrons) nos
+rins começa a diminuir gradualmente.
+A razão para a diferença entre hipertensão essencial insensível ao sal e
+hipertensão sensível ao sal provavelmente está relacionada a diferenças
+estruturais ou funcionais nos rins desses dois tipos de pacientes hipertensos.
+Por exemplo, a hipertensão sensível ao sal pode ocorrer em diferentes
+patologias renais crônicas em virtude da perda gradual de néfrons ou pelo
+processo normal de envelhecimento, conforme discutido no Capítulo 32. O
+funcionamento anormal do sistema renina-angiotensina também pode tornar
+a pressão arterial sensível ao sal, como foi discutido anteriormente neste
+capítulo.
+Tratamento da hipertensão essencial. Como uma primeira etapa, os
+protocolos atuais para o tratamento da hipertensão recomendam
+modificações no estilo de vida com o objetivo de aumentar a atividade física
+e a perda de peso na maioria dos pacientes. Infelizmente, muitos pacientes
+não conseguem perder peso, e o tratamento farmacológico com anti-
+hipertensivos precisa ser iniciado. Medicamentos de duas classes são usados
+para tratar a hipertensão: (1) medicamentos vasodilatadores, que aumentam
+o fluxo sanguíneo renal e a taxa de filtração glomerular; e (2) fármacos
+natriuréticos ou diuréticos, que diminuem a reabsorção tubular de sal e
+água.
+Os vasodilatadores geralmente provocam vasodilatação em muitos
+outros tecidos do corpo, bem como nos rins. Os diferentes vasodilatadores
+agem de uma das seguintes maneiras: (1) inibindo os sinais nervosos
+simpáticos para os rins ou bloqueando a ação da substância transmissora
+simpática na vasculatura renal e nos túbulos renais; (2) relaxando
+diretamente a musculatura lisa da vasculatura renal; ou (3) bloqueando a
+
+--- [Pág. 764] ---
+ação do sistema renina-angiotensina-aldosterona na vasculatura renal ou nos
+túbulos renais.
+Os medicamentos que reduzem a reabsorção de sal e água pelos túbulos
+renais incluem, em particular, substâncias que bloqueiam o transporte ativo
+de sódio através da parede tubular; esse bloqueio, por sua vez, também
+impede a reabsorção de água, conforme explicado anteriormente neste
+capítulo. Essas substâncias natriuréticas ou diuréticas são discutidas em
+maiores detalhes no Capítulo 32.
+RESUMO DOS SISTEMAS INTEGRADOS PARA A REGULAÇÃO
+DA PRESSÃO ARTERIAL
+Já ficou claro que a pressão arterial é regulada não por um único sistema de
+controle de pressão, mas por vários sistemas inter-relacionados, cada um
+desempenhando uma função específica. Por exemplo, quando uma pessoa
+sofre uma hemorragia tão grave que faz a pressão cair repentinamente, dois
+problemas se apresentam ao sistema de controle de pressão. O primeiro é a
+sobrevivência; a pressão arterial deve ser rapidamente devolvida a um nível
+suficientemente alto para que a pessoa possa sobreviver ao episódio agudo.
+A segunda é retornar o volume plasmático e a pressão arterial eventualmente
+aos seus níveis normais, para que o sistema circulatório possa restabelecer a
+normalidade total, não apenas de volta aos níveis necessários para a
+sobrevivência.
+No Capítulo 18, vimos que a primeira linha de defesa contra alterações
+agudas na pressão arterial é o sistema de controle nervoso. Neste capítulo,
+enfatizamos uma segunda linha de defesa, alcançada principalmente por
+mecanismos renais, para o controle a longo prazo da pressão arterial. No
+entanto, existem outras peças no quebra-cabeça. A Figura 19.16 ajuda a
+juntar essas peças.
+
+--- [Pág. 765] ---
+Figura 19.16 Potência aproximada de vários mecanismos de controle da pressão
+arterial em diferentes intervalos de tempo, após o início de um distúrbio na
+pressão arterial. Observe especialmente o ganho quase infinito (∞) do mecanismo
+de controle de pressão rim-volume que ocorre após algumas semanas. SNC,
+sistema nervoso central. (Modificada de Guyton AC: Arterial Pressure and
+Hypertension. Philadelphia: WB Saunders, 1980.)
+A Figura 19.16 mostra em termos aproximados as respostas de
+controle imediatas (segundos e minutos) e a longo prazo (horas e dias),
+expressas como respostas de feedback de oito mecanismos de controle da
+pressão arterial. Esses mecanismos podem ser divididos em três grupos: (1)
+aqueles que reagem rapidamente, em segundos ou minutos; (2) aqueles que
+respondem durante um período de tempo intermediário – isto é, minutos ou
+horas; e (3) aqueles que fornecem regulação da pressão arterial a longo
+prazo, por dias, meses e anos.
+
+--- [Pág. 766] ---
+Mecanismos de controle de pressão arterial que atuam em
+segundos ou minutos. Os mecanismos de controle de pressão de ação
+rápida são quase inteiramente reflexos nervosos agudos ou outras respostas
+do sistema nervoso autônomo. Observe na Figura 19.16 os três mecanismos
+que apresentam respostas em segundos: (1) o mecanismo de feedback dos
+barorreceptores; (2) o mecanismo isquêmico do sistema nervoso central; e
+(3) o mecanismo quimiorreceptor. Esses mecanismos não apenas começam a
+reagir em segundos, mas também são muito potentes. Depois de uma queda
+aguda de pressão, como a causada por hemorragia grave, os mecanismos
+nervosos se combinam para provocar as seguintes respostas: (1) constrição
+das veias e transferência de sangue para o coração; (2) aumento da
+frequência cardíaca e da contratilidade do coração, para aumentar a
+capacidade do bombeamento cardíaco; e (3) constrição da maioria das
+arteríolas 
+periféricas. 
+Todos 
+esses 
+efeitos 
+ocorrem 
+quase 
+que
+instantaneamente para retornar a pressão arterial até níveis que possibilitem
+a sobrevivência.
+Quando a pressão sobe muito e repentinamente, como pode ocorrer em
+resposta a uma rápida transfusão do sangue em excesso, os mesmos
+mecanismos de controle operam na direção inversa, retornando a pressão ao
+normal.
+Mecanismos de controle de pressão arterial que atuam após
+vários minutos. Diversos mecanismos de controle de pressão só
+apresentam uma resposta significativa alguns minutos após uma alteração
+aguda da pressão arterial. Três desses mecanismos são mostrados na Figura
+19.16: (1) mecanismo vasoconstritor renina-angiotensina; (2) relaxamento
+por estresse da vasculatura; e (3) deslocamento de líquido através das
+paredes capilares do tecido para dentro e para fora da circulação, de modo a
+reajustar o volume plasmático conforme a necessidade.
+Já descrevemos detalhadamente o papel do sistema vasoconstritor
+renina-angiotensina como meio subagudo para aumentar a pressão arterial
+quando necessário. O mecanismo de relaxamento por estresse é
+
+--- [Pág. 767] ---
+demonstrado pelo exemplo a seguir. Quando a pressão nos vasos sanguíneos
+fica muito alta, eles se alongam cada vez mais por minutos ou horas; como
+resultado, a pressão nos vasos retorna ao normal. Esse estiramento contínuo
+dos vasos, denominado relaxamento por estresse, pode funcionar como
+“tampão” da pressão por um período intermediário.
+O mecanismo de deslocamento de líquido capilar significa
+simplesmente que sempre que a pressão capilar cair muito, o líquido é
+absorvido pelas membranas capilares dos tecidos para a circulação,
+aumentando o volume de sangue e a pressão na circulação. Por outro lado,
+quando a pressão capilar aumenta muito, o líquido é perdido da circulação
+para os tecidos, reduzindo o volume plasmático, bem como praticamente
+todas as pressões circulatórias.
+Esses três mecanismos intermediários são ativados principalmente
+depois de 30 minutos a várias horas. Durante esse tempo, os mecanismos
+nervosos geralmente se tornam cada vez menos efetivos, o que explica a
+importância dessas medidas não nervosas de controle de pressão no médio
+prazo.
+Mecanismos a longo prazo para regulação da pressão arterial. O
+objetivo deste capítulo foi explicar o papel dos rins no controle a longo
+prazo da pressão arterial. Na parte à direita da Figura 19.16 é mostrado o
+mecanismo de controle da pressão rim-volume plasmático, que é o mesmo
+mecanismo rim-volume de controle da pressão, demonstrando que leva
+algumas horas para começar a apresentar uma resposta significativa. No
+entanto, ele eventualmente desenvolve um ganho por feedback para controle
+da pressão arterial, que é praticamente infinito. Isso significa que esse
+mecanismo pode retornar a pressão arterial quase totalmente, não apenas
+parcialmente, ao nível de pressão que possibilita o débito normal de sal e
+água pelos rins.
+Muitos fatores podem afetar o nível de regulação da pressão pelo
+mecanismo rim-volume. Um deles, mostrado na Figura 19.16, é a
+aldosterona. A diminuição na pressão arterial leva em minutos a um aumento
+
+--- [Pág. 768] ---
+na secreção de aldosterona e, ao longo da próxima hora ou dias, esse efeito
+desempenha um papel importante na modificação das características do
+mecanismo rim-volume para o controle da pressão.
+Especialmente importante é a interação do sistema renina-angiotensina
+com a aldosterona e os mecanismos renais de controle de líquido. Por
+exemplo, a ingestão de sal de uma pessoa pode variar muito de um dia para o
+outro. Vimos neste capítulo que a ingestão de sal pode cair para apenas um
+décimo do normal ou pode subir para 10 a 15 vezes o normal e, ainda assim,
+o nível regulado da pressão arterial média sofrerá uma alteração de apenas
+alguns mmHg se o sistema renina-angiotensina-aldosterona estiver
+plenamente funcional. Entretanto, se o sistema não estiver funcional, a
+pressão sanguínea passa a ser muito sensível às alterações da ingestão de sal.
+Assim, o controle da pressão arterial se inicia com as medidas
+emergenciais fornecidas pelos mecanismos nervosos, continua com as
+características de sustentação feita pelos controles intermediários e, por fim,
+é estabilizado no nível de pressão a longo prazo pelo mecanismo rim-
+volume. Esse mecanismo a longo prazo, por sua vez, tem múltiplas
+interações com o sistema renina-angiotensina-aldosterona, com o sistema
+nervoso e com muitos outros fatores que contribuem para o controle da
+pressão arterial em situações especiais.
+Bibliografia
+Acelajado MC, Hughes ZH, Oparil S, Calhoun DA: Treatment of resistant and
+refractory hypertension. Circ Res 124:1061, 2019.
+Brands MW: Chronic blood pressure control. Compr Physiol 2:2481, 2012.
+Coffman TM: The inextricable role of the kidney in hypertension. J Clin Invest
+124:2341, 2014.
+Colafella KMM, Denton KM: Sex-specific differences in hypertension and
+associated cardiovascular disease. Nat Rev Nephrol 14:185, 2018.
+Cowley AW: Long-term control of arterial blood pressure. Physiol Rev 72:231, 1992.
+Guyton AC: Arterial Pressure and hypertension. Philadelphia: WB Saunders, 1980.
+
+--- [Pág. 769] ---
+Hall JE, Granger JP, do Carmo JM, et al: Hypertension: physiology and
+pathophysiology. Compr Physiol 2:2393, 2012.
+Hall JE, do Carmo JM, da Silva AA, et al: Obesity-induced hypertension: interaction
+of neurohumoral and renal mechanisms. Circ Res 116:991, 2015.
+Hall JE, do Carmo JM, da Silva AA, et al: Obesity, kidney dysfunction and
+hypertension: mechanistic links. Nat Rev Nephrol 15:367, 2019.
+Lohmeier TE, Hall JE: Device-based neuromodulation for resistant hypertension
+therapy. Circ Res 124:1071, 2019.
+Lifton RP, Gharavi AG, Geller DS: Molecular mechanisms of human hypertension.
+Cell 104:545, 2001.
+Oparil S, Schmieder RE: New approaches in the treatment of hypertension. Circ
+Res 116:1074, 2015.
+Rana S, Lemoine E, Granger J, Karumanchi SA: Preeclampsia. Circ Res 124:1094,
+2019.
+Rossier BC, Bochud M, Devuyst O: The hypertension pandemic: an evolutionary
+perspective. Physiology (Bethesda) 32:112, 2017.
+Whelton PK, Carey RM, Aronow WS, et al: Guideline for the Prevention, Detection,
+Evaluation, and Management of High Blood Pressure in Adults: Executive
+Summary: A Report of the American College of Cardiology/American Heart
+Association Task Force on Clinical Practice Guidelines. Hypertension 71:1269,
+2018.

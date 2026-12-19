@@ -1,0 +1,193 @@
+{
+  "bloco": "hemostasia",
+  "area": "Hemostasia",
+  "deck": "Fisiologia::Hemostasia",
+  "capitulos": [
+    {
+      "numero": 37,
+      "titulo": "Hemostasia e Coagulação Sanguínea",
+      "cards": [
+        {
+          "id": "G14-C37-01",
+          "tipo": "cloze",
+          "subtopico": "Etapas da hemostasia",
+          "frente": "Após a ruptura de um vaso sanguíneo, a hemostasia ocorre em 4 etapas sequenciais: (1) {{c1::vasoconstrição vascular}}, (2) formação do {{c1::tampão plaquetário}}, (3) {{c2::coagulação sanguínea}} (rede de fibrina) e (4) {{c2::reorganização fibrosa ou fibrinólise}} do coágulo.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> O tampão plaquetário (hemostasia primária) sela rapidamente pequenas rupturas endoteliais, enquanto a malha de fibrina (hemostasia secundária) estabiliza definitivamente o coágulo.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-02",
+          "tipo": "basico",
+          "subtopico": "Vasoconstrição vascular",
+          "frente": "Quais são os <b>3 mecanismos</b> responsáveis pela vasoconstrição vascular imediata após uma lesão traumática do vaso?",
+          "verso": "<ul><li><b>Espasmo miogênico local:</b> contração direta da musculatura lisa vascular pelo trauma (mecanismo principal).</li><li><b>Fatores autacoides locais:</b> liberação de <b>tromboxano A₂ (TXA₂)</b> e serotonina pelas plaquetas.</li><li><b>Reflexos nervosos:</b> iniciados por impulsos dolorosos ou sensoriais locais.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Quanto maior o esmagamento tecidual, mais intenso é o espasmo miogênico (um vaso esmagado sangra menos que um vaso seccionado por corte nítido).",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-03",
+          "tipo": "cloze",
+          "subtopico": "Hemostasia primária: adesão plaquetária",
+          "frente": "Na <b>adesão plaquetária</b>, o receptor de membrana plaquetário {{c1::GpIb}} liga-se ao {{c2::fator de von Willebrand (vWF)}}, que ancora as plaquetas ao colágeno subendotelial exposto.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A deficiência de GpIb causa a síndrome de Bernard-Soulier e a deficiência de vWF causa a doença de von Willebrand; ambas comprometem a adesão e prolongam o tempo de sangramento.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-04",
+          "tipo": "cloze",
+          "subtopico": "Hemostasia primária: ativação e agregação",
+          "frente": "Após a adesão, as plaquetas ativadas liberam {{c1::ADP}} (grânulos densos) e sintetizam {{c1::tromboxano A₂ (TXA₂)}}, amplificando o recrutamento e promovendo <b>agregação plaquetária</b> via ligação do receptor {{c2::GpIIb/IIIa}} ao fibrinogênio.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A deficiência de GpIIb/IIIa causa trombastenia de Glanzmann. Farmacologia: clopidogrel bloqueia receptores P2Y<sub>12</sub> de ADP; abciximabe/tirofibana inibem diretamente a GpIIb/IIIa.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-05",
+          "tipo": "basico",
+          "subtopico": "Equilíbrio antitrombótico endotelial",
+          "frente": "Quais propriedades do <b>endotélio vascular íntegro</b> impedem a adesão plaquetária e a coagulação intravascular espontânea?",
+          "verso": "<ul><li><b>Lisura e glicocálix endotelial:</b> camada de mucopolissacarídeos que repele plaquetas e fatores de coagulação.</li><li><b>Prostaciclina (PGI₂) e óxido nítrico (NO):</b> vasodilatadores e potentes inibidores da agregação plaquetária (opõem-se ao TXA₂).</li><li><b>Trombomodulina:</b> liga a trombina e ativa a via anticoagulante da proteína C.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A lesão endotelial remove essa barreira antitrombótica e expõe colágeno subendotelial e fator tecidual, deslocando o equilíbrio para o estado pró-trombótico.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-06",
+          "tipo": "basico",
+          "subtopico": "Farmacologia plaquetária: AAS",
+          "frente": "Qual o mecanismo antiplaquetário do <b>ácido acetilsalicílico (AAS)</b> em baixas doses e por que ele poupa de forma sustentada a prostaciclina (PGI₂) endotelial?",
+          "verso": "O AAS acetila irreversivelmente a <b>COX-1</b>, bloqueando a síntese de <b>TXA₂</b>. Como as plaquetas são <b>anucleadas</b>, não conseguem ressintetizar COX-1 (efeito por toda a meia-vida plaquetária, ~7–10 dias), enquanto as células endoteliais nucleadas produzem nova enzima e mantêm a síntese de PGI₂.",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> O desvio do equilíbrio TXA₂/PGI₂ em favor da PGI₂ reduz a agregação plaquetária e a vasoconstrição, fundamentando o uso do AAS na prevenção de síndromes coronarianas e AVC isquêmico.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-07",
+          "tipo": "cloze",
+          "subtopico": "Cascata da coagulação: via extrínseca",
+          "frente": "A <b>via extrínseca</b> inicia-se de forma explosiva (em ~15 segundos) quando o {{c1::fator tecidual (fator III)}} liberado pelo trauma liga-se ao {{c2::fator VIIa}} na presença de Ca²⁺, ativando diretamente o fator X.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> O complexo fator tecidual–VIIa é o principal disparador fisiológico da coagulação in vivo (também ativa o fator IX), gerando rapidamente trombina inicial para amplificar a cascata.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-08",
+          "tipo": "cloze",
+          "subtopico": "Cascata da coagulação: via intrínseca",
+          "frente": "Na <b>via intrínseca</b>, a ativação por contato do {{c1::fator XII}} promove a sequência XIIa → XIa → IXa; em seguida, o complexo {{c2::IXa + VIIIa + Ca²⁺ + fosfolipídio}} (tenase intrínseco) ativa o fator X.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A via intrínseca é mais lenta (1–6 minutos) que a extrínseca. A deficiência de fator XII prolonga o TTPa in vitro, mas não provoca sangramento clínico relevante in vivo.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-09",
+          "tipo": "cloze",
+          "subtopico": "Via comum e complexo protrombinase",
+          "frente": "Na <b>via comum</b>, o complexo protrombinase ({{c1::Xa + Va + Ca²⁺ + fosfolipídio}}) converte a protrombina (fator II) em {{c2::trombina (fator IIa)}}, que cliva o fibrinogênio (fator I) em monômeros de fibrina.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Os íons Ca²⁺ são indispensáveis em quase todas as reações da coagulação (exceto nas duas primeiras etapas da via intrínseca); por isso citrato e oxalato impedem a coagulação in vitro ao quelar Ca²⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-10",
+          "tipo": "basico",
+          "subtopico": "Ações amplificadoras e estabilizadoras da trombina",
+          "frente": "Além de converter fibrinogênio em monômeros de fibrina, quais são as outras duas funções críticas da <b>trombina (IIa)</b> na consolidação e amplificação da coagulação?",
+          "verso": "<ul><li><b>Estabilização do coágulo:</b> ativa o <b>fator XIII</b> (fator estabilizador de fibrina), que cria ligações covalentes cruzadas entre os filamentos de fibrina.</li><li><b>Feedback positivo (amplificação):</b> ativa os cofatores <b>V e VIII</b>, o <b>fator XI</b> e as plaquetas, acelerando exponencialmente a formação de nova trombina.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Após a formação da rede de fibrina, as plaquetas promovem a <b>retração do coágulo</b> (via actina/miosina plaquetária ativada por trombina e Ca²⁺), expulsando o soro e aproximando as bordas do vaso.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-11",
+          "tipo": "cloze",
+          "subtopico": "Fatores dependentes de vitamina K e varfarina",
+          "frente": "No fígado, a vitamina K é cofator essencial para a {{c1::γ-carboxilação}} dos fatores pró-coagulantes {{c2::II, VII, IX e X}} e dos anticoagulantes naturais proteínas C e S.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A <b>varfarina</b> inibe a epóxido-redutase da vitamina K, bloqueando a regeneração da vitamina K ativa e impedindo a ligação dependente de Ca²⁺ desses fatores aos fosfolipídios plaquetários.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-12",
+          "tipo": "basico",
+          "subtopico": "Estado pró-trombótico inicial da varfarina",
+          "frente": "Por que o início da terapia com <b>varfarina</b> pode gerar um estado <b>pró-trombótico transitório</b> nas primeiras 24–48 horas?",
+          "verso": "Porque a <b>proteína C</b> (anticoagulante vitamina K-dependente) possui meia-vida muito curta (~6–8 h) e cai rapidamente, antes da redução dos fatores pró-coagulantes de meia-vida longa como a <b>protrombina (fator II, ~60 h)</b> e o fator X.",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> O fator VII também tem meia-vida curta (~6 h), elevando precocemente o TP/INR mesmo antes do efeito antitrombótico pleno; por isso inicia-se heparina em ponte na trombose aguda.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-13",
+          "tipo": "cloze",
+          "subtopico": "Anticoagulantes naturais: antitrombina III e heparina",
+          "frente": "A {{c1::antitrombina III}} inativa principalmente a {{c2::trombina (IIa) e o fator Xa}} (além de IXa, XIa e XIIa); quando ligada à <b>heparina</b>, sua eficácia anticoagulante aumenta em cerca de 100 a 1.000×.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> As próprias fibras de fibrina também adsorvem 85%–90% da trombina gerada, restringindo a coagulação ao local da lesão; a heparina de baixo peso molecular potencializa preferencialmente a inibição do fator Xa.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-14",
+          "tipo": "cloze",
+          "subtopico": "Sistema trombomodulina–proteína C–proteína S",
+          "frente": "Ao ligar-se à {{c1::trombomodulina}} endotelial, a trombina perde ação pró-coagulante e ativa a {{c2::proteína C}}, que (com o cofator proteína S) inativa proteoliticamente os fatores Va e VIIIa.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Na trombofilia hereditária mais comum (Fator V de Leiden), uma mutação impede a clivagem do fator Va pela proteína C ativada, elevando o risco de trombose venosa profunda.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-15",
+          "tipo": "cloze",
+          "subtopico": "Fibrinólise",
+          "frente": "Na <b>fibrinólise</b>, o endotélio vascular libera {{c1::t-PA (ativador tecidual do plasminogênio)}}, que converte o plasminogênio aprisionado no coágulo em {{c2::plasmina}}, enzima que degrada a fibrina em PDF e D-dímero.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> A plasmina também digere fibrinogênio e fatores V, VIII, II e XII. O t-PA recombinante (alteplase) é usado na trombólise de AVC isquêmico e TEP maciço; o ácido tranexâmico inibe a ativação do plasminogênio.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-16",
+          "tipo": "basico",
+          "subtopico": "Hemofilias A e B",
+          "frente": "Qual a diferença etiológica entre <b>hemofilia A</b> e <b>hemofilia B</b>, e por que ambas cursam com hemartroses e sangramentos profundos tardios com tempo de sangramento normal?",
+          "verso": "<b>Hemofilia A:</b> deficiência do <b>fator VIII</b> (~85% dos casos).<br><b>Hemofilia B:</b> deficiência do <b>fator IX</b> (~15% dos casos).<br>Ambas comprometem a <b>via intrínseca</b> (hemostasia secundária), preservando a formação inicial do tampão plaquetário (tempo de sangramento normal).",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Ambas possuem herança recessiva ligada ao cromossomo X; no laboratório apresentam TTPa prolongado com TP e contagem plaquetária normais.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-17",
+          "tipo": "basico",
+          "subtopico": "Doença de von Willebrand",
+          "frente": "Por que a <b>doença de von Willebrand</b> pode prolongar simultaneamente o <b>tempo de sangramento</b> e o <b>TTPa</b>?",
+          "verso": "Porque o <b>vWF</b> exerce duas funções: promove a <b>adesão plaquetária</b> ao colágeno via GpIb (sua falta ↑ tempo de sangramento) e atua como <b>carreador estabilizador do fator VIII</b> no plasma (sua falta reduz o fator VIII circulante → ↑ TTPa).",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> É a coagulopatia hereditária mais frequente e manifesta-se principalmente com sangramento mucocutâneo (epistaxe, gengivorragia, menorragia); a desmopressina (DDAVP) estimula a liberação endotelial de vWF.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-18",
+          "tipo": "basico",
+          "subtopico": "Trombocitopenia e tempo de sangramento",
+          "frente": "Quais são os achados clínicos e laboratoriais clássicos da <b>trombocitopenia</b>, e abaixo de quais limiares plaquetários surgem sangramento clínico e hemorragia espontânea grave?",
+          "verso": "<ul><li><b>Clínica:</b> sangramento mucocutâneo precoce com <b>petéquias</b>, púrpura e equimoses (defeito da hemostasia primária).</li><li><b>Laboratório:</b> plaquetas ↓ e <b>tempo de sangramento ↑</b> (normal ≈ 1–6 min), com TP e TTPa normais.</li><li><b>Limiares (normal 150.000–300.000/µL):</b> sangramento geralmente &lt; <b>50.000/µL</b>; risco de hemorragia espontânea grave/fatal &lt; <b>10.000–20.000/µL</b>.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> As petéquias resultam de pequenas rupturas capilares que normalmente seriam seladas de imediato por tampões plaquetários, mesmo sem ativação completa da cascata de fibrina.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-19",
+          "tipo": "cloze",
+          "subtopico": "Interpretação laboratorial: TP/INR e TTPa",
+          "frente": "O {{c1::TP / INR}} avalia as vias <b>extrínseca e comum</b> (fatores VII, X, V, II, I) e monitora a {{c1::varfarina}}; já o {{c2::TTPa}} avalia as vias <b>intrínseca e comum</b> (fatores XII, XI, IX, VIII, X, V, II, I) e monitora a {{c2::heparina não fracionada}} e as hemofilias.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Referências: TP normal ≈ 12 s (INR ≈ 1,0; alvo terapêutico habitual na varfarina = 2,0–3,0) e TTPa ≈ 25–35 s. Já o <b>tempo de sangramento</b> avalia a hemostasia primária (plaquetas e vWF).",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        },
+        {
+          "id": "G14-C37-20",
+          "tipo": "basico",
+          "subtopico": "Raciocínio diagnóstico nos testes de coagulação",
+          "frente": "Um paciente com hemartrose apresenta <b>plaquetas normais</b>, <b>tempo de sangramento normal</b>, <b>TP normal</b> e <b>TTPa prolongado</b> (que corrige ao adicionar plasma normal). Qual via está acometida e quais são os dois diagnósticos hereditários principais?",
+          "verso": "<b>Via acometida:</b> via intrínseca isolada por deficiência de fator de coagulação (confirmada pela correção no teste de mistura).<br><b>Diagnósticos principais:</b> <b>hemofilia A</b> (fator VIII) e <b>hemofilia B</b> (fator IX).",
+          "extra": "<b>Guyton 14ª ed., Cap. 37:</b> Se o TTPa não corrigisse no teste de mistura, indicaria inibidor circulante (ex.: anticorpo anti-fator VIII ou anticoagulante lúpico). Alteração simultânea de TP e TTPa sugere defeito na via comum, hepatopatia grave, deficiência de vitamina K ou CIVD.",
+          "tags": ["fisiologia", "guyton", "P0", "hemostasia", "guyton::cap37"]
+        }
+      ]
+    }
+  ]
+}

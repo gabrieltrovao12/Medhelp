@@ -1,0 +1,1552 @@
+--- [Pág. 946] ---
+A manutenção do volume relativamente constante e a composição
+estável dos líquidos corporais é essencial para a homeostase. Alguns dos
+problemas mais comuns e importantes da clínica médica ocorrem em razão
+de anormalidades nos sistemas de controle que mantêm relativa estabilidade
+nos líquidos corporais. Neste capítulo e nos próximos sobre fisiologia renal,
+discutiremos a regulação geral do volume de líquidos corporais, os
+constituintes do líquido extracelular, o equilíbrio acidobásico e o controle
+das trocas de líquidos entre os compartimentos extra e intracelular.
+A ENTRADA E A SAÍDA DE LÍQUIDOS SÃO EQUILIBRADAS
+DURANTE CONDIÇÕES ESTÁVEIS
+A relativa estabilidade dos líquidos corporais é extraordinária em virtude da
+contínua troca de líquidos e solutos com o ambiente externo, bem como
+dentro dos compartimentos corporais. Por exemplo, o líquido que adentra o
+organismo é altamente variável e deve ser cuidadosamente contrabalanceado
+pela saída de um volume igual de água, a fim de impedir o aumento ou a
+diminuição dos volumes dos líquidos corporais.
+
+--- [Pág. 947] ---
+GANHO DIÁRIO DE ÁGUA
+A água é adicionada ao organismo por meio de duas grandes fontes: (1)
+ingestão na forma de líquidos ou água dos alimentos, que normalmente
+corresponde a cerca de 2.100 mℓ/dia dos líquidos diários; e (2) síntese no
+organismo por meio da oxidação de carboidratos, o que corresponde a cerca
+de 200 m ℓ/dia. Esses mecanismos fornecem o ganho total de
+aproximadamente 2.300 mℓ/dia (Tabela 25.1).
+Contudo, a ingestão de água é altamente variável entre diferentes
+indivíduos e inclusive no mesmo indivíduo em diferentes dias, dependendo
+do clima, hábitos e nível de atividade física.
+Tabela 25.1 Ganhos e perdas diárias de água (mℓ/dia).
+Ganhos ou perdas
+Normal
+Exercício vigoroso e
+prolongado
+Ganhos
+Líquidos ingeridos
+2.100
+?
+A partir do metabolismo
+200
+200
+Ganhos totais
+2.300
+?
+Perdas
+Insensíveis: pele
+350
+350
+Insensíveis: pulmões
+350
+650
+Transpiração
+100
+5.000
+Fezes
+100
+100
+Urina
+1.400
+500
+
+--- [Pág. 948] ---
+Perdas totais
+2.300
+6.600
+PERDA DIÁRIA DE ÁGUA DO ORGANISMO
+Perdas insensíveis de água. Algumas perdas não podem ser reguladas
+com precisão. Por exemplo, humanos sofrem perdas contínuas de água por
+evaporação a partir do trato respiratório e difusão através da pele, os quais
+juntos correspondem a cerca de 700 mℓ/dia de perda sob condições normais.
+Essa perda recebe a denominação perda insensível de água porque não
+temos consciência dela, embora ocorra continuamente em todos os
+indivíduos vivos.
+As 
+perdas 
+insensíveis 
+de 
+água 
+através 
+da 
+pele 
+ocorrem
+independentemente da transpiração, mesmo em pessoas que nascem sem
+glândulas sudoríparas; a perda média por difusão através da pele é de cerca
+de 300 a 400 m ℓ/dia. Essa perda é minimizada pela camada de pele
+cornificada rica em colesterol, a qual promove uma barreira contra perdas
+excessivas por difusão. Quando essa camada se torna exposta, como em
+queimaduras extensas, a taxa de evaporação pode aumentar até 10 vezes,
+chegando a 3 a 5 ℓ/dia. Por essa razão, vítimas de queimaduras devem
+receber grandes quantidades de líquidos, em geral por via intravenosa, a fim
+de equilibrar a perda.
+A perda insensível de água por meio do trato respiratório normalmente
+corresponde a 300 a 400 mℓ/dia. Conforme o ar adentra o trato respiratório,
+torna-se saturado com a umidade até uma pressão de vapor de cerca de 47
+mmHg antes de sua eliminação. Como a pressão de vapor do ar inspirado é
+geralmente menor que 47 mmHg, perde-se água continuamente pelos
+pulmões durante a respiração. Em climas frios, a pressão de vapor
+atmosférica diminui até quase zero, culminando em maior perda de água dos
+pulmões conforme diminui a temperatura. Esse processo explica a sensação
+de secura nas vias respiratórias em climas frios.
+
+--- [Pág. 949] ---
+Perda de líquidos na transpiração. A quantidade de água perdida
+durante a transpiração é altamente variável, dependendo da atividade física e
+temperatura ambiente. O volume normalmente transpirado aproxima-se de
+100 mℓ/dia, embora em climas muito quentes ou durante atividade intensa, a
+perda por transpiração possa aumentar até 1 a 2 ℓ/hora. Essa perda pode
+rapidamente esgotar os líquidos corporais se o ganho não for aumentado
+pelo mecanismo da sede, conforme discutido no Capítulo 29.
+Perda de líquidos nas fezes. Apenas uma pequena quantidade de água
+(100 mℓ/dia) é normalmente perdida nas fezes. A perda pode aumentar a
+muitos litros por dia em indivíduos com diarreia grave. Portanto, a diarreia
+grave pode representar um risco à vida se não for corrigida em poucos dias.
+Perda de líquidos nos rins. A perda de água remanescente do
+organismo ocorre na urina excretada pelos rins. Múltiplos mecanismos
+controlam a taxa de excreção de urina. O meio mais importante de o
+organismo manter o equilíbrio entre ganho e perda de água, assim como de
+eletrólitos, é o controle da taxa com a qual os rins eliminam essas
+substâncias. Por exemplo, o volume de urina pode decair a 0,5 ℓ/dia em uma
+pessoa desidratada, ou aumentar até 20 ℓ/dia em uma pessoa que ingeriu
+grandes quantidades de água.
+Essa variabilidade de ganhos também se aplica à maioria dos eletrólitos
+do organismo, como sódio, cloreto e potássio. Para algumas pessoas, a
+ingestão de sódio pode ser baixa, como 20 mEq/dia, ao passo que outras
+podem ingerir 300 a 500 mEq/dia. Os rins têm a função de ajustar a taxa de
+excreção de água e eletrólitos para adequar precisamente o ganho dessas
+substâncias, bem como compensar perdas excessivas de líquidos e
+eletrólitos que ocorrem em determinadas doenças. Nos Capítulos 26 a 32,
+discutiremos os mecanismos que permitem que os rins executem essas
+notáveis funções.
+COMPARTIMENTOS DE LÍQUIDOS CORPORAIS
+
+--- [Pág. 950] ---
+A totalidade dos líquidos corporais distribui-se principalmente entre dois
+compartimentos, o líquido extracelular e o líquido intracelular (ver Figura
+25.1). O líquido extracelular divide-se em líquido intersticial e plasma
+sanguíneo.
+Figura 25.1 Resumo da regulação de líquidos corporais, incluindo os grandes
+compartimentos de líquidos e as membranas que os separam. Os valores
+demonstrados equivalem aos de um homem com peso médio de 70 kg.
+Existe ainda um outro pequeno compartimento de líquido denominado
+líquido transcelular. Este inclui os líquidos dos espaços sinovial, peritoneal,
+pleural, pericárdico e intraocular, bem como o líquido cefalorraquidiano
+
+--- [Pág. 951] ---
+(liquor), que é geralmente considerado um tipo especializado de líquido
+extracelular, embora em alguns casos sua composição possa diferir muito do
+líquido do plasma ou interstício. Todos os líquidos transcelulares juntos
+somam cerca de 1 a 2 ℓ.
+Em um adulto de 70 kg, a água total do organismo equivale a cerca de
+60% do peso corporal, ou aproximadamente 42 ℓ. Esse percentual depende
+da idade, do sexo e do grau de obesidade. À medida que o indivíduo
+envelhece, a porcentagem de peso corporal total representada pelos líquidos
+diminui gradualmente. Essa diminuição se deve, em parte, ao fato de que o
+envelhecimento geralmente é associado a um aumento na porcentagem de
+gordura corporal, a qual reduz a proporção de água do organismo.
+Como as mulheres normalmente apresentam maior percentual de
+gordura em comparação com os homens, sua quantidade total de água é em
+média 50% do peso corporal. Em bebês prematuros ou neonatos, a
+quantidade total de água varia de 70 a 75% do peso corporal. Portanto, ao
+discutir compartimentos de líquidos corporais normais, deve-se lembrar que
+existem variações dependendo da idade, do sexo e da porcentagem de
+gordura corporal.
+Em muitos outros países, o peso corporal médio (e massa de gordura)
+aumentou rapidamente ao longo dos últimos 30 anos. O peso médio de um
+homem adulto acima de 20 anos de idade nos EUA é estimado em 88,8 kg,
+enquanto o de uma mulher adulta é de 77,4 kg. Por essa razão, os dados
+discutidos para um homem de peso médio 70 kg neste e outros capítulos
+devem ser ajustados ao se considerarem os compartimentos de líquidos
+corporais da maioria das pessoas.
+COMPARTIMENTO DE LÍQUIDO INTRACELULAR
+Cerca de 28 dos 42 ℓ de líquido do organismo encontram-se dentro de
+nossos trilhões de células, sendo coletivamente denominados líquido
+
+--- [Pág. 952] ---
+intracelular. Portanto, o líquido intracelular constitui aproximadamente 40%
+do peso corporal total em um indivíduo “médio”.
+O líquido presente em cada célula contém sua própria mistura
+individual de diferentes constituintes, porém suas concentrações são
+semelhantes às de outras células. De fato, a composição dos líquidos
+celulares é notavelmente similar, mesmo em diferentes animais, desde os
+microrganismos mais primitivos até os humanos. Por essa razão, considera-
+se o líquido intracelular de todas as diferentes células juntas como um
+grande compartimento de líquido.
+COMPARTIMENTO DE LÍQUIDO EXTRACELULAR
+Todos os líquidos situados fora das células são coletivamente chamados de
+líquido extracelular. Juntos, esses líquidos correspondem a cerca de 20% do
+peso corporal total, ou aproximadamente 14 ℓ em um homem de 70 kg. Os
+dois maiores compartimentos do líquido extracelular são o líquido
+intersticial, que equivale a mais do que três quartos (11 ℓ) do líquido
+extracelular, e o plasma, que equivale a quase um quarto do líquido
+extracelular, cerca de 3 ℓ. O plasma é a porção líquida (não celular) do
+sangue, que realiza troca de substâncias continuamente com o líquido
+intersticial através de poros nas membranas dos capilares. Tais poros são
+altamente permeáveis a praticamente todos os solutos do líquido
+extracelular, exceto às proteínas. Portanto, líquidos extracelulares estão em
+constante mistura, de forma que o plasma e o líquido intersticial têm
+aproximadamente a mesma constituição, exceto pelas proteínas, as quais se
+encontram mais concentradas no plasma.
+VOLUME SANGUÍNEO (VOLEMIA)
+O sangue contém líquidos extracelular (líquido que constitui o plasma) e
+intracelular (líquido dentro das hemácias). Todavia, é considerado um
+compartimento líquido separado, visto que se encontra contido em uma
+
+--- [Pág. 953] ---
+estrutura fechada e bem delimitada, o sistema circulatório. O volume de
+sangue é especialmente importante para o controle da dinâmica
+cardiovascular.
+A volemia média em adultos é aproximadamente 7% do peso corporal,
+o que corresponde a algo em torno de 5 ℓ. Cerca de 60% do sangue é plasma
+e 40% hemácias, embora essas proporções possam variar consideravelmente
+em diferentes indivíduos, dependendo do sexo, peso e outros fatores.
+Hematócrito (volume globular). O hematócrito é a fração do sangue
+composta por hemácias, sendo determinado por meio de sua centrifugação
+em um tubo até que as células se acumulem compactadas no fundo. Como a
+centrífuga não é capaz de compactar completamente as hemácias, cerca de 3
+a 4% do plasma permanece aprisionado em meio às células, de tal forma que
+o verdadeiro hematócrito corresponde a cerca de 96% do hematócrito
+mensurado.
+Em homens, o hematócrito mensurado equivale normalmente a 40% e,
+em mulheres, a aproximadamente 36%. Em indivíduos com anemia grave, o
+hematócrito pode diminuir até 10%, valor que pode ser insuficiente à
+manutenção da vida. Da mesma forma, indivíduos com determinadas
+condições apresentam produção excessiva de hemácias, resultando em
+policitemia. Nesses casos, o hematócrito pode chegar a 65%.
+CONSTITUINTES DOS LÍQUIDOS EXTRACELULAR E
+INTRACELULAR
+Comparações da composição do líquido extracelular, incluindo o plasma e
+líquido intersticial, encontram-se demonstradas nas Figuras 25.2 e 25.3 e na
+Tabela 25.2.
+Composição iônica similar do plasma e do líquido intersticial
+
+--- [Pág. 954] ---
+Como o plasma e o líquido intersticial são separados somente por
+membranas capilares altamente permeáveis, sua composição iônica é
+similar. A diferença mais importante entre esses dois compartimentos é a
+maior concentração de proteínas do plasma; visto que os capilares
+apresentam menor permeabilidade às proteínas plasmáticas, somente
+pequenas quantidades destas extravasam para os espaços intersticiais na
+maioria dos tecidos.
+Figura 25.2 Principais cátions e ânions do líquido intracelular e extracelular. As
+concentrações de Ca++ e Mg++ representam a soma desses dois íons. As
+concentrações demonstradas representam o total de íons livres e íons
+complexos.
+
+--- [Pág. 955] ---
+Figura 25.3 Não eletrólitos do plasma.
+Devido ao efeito Donnan, a concentração de íons com carga positiva
+(cátions) é ligeiramente maior (cerca de 2%) no plasma do que no líquido
+intersticial. As proteínas plasmáticas apresentam carga resultante negativa e,
+por essa razão, tendem a ligar-se a cátions como sódio e potássio,
+acumulando quantidades extra desses cátions no plasma. Da mesma forma,
+íons com carga negativa (ânions) tendem a apresentar concentração
+ligeiramente maior no líquido intersticial, em comparação com o plasma, já
+
+--- [Pág. 956] ---
+que as cargas negativas das proteínas plasmáticas repelem ânions. Para fins
+práticos, todavia, as concentrações de íons do líquido intersticial e do
+plasma será consideradas equivalentes.
+Com referência mais uma vez à Figura 25.2, pode-se observar que o
+líquido extracelular, incluindo o plasma e líquido intersticial, contém
+grandes quantidades de sódio e cloreto, bem como quantidades razoáveis de
+bicarbonato, porém apenas pequenas quantidades de potássio, cálcio,
+magnésio, fosfato e ácidos orgânicos. A composição desse líquido é
+cuidadosamente regulada por diversos mecanismos, mas especialmente
+pelos rins, como discutido mais adiante. Essa regulação permite que as
+células permaneçam continuamente banhadas em um líquido que contém a
+quantidade adequada de eletrólitos e nutrientes para sua função celular ideal.
+Tabela 25.2 Substâncias osmoticamente ativas nos líquidos extracelular e
+intracelular.
+Substância
+Plasma
+(mOsm/ℓ H2O)
+Interstício (mOsm/
+ℓ H2O)
+Meio intracelular
+(mOsm/ℓ H2O)
+Na+
+142
+139
+14
+K+
+4,2
+4,0
+140
+Ca++
+1,3
+1,2
+0
+Mg++
+0,8
+0,7
+20
+Cl–
+106
+108
+4
+HCO3
+–
+24
+28,3
+10
+HPO4
+–, H2 PO4
+–
+2
+2
+11
+SO4
+–
+0,5
+0,5
+1
+Fosfocreatina
+45
+
+--- [Pág. 957] ---
+Carnosina
+14
+Aminoácidos
+2
+2
+8
+Creatina
+0,2
+0,2
+9
+Lactato
+1,2
+1,2
+1,5
+Trifosfato de adenosina
+(ATP)
+5
+Hexose monofosfato
+3,7
+Glicose
+5,6
+5,6
+Proteínas
+1,2
+0,2
+4
+Ureia
+4
+4
+4
+Outros
+4,8
+3,9
+10
+mOSm/ℓ total
+299,8
+300,8
+301,2
+Osmolaridade corrigida
+(mOsm/ℓ H2O)
+282,0
+281,0
+281,0
+Pressão osmótica total a
+37°C (mmHg)
+5.441
+5.423
+5.423
+CONSTITUINTES DO LÍQUIDO INTRACELULAR
+O líquido intracelular separa-se do extracelular por uma membrana celular
+altamente permeável à água, porém não à maioria dos eletrólitos do
+organismo. Ao contrário do líquido extracelular, o intracelular contém
+somente pequenas quantidades de sódio e cloreto e praticamente nenhum
+
+--- [Pág. 958] ---
+cálcio. Em vez desses íons, contém grandes quantidades de potássio e
+fosfato, os quais são pouco concentrados no líquido extracelular. Ademais,
+as células possuem grandes quantidades de proteínas – quase quatro vezes a
+concentração do plasma.
+MENSURAÇÃO DOS VOLUMES DOS COMPARTIMENTOS DE
+LÍQUIDOS CORPORAIS | PRINCÍPIO INDICADOR-DILUIÇÃO
+O volume de um compartimento de líquido corporal do organismo pode ser
+mensurado adicionando-se uma substância indicadora ao mesmo,
+permitindo que esta se disperse igualmente pelo compartimento e, em
+seguida, analisando a extensão de sua diluição. A Figura 25.4 demonstra
+esse método indicador-diluição para mensuração do volume de um
+compartimento de líquido. O método baseia-se no princípio de conservação
+das massas, o que significa que a massa total de uma substância dispersa no
+compartimento de líquido será a mesma da massa total injetada nesse
+compartimento.
+
+--- [Pág. 959] ---
+Figura 25.4 Método indicador-diluição para mensuração de volumes de líquidos.
+No exemplo demonstrado pela Figura 25.4, uma pequena quantidade
+de corante ou outra substância contida na seringa é injetada em uma câmara,
+aguardando-se sua dispersão até que esteja misturada em igual quantidade
+por todas as áreas. Em seguida, uma amostra de líquido contendo a
+substância dispersa é removida e a concentração é analisada por método
+fotelétrico ou outro método. Se não houver extravasamento da substância de
+dentro do compartimento, sua massa total no compartimento (Volume B ×
+Concentração B) será igual à massa total da substância injetada (Volume A
+× Concentração A). Com um simples rearranjo da equação, pode-se calcular
+o volume desconhecido da câmara B conforme segue:
+
+--- [Pág. 960] ---
+Para esse cálculo, é necessário conhecer os seguintes fatores: (1) a
+quantidade total da substância injetada na câmara (numerador da equação); e
+(2) a concentração do líquido da câmara após a dispersão da substância
+(denominador).
+Por exemplo, se 1 mililitro de uma solução contendo 10 mg/m ℓ de
+corante se dispersar na câmara B e a concentração final da câmara for igual
+a 0,01 mg/mℓ, o volume desconhecido da câmara poderá ser calculado como
+segue:
+Esse método pode ser utilizado para mensurar o volume de
+praticamente qualquer compartimento do organismo, contanto que se
+respeitem as seguintes condições: (1) o indicador deve se dispersar
+homogeneamente através do compartimento; (2) o indicador deve se
+dispersar somente no compartimento onde está sendo mensurado; e (3) o
+indicador não deve ser metabolizado ou excretado. Se o indicador for
+metabolizado ou excretado, deverá ser aplicada uma correção para a sua
+perda. Diversas substâncias podem ser utilizadas para mensurar o volume de
+cada um dos diferentes líquidos corporais.
+DETERMINAÇÃO DOS VOLUMES DE
+COMPARTIMENTOS DE LÍQUIDOS CORPORAIS
+ESPECÍFICOS
+Mensuração da água total do organismo. A água radioativa (trítio,
+3H2O) ou a água pesada (deutério, 2H2O) podem ser utilizadas para mensurar
+a água total do organismo. Essas formas de água se misturam com a água
+total do organismo dentro de algumas horas após sua injeção no sangue,
+sendo possível utilizar o princípio de diluição para calcular a água total
+(Tabela 25.3). Outra substância que já foi utilizada para mensurar a água
+
+--- [Pág. 961] ---
+total do organismo é a antipirina, que é altamente lipossolúvel, penetrando
+rapidamente nas membranas celulares e se distribuindo uniformemente
+pelos compartimentos intra e extracelular.
+Mensuração do volume de líquido extracelular. O volume do
+líquido extracelular pode ser estimado utilizando-se qualquer substância
+dentre muitas que se dispersam no plasma e no líquido intersticial, as quais,
+porém, não adentram imediatamente as membranas celulares. Incluem o
+sódio radioativo, o cloreto radioativo, o iotalamato radioativo, o íon
+tiossulfato e a inulina. Quando alguma dessas substâncias é injetada no
+sangue, geralmente sua dispersão ocorre de maneira quase completa no
+líquido extracelular dentro de 30 a 60 minutos. Algumas, contudo, como o
+sódio radioativo, podem se difundir para dentro das células em uma pequena
+quantidade. Portanto, fala-se frequentemente em espaço do sódio ou espaço
+da inulina em vez de uma verdadeira mensuração do volume de líquido
+extracelular.
+Tabela 25.3 Mensuração dos volumes de líquidos corporais.
+Volume
+Indicadores
+Água total do organismo
+3H2O, 2H2O, antipirina
+Líquido extracelular
+22Na, 125I-iotalamato, tiossulfato, inulina
+Líquido intracelular
+(Calculada como água total – volume do líquido extracelular)
+Volume de plasma
+125I-albumina, azul de Evans (T-1824)
+Volume de sangue
+Hemácias marcadas com 51Cr, ou calculado como: volume de
+sangue = volume de plasma/(1 – hematócrito)
+Líquido intersticial
+Calculado como: volume de líquido extracelular – volume de
+plasma
+
+--- [Pág. 962] ---
+Cálculo do volume intracelular. O volume intracelular não pode ser
+mensurado de maneira direta. Todavia, pode ser calculado da seguinte
+forma:
+Volume intracelular = Água total do organismo – Volume extracelular
+Mensuração do volume de plasma. O volume de plasma pode ser
+mensurado usando-se uma substância que não penetre prontamente nas
+membranas apilares, mas permaneça no sistema vascular após a injeção.
+Uma das substâncias mais comumente usadas para medir o volume
+plasmático é a albumina sérica marcada com iodo radioativo (125I-albumina)
+ou com um corante que se ligue avidamente às proteínas plasmáticas, como
+o corante azul de Evans (também denominado T-1824).
+Cálculo do volume de líquido intersticial. O volume do líquido
+intersticial não pode ser mensurado diretamente, mas pode ser calculado do
+seguinte modo:
+Volume de líquido intersticial = Volume de líquido extracelular – volume de plasma
+Mensuração do volume de sangue. Quando se realiza a mensuração
+do hematócrito (fração do volume total do sangue que é composta por
+hemácias, leucócitos e plaquetas) e o volume do plasma utilizando os
+métodos já descritos, o volume de sangue (volemia) pode ser calculado pela
+seguinte equação:
+Por exemplo, se o volume do plasma for 3 ℓ e o hematócrito 40%, o
+volume total de sangue será calculado como:
+
+--- [Pág. 963] ---
+Outro método para se mensurar o volume de sangue é a injeção na
+circulação de hemácias que foram marcadas com material radioativo
+(traçador). Após a sua mistura na circulação, a radioatividade de uma
+amostra de sangue misto poderá ser mensurada e o volume total de sangue,
+calculado pelo princípio de indicador-diluição. Uma substância que pode ser
+utilizada para traçar hemácias é o cromo radioativo (51Cr), que se liga
+firmemente a essas células.
+TROCAS DE LÍQUIDOS E EQUILÍBRIO OSMÓTICO ENTRE OS
+LÍQUIDOS INTRACELULAR E EXTRACELULAR
+Um frequente problema no tratamento de pacientes críticos é a manutenção
+adequada dos líquidos em um ou ambos os compartimentos, intra e
+extracelular. Conforme discutido no Capítulo 16 e mais adiante neste
+capítulo, as quantidades relativas de líquido extracelular distribuídas entre o
+plasma e o espaço intersticial são determinadas principalmente pelo
+equilíbrio entre forças hidrostáticas e coloidosmóticas através das
+membranas capilares.
+A distribuição dos líquidos entre os compartimentos intra e extracelular
+é determinada principalmente pelo efeito osmótico de solutos menores –
+especialmente o sódio, cloreto e outros eletrólitos – que atuam através da
+membrana celular. O motivo é que as membranas celulares são altamente
+permeáveis à água, porém relativamente impermeáveis mesmo a íons
+pequenos como sódio e cloreto. Portanto, a água se move rapidamente
+através da membrana, de forma que os líquidos intra e extracelulares se
+mantêm isotônicos entre si.
+Na próxima seção, discutiremos as inter-relações dos volumes dos
+líquidos intra e extracelular, bem como os fatores osmóticos que podem
+causar transferência de líquidos entre esses compartimentos.
+
+--- [Pág. 964] ---
+PRINCÍPIOS BÁSICOS DA OSMOSE E PRESSÃO
+OSMÓTICA
+Os princípios básicos da osmose e da pressão osmótica foram apresentados
+no Capítulo 4. Sendo assim, revisaremos aqui apenas os aspectos mais
+importantes desses princípios que se apliquem à regulação de volume.
+Como as membranas celulares são relativamente impermeáveis à
+maioria dos solutos, porém altamente permeáveis à água (ou seja, são
+seletivamente permeáveis), sempre que há maior concentração de soluto de
+um lado da membrana, a água se difunde através dela para a região onde a
+concentração do soluto é maior. Portanto, se um soluto como o cloreto de
+sódio for adicionado ao líquido extracelular, a água rapidamente irá se
+difundir através da membrana para fora das células até que a concentração
+dos dois lados da membrana seja equivalente. Da mesma forma, se um
+soluto como o cloreto de sódio for removido do líquido extracelular, a água
+irá se difundir através das membranas para dentro das células.
+Osmolalidade e osmolaridade. A concentração osmolar de uma
+solução denomina-se osmolalidade quando é expressa em osmóis por
+quilograma de água e osmolaridade quando expressa em osmóis por litro de
+solução. Em soluções diluídas, como os líquidos corporais, esses termos
+podem ser utilizados quase como sinônimos, visto que as diferenças são
+pequenas. A maior parte dos cálculos utilizados clinicamente e nos muitos
+capítulos subsequentes baseia-se em osmolaridades, não em osmolalidades.
+Cálculo da osmolaridade e pressão osmótica de uma solução.
+Utilizando-se a lei de van’t Hoff, pode-se calcular a pressão osmótica
+potencial de uma solução, admitindo-se que a membrana celular seja
+impermeável ao soluto. Por exemplo, a pressão osmótica de uma solução de
+cloreto de sódio a 0,9% é calculada como se segue. Uma solução a 0,9%
+significa que há 0,9 g de cloreto de sódio a cada 100 mililitros de solução,
+ou 9 g/ℓ. Como o peso molecular do cloreto de sódio é de 58,5 g/mol, a
+molaridade da solução equivale a 9 g/ ℓ divididos por 58,5 g/mol, ou
+
+--- [Pág. 965] ---
+aproximadamente 0,154 mol/ℓ. Como cada molécula de sódio equivale a 2
+osmóis, a osmolaridade da solução é igual a 0,154 × 2, ou 0,308 Osm/ℓ.
+Assim, a osmolaridade dessa solução é de 308 mOsm/ℓ. A pressão osmótica
+potencial da solução seria, desse modo, 308 mOsm/ℓ × 19,3 mmHg/mOsm/
+ℓ, ou 5.944 mmHg.
+Esse cálculo é uma aproximação, visto que os íons sódio e cloreto não
+se comportam de forma completamente independente em solução em virtude
+da sua atração interiônica. É possível corrigir esses desvios das previsões da
+lei de van’t Hoff por meio de um fator de correção denominado coeficiente
+osmótico. Para o cloreto de sódio, o coeficiente osmótico é de cerca de 0,93.
+Portanto, a real osmolaridade de uma solução de cloreto de sódio a 0,9%
+seria igual a 308 × 0,93, ou aproximadamente 286 mOsm/ℓ. Por motivos
+práticos, os coeficientes osmóticos de diferentes solutos são muitas vezes
+negligenciados na determinação da osmolaridade e da pressão osmótica em
+condições fisiológicas.
+Osmolaridade dos líquidos corporais. Ao referir-se novamente à
+Tabela 25.2, nota-se a osmolaridade aproximada das várias substâncias
+osmoticamente ativas do plasma, líquido intersticial e líquido intracelular.
+Cerca de 80% da osmolaridade total do líquido intersticial e do plasma se
+devem aos íons sódio e cloreto, ao passo que no líquido intracelular, quase
+metade da osmolaridade é atribuída aos íons potássio, sendo o restante
+dividido entre muitas outras substâncias intracelulares.
+Conforme demonstrado na Tabela 25.2, a osmolaridade total de cada
+um desses três compartimentos é de aproximadamente 300 mOsm/ℓ, sendo a
+osmolaridade plasmática cerca de 1 mOsm/ℓ maior do que a dos líquidos
+intersticial e intracelular. Essa leve diferença é causada pelos efeitos
+osmóticos das proteínas plasmáticas, as quais mantêm pressão cerca de 20
+mmHg maior nos capilares do que nos espaços intersticiais circunjacentes,
+conforme discutido no Capítulo 16.
+Atividade osmolar dos líquidos corporais corrigida. No final da
+Tabela 25.2 são apresentadas as atividades osmolares corrigidas do plasma,
+
+--- [Pág. 966] ---
+do líquido intersticial e do líquido intracelular. A razão dessas correções é
+que os cátions e ânions exercem atração interiônica, que pode causar uma
+leve diminuição na atividade osmótica das substâncias dissolvidas.
+Equilíbrio osmótico entre os líquidos intracelular e extracelular
+Pressões osmóticas altas podem se desenvolver através da membrana celular
+com mudanças relativamente pequenas nas concentrações de solutos do
+líquido extracelular. Conforme discutido anteriormente, para cada gradiente
+de concentração em miliosmol de um soluto impermeante (soluto que não
+transpõe a membrana celular), cerca de 19,3 mmHg de pressão osmótica são
+exercidos na membrana. Se esta for exposta à água pura e a osmolaridade do
+líquido intracelular for 282 mOsm/ ℓ, a pressão osmótica que poderá se
+desenvolver na membrana será maior que 5.400 mmHg. Isso demonstra a
+grande força que move a água através da membrana celular quando os
+líquidos intra e extracelular não estão em equilíbrio. O resultado dessas
+forças é que mudanças relativamente pequenas na concentração de solutos
+impermeantes no líquido extracelular podem provocar grandes mudanças no
+volume da célula.
+Líquidos isotônicos, hipotônicos e hipertônicos. Os efeitos de
+diferentes concentrações de solutos impermeantes do líquido extracelular
+sobre o volume da célula estão demonstrados na Figura 25.5. Se uma célula
+for inserida em uma solução de solutos impermeantes com osmolaridade
+igual a 282 mOsm/ℓ, não ocorrerá encolhimento nem tumefação porque a
+concentração dos líquidos intracelular e extracelular é igual e os solutos não
+entram nem saem da célula. Essa solução é denominada isotônica porque
+não incha nem murcha as células. Exemplos de soluções isotônicas incluem
+a solução de cloreto de sódio a 0,9% ou glicose a 5%. Trata-se de
+importantes soluções na clínica médica, visto que podem ser infundidas no
+sangue sem risco de perturbar o equilíbrio osmótico entre os meios intra e
+extracelular.
+
+--- [Pág. 967] ---
+Figura 25.5 Efeitos das soluções isotônicas (A), hipertônicas (B) e hipotônicas
+(C) sobre o volume da célula.
+Se uma célula for inserida em uma solução hipotônica com
+concentração mais baixa de solutos impermeantes (< 282 mOsm/ℓ), a água
+se difundirá para dentro da célula, tornando-a tumefeita; então, a água
+continuará diluindo o líquido intracelular e concentrando o extracelular até
+que ambas as soluções atinjam aproximadamente a mesma osmolaridade.
+Soluções de cloreto de sódio com concentração menor que 0,9% são
+hipotônicas e causam inchaço (edema) das células.
+Se uma célula for inserida em uma solução hipertônica com
+concentração mais alta de solutos impermeantes, a água fluirá para fora da
+célula para o líquido extracelular, concentrando o líquido intracelular e
+diluindo o extracelular. Nesse caso, a célula murchará até que as duas
+
+--- [Pág. 968] ---
+concentrações se tornem iguais. Soluções de cloreto de sódio maiores que
+0,9% são hipertônicas.
+Líquidos isosmóticos, hiperosmóticos e hiposmóticos. Os termos
+isotônico, hipotônico e hipertônico referem-se a soluções que podem causar
+mudança no volume das células. A tonicidade das soluções depende da
+concentração de solutos impermeantes. Alguns solutos, contudo, podem
+transpor a membrana celular. Soluções com osmolaridade igual à da célula
+são chamadas isosmóticas, independentemente de o soluto penetrar ou não a
+membrana celular.
+Os termos hiperosmótico e hiposmótico referem-se a soluções cuja
+osmolaridade é maior ou menor, respectivamente, em comparação com o
+líquido extracelular normal, sem considerar se o soluto transpõe ou não a
+membrana celular. Substâncias altamente permeantes (difusíveis), como a
+ureia, podem causar mudanças transitórias no volume dos líquidos entre os
+meios intra e extracelular. Porém, com o tempo, as concentrações
+eventualmente se igualam nos dois compartimentos com pouco efeito sobre
+o volume intracelular sob condições estáveis.
+O 
+equilíbrio 
+osmótico 
+entre 
+os 
+líquidos 
+intracelular 
+e
+extracelular é atingido rapidamente. A transferência de líquido
+através da membrana celular ocorre de maneira tão rápida que quaisquer
+diferenças nas osmolaridades entre esses dois compartimentos são
+geralmente corrigidas dentro de segundos ou, no máximo, minutos. Esse
+rápido movimento da água através da membrana não significa que o
+equilíbrio completo ocorra entre os compartimentos intra e extracelular de
+todo o organismo dentro do mesmo curto período de tempo. O motivo é que
+o líquido normalmente adentra o organismo pelo trato digestório e deve ser
+transportado pelo sangue a todos os tecidos antes que possa ocorrer um
+equilíbrio osmótico completo. Em geral, isso demanda cerca de 30 minutos
+no corpo todo após a ingestão de água.
+
+--- [Pág. 969] ---
+1.
+2.
+VOLUME E OSMOLALIDADE DOS LÍQUIDOS EXTRACELULAR
+E INTRACELULAR EM CONDIÇÕES ANORMAIS
+Alguns dos diferentes fatores que podem modificar expressivamente os
+volumes extra e intracelular são a ingestão excessiva de água ou sua
+retenção nos rins, desidratação, infusão intravenosa de diferentes tipos de
+solução, perda de grandes quantidades de líquido no trato gastrointestinal e
+perda de quantidades anormais de líquido por meio da transpiração ou pelos
+rins.
+As alterações dos volumes do líquido intracelular e extracelular e os
+tipos de terapia que devem ser instituídos podem ser calculados tendo-se em
+mente os seguintes princípios básicos:
+A água move-se rapidamente através das membranas celulares;
+portanto, as osmolaridades dos líquidos intra e extracelular
+permanecem quase idênticas entre si, exceto por alguns minutos após
+mudança em um desses compartimentos.
+As membranas celulares são quase completamente impermeáveis a
+muitos solutos, como sódio e cloreto; portanto, o número de osmóis no
+líquido extra ou intracelular geralmente permanece relativamente
+constante, exceto quando ocorre adição ou perda de alguns solutos do
+compartimento extracelular.
+Com esses princípios básicos em mente, podemos analisar os diferentes
+efeitos de diversas condições anormais desses líquidos sobre os volumes
+extracelular e intracelular, bem como suas osmolaridades.
+Efeito da adição de solução salina ao líquido extracelular
+Se uma solução salina isotônica for adicionada ao compartimento do líquido
+extracelular, a osmolaridade desse líquido não se alterará. O principal efeito
+será um aumento no volume de líquido extracelular (ver Figura 25.6 A). O
+
+--- [Pág. 970] ---
+sódio e o cloreto permanecerão em grande medida no líquido extracelular
+porque as membranas celulares se comportam como se fossem
+impermeáveis ao cloreto de sódio.
+Figura 25.6 Efeito da adição de soluções isotônicas (A), hipertônicas (B) e
+hipotônicas (C) ao líquido extracelular após equilíbrio osmótico. O estado normal
+está indicado por linhas sólidas e as mudanças a partir do normal estão
+demonstradas por áreas sombreadas. Os volumes dos compartimentos dos
+líquidos intra e extracelulares são demonstrados nas abscissas de cada diagrama
+e suas osmolaridades, nas ordenadas.
+Se uma solução hipertônica for adicionada ao compartimento do
+líquido extracelular, a osmolaridade extracelular irá aumentar e provocar
+efeito osmótico de saída da água para o compartimento extracelular (ver
+
+--- [Pág. 971] ---
+Figura 25.6 B). Novamente, praticamente todo o cloreto de sódio
+adicionado permanecerá no meio extracelular e o líquido se difundirá das
+células para esse meio, até que se atinja equilíbrio osmótico. O efeito
+resultante é um aumento no volume extracelular (maior que o volume de
+líquido adicionado), uma redução do volume intracelular e um aumento na
+osmolaridade em ambos os compartimentos.
+Se uma solução hipotônica for adicionada ao líquido extracelular, a
+osmolaridade desse líquido irá diminuir, de forma que parte da água
+extracelular se difunda para dentro das células até que os compartimentos
+intra e extracelular atinjam a mesma osmolaridade (ver Figura 25.6 C).
+Ambos os volumes, intracelular e extracelular, aumentarão devido à adição
+do líquido hipotônico, embora o volume intracelular sofra o maior aumento.
+Cálculo das mudanças de líquidos e osmolaridades após
+infusão de solução salina hipertônica. É possível calcular os efeitos
+sequenciais da infusão de diferentes soluções sobre os volumes dos líquidos
+extra e intracelular, bem como suas osmolaridades. Por exemplo, se 2 ℓ de
+uma solução hipertônica de cloreto de sódio a 3,0% fossem infundidos no
+compartimento de líquido extracelular de um paciente de 70 kg cuja
+osmolaridade plasmática inicial fosse 282 mOsm/ℓ, quais seriam os volumes
+intra e extracelular e suas osmolaridades após o equilíbrio osmótico?
+O primeiro passo é calcular as condições iniciais, incluindo o volume,
+concentração e miliosmóis totais de cada compartimento. Admitindo-se que
+o volume do líquido extracelular seja 20% do peso corporal e o volume do
+líquido intracelular corresponda a 40% do peso corporal, os seguintes
+volumes e concentrações poderão ser calculados.
+Passo 1. Condições iniciais
+Volume (litros)
+Concentração
+(mOsm/ℓ)
+Total (mOsm)
+
+--- [Pág. 972] ---
+Líquido extracelular
+14
+280
+3.920
+Líquido intracelular
+28
+280
+7.840
+Líquido corporal total
+42
+280
+11.760
+Em seguida, calcula-se o total de miliosmóis adicionado ao líquido
+extracelular em 2 ℓ de cloreto de sódio a 3%. Uma solução a 3% significa
+que há 3 g/100 mℓ, ou 30 gramas de cloreto de sódio por litro de solução.
+Como o peso molecular do cloreto de sódio é cerca de 58,5 g/mol, significa
+que há cerca de 0,5128 mol de cloreto de sódio por litro de solução. Para 2 ℓ
+de solução, tem-se 1,0256 mol de cloreto de sódio. Visto que 1 mol de
+cloreto de sódio equivale a aproximadamente 2 osmóis (o cloreto de sódio
+tem duas partículas osmoticamente ativas por mol), o efeito final da adição
+de 2 ℓ dessa solução será a adição de 2.051 miliosmóis de cloreto de sódio
+ao líquido extracelular.
+No segundo passo, calcular-se o efeito instantâneo da adição de 2.051
+miliosmóis de cloreto de sódio ao líquido extracelular juntamente com 2 ℓ
+de volume. Não haveria alteração na concentração ou volume do líquido
+intracelular e não ocorreria equilíbrio osmótico. Já no líquido extracelular,
+haveria um adicional de 2.051 miliosmóis de soluto, totalizando 5.971
+miliosmóis. Como o compartimento extracelular agora tem 16 ℓ de volume,
+sua concentração pode ser calculada dividindo-se 5.971 miliosmóis por 16 ℓ,
+resultando uma concentração de aproximadamente 373 mOsm/ℓ. Assim, os
+seguintes valores seriam atingidos instantaneamente após a adição da
+solução.
+Passo 2. Efeito instantâneo da adição de 2 ℓ de cloreto de sódio a 3%
+Volume (litros)
+Concentração
+(mOsm/ℓ)
+Total (mOsm)
+Líquido extracelular
+16
+373
+5.971
+
+--- [Pág. 973] ---
+Líquido intracelular
+28
+280
+7.840
+Líquido corporal total
+44
+Sem equilíbrio
+13.811
+No terceiro passo, são calculados os volumes e concentrações
+encontrados alguns minutos após ser atingido o equilíbrio osmótico. Nesse
+caso, as concentrações dos líquidos nos compartimentos intra e extracelular
+seriam iguais e podem ser calculadas dividindo-se o total de miliosmóis do
+organismo, 13.811, pelo volume total, agora de 44 ℓ. Esse cálculo resulta em
+uma concentração de 313,9 mOsm/ℓ. Portanto, todos os compartimentos de
+líquidos corporais atingiriam essa mesma concentração após o equilíbrio
+osmótico. Assumindo que não haja perda de soluto ou água do organismo e
+que não ocorra movimento de cloreto de sódio para dentro ou fora das
+células, calcular-se-iam então os volumes dos compartimentos intra e
+extracelular. O volume do líquido intracelular é calculado dividindo-se o
+total de miliosmóis desse líquido (7.840) pela concentração (313,9 mOsm/
+ℓ), o que resulta em um volume de 24,98 ℓ. O volume do líquido extracelular
+é calculado dividindo-se o total de miliosmóis desse líquido (5.971) pela
+concentração (313,9 mOsm/ℓ), o que resulta em um volume de 19,02 ℓ.
+Novamente, esses cálculos se baseiam na ideia de que o cloreto de sódio
+adicionado ao líquido extracelular permaneça ali e não seja transportado
+para dentro das células.
+Passo 3. Efeito da adição de 2 ℓ de cloreto de sódio a 3% após o equilíbrio
+osmótico
+Volume (litros)
+Concentração
+(mOsm/ℓ)
+Total (mOsm)
+Líquido extracelular
+19,02
+313,9
+5.971
+Líquido intracelular
+24,98
+313,9
+7.840
+
+--- [Pág. 974] ---
+Líquido corporal total
+44,0
+313,9
+13.811
+Em suma, é possível observar por esse exemplo que a adição de 2 ℓ de
+uma solução hipertônica de cloreto de sódio causa um aumento de mais de 5
+ℓ no volume extracelular, juntamente com diminuição de quase 3 ℓ no
+volume intracelular.
+Esse método de cálculo das mudanças dos volumes de líquido
+intracelular e extracelular e de suas osmolaridades pode ser aplicado a
+praticamente qualquer problema clínico de regulação de volumes de
+líquidos. O leitor deve se familiarizar com esses cálculos porque a
+compreensão acerca dos aspectos matemáticos do equilíbrio osmótico entre
+os compartimentos de líquido intra e extracelular é essencial à compreensão
+de quase todas as alterações patológicas de líquidos do organismo, bem
+como seus tratamentos.
+GLICOSE E OUTRAS SOLUÇÕES ADMINISTRADAS COM
+PROPÓSITOS NUTRITIVOS
+Diversos tipos de soluções são administrados por via intravenosa para
+promover a nutrição de indivíduos incapazes de ingerir nutrientes em
+quantidades adequadas. Soluções de glicose são amplamente utilizadas;
+soluções de aminoácidos e de lipídios homogeneizados são utilizadas em
+menor grau. Quando se administra uma solução desse tipo, as concentrações
+de suas substâncias osmoticamente ativas são em geral ajustadas a valores
+próximos da isotonicidade, ou seu fornecimento é realizado de forma lenta o
+suficiente para que o equilíbrio osmótico dos líquidos corporais não seja
+perturbado.
+Após a metabolização da glicose ou outros nutrientes, resta
+frequentemente um excesso de água, especialmente quando há ingestão
+adicional de líquidos. De maneira geral, os rins excretam esse líquido na
+
+--- [Pág. 975] ---
+forma de urina diluída. O resultado final, portanto, é a adição apenas dos
+nutrientes ao organismo.
+Uma solução de glicose a 5%, que é praticamente isosmótica, é
+geralmente empregada para tratar a desidratação. Por ser isosmótica, a
+solução pode ser infundida por via intravenosa sem causar ingurgitamento
+de hemácias, que ocorreria com a infusão de água pura. A glicose da solução
+é rapidamente transportada para as células e metabolizada. Portanto, a
+infusão de glicose a 5% reduz a osmolaridade do líquido extracelular e,
+assim, auxilia na correção do aumento dessa osmolaridade causado pela
+desidratação.
+ANORMALIDADES CLÍNICAS DA REGULAÇÃO DO VOLUME
+DE LÍQUIDOS: HIPONATREMIA E HIPERNATREMIA
+Uma medida imediatamente disponível ao clínico durante a avaliação do
+estado hidreletrolítico do paciente é a concentração de sódio plasmático. A
+osmolaridade do plasma não é mensurada rotineiramente; contudo, como o
+sódio e seus ânions associados (principalmente o cloreto) correspondem a
+mais de 90% do soluto do líquido extracelular, a concentração de sódio do
+plasma serve como indicador razoável da osmolaridade plasmática sob
+muitas 
+condições. 
+Quando 
+essa 
+concentração 
+diminui 
+alguns
+miliequivalentes abaixo do normal (cerca de 142 mEq/ℓ), define-se o estado
+de hiponatremia. Quando a concentração se eleva acima do normal, define-
+se a hipernatremia.
+Causas de hiponatremia: excesso de água ou perda de sódio
+A redução da concentração plasmática de sódio pode resultar da perda desse
+íon do líquido extracelular ou da adição de água extra ao líquido extracelular
+(Tabela 25.4). Uma perda primária de sódio geralmente resulta em
+desidratação hiponatrêmica e está associada à diminuição do volume de
+líquido extracelular. Condições que podem causar hiponatremia como
+
+--- [Pág. 976] ---
+resultado da perda de sódio incluem a diarreia e o vômito. O uso abusivo de
+diuréticos que inibem a capacidade dos rins de preservar sódio, bem como
+certos tipos de doenças renais que cursam com perda de sódio, também
+podem causar graus moderados de hiponatremia. A doença de Addison, que
+resulta da secreção diminuída do hormônio aldosterona, prejudica a
+capacidade de reabsorção de sódio dos rins, podendo causar grau moderado
+de hiponatremia.
+Tabela 25.4 Anormalidades da regulação do volume de líquidos corporais:
+hiponatremia e hipernatremia.
+Anormalidade
+Causa
+Concentração
+plasmática
+de Na+
+Volume do
+líquido
+extracelular
+Volume do
+líquido
+intracelular
+Desidratação
+hiponatrêmica
+Insuͅ ciência adrenal;
+uso abusivo de
+diuréticos
+↓
+↓
+↑
+Hiperidratação
+hiponatrêmica
+Excesso de ADH
+(SIADH); neoplasias
+broncogênicas
+↓
+↑
+↑
+Desidratação
+hipernatrêmica
+Diabetes insípido;
+sudorese excessiva
+↑
+↓
+↓
+Hiperidratação
+hipernatrêmica
+Síndrome de Cushing;
+hiperaldosteronismo
+primário
+↑
+↑
+↓
+ADH: hormônio antidiurético; SIADH: síndrome da secreção inapropriada de ADH.
+A hiponatremia também pode estar associada à retenção excessiva de
+água, a qual dilui o sódio do líquido extracelular, condição conhecida como
+hiperidratação hiponatrêmica. Por exemplo, a secreção excessiva do
+
+--- [Pág. 977] ---
+hormônio antidiurético (ADH), que aumenta a reabsorção de água nos
+túbulos renais, pode levar à hiperidratação hiponatrêmica.
+Hiponatremia causa edema celular
+Mudanças rápidas no volume celular resultantes da hiponatremia podem ter
+efeitos profundos na função de tecidos e órgãos, especialmente no encéfalo.
+Uma redução rápida da concentração de sódio plasmático, por exemplo,
+pode causar edema das células do encéfalo e sintomas neurológicos,
+incluindo cefaleia, náuseas, letargia e desorientação. Se a concentração
+plasmática de sódio cair rapidamente para menos que 115 a 120 mEq/ℓ, o
+edema poderá levar a convulsões, coma, lesão cerebral permanente e morte.
+Como o crânio é rígido, o cérebro não pode aumentar seu volume mais que
+10% sem ser forçado para baixo sobre o tronco encefálico (herniação
+cerebral), o que também pode provocar lesão permanente e morte.
+Quando a hiponatremia evolui mais lentamente, ao longo de muitos
+dias, o encéfalo e outros tecidos respondem com o transporte de sódio,
+cloreto, potássio e solutos orgânicos, como glutamato, das células para o
+compartimento extracelular. Essa resposta atenua o fluxo osmótico da água
+para dentro das células neurais e o edema dos tecidos (ver Figura 25.7).
+
+--- [Pág. 979] ---
+Figura 25.7 Regulação do volume das células do encéfalo durante a
+hiponatremia. Na hiponatremia aguda, causada pela perda de Na+ ou excesso de
+H2O, ocorre difusão de H2O para dentro das células (1) e edema do tecido
+(indicado pelas linhas tracejadas). Esse processo estimula o transporte de Na+,
+K+ e solutos orgânicos para fora das células (2), o que por sua vez causa difusão
+da água para fora das células (3). Com a hiponatremia crônica, o edema do
+encéfalo é atenuado pelo transporte de solutos para fora das células.
+O transporte de solutos das células durante a hiponatremia de evolução
+lenta, entretanto, pode tornar o encéfalo suscetível a lesões quando a
+hiponatremia é corrigida muito rapidamente. Quando soluções hipertônicas
+são adicionadas muito rapidamente para corrigir a hiponatremia, essa
+intervenção pode ultrapassar a capacidade cerebral de recapturar os solutos
+perdidos anteriormente pelas suas células, o que pode levar a uma lesão
+osmótica dos neurônios, associada à desmielinização (perda da bainha de
+mielina dos nervos). Essa desmielinização neuronal mediada pela osmose
+pode ser evitada limitando-se a correção da hiponatremia crônica a menos
+que 10 a 12 mEq/ℓ em 24 horas e a menos que 18 mEq/ℓ em 48 horas. A
+taxa lenta de correção permite que o encéfalo recupere os osmóis perdidos
+das células durante a adaptação à hiponatremia crônica.
+A hiponatremia é o distúrbio eletrolítico mais comum da rotina clínica
+e pode ocorrer em até 15 a 25% dos pacientes hospitalizados.
+Causas de hipernatremia: perda de água ou excesso de sódio
+O aumento da concentração plasmática de sódio, que também causa
+aumento da osmolaridade, pode ocorrer pela perda de água do líquido
+extracelular, que concentra os íons sódio, ou excesso de sódio no líquido
+extracelular. A perda primária de água do líquido extracelular resulta em
+desidratação hipernatrêmica. Essa condição pode ocorrer por uma
+incapacidade de secretar ADH, necessária para que os rins conservem água.
+Como resultado da falta de ADH, os rins excretam grandes quantidades de
+
+--- [Pág. 980] ---
+urina diluída (distúrbio conhecido como diabetes insípido central), causando
+desidratação e aumento da concentração de cloreto de sódio no líquido
+extracelular. Em alguns tipos de doença renal, os rins não respondem ao
+ADH, causando o diabetes insípido nefrogênico. Uma causa mais comum de
+hipernatremia associada à diminuição do volume de líquido é simplesmente
+a desidratação causada pela ingestão de água menor que sua perda, como
+ocorre com a sudorese prolongada durante exercícios duradouros e
+extenuantes.
+A hipernatremia também pode ocorrer quando se adiciona
+excessivamente cloreto de sódio ao líquido extracelular. Isso frequentemente
+resulta em hiperidratação hipernatrêmica porque o excesso de cloreto de
+sódio extracelular também está, em geral, associado a algum grau de
+retenção de água nos rins. Por exemplo, a secreção excessiva do hormônio
+aldosterona, que retém sódio, pode causar grau discreto de hipernatremia e
+hiperidratação. O motivo para a hipernatremia não ser mais grave é que a
+retenção de sódio também estimula a secreção de ADH e faz com que os
+rins reabsorvam grandes quantidades de água.
+Portanto, durante a análise das anormalidades da concentração
+plasmática de sódio e a decisão acerca da terapia adequada, deve-se
+primeiro determinar se a anormalidade é causada por perda ou ganho
+primário de sódio ou por perda ou ganho primário de água.
+A hipernatremia torna as células murchas
+A hipernatremia é menos comum que a hiponatremia, e sintomas graves
+geralmente ocorrem somente com aumentos rápidos e expressivos da
+concentração de sódio plasmática acima de 158 a 160 mEq/ ℓ. A
+hipernatremia geralmente provoca sede intensa e estimula a secreção de
+ADH, ambos fatores que protegem o organismo contra aumento exacerbado
+do sódio plasmático e do líquido extracelular, conforme discutido no
+Capítulo 29. Contudo, a hipernatremia grave pode ocorrer em pacientes com
+lesões hipotalâmicas que prejudicam a sensação de sede, em lactentes que
+
+--- [Pág. 981] ---
+não têm acesso imediato à água, em pacientes mais velhos com alteração de
+estado mental ou em indivíduos com diabetes insípido.
+A correção da hipernatremia pode ser alcançada por meio da
+administração de solução hiposmótica de cloreto de sódio ou dextrose.
+Entretanto, é prudente corrigi-la lentamente em pacientes que apresentaram
+aumentos crônicos na concentração plasmática de sódio, já que a
+hipernatremia também ativa mecanismos de defesa que protegem as células
+das alterações de volume. Essas defesas se opõem às que ocorrem na
+hiponatremia e consistem em mecanismos de aumento da concentração
+intracelular de sódio e outros solutos.
+EDEMA: EXCESSO DE LÍQUIDO NOS TECIDOS
+Edema refere-se à presença de líquido excessivo nos tecidos do organismo.
+Em muitos casos, o edema ocorre principalmente no compartimento de
+líquido extracelular, mas pode envolver também acúmulo intracelular.
+EDEMA INTRACELULAR
+Três condições são especialmente propensas a causar edema intracelular: (1)
+hiponatremia, conforme discutido anteriormente; (2) depressão dos sistemas
+metabólicos dos tecidos; e (3) nutrição celular inadequada. Por exemplo,
+quando o fluxo sanguíneo a um tecido é reduzido, a oferta de oxigênio e
+nutrientes é também reduzida. Se o fluxo se tornar tão lento que o
+metabolismo normal do tecido não possa mais ser mantido, as bombas
+iônicas da membrana celular tornar-se-ão deprimidas e os íons sódio que
+normalmente adentram a célula poderão não ser mais bombeados para fora
+dela. O excesso de sódio intracelular causará efeito osmótico da água para
+dentro das células. Em alguns casos, o processo pode aumentar o volume
+intracelular de uma região tecidual – como uma perna isquêmica inteira, por
+exemplo – em duas a três vezes seu tamanho normal. A ocorrência de um
+
+--- [Pág. 982] ---
+aumento de volume intracelular dessa magnitude é geralmente prelúdio de
+morte tecidual.
+O edema intracelular também pode ocorrer em tecidos inflamados. A
+inflamação geralmente aumenta a permeabilidade da membrana celular,
+permitindo entrada de sódio e outros íons na célula, com subsequente
+entrada de água por osmose.
+EDEMA EXTRACELULAR
+Ocorre edema extracelular quando excesso de líquido se acumula nos
+espaços extracelulares. Há duas causas gerais desse tipo de edema: (1)
+extravasamento anormal de líquido do plasma aos espaços intersticiais
+através dos capilares; e (2) incapacidade do sistema linfático de remover o
+líquido do interstício devolvendo-o para o sangue, em geral denominada
+linfedema. A causa clínica mais comum de acúmulo de líquido intersticial é
+a filtração capilar excessiva.
+Fatores que podem aumentar a ͅ ltração capilar
+A fim de compreender as causas da filtração capilar excessiva, é útil revisar
+os determinantes da filtração capilar discutidos no Capítulo 16.
+Matematicamente, a taxa de filtração capilar pode ser expressa da seguinte
+forma:
+Filtração = Kf × (Pc – Pli – πc + πli)
+em que Kf é o coeficiente de filtração capilar (produto da permeabilidade
+pela área de superfície dos capilares), Pc é a pressão hidrostática do capilar,
+Pli é a pressão hidrostática do líquido intersticial, πc é a pressão
+coloidosmótica do capilar e πli é a pressão coloidosmótica do líquido
+intersticial. A partir dessa equação, pode-se observar que qualquer uma das
+alterações seguintes pode aumentar a taxa de filtração capilar:
+
+--- [Pág. 983] ---
+■
+■
+■
+Aumento do coeficiente de filtração capilar
+Aumento da pressão hidrostática capilar
+Diminuição da pressão coloidosmótica plasmática.
+Linfedema: incapacidade dos vasos linfáticos de promover o retorno
+de líquidos e proteínas para o sangue
+Quando a função linfática se torna gravemente prejudicada por uma
+obstrução ou perda de vasos linfáticos, o edema pode se tornar
+especialmente grave porque as proteínas plasmáticas que extravasam para o
+interstício não podem ser removidas de outra forma. O aumento da
+concentração de proteínas causa aumento da pressão coloidosmótica do
+líquido intersticial, o que atrai ainda mais líquido para fora dos capilares.
+Obstruções do fluxo linfático podem ser especialmente graves em
+infecções de vasos linfáticos, como ocorre na infestação por nematódeos
+filarioides (Wuchereria bancrofti), vermes filiformes microscópicos. Os
+adultos habitam o sistema linfático dos humanos e são transmitidos de
+pessoa a pessoa por picadas de mosquitos do gênero Culex. Indivíduos com
+filariose podem apresentar linfedema grave (elefantíase), que pode se
+manifestar em homens na região escrotal, sendo denominada hidrocele. A
+filariose linfática acomete mais de 120 milhões de pessoas em 80 países nas
+regiões tropical e subtropical da Ásia, África, Pacífico Ocidental e partes do
+Caribe e América do Sul.
+Também é possível ocorrer linfedema em indivíduos com certos tipos
+de câncer após cirurgias que envolvam a ressecção ou obstrução de vasos
+linfáticos. Por exemplo, muitos vasos linfáticos são removidos durante
+mastectomias radicais, prejudicando a drenagem de proteínas e líquido da
+mama e região do braço, o que resulta em edema desses tecidos. Alguns
+vasos linfáticos eventualmente se regeneram após esse tipo de cirurgia e, por
+essa razão, o edema intersticial pode ser temporário.
+
+--- [Pág. 984] ---
+I.
+A.
+1.
+2.
+B.
+1.
+2.
+3.
+a)
+b)
+c)
+C.
+1.
+2.
+3.
+II.
+A.
+B.
+1.
+2.
+C.
+1.
+Resumo das causas de edema extracelular
+Muitas condições podem causar acúmulo de líquido nos espaços intersticiais
+devido ao extravasamento anormal a partir dos capilares, ou devido ao
+impedimento da drenagem linfática do interstício à circulação. A seguinte
+lista traz condições que podem causar edema extracelular por esses dois
+tipos de anormalidade:
+Aumento da pressão capilar
+Retenção renal excessiva de sais e água
+Insuficiência renal aguda ou crônica
+Excesso de mineralocorticoides
+Aumento da pressão venosa
+Insuficiência cardíaca
+Obstrução venosa
+Falência de bombas venosas
+Paralisias musculares
+Imobilização de partes do corpo
+Falência de valvas venosas
+Diminuição da resistência arteriolar
+Excesso de calor corporal
+Insuficiência do sistema nervoso simpático
+Uso de fármacos ou substâncias vasodilatadores
+Diminuição das proteínas plasmáticas
+Perda de proteínas pela urina (síndrome nefrótica)
+Perda de proteínas através de áreas desprovidas de pele
+Queimaduras
+Feridas
+Incapacidade de produzir proteínas
+Doença hepática (p. ex., cirrose)
+
+--- [Pág. 985] ---
+2.
+III.
+A.
+B.
+C.
+D.
+E.
+F.
+IV.
+A.
+B.
+C.
+D.
+Desnutrição proteico-calórica grave
+Aumento da permeabilidade capilar
+Reações imunológicas que causam liberação de histamina ou
+outros mediadores imunológicos
+Toxinas
+Infecções bacterianas
+Deficiência de vitaminas, especialmente vitamina C
+Isquemia prolongada
+Queimaduras
+Obstrução do retorno linfático
+Neoplasias
+Infecções e infestações (p. ex., nematódeos filarioides)
+Cirurgia
+Agenesia ou anormalidade dos vasos linfáticos.
+Edema causado por insuficiência cardíaca. Uma das causas mais
+comuns e graves de edema é a insuficiência cardíaca, discutida no Capítulo
+22. Nessa condição, o coração é incapaz de bombear normalmente o sangue
+das veias para as artérias, o que aumenta a pressão venosa e capilar,
+causando aumento da filtração capilar. Ademais, a pressão arterial tende a
+decair, causando diminuição da excreção de sais e água nos rins, o que
+agrava mais o edema. Além disso, o fluxo sanguíneo renal torna-se
+diminuído, o que estimula a secreção de renina, causando formação de
+angiotensina II e aldosterona, ambas causadoras de maior retenção de sal e
+água nos rins. Na insuficiência cardíaca avançada, o aumento da secreção de
+ADH estimula a reabsorção de água nos túbulos renais, levando a
+hiponatremia, bem como edema intra e extracelular. Portanto, em pacientes
+com insuficiência cardíaca não tratada, todos esses fatores atuam em
+conjunto para causar edema generalizado.
+
+--- [Pág. 986] ---
+Em pacientes com insuficiência cardíaca esquerda sem insuficiência
+significativa do lado direito do coração, o sangue é bombeado normalmente
+para os pulmões pelo coração direito, porém não consegue facilmente
+desembocar das veias pulmonares de volta ao lado esquerdo em virtude do
+enfraquecimento do ventrículo esquerdo, que não consegue ejetar sangue
+suficiente, 
+causando 
+estase 
+nas 
+câmaras 
+cardíacas 
+esquerdas.
+Consequentemente, todas as pressões vasculares pulmonares, incluindo a
+pressão capilar pulmonar, aumentam sobremaneira em comparação com o
+normal, causando edema grave entre e dentro dos alvéolos pulmonares e
+risco de morte. Se não tratado, o acúmulo de líquido no parênquima
+pulmonar pode progredir rapidamente, levando o paciente à morte em
+poucas horas.
+Edema causado pela diminuição da excreção de sal e água nos
+rins. A maior parte do cloreto de sódio adicionado ao sangue permanece no
+compartimento extracelular, com somente uma pequena quantidade
+adentrando as células. Portanto, nas doenças renais que comprometem a
+excreção urinária de sal e água, grandes quantidades de cloreto de sódio e
+água são adicionadas ao líquido extracelular. A maior parte desses sais e
+água extravasa do sangue para os espaços intersticiais, porém parte
+permanece no sangue. Os principais efeitos disso são: (1) aumentos
+generalizados do volume de líquido intersticial (edema extracelular); e (2)
+hipertensão em razão do aumento de volume sanguíneo, conforme explicado
+no Capítulo 19. Por exemplo, em crianças com glomerulonefrite aguda,
+cujos glomérulos renais foram lesionados por inflamação e são incapazes de
+filtrar quantidades adequadas de líquido, pode-se desenvolver edema
+extracelular grave e, com ele, hipertensão grave.
+Edema causado pela diminuição das proteínas plasmáticas. A
+incapacidade de produzir quantidades normais de proteínas (principalmente
+a albumina), ou seu extravasamento do plasma, causa uma queda na pressão
+coloidosmótica plasmática. Isso conduz a um aumento da filtração capilar ao
+longo de todo o organismo e edema extracelular.
+
+--- [Pág. 987] ---
+Uma das causas mais importantes de redução da concentração de
+proteínas plasmáticas é a perda dessas proteínas pela urina em algumas
+doenças renais, condição denominada síndrome nefrótica. Múltiplos tipos de
+doença renal podem lesionar as membranas dos glomérulos renais,
+deixando-as propensas ao extravasamento de proteínas do plasma e, com
+frequência, permitindo que grandes partes dessas proteínas sejam eliminadas
+na urina. Quando essa perda excede a capacidade do organismo de sintetizar
+proteínas, ocorre diminuição de sua concentração plasmática. Se a
+concentração cair abaixo de 25 g/100 m ℓ, tem-se o quadro de edema
+generalizado grave.
+A cirrose hepática é outra condição que diminui a concentração de
+proteínas plasmáticas. Cirrose significa o desenvolvimento de grande
+quantidade de tecido fibroso ao longo das células do parênquima hepático.
+Um resultado é a incapacidade dessas células de produzir proteínas
+plasmáticas suficientes, levando à diminuição da pressão coloidosmótica do
+plasma e edema generalizado.
+Outra forma por meio da qual a cirrose causa edema é a compressão
+algumas vezes provocada pela fibrose hepática sobre as veias do sistema
+portal, conforme passam pelo fígado antes de sua drenagem para a
+circulação sistêmica. A obstrução desse fluxo venoso portal aumenta a
+pressão hidrostática capilar ao longo da região gastrointestinal e agrava a
+filtração de líquido para fora do plasma e para dentro das regiões intra-
+abdominais. Quando isso ocorre, os efeitos combinados da concentração de
+proteínas plasmáticas reduzida e a pressão capilar portal aumentada causam
+a transudação de grandes quantidades de líquido e proteínas para a cavidade
+peritoneal, condição denominada ascite.
+FATORES DE SEGURANÇA QUE NORMALMENTE
+PREVINEM O EDEMA
+
+--- [Pág. 988] ---
+Embora muitos distúrbios possam causar edema, a anormalidade em geral
+precisa ser grave antes que se desenvolva edema grave. O motivo são três
+fatores de segurança que previnem o acúmulo excessivo de líquidos nos
+espaços intersticiais: (1) baixa complacência do interstício quando a pressão
+do líquido intersticial se situa na faixa negativa; (2) capacidade de aumento
+do fluxo linfático em 10 a 50 vezes; e (3) diluição da concentração de
+proteínas do líquido intersticial, que diminui a pressão coloidosmótica desse
+líquido conforme aumenta a filtração capilar.
+Fator de segurança causado pela baixa complacência do interstício
+na faixa de negativa de pressão
+No Capítulo 16, notamos que a pressão hidrostática do líquido intersticial
+em tecidos subcutâneos frouxos do organismo é ligeiramente menor que a
+pressão atmosférica, com média em torno de –3 mmHg. Essa discreta
+sucção ajuda a manter os tecidos unidos. A Figura 25.8 demonstra a relação
+aproximada entre os diferentes níveis de pressão e volume do líquido
+intersticial, extrapolada de estudos em animais para humanos. Observe na
+Figura 25.8 que, contanto que a pressão intersticial permaneça na faixa
+negativa, pequenas alterações de volume do líquido intersticial são
+associadas a mudanças relativamente grandes de sua pressão hidrostática.
+Portanto, nessa faixa, a complacência dos tecidos, definida como a alteração
+de volume por mmHg de alteração da pressão, é baixa.
+
+--- [Pág. 989] ---
+Figura 25.8 Relação entre a pressão hidrostática do líquido intersticial e seu
+volume, incluindo volume total, volume de líquido livre e volume de gel, em
+tecidos frouxos como a pele. Observe que quantidades significativas de líquido
+livre ocorrem somente quando a pressão do líquido intersticial é positiva.
+(Modificada de Guyton AC, Granger HJ, Taylor AE: Interstitial fluid pressure.
+Physiol Rev 51:527, 1971.)
+Como a baixa complacência dos tecidos atua como fator de segurança
+contra edema na faixa de pressão negativa? Para responder a essa questão,
+retome os determinantes da filtração capilar discutidos anteriormente.
+Quando a pressão hidrostática do líquido intersticial aumenta, esse aumento
+
+--- [Pág. 990] ---
+tende a contrapor a filtração capilar. Portanto, contanto que a pressão do
+líquido intersticial permaneça na faixa negativa, pequenas alterações de
+volume desse líquido causam mudanças relativamente grandes na sua
+pressão hidrostática, impedindo que mais líquido seja filtrado aos tecidos.
+Como a pressão hidrostática normal do líquido intersticial é igual a –3
+mmHg, será necessário um aumento de 3 mmHg antes que grandes
+quantidades de líquido comecem a se acumular nos tecidos. Desse modo, o
+fator de segurança contra o edema é a mudança da pressão do líquido
+intersticial em aproximadamente 3 mmHg. Na faixa de pressão positiva,
+esse fator se perde em razão do grande aumento da complacência dos
+tecidos.
+Importância do gel intersticial na prevenção de acúmulo de
+líquido no interstício. Observe na Figura 25.8 que em tecidos normais
+com pressão intersticial negativa, praticamente todo o líquido do interstício
+se encontra na forma de gel. Ou seja, o líquido está retido em uma rede de
+proteoglicanos de tal forma que praticamente não há espaços de líquido livre
+maiores que alguns centésimos de micrômetro de diâmetro. A importância
+do gel é que ele impede que o líquido flua com facilidade através dos
+tecidos graças à massa de trilhões de filamentos proteoglicanos. Ademais,
+quando a pressão do líquido intersticial cai para valores muito negativos, o
+gel não se retrai tanto porque a rede de filamentos proteoglicanos oferece
+uma resistência elástica à compressão. Na faixa de pressão negativa, o
+volume 
+do 
+líquido 
+intersticial 
+não 
+sofre 
+grandes 
+alterações,
+independentemente de ser o grau de sucção de apenas alguns mmHg ou 10 a
+20 mmHg de pressão negativa. Em outras palavras, a complacência dos
+tecidos é muito baixa nessa faixa.
+Por outro lado, quando a pressão do líquido intersticial aumenta até a
+faixa positiva, ocorre extraordinário acúmulo de líquido livre nos tecidos.
+Nessa faixa de pressão, os tecidos são complacentes, permitindo fluxo e
+acúmulo de grande quantidade de líquido, com aumentos adicionais
+relativamente pequenos na pressão hidrostática do intersticial. A maior parte
+
+--- [Pág. 991] ---
+do líquido extra que se acumula é líquido livre, pois pressiona os filamentos
+proteoglicanos, separando-os. Portanto, o líquido flui livremente através dos
+espaços teciduais por não se encontrar na forma de gel. Com isso, diz-se que
+o edema é depressível, pois é possível pressionar a área de tecido com o
+polegar e empurrar o líquido para fora dessa área. Ao retirar-se o polegar,
+resta uma depressão na pele por alguns segundos até o que líquido flua de
+volta para os tecidos circunjacentes. Esse tipo de edema distingue-se do
+edema não depressível, que ocorre quando são as células teciduais que estão
+tumefeitas, em vez do interstício, ou quando o líquido intersticial se torna
+coagulado com fibrinogênio de tal modo que não se move livremente pelos
+espaços teciduais.
+Importância dos filamentos proteoglicanos no espaçamento
+entre as células e na prevenção de fluxo rápido de líquido nos
+tecidos. Os filamentos proteoglicanos, juntamente com fibrilas de
+colágeno muito maiores do espaço intersticial, atuam como espaçadores
+entre as células. Nutrientes e íons não se difundem prontamente através das
+membranas celulares, e, portanto, sem espaço adequado entre as células,
+esses nutrientes, eletrólitos e produtos de excreção celular não seriam
+rapidamente trocados entre os capilares sanguíneos e as células, os quais
+estão situados a certa distância entre si.
+Os filamentos proteoglicanos também impedem que o líquido flua
+muito facilmente entre os espaços teciduais. Se não fosse por eles, o mero
+fato de uma pessoa estar de pé faria com que grandes quantidades de líquido
+intersticial fluíssem da porção superior para a porção inferior de seu corpo.
+Quando há acúmulo de muito líquido no interstício, como no caso do
+edema, esse líquido extra cria grandes canais que permitem fluxo rápido ao
+longo do interstício. Por isso, no caso de edema grave das pernas, é possível
+diminuir o edema simplesmente pela elevação das pernas.
+Ainda que o líquido não possa fluir facilmente através dos tecidos na
+presença dos filamentos proteoglicanos, diferentes substâncias presentes no
+líquido podem se difundir através dos tecidos de maneira no mínimo 95%
+
+--- [Pág. 992] ---
+mais fácil do que normalmente se difundiriam. Por essa razão, a difusão
+normal de nutrientes até as células e a remoção de seus produtos de excreção
+não são comprometidas pelos filamentos proteoglicanos intersticiais.
+Aumento do ͆ uxo linfático como fator de proteção contra edema
+Uma função primordial do sistema linfático é promover retorno de líquido e
+proteínas filtradas dos capilares ao interstício de volta à circulação. Sem
+esse contínuo retorno de proteínas filtradas e líquido, o volume plasmático
+seria rapidamente esgotado e ocorreria edema intersticial.
+O sistema linfático atua como fator de proteção contra edema porque a
+linfa pode fluir até 10 a 50 vezes mais rápido quando há acúmulo de líquido
+nos tecidos. Esse fluxo aumentado permite que a linfa carreie grandes
+quantidades de líquido e proteínas em resposta ao aumento da filtração
+capilar, impedindo que a pressão intersticial se eleve até a faixa positiva. O
+fator de segurança causado pelo aumento do fluxo linfático foi calculado em
+aproximadamente 7 mmHg.
+Diluição das proteínas do líquido intersticial como fator de
+segurança contra edema
+Conforme quantidades maiores de líquido são filtradas para o interstício,
+ocorre aumento da pressão intersticial e, consequentemente, do fluxo
+linfático. Na maioria dos tecidos, a concentração intersticial de proteínas
+diminui com o aumento do fluxo linfático porque quantidades maiores de
+proteína são removidas em comparação com a quantidade filtrada dos
+capilares. O motivo desse fenômeno é que os capilares são relativamente
+impermeáveis às proteínas quando comparados aos vasos linfáticos. Dessa
+forma, as proteínas são diluídas no interstício conforme aumenta o fluxo
+linfático.
+Visto que a pressão coloidosmótica do líquido intersticial produzida
+pelas proteínas tende a atrair líquido para fora dos capilares, a diminuição
+
+--- [Pág. 993] ---
+1.
+2.
+3.
+das proteínas intersticiais também diminui a força de filtração resultante nos
+capilares, o que tende a impedir o maior acúmulo de líquido. Esse fator de
+segurança foi calculado em aproximadamente 7 mmHg.
+RESUMO DOS FATORES DE SEGURANÇA QUE
+PREVINEM O EDEMA
+Tomando em conjunto todos os fatores de segurança contra edema, são
+apresentados os seguintes:
+O fator de segurança causado pela baixa complacência tecidual na faixa
+de pressão negativa é de cerca de 3 mmHg.
+O fator de segurança causado pelo aumento do fluxo linfático é de
+cerca de 7 mmHg.
+O fator de segurança causado pela diluição das proteínas dos espaços
+intersticiais é de cerca de 7 mmHg.
+Portanto, 
+o 
+fator 
+de 
+segurança 
+total 
+contra 
+edema 
+é 
+de
+aproximadamente 17 mmHg. Isso significa que a pressão capilar em um
+tecido 
+periférico 
+poderia, 
+em 
+teoria, 
+aumentar 
+17 
+mmHg, 
+ou
+aproximadamente dobrar seu valor normal, antes que ocorresse edema
+significativo.
+LÍQUIDOS EM ESPAÇOS POTENCIAIS DO ORGANISMO
+Alguns exemplos de espaços potenciais são o espaço pleural, pericárdico,
+peritoneal e as cavidades sinoviais, incluindo as articulações e bolsas
+sinoviais. Praticamente todos esses espaços potenciais apresentam
+superfícies que se tocam e deslizam entre si, com somente uma delgada
+camada de líquido no meio. A fim de facilitar o deslizamento, um líquido
+viscoso de natureza proteica lubrifica as superfícies.
+
+--- [Pág. 994] ---
+Existe troca de líquido entre capilares e espaços potenciais. A
+membrana da superfície de um espaço potencial em geral não oferece
+resistência significativa à passagem de líquidos, eletrólitos ou mesmo
+proteínas, todos os quais se movimentam entre o espaço e o líquido
+intersticial do tecido circunjacente com relativa facilidade. Por esse motivo,
+cada espaço potencial é, na realidade, um grande espaço de tecido. A
+consequência é que o líquido dos capilares adjacentes ao espaço potencial
+não somente se difunde para o interstício, mas também para o espaço
+potencial.
+Vasos linfáticos drenam proteínas dos espaços potenciais.
+Proteínas se acumulam nos espaços potenciais devido ao extravasamento a
+partir dos capilares, de forma semelhante ao acúmulo que ocorre nos
+espaços intersticiais ao longo do organismo. Tais proteínas devem ser
+removidas pelos vasos linfáticos ou outros canais que a retornem à
+circulação. Cada espaço potencial está direta ou indiretamente conectado a
+vasos linfáticos. Em alguns casos, como o da cavidade pleural e peritoneal,
+grandes vasos linfáticos emergem diretamente a partir da cavidade.
+O líquido de edema nos espaços potenciais denomina-se
+efusão. Quando ocorre edema nos tecidos subcutâneos adjacentes ao
+espaço potencial, esse líquido geralmente se acumula também no espaço
+potencial, quadro denominado efusão. Portanto, obstrução linfática ou
+qualquer uma das muitas anormalidades que podem causar aumento da
+filtração capilar também pode causar efusão da mesma forma que causam
+edema intersticial. A cavidade abdominal é especialmente suscetível a
+coleções de líquido de efusão, a qual é conhecida como ascite. Em casos
+graves, pode ocorrer acúmulo de 20 ou mais litros de líquido.
+Os demais espaços potenciais, como a cavidade pleural, pericárdica e
+os espaços articulares podem tornar-se gravemente edemaciados quando há
+presença de edema generalizado. Ademais, lesão ou infecção local em
+qualquer uma dessas cavidades muitas vezes obstrui a drenagem linfática,
+causando edema isolado da cavidade.
+
+--- [Pág. 995] ---
+A dinâmica da troca de líquidos na cavidade pleural será discutida com
+detalhes no Capítulo 39. Essa dinâmica é também bastante representativa
+dos demais espaços potenciais. A pressão normal do líquido em
+praticamente todos os espaços potenciais em estado não edematoso é
+negativa (subatmosférica), da mesma forma que no tecido subcutâneo
+frouxo. Por exemplo, a pressão hidrostática do líquido intersticial da
+cavidade pleural situa-se normalmente entre –7 e –8 mmHg, sendo de –3 a –
+5 mmHg nos espaços articulares e –5 a –6 na cavidade pericárdica.
+Bibliografia
+Adrogué HJ, Madias NE: The challenge of hyponatremia. J Am Soc Nephrol
+23:1140, 2012.
+Aukland K: Why don’t our feet swell in the upright position? News Physiol Sci
+9:214, 1994.
+Berl T: Vasopressin antagonists. N Engl J Med 372:2207, 2015.
+Bhave G, Neilson EG: Body fluid dynamics: back to the future. J Am Soc Nephrol
+22:2166, 2011.
+Breslin JW, Yang Y, Scallan JP, Sweat RS, Adderley SP, Murfee WL: Lymphatic
+vessel network structure and physiology. Compr Physiol 9:207, 2018.
+Cifarelli V, Eichmann A: The intestinal lymphatic system: functions and metabolic
+implications. Cell Mol Gastroenterol Hepatol 7:503, 2019.
+Damkier HH, Brown PD, Praetorius J: Cerebrospinal fluid secretion by the choroid
+plexus. Physiol Rev 93:1847, 2013.
+Gankam Kengne F, Decaux G: Hyponatremia and the brain. Kidney Int Rep 3(24),
+2017.
+Guyton AC, Granger HJ, Taylor AE: Interstitial fluid pressure. Physiol Rev 1:527,
+1971.
+Jones DP: Syndrome of inappropriate secretion of antidiuretic hormone and
+hyponatremia. Pediatr Rev 39:27, 2018.
+Jovanovich AJ, Berl T: Where vaptans do and do not fit in the treatment of
+hyponatremia. Kidney Int 83:563, 2013.
+Jussila L, Alitalo K: Vascular growth factors and lymphangiogenesis, Physiol Rev
+82:673, 2002.
+
+--- [Pág. 996] ---
+Liamis G, Filippatos TD, Elisaf MS: Evaluation and treatment of hypernatremia: a
+practical guide for physicians. Postgrad Med 128:299, 2016.
+Petrova TV, Koh GY: Organ-specific lymphatic vasculature: From development to
+pathophysiology. J Exp Med 215:35, 2018.
+Schrier RW, Sharma S, Shchekochikhin D: Hyponatraemia: more than just a
+marker of disease severity? Nat Rev Nephrol 9:37, 2013.
+Sterns RH: Treatment of severe hyponatremia. Clin J Am Soc Nephrol 13:641,
+2018.
+Sterns RHP: Disorders of plasma sodium–causes, consequences, and correction.
+N Engl J Med 372:55, 2015.

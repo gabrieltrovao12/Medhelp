@@ -1,0 +1,905 @@
+--- [Pág. 681] ---
+REGULAÇÃO NERVOSA DA CIRCULAÇÃO
+Como foi discutido no Capítulo 17, o ajuste do fluxo sanguíneo nos tecidos e
+órgãos do corpo é a principal função dos mecanismos locais de controle dos
+tecidos. Neste capítulo, discutiremos como o controle nervoso da circulação
+tem funções mais globais, como redistribuir o fluxo sanguíneo para
+diferentes áreas do corpo, aumentar ou diminuir a atividade de
+bombeamento pelo coração e fornecer controle rápido da pressão arterial
+sistêmica.
+O sistema nervoso controla a circulação quase inteiramente por
+intermédio do sistema nervoso autônomo. As várias funções desse sistema
+são apresentadas em mais detalhes no Capítulo 61, e esse assunto também
+foi apresentado no Capítulo 17. Neste capítulo, vamos tratar das
+características adicionais anatômicas e funcionais específicas.
+SISTEMA NERVOSO AUTÔNOMO
+O componente mais importante do sistema nervoso autônomo para a
+regulação da circulação é o sistema nervoso simpático. O sistema nervoso
+
+--- [Pág. 682] ---
+parassimpático, entretanto, também contribui de maneira importante para a
+regulação da função cardíaca, como descrito posteriormente neste capítulo.
+Sistema nervoso simpático. A Figura 18.1 mostra a anatomia do
+controle circulatório pelo sistema nervoso simpático. As fibras nervosas
+vasomotoras simpáticas saem da medula espinhal pelos nervos espinhais
+torácicos e pelo primeiro ou dois primeiros nervos espinhais lombares. A
+seguir, passam imediatamente para os troncos simpáticos, localizados nos
+dois lados da coluna vertebral. Em seguida, passam para a circulação por
+duas vias: (1) através de nervos simpáticos específicos que inervam
+principalmente a vasculatura das vísceras e do coração, como mostrado no
+lado direito da Figura 18.1; e (2) quase imediatamente para os segmentos
+periféricos dos nervos espinhais, distribuídos para a vasculatura das áreas
+periféricas. As rotas específicas dessas fibras na medula espinhal e nos
+troncos simpáticos são discutidas no Capítulo 61.
+Inervação simpática dos vasos sanguíneos. A Figura 18.2 mostra a
+distribuição das fibras nervosas simpáticas para os vasos sanguíneos,
+demonstrando que, na maioria dos tecidos, todos os vasos, exceto os
+capilares, recebem inervação. Os esfíncteres e metarteríolas pré-capilares são
+inervados em alguns tecidos, como os vasos sanguíneos mesentéricos,
+embora sua inervação simpática geralmente não seja tão densa quanto nas
+pequenas artérias, arteríolas e veias.
+A inervação das pequenas artérias e arteríolas permite que a
+estimulação simpática aumente a resistência ao fluxo sanguíneo e, desse
+modo, reduza a taxa de fluxo sanguíneo através dos tecidos.
+A inervação dos grandes vasos, principalmente das veias, permite que a
+estimulação simpática reduza seu volume. Essa diminuição de volume pode
+impulsionar o sangue para o coração e, portanto, desempenha um papel
+importante na regulação do bombeamento cardíaco, como será explicado
+posteriormente neste e nos capítulos subsequentes.
+
+--- [Pág. 683] ---
+A estimulação simpática aumenta a frequência e a contratilidade
+cardíacas. As fibras simpáticas também se dirigem diretamente para o
+coração, como mostrado na Figura 18.1. Conforme discutido no Capítulo 9,
+a estimulação simpática aumenta acentuadamente a atividade do coração,
+incrementando tanto a frequência cardíaca quanto a força e o volume de
+bombeamento.
+A estimulação parassimpática diminui a frequência e a
+contratilidade cardíacas. Embora o sistema nervoso parassimpático seja
+extremamente importante para muitas outras funções autonômicas do
+organismo, como o controle de diversas ações gastrointestinais, ele
+desempenha apenas um papel secundário na regulação da função vascular da
+maioria dos tecidos. Seu efeito circulatório mais importante é o controle da
+frequência cardíaca por meio de fibras nervosas parassimpáticas para o
+coração nos nervos vagos, como mostrado na Figura 18.1 pela linha
+vermelha tracejada que parte do bulbo raquidiano diretamente para o
+coração.
+Os efeitos da estimulação parassimpática sobre a função cardíaca foram
+discutidos em detalhes no Capítulo 9. Essa estimulação parassimpática
+provoca uma diminuição acentuada na frequência cardíaca e uma ligeira
+redução na contratilidade do músculo cardíaco.
+
+--- [Pág. 685] ---
+Figura 18.1 Anatomia do controle nervoso simpático da circulação. Além disso, a
+linha 
+vermelha 
+tracejada 
+mostra 
+o 
+nervo 
+vago 
+transportando 
+sinais
+parassimpáticos para o coração.
+Sistema vasoconstritor simpático e seu controle pelo sistema nervoso
+central
+Os nervos simpáticos carregam um grande número de fibras nervosas
+vasoconstritoras e apenas algumas fibras vasodilatadoras. As fibras
+vasoconstritoras são distribuídas essencialmente para todos os segmentos da
+circulação, embora mais para alguns tecidos do que para outros. Esse efeito
+vasoconstritor simpático é especialmente potente sobre os rins, intestinos,
+baço e pele, e muito menos potente sobre a musculatura esquelética, coração
+e cérebro.
+Figura 18.2 Inervação simpática da circulação sistêmica.
+Centro vasomotor no cérebro e seu controle do sistema
+vasoconstritor. Localizada bilateralmente, principalmente na substância
+reticular do bulbo e no terço inferior da ponte cerebral, está uma área
+
+--- [Pág. 686] ---
+chamada de centro vasomotor, mostrada na Figura 18.1 e na Figura 18.3.
+Esse centro transmite impulsos parassimpáticos através dos nervos vagos
+para o coração e impulsos simpáticos através da medula espinhal e nervos
+simpáticos periféricos para praticamente todas as artérias, arteríolas e veias
+do corpo.
+Embora a organização completa do centro vasomotor ainda não esteja
+esclarecida, alguns experimentos permitiram identificar áreas importantes
+nesse centro:
+Figura 18.3 Áreas do cérebro que desempenham papéis importantes na
+regulação nervosa da circulação. As linhas tracejadas representam as vias
+inibitórias.
+
+--- [Pág. 687] ---
+1.
+2.
+3.
+Uma área vasoconstritora localizada bilateralmente nas porções
+anterolaterais do bulbo superior. Os neurônios originários dessa área
+distribuem suas fibras por todos os níveis da medula espinhal, onde
+estimulam os neurônios vasoconstritores pré-ganglionares do sistema
+nervoso simpático.
+Uma área vasodilatadora localizada bilateralmente nas porções
+anterolaterais da metade inferior do bulbo. As fibras desses neurônios
+projetam-se para cima, até a área vasoconstritora que acabamos de
+descrever, inibindo a atividade vasoconstritora dessa área e provocando
+vasodilatação.
+Uma área sensorial localizada bilateralmente no núcleo do trato
+solitário nas porções posterolaterais do bulbo e ponte inferior. Os
+neurônios dessa área recebem sinais nervosos sensoriais do sistema
+circulatório principalmente através dos nervos vago e glossofaríngeo, e
+os sinais de saída dessa área sensorial ajudam a controlar as atividades
+das áreas vasoconstritoras e vasodilatadoras do centro vasomotor,
+proporcionando, assim, o controle reflexo de diversas funções
+circulatórias. Um exemplo é o reflexo barorreceptor para controlar a
+pressão arterial, descrito posteriormente neste capítulo.
+Constrição parcial contínua dos vasos sanguíneos pelo tônus
+vasoconstritor simpático. Em condições normais, a área vasoconstritora
+do centro vasomotor transmite continuamente sinais às fibras nervosas
+vasoconstritoras simpáticas por todo o corpo, provocando o disparo lento de
+potenciais de ação nessas fibras, a uma frequência de cerca de 0,5 a 2
+impulsos por segundo. Esse disparo contínuo é chamado de tônus
+vasoconstritor simpático. Esses impulsos normalmente mantêm um estado
+parcial de constrição nos vasos sanguíneos, denominado tônus vasomotor.
+A Figura 18.4 demonstra a importância do tônus vasoconstritor. No
+experimento mostrado nesta figura, um anestésico espinhal foi administrado
+a um animal. Esse anestésico bloqueou toda a transmissão dos impulsos
+nervosos simpáticos da medula espinhal para a periferia. Como resultado, a
+
+--- [Pág. 688] ---
+pressão arterial caiu de 100 para 50 mmHg, demonstrando o efeito da perda
+do tônus vasoconstritor por todo o corpo. Poucos minutos depois, uma
+pequena quantidade do hormônio noradrenalina foi injetada no sangue
+(noradrenalina é a principal substância hormonal vasoconstritora secretada
+nas terminações das fibras nervosas vasoconstritoras simpáticas). Quando
+esse hormônio injetado foi transportado pelo sangue para os vasos
+sanguíneos, eles se contraíram novamente e a pressão arterial subiu para um
+nível ainda maior do que o normal por 1 a 3 minutos, até a degradação da
+noradrenalina.
+Figura 18.4 Efeito da raquianestesia total sobre a pressão arterial, mostrando
+diminuição acentuada da pressão, decorrente da perda do tônus vasomotor.
+Controle da atividade cardíaca pelo centro vasomotor. Ao mesmo
+tempo que o centro vasomotor regula a quantidade de constrição vascular,
+ele também controla a atividade cardíaca. As porções laterais do centro
+vasomotor transmitem impulsos excitatórios através das fibras nervosas
+simpáticas para o coração, quando há necessidade de aumentar a frequência
+cardíaca e a contratilidade. Por outro lado, quando há necessidade de reduzir
+
+--- [Pág. 689] ---
+o bombeamento cardíaco, a porção média do centro vasomotor envia sinais
+para os núcleos motores dorsais dos nervos vagos adjacentes, que então
+transmitem impulsos parassimpáticos através dos nervos vagos para o
+coração, de modo a reduzir a frequência e a contratilidade. Portanto, o centro
+vasomotor pode aumentar ou reduzir a atividade cardíaca. A frequência e a
+força das contrações cardíacas geralmente aumentam quando ocorre
+vasoconstrição e diminuem quando a vasoconstrição é inibida.
+Controle 
+do 
+centro 
+vasomotor 
+pelos 
+centros 
+nervosos
+superiores. Um grande número de pequenos neurônios localizados em
+toda a formação reticular da ponte, mesencéfalo e diencéfalo pode excitar ou
+inibir o centro vasomotor. Essa substância reticular é mostrada na Figura
+18.3. Em geral, os neurônios nas porções mais laterais e superiores da
+substância reticular causam excitação, enquanto as porções médias e
+inferiores causam inibição.
+O hipotálamo desempenha um papel especial no controle do sistema
+vasoconstritor, pois pode levar a potentes efeitos excitatórios ou inibitórios
+sobre o centro vasomotor. As áreas posterolaterais do hipotálamo provocam
+principalmente excitação, enquanto a área anterior pode causar excitação ou
+inibição leves, dependendo da parte exata do hipotálamo anterior que é
+estimulada.
+Muitas áreas do córtex cerebral também podem excitar ou inibir o
+centro vasomotor. A estimulação do córtex motor, por exemplo, excita o
+centro vasomotor em razão de impulsos descendentes transmitidos para o
+hipotálamo e depois para o centro vasomotor. Além disso, a estimulação do
+lobo temporal anterior, áreas orbitais do córtex pré-frontal, parte anterior
+do giro cingulado, amígdala, septo e hipocampo podem excitar ou inibir o
+centro vasomotor, dependendo da região exata em que essas áreas são
+estimuladas e da intensidade do estímulo. Assim, diversas áreas basais do
+cérebro podem ter efeitos profundos sobre a função cardiovascular.
+A noradrenalina é o neurotransmissor vasoconstritor simpático.
+A substância secretada nas terminações dos nervos vasoconstritores é
+
+--- [Pág. 690] ---
+principalmente a noradrenalina, que atua diretamente nos receptores alfa-
+adrenérgicos da musculatura lisa vascular, provocando vasoconstrição, como
+discutido no Capítulo 61.
+Medula adrenal e sua relação com o sistema vasoconstritor
+simpático. Os impulsos simpáticos são transmitidos para as medulas
+adrenais ao mesmo tempo que são transmitidos para os vasos sanguíneos.
+Esses impulsos fazem com que a medula adrenal secrete adrenalina e
+noradrenalina para o sangue circulante. Esses dois hormônios são
+transportados pela corrente sanguínea para todas as partes do corpo, onde
+atuam diretamente em todos os vasos sanguíneos e geralmente causam
+vasoconstrição. 
+Em 
+determinados 
+tecidos, 
+a 
+adrenalina 
+provoca
+vasodilatação porque também estimula os receptores beta-adrenérgicos, que
+dilatam em vez de contrair certos vasos, como discutido no Capítulo 61.
+Sistema vasodilatador simpático e seu controle pelo sistema
+nervoso central. Os nervos simpáticos para os músculos esqueléticos
+contêm ͅ
+bras 
+vasodilatadoras 
+simpáticas, 
+bem 
+como ͅ
+bras
+vasoconstritoras. Em alguns animais, como nos gatos, essas ͅ bras
+dilatadoras liberam acetilcolina, e não noradrenalina, em suas terminações.
+No entanto, acredita-se que nos primatas o efeito vasodilatador seja
+causado pela adrenalina que excita receptores beta-adrenérgicos
+especíͅ cos na vasculatura muscular.
+A via de controle do sistema nervoso central (SNC) para o sistema
+vasodilatador é mostrada pelas linhas tracejadas na Figura 18.3. A
+principal área do cérebro que controla esse sistema é o hipotálamo anterior.
+Possível papel do sistema vasodilatador simpático. O sistema
+vasodilatador simpático não parece desempenhar um papel importante no
+controle da circulação em seres humanos. Isso porque o bloqueio completo
+dos nervos simpáticos para os músculos diͅ cilmente afeta sua capacidade
+
+--- [Pág. 691] ---
+de controlar o próprio ͆ uxo sanguíneo em muitas condições ͅ siológicas.
+Ainda assim, alguns experimentos sugerem que, no início da atividade
+física, o sistema simpático pode inicialmente provocar a vasodilatação nos
+músculos esqueléticos, para permitir um aumento antecipado do ͆ uxo
+sanguíneo, antes mesmo que os músculos precisem de nutrientes
+adicionais. Nos seres humanos, existem evidências de que essa resposta
+vasodilatadora simpática nos músculos esqueléticos possa ser mediada
+pela adrenalina circulante, que estimula os receptores beta-adrenérgicos;
+ou pelo óxido nítrico liberado do endotélio vascular em resposta à
+estimulação pela acetilcolina.
+Desmaio emocional – síncope vasovagal. Ocorre uma reação
+vasodilatadora interessante em pessoas que experimentam abalos
+emocionais intensos, ao ponto de causar desmaios. Em casos assim, o
+sistema vasodilatador muscular é ativado e, ao mesmo tempo, o centro
+cardioinibitório vagal transmite fortes sinais ao coração para diminuir
+acentuadamente a frequência cardíaca. A pressão arterial cai rapidamente,
+o que reduz o ͆ uxo sanguíneo para o cérebro e faz com que a pessoa perca
+a consciência. Esse efeito é denominado síncope vasovagal. O desmaio
+emocional frequentemente se inicia com pensamentos perturbadores no
+córtex cerebral. A via então, provavelmente, segue para o centro
+vasodilatador do hipotálamo anterior próximo aos centros vagais do bulbo,
+para o coração através dos nervos vagos e também através da medula
+espinhal para os nervos vasodilatadores simpáticos dos músculos.
+Papel do sistema nervoso no controle rápido da pressão arterial
+Uma das funções mais importantes do controle nervoso da circulação é sua
+capacidade de provocar aumentos rápidos na pressão arterial. Para isso,
+todas as funções vasoconstritoras e cardioaceleradoras do sistema nervoso
+
+--- [Pág. 692] ---
+1.
+2.
+3.
+simpático são estimuladas em conjunto. Ao mesmo tempo, há inibição
+recíproca dos sinais inibitórios parassimpáticos vagais para o coração. A
+seguir 
+destacamos 
+as 
+três 
+principais 
+alterações 
+que 
+ocorrem
+simultaneamente, e cada uma delas contribui para elevar a pressão arterial:
+A maioria das arteríolas da circulação sistêmica está contraída, o que
+aumenta muito a resistência vascular periférica total, aumentando,
+assim, a pressão arterial.
+As veias estão fortemente contraídas. Essa constrição desloca o sangue
+das grandes veias periféricas em direção ao coração, aumentando,
+assim, o volume de sangue nas câmaras cardíacas. O estiramento do
+coração aumenta a força dos batimentos e, portanto, consegue bombear
+quantidades maiores de sangue. Isso também aumenta a pressão
+arterial.
+Por fim, o coração é estimulado diretamente pelo sistema nervoso
+autônomo, fortalecendo ainda mais o bombeamento cardíaco. Grande
+parte desse incremento é provocado por um aumento na frequência
+cardíaca, que pode aumentar até três vezes o normal. Além disso, os
+sinais nervosos simpáticos aumentam diretamente a força contrátil do
+músculo cardíaco, aumentando a capacidade do coração de bombear
+grandes volumes de sangue. Durante uma forte estimulação simpática,
+o coração pode bombear cerca de duas vezes mais sangue do que em
+condições normais, o que contribui ainda mais para o aumento agudo da
+pressão arterial.
+O controle nervoso da pressão arterial é rápido. Uma característica
+especialmente importante do controle nervoso da pressão arterial é a rapidez
+de sua resposta, começando em segundos e frequentemente aumentando a
+pressão para duas vezes o normal em 5 a 10 segundos. Por outro lado, a
+inibição repentina da estimulação nervosa cardiovascular pode diminuir a
+pressão arterial para metade do valor normal em um intervalo de 10 a 40
+
+--- [Pág. 693] ---
+segundos. Portanto, o controle nervoso é o mecanismo mais rápido para a
+regulação da pressão arterial.
+AUMENTO DA PRESSÃO ARTERIAL DURANTE
+EXERCÍCIOS MUSCULARES E OUTROS FATORES DE
+ESTRESSE
+Um exemplo importante da capacidade do sistema nervoso de elevar a
+pressão arterial é o aumento da pressão que ocorre durante o exercício
+muscular. Durante a prática de exercícios pesados, os músculos requerem um
+fluxo sanguíneo muito maior. Parte desse aumento resulta da vasodilatação
+local da vasculatura muscular, provocada pelo aumento no metabolismo das
+células musculares, como explicado no Capítulo 17. Um aumento adicional
+resulta da elevação simultânea da pressão arterial causada pela estimulação
+simpática da circulação geral durante a prática de exercícios. Com exercícios
+vigorosos, a pressão arterial sobe cerca de 30 a 40%, o que aumenta ainda
+mais o fluxo sanguíneo em quase duas vezes.
+O aumento da pressão arterial durante o exercício resulta
+principalmente de efeitos do sistema nervoso. Ao mesmo tempo que as áreas
+motoras do cérebro são ativadas para produzir o exercício, a maior parte do
+sistema de ativação reticular do tronco encefálico também é ativada, o que
+inclui um grande aumento na estimulação das áreas vasoconstritoras e
+cardioaceleradoras 
+do 
+centro 
+vasomotor. 
+Esses 
+efeitos 
+aumentam
+rapidamente a pressão arterial, para acompanhar o aumento da atividade
+muscular.
+Em muitos outros tipos de estresse, além do exercício muscular,
+também podem ocorrer aumentos semelhantes de pressão. Por exemplo, em
+situações de medo intenso, a pressão arterial pode aumentar em até 75 a 100
+mmHg em poucos segundos. Essa resposta é chamada de reação de alarme e
+gera uma pressão arterial elevada capaz de suprir imediatamente o fluxo
+
+--- [Pág. 694] ---
+sanguíneo para os músculos, o que pode ser necessário para uma resposta de
+fuga do perigo.
+MECANISMOS REFLEXOS PARA A MANUTENÇÃO
+DA NORMALIDADE DA PRESSÃO ARTERIAL
+Além das funções relacionadas ao exercício e fatores de estresse do sistema
+nervoso autônomo para aumentar a pressão arterial, vários mecanismos
+subconscientes de controle nervoso especial operam o tempo todo para
+manter a pressão no nível normal ou próximo ao normal. Quase todos são
+mecanismos reflexos de feedback negativo, descritos nas seções a seguir.
+Sistema barorreceptor de controle de pressão arterial – re͆ exos
+barorreceptores
+O mais conhecido dos mecanismos nervosos de controle da pressão arterial é
+o reflexo barorreceptor. Basicamente, esse reflexo é iniciado por receptores
+de estiramento, chamados barorreceptores ou pressorreceptores, localizados
+em pontos específicos das paredes de várias grandes artérias sistêmicas. O
+aumento na pressão arterial estira os barorreceptores e faz com que
+transmitam sinais para o SNC. Os sinais de feedback são enviados de volta
+através do sistema nervoso autônomo para a circulação, para reduzir a
+pressão arterial até o nível normal.
+Anatomia fisiológica dos barorreceptores e sua inervação.
+Barorreceptores são terminações nervosas livres localizadas nas paredes das
+artérias, 
+que 
+são 
+estimuladas 
+quando 
+estiradas. 
+Alguns 
+poucos
+barorreceptores estão localizados na parede de praticamente todas as grandes
+artérias das regiões do tórax e do pescoço, mas, como mostrado na Figura
+18.5, os barorreceptores são extremamente abundantes nas seguintes regiões:
+(1) parede de cada artéria carótida interna, ligeiramente acima da bifurcação
+
+--- [Pág. 695] ---
+carotídea, uma área conhecida como seio carotídeo; e (2) parede do arco
+aórtico.
+A Figura 18.5 mostra que os sinais dos barorreceptores carotídeos são
+transmitidos através dos pequenos nervos de Hering para os nervos
+glossofaríngeos na região cervical superior e, em seguida, para o núcleo do
+trato solitário na área bulbar do tronco encefálico. Os sinais dos
+barorreceptores aórticos, localizados no arco da aorta, são transmitidos
+através dos nervos vagos para o mesmo núcleo do trato solitário do bulbo.
+Resposta dos barorreceptores às alterações na pressão arterial.
+A Figura 18.6 mostra os efeitos de diferentes níveis de pressão arterial na
+frequência de transmissão de impulsos pelo nervo de Hering do seio
+carotídeo. Observe que os barorreceptores do seio carotídeo não são
+estimulados por pressões entre 0 e 50 a 60 mmHg, mas, acima desses níveis,
+respondem cada vez mais rapidamente e alcançam o máximo próximo aos
+180 mmHg. A resposta dos barorreceptores aórticos é semelhante à dos
+receptores carotídeos, exceto que, em geral, operam em níveis de pressão
+arterial cerca de 30 mmHg mais elevados.
+Observe especialmente que na faixa operacional normal da pressão
+arterial, em torno de 100 mmHg, até mesmo uma ligeira alteração na pressão
+provoca uma forte mudança no sinal barorreflexo, de modo a reajustar a
+pressão arterial ao valor normal. Assim, o mecanismo de feedback do
+barorreceptor funciona com maior efetividade na faixa de pressão onde é
+mais necessário.
+Os barorreceptores respondem rapidamente às mudanças na pressão
+arterial; a frequência de impulsos aumenta em uma fração de segundo
+durante cada sístole e diminui novamente durante a diástole. Além disso, os
+barorreceptores respondem muito mais a uma pressão que varia
+rapidamente do que a uma pressão estacionária. Ou seja, se a pressão arterial
+média for de 150 mmHg, mas naquele momento estiver subindo
+rapidamente, a frequência de transmissão do impulso pode ser até duas vezes
+maior que quando a pressão está estacionária em 150 mmHg.
+
+--- [Pág. 696] ---
+Reflexo circulatório desencadeado por barorreceptores. Depois
+que os sinais dos barorreceptores entram no núcleo do trato solitário, sinais
+secundários inibem o centro vasoconstritor do bulbo e excitam o centro
+parassimpático vagal. Os efeitos resultantes são os seguintes: (1)
+vasodilatação das veias e arteríolas em todo o sistema circulatório
+periférico; e (2) diminuição da frequência e da força de contração
+cardíacas. Portanto, a excitação dos barorreceptores provocada pela alta
+pressão nas artérias faz com que a pressão arterial diminua reflexamente,
+em virtude de uma diminuição na resistência vascular periférica e no débito
+cardíaco. Por outro lado, a pressão baixa tem efeitos opostos, fazendo com
+que a pressão volte ao normal por reflexo.
+
+--- [Pág. 697] ---
+Figura 18.5 Sistema barorreceptor de controle da pressão arterial.
+Figura 18.6 Ativação dos barorreceptores em diferentes níveis de pressão
+arterial. ΔI, variação dos impulsos nervosos do seio carotídeo por segundo; ΔP,
+variação da pressão arterial (mmHg).
+
+--- [Pág. 698] ---
+Figura 18.7 Efeito típico do reflexo do seio carotídeo sobre a pressão aórtica
+provocado pelo pinçamento das duas carótidas comuns (após os dois nervos
+vagos terem sido seccionados).
+A Figura 18.7 mostra uma alteração reflexa típica na pressão arterial
+causada pela oclusão das duas artérias carótidas comuns. Isso reduz a
+pressão do seio carotídeo; como resultado, os sinais dos barorreceptores
+diminuem e causam menor efeito inibitório sobre o centro vasomotor. O
+centro vasomotor torna-se muito mais ativo do que o normal, fazendo com
+que a pressão aórtica suba e permaneça elevada durante os 10 minutos que
+as carótidas permanecem obstruídas. A remoção da oclusão permite que a
+pressão nos seios carotídeos aumente, e o reflexo do seio carotídeo diminui a
+pressão aórtica quase imediatamente para um pouco abaixo do normal, como
+uma supercompensação momentânea, e depois volta ao normal em um
+minuto.
+Os barorreceptores atenuam as alterações na pressão arterial
+durante mudanças na postura corporal. A capacidade dos
+
+--- [Pág. 699] ---
+barorreceptores de manter a pressão arterial relativamente constante na parte
+superior do corpo é importante quando uma pessoa que está deitada se
+levanta. Ao se levantar, a pressão arterial na cabeça e na parte superior do
+corpo tende a cair imediatamente, e a queda acentuada da pressão pode
+provocar perda de consciência. No entanto, a queda da pressão nos
+barorreceptores provoca um reflexo imediato, resultando em forte descarga
+simpática por todo o corpo, que minimiza a redução da pressão na cabeça e
+na parte superior do corpo.
+Função de tamponamento da pressão pelo sistema de controle
+dos barorreceptores. Como o sistema barorreceptor se opõe a aumentos
+ou diminuições da pressão arterial, ele é chamado de sistema de
+tamponamento pressórico, e os nervos dos barorreceptores são chamados de
+nervos tampão.
+A Figura 18.8 mostra a importância dessa função. O painel superior da
+figura mostra duas horas de registro da pressão arterial de um cão normal, e
+o painel inferior mostra o registro da pressão arterial de um cão cujos nervos
+barorreceptores dos seios carotídeos e da aorta foram removidos. Observe a
+extrema variabilidade da pressão no cão desnervado, causada por eventos
+rotineiros, como se deitar, ficar de pé, se excitar, comer, defecar e latir.
+A Figura 18.9 mostra as distribuições de frequência das pressões
+arteriais médias registradas para um dia de 24 horas no cão normal e no cão
+desnervado. Observe que quando os barorreceptores funcionavam
+normalmente, a pressão arterial média permanecia dentro de uma faixa
+estreita de variação ao longo do dia, de 85 a 115 mmHg e, na maior parte do
+tempo, permanecia em torno de 100 mmHg. Após a denervação dos
+barorreceptores, no entanto, a curva de distribuição de frequência se achatou,
+mostrando que a faixa de pressão aumentou 2,5 vezes, caindo muitas vezes
+para níveis tão baixos quanto 50 mmHg ou subindo para mais de 160
+mmHg. Portanto, fica fácil perceber a extrema variabilidade da pressão na
+ausência do sistema barorreceptor arterial.
+
+--- [Pág. 700] ---
+O objetivo principal do sistema barorreceptor arterial é, portanto,
+reduzir a variação na pressão arterial, minuto a minuto, para cerca de um
+terço do que ocorreria se o sistema barorreceptor não estivesse presente.
+Figura 18.8 Registros de duas horas da pressão arterial em um cão normal
+(acima) e no mesmo cão (abaixo) várias semanas após os barorreceptores terem
+sido desnervados. (Modificada de Cowley AW Jr, Liard JF, Guyton AC: Role of
+
+--- [Pág. 701] ---
+barorreceptor reflex in daily control of arterial blood pressure and other variables in
+dogs. Circ Res 32:564, 1973.)
+Figura 18.9 Curvas de distribuição de frequência da pressão arterial por um
+período de 24 horas em um cão normal e no mesmo cão várias semanas após os
+barorreceptores terem sido desnervados. (Modificada de Cowley AW Jr, Liard JF,
+Guyton AC: Role of barorreceptor reflex in daily control of arterial blood pressure
+and other variables in dogs. Circ Res 32:564, 1973.)
+Qual é a importância dos barorreceptores na regulação de longo
+prazo da pressão arterial? Embora os barorreceptores arteriais
+forneçam um controle rigoroso, momento a momento, da
+pressão arterial, sua importância na regulação de longo prazo
+apresenta controvérsias. Uma das razões pelas quais os barorreceptores
+foram considerados por alguns fisiologistas como relativamente sem
+importância na regulação crônica da pressão arterial é que eles tendem,
+depois de 1 ou 2 dias, a se reconfigurar para o nível de pressão ao qual estão
+
+--- [Pág. 702] ---
+sendo expostos. Isto é, se a pressão arterial aumentar do valor normal de 100
+mmHg para 160 mmHg, no começo os impulsos barorreceptores são
+transmitidos em uma frequência muito alta. Durante os minutos seguintes, as
+descargas diminuem consideravelmente. Então, passa a diminuir muito mais
+lentamente durante os próximos 1 a 2 dias, ao final dos quais a frequência de
+descargas terá retornado quase ao normal, embora a pressão arterial média
+ainda permaneça em 160 mmHg. Inversamente, quando a pressão arterial cai
+para um nível muito baixo, no começo os barorreceptores não transmitem
+impulsos, mas gradualmente, no intervalo de 1 a 2 dias, a frequência de
+transmissão dos barorreceptores retorna ao nível de controle.
+Essa reconfiguração dos barorreceptores pode atenuar sua potência
+como sistema de controle para corrigir distúrbios que tendem a alterar a
+pressão arterial por mais do que apenas alguns dias de cada vez. Estudos
+experimentais, no entanto, sugerem que os barorreceptores não se
+reconfiguram totalmente e podem, portanto, contribuir para a regulação da
+pressão arterial, influenciando especialmente a atividade da inervação
+simpática renal. Por exemplo, com aumentos prolongados na pressão
+arterial, os reflexos barorreceptores podem mediar diminuições na atividade
+do nervo simpático renal que promovem o aumento da excreção de sódio e
+água pelos rins. Essa ação, por sua vez, causa uma redução gradual do
+volume sanguíneo, o que ajuda a restaurar a pressão arterial ao normal.
+Assim, a regulação de longo prazo da pressão arterial média pelos
+barorreceptores requer interação com sistemas adicionais, principalmente
+com o sistema de controle de pressão rim-líquidos corporais (junto com seus
+mecanismos nervosos e hormonais associados), discutido nos Capítulos 19 e
+30.
+Estudos experimentais e ensaios clínicos demonstraram que a
+estimulação elétrica crônica das fibras nervosas aferentes do seio carotídeo
+pode causar reduções sustentadas na atividade do sistema nervoso simpático
+e na pressão arterial de pelo menos 15 a 20 mmHg. Essas observações
+sugerem que a maior parte, senão toda, da reconfiguração do reflexo
+barorreceptor que ocorre com aumentos sustentados na pressão arterial,
+
+--- [Pág. 703] ---
+como na hipertensão crônica, resulta da reconfiguração dos próprios
+mecanorreceptores do nervo do seio carotídeo, e não de uma reconfiguração
+nos centros vasomotores do sistema nervoso central.
+Controle da pressão arterial por quimiorreceptores carotídeos e
+aórticos – efeito do déficit de oxigênio sobre a pressão arterial.
+Existe um reflexo quimiorreceptor intimamente associado ao sistema de
+controle de pressão dos barorreceptores, que opera de maneira muito
+semelhante, exceto pelo fato de que a resposta é iniciada por
+quimiorreceptores, em vez de receptores de estiramento.
+As células quimiorreceptoras são sensíveis a níveis baixos de oxigênio
+ou a níveis elevados de dióxido de carbono e de íons hidrogênio. Estão
+localizadas em pequenos órgãos quimiorreceptores com cerca de 2
+milímetros de tamanho (dois corpos carotídeos, um deles localizado na
+bifurcação de cada artéria carótida comum, e geralmente um a três corpos
+aórticos adjacentes à aorta). Os quimiorreceptores excitam as fibras nervosas
+que, juntamente com as fibras barorreceptoras, passam pelos nervos de
+Hering e pelos nervos vagos em direção ao centro vasomotor do tronco
+encefálico.
+Cada corpo carotídeo ou aórtico recebe um abundante fluxo sanguíneo
+por meio de uma pequena artéria nutriente, de modo que os
+quimiorreceptores estão sempre em contato próximo com o sangue arterial.
+Sempre que a pressão arterial cai para um nível crítico, os quimiorreceptores
+são estimulados, porque a redução do fluxo sanguíneo provoca uma
+diminuição nos níveis de oxigênio, bem como o acúmulo excessivo de
+dióxido de carbono e íons hidrogênio que não são removidos pela circulação
+lenta.
+Os sinais transmitidos pelos quimiorreceptores excitam o centro
+vasomotor, e essa resposta eleva a pressão arterial de volta ao normal. No
+entanto, esse reflexo quimiorreceptor não é um potente controlador da
+pressão arterial até que ela esteja abaixo de 80 mmHg. Portanto, é nas
+
+--- [Pág. 704] ---
+pressões mais baixas que esse reflexo se torna importante para ajudar a
+prevenir novas quedas da pressão arterial.
+Os quimiorreceptores são discutidos em mais detalhes no Capítulo 42
+em relação ao controle respiratório, no qual normalmente desempenham um
+papel muito mais importante do que no controle da pressão arterial. No
+entanto, a ativação dos quimiorreceptores também pode contribuir para o
+aumento da pressão arterial em condições como obesidade grave e apneia
+obstrutiva do sono, um distúrbio grave associado a episódios repetitivos de
+interrupção da respiração durante a noite e hipóxia.
+Reflexos atriais e das artérias pulmonares que regulam a
+pressão arterial. Os átrios e as artérias pulmonares têm receptores de
+estiramento em suas paredes, chamados de receptores de baixa pressão. Eles
+são semelhantes aos receptores de estiramento dos barorreceptores presentes
+nas grandes artérias sistêmicas. Esses receptores de baixa pressão
+desempenham um papel importante, especialmente na minimização das
+variações de pressão arterial em resposta às alterações no volume sanguíneo.
+Por exemplo, se subitamente são infundidos 300 mililitros de sangue em um
+cão com todos os receptores intactos, a pressão arterial aumenta apenas cerca
+de 15 mmHg. Com os barorreceptores arteriais desnervados, a pressão sobe
+cerca de 40 mmHg. Se os receptores de baixa pressão também forem
+desnervados, a pressão arterial subirá cerca de 100 mmHg.
+Assim, é possível perceber que, embora os receptores de baixa pressão
+na artéria pulmonar e nos átrios não possam detectar a pressão arterial
+sistêmica, eles detectam aumentos simultâneos de pressão nas áreas de baixa
+pressão da circulação, que são causados por um aumento de volume. Além
+disso, eles provocam reflexos paralelos aos reflexos barorreceptores, para
+tornar a totalidade do sistema reflexo mais potente no controle da pressão
+arterial.
+Reflexos atriais que ativam os rins – o reflexo de volume. O
+estiramento dos átrios e ativação dos receptores atriais de baixa pressão
+também causam reduções reflexas na atividade do nervo simpático renal,
+
+--- [Pág. 705] ---
+diminuição da reabsorção tubular e dilatação das arteríolas aferentes renais
+(ver Figura 18.10). Os sinais também são transmitidos simultaneamente dos
+átrios para o hipotálamo, para diminuir a secreção de hormônio antidiurético
+(ADH). A diminuição da resistência arteriolar aferente nos rins eleva a
+pressão capilar glomerular, com aumento resultante na filtração de líquido
+pelos túbulos renais. A redução dos níveis de ADH diminui a reabsorção de
+água pelos túbulos. A combinação desses efeitos – aumento da filtração
+glomerular e diminuição da reabsorção de líquidos – favorece a eliminação
+de líquido pelos rins, atenuando o aumento do volume sanguíneo. O
+estiramento atrial causado pelo aumento do volume sanguíneo também induz
+a liberação de peptídeo atrial natriurético (PAN), um hormônio que aumenta
+a excreção de sódio e água pela urina e o retorno do volume sanguíneo ao
+normal (ver Figura 18.10).
+
+--- [Pág. 706] ---
+Figura 18.10 Respostas reflexas ao aumento do volume sanguíneo, que elevam a
+pressão arterial e o estiramento atrial.
+Todos esses mecanismos que favorecem o retorno do volume sanguíneo
+ao normal após uma sobrecarga de volume atuam como controladores
+indiretos da pressão, bem como controladores do volume sanguíneo, porque
+o excesso de volume aumenta o débito cardíaco e a pressão arterial. Esse
+mecanismo reflexo de volume é discutido novamente no Capítulo 30,
+juntamente com outros mecanismos de controle do volume sanguíneo.
+
+--- [Pág. 707] ---
+O aumento da pressão atrial eleva a frequência cardíaca –
+reflexo de Bainbridge. O aumento da pressão atrial pode aumentar a
+frequência cardíaca em até 75%, principalmente quando ela é
+predominantemente lenta. Quando é rápida, o estiramento atrial causado pela
+infusão de líquidos pode reduzir a frequência cardíaca em virtude da
+ativação dos barorreceptores arteriais. Assim, o efeito final do aumento de
+volume sanguíneo e do estiramento atrial sobre a frequência cardíaca
+depende das contribuições relativas dos reflexos barorreceptores, que
+tendem a desacelerar a frequência cardíaca, e do reflexo de Bainbridge, que
+tende a acelerar, como mostrado na Figura 18.10. Quando o volume
+sanguíneo fica acima do normal, muitas vezes o reflexo de Bainbridge
+aumenta a frequência cardíaca, apesar das ações inibitórias dos
+barorreflexos.
+Uma pequena parte do aumento da frequência cardíaca associada ao
+aumento do volume sanguíneo e ao estiramento atrial é causada pelo efeito
+direto do aumento do volume atrial que estira o nó sinusal; foi observado no
+Capítulo 10 que esse efeito pode aumentar a frequência cardíaca em até
+15%. Um aumento adicional de 40 a 60% na frequência cardíaca é causado
+pelo reflexo de Bainbridge. Os receptores de estiramento dos átrios que
+provocam o reflexo de Bainbridge transmitem seus sinais aferentes através
+dos nervos vagos até o bulbo no cérebro. Em seguida, os sinais eferentes são
+transmitidos de volta pelos nervos vagos e simpáticos para aumentar a
+frequência cardíaca e a força de contração. Assim, esse reflexo ajuda a
+prevenir o represamento do sangue nas veias, nos átrios e na circulação
+pulmonar.
+A REDUÇÃO DO FLUXO SANGUÍNEO PARA O
+CENTRO VASOMOTOR CEREBRAL PROVOCA
+AUMENTO DA PRESSÃO ARTERIAL – RESPOSTA
+ISQUÊMICA DO SNC
+
+--- [Pág. 708] ---
+A maior parte do controle nervoso da pressão sanguínea é obtida por
+reflexos que se originam nos barorreceptores, quimiorreceptores e receptores
+de baixa pressão, todos localizados na circulação periférica fora do cérebro.
+No entanto, quando o fluxo sanguíneo para o centro vasomotor na parte
+inferior do tronco encefálico diminui o suficiente para causar uma
+deficiência nutricional – ou seja, provocando isquemia cerebral – os
+neurônios vasoconstritores e cardioaceleradores do centro vasomotor
+respondem diretamente à isquemia, ficando fortemente excitados. Quando
+ocorre essa excitação, a pressão arterial sistêmica se eleva até o máximo da
+capacidade de bombeamento cardíaco. Acredita-se que esse efeito resulte da
+incapacidade do sangue que flui lentamente para transportar o dióxido de
+carbono para fora do centro vasomotor do tronco encefálico. O fluxo
+sanguíneo lento para o centro vasomotor aumenta muito concentração local
+de dióxido de carbono e tem um efeito extremamente potente na estimulação
+das áreas de controle nervoso vasomotor simpático no bulbo.
+É possível que outros fatores, como o acúmulo de ácido láctico e outras
+substâncias ácidas no centro vasomotor, também contribuam para a
+estimulação e elevação acentuada da pressão arterial. Essa elevação de
+pressão em resposta à isquemia cerebral é conhecida como resposta
+isquêmica do SNC.
+O efeito isquêmico sobre a atividade vasomotora pode elevar
+expressivamente a pressão arterial média, às vezes a 250 mmHg por até 10
+minutos. O grau de vasoconstrição simpática causada por isquemia
+cerebral intensa muitas vezes é tão grande que alguns vasos periféricos
+ficam total ou quase totalmente ocluídos. Os rins, por exemplo,
+frequentemente interrompem a produção de urina totalmente por causa da
+constrição arteriolar renal em resposta à descarga simpática. Portanto, a
+resposta isquêmica do SNC é um dos mais potentes fatores ativadores do
+sistema vasoconstritor simpático.
+Importância da resposta isquêmica do SNC como regulador da
+pressão arterial. Apesar da natureza potente da resposta isquêmica do
+
+--- [Pág. 709] ---
+SNC, ela não se torna significativa até que a pressão arterial fique bem
+abaixo do normal, abaixo de 60 mmHg ou menos, alcançando o maior grau
+de estimulação com pressão de 15 a 20 mmHg. Portanto, a resposta
+isquêmica do SNC não é um mecanismo comum de regulação da pressão
+arterial. Ao contrário, ela funciona principalmente como um sistema
+emergencial de controle de pressão, que atua de maneira rápida e intensa
+para evitar uma redução adicional, sempre que o fluxo sanguíneo para o
+cérebro diminui perigosamente, ficando próximo a níveis letais. Esse
+mecanismo pode ser considerado como o último recurso para controlar a
+pressão arterial.
+Reação de Cushing ao aumento da pressão no cérebro. A reação
+de Cushing é um tipo especial de resposta isquêmica do SNC que resulta de
+um aumento na pressão do liquor (líquido cefalorraquidiano) em torno do
+cérebro, na caixa craniana. Por exemplo, quando a pressão do líquido
+cefalorraquidiano aumenta para se igualar à pressão arterial, isso comprime
+o cérebro como um todo, bem como as artérias cerebrais, e interrompe o
+suprimento de sangue para o cérebro. Essa ação desencadeia uma resposta
+isquêmica do SNC, que aumenta pressão arterial. Quando a pressão arterial
+sobe para um nível mais alto do que a pressão do líquido cefalorraquidiano,
+o sangue flui novamente para os vasos cerebrais para aliviar a isquemia.
+Geralmente, a pressão sanguínea atinge um novo nível de equilíbrio
+ligeiramente superior à pressão do líquido cefalorraquidiano, permitindo que
+o sangue comece a fluir pelo cérebro novamente. A reação de Cushing ajuda
+a proteger os centros vitais cerebrais da perda de nutrição quando a pressão
+do líquido cefalorraquidiano aumenta o suficiente para comprimir as artérias
+cerebrais.
+CARACTERÍSTICAS ESPECIAIS DO CONTROLE NERVOSO DA
+PRESSÃO ARTERIAL
+
+--- [Pág. 710] ---
+PAPEL DOS NERVOS E DOS MÚSCULOS
+ESQUELÉTICOS NO AUMENTO DO DÉBITO
+CARDÍACO E DA PRESSÃO ARTERIAL
+Embora o controle nervoso de ação rápida da circulação seja afetado pelo
+sistema nervoso autônomo, existem pelo menos duas condições nas quais os
+nervos e os músculos esqueléticos também desempenham papéis importantes
+nas respostas circulatórias.
+O reflexo de compressão abdominal aumenta o débito cardíaco
+e 
+a 
+pressão 
+arterial. 
+Quando 
+um 
+reflexo 
+barorreceptor 
+ou
+quimiorreceptor é disparado, os sinais nervosos são transmitidos
+simultaneamente através dos nervos esqueléticos para os músculos
+esqueléticos do corpo, principalmente para os músculos abdominais. A
+contração muscular, então, comprime todos os reservatórios venosos do
+abdome, ajudando a deslocar o sangue dos reservatórios vasculares
+abdominais em direção ao coração. Como resultado, uma quantidade maior
+de sangue é disponibilizada para o coração bombear. Essa resposta geral é
+chamada de reflexo de compressão abdominal. O efeito resultante na
+circulação é o mesmo causado pelos impulsos vasoconstritores simpáticos
+quando contraem as veias – um aumento no débito cardíaco e na pressão
+arterial. O reflexo de compressão abdominal provavelmente é muito mais
+importante do que se acreditava, porque é de conhecimento geral que
+pessoas com músculos esqueléticos paralisados apresentam uma propensão
+muito maior de desenvolver episódios hipotensivos do que aquelas com a
+musculatura funcionando normalmente.
+A contração do músculo esquelético aumenta o débito cardíaco
+e a pressão arterial durante o exercício. Quando os músculos
+esqueléticos se contraem durante o exercício, eles comprimem os vasos
+sanguíneos de todo o corpo. Até mesmo a antecipação do exercício tensiona
+os músculos, comprimindo a vasculatura dos músculos e do abdome. Essa
+compressão desloca o sangue dos vasos periféricos para o coração e pulmões
+
+--- [Pág. 711] ---
+1.
+2.
+3.
+e, portanto, aumenta o débito cardíaco. Esse efeito é essencial para ajudar a
+produzir o aumento de cinco a sete vezes no débito cardíaco, muitas vezes
+necessário durante a prática de exercícios pesados. O aumento do débito
+cardíaco, por sua vez, é um fator essencial para o aumento da pressão arterial
+durante o exercício, da média normal de 100 mmHg para até 130 a 160
+mmHg.
+ONDAS RESPIRATÓRIAS NA PRESSÃO ARTERIAL
+Em cada ciclo de respiração, a pressão arterial em geral oscila, subindo e
+descendo 4 a 6 mmHg, provocando ondas respiratórias na pressão arterial.
+As ondas são o resultado de vários efeitos, alguns de natureza reflexa, como
+os descritos a seguir:
+Muitos dos sinais respiratórios produzidos no centro respiratório do
+bulbo se dissipam para o centro vasomotor a cada ciclo respiratório.
+Cada vez que a pessoa inspira, a pressão na cavidade torácica torna-se
+mais negativa do que o normal, fazendo com que os vasos sanguíneos
+do tórax se expandam. Isso reduz a quantidade de sangue que retorna ao
+lado esquerdo do coração e, assim, diminui momentaneamente o débito
+cardíaco e a pressão arterial.
+As alterações de pressão nos vasos torácicos provocadas pela respiração
+podem excitar os receptores de estiramento vascular e atrial.
+Embora seja difícil analisar as relações exatas entre todos os fatores que
+provocam a formação de ondas de pressão respiratória, o resultado final
+durante o ciclo respiratório normal geralmente é um aumento na pressão
+arterial durante a parte inicial da expiração e uma diminuição na pressão
+durante o restante do ciclo. Com a respiração profunda, a pressão arterial
+pode subir e descer até 20 mmHg em cada ciclo respiratório.
+
+--- [Pág. 712] ---
+Ondas vasomotoras de pressão arterial – oscilação dos sistemas
+re͆ exos de controle da pressão
+Frequentemente, durante o registro da pressão arterial, além das pequenas
+ondas de pressão causadas pela respiração, também podem ser observadas
+algumas ondas muito maiores – muitas vezes aumentando em até 10 a 40
+mmHg – que sobem e descem mais lentamente do que as ondas respiratórias.
+A duração de cada ciclo varia de 26 segundos no cão anestesiado até 7 a 10
+segundos no ser humano não anestesiado. Essas ondas são chamadas de
+ondas vasomotoras ou ondas de Mayer. Esses registros são ilustrados na
+Figura 18.11, mostrando o aumento e a queda cíclicos da pressão arterial.
+As ondas vasomotoras são causadas pela oscilação reflexa de um ou
+mais mecanismos nervosos de controle da pressão, entre eles os descritos a
+seguir.
+Oscilação dos reflexos barorreceptores e quimiorreceptores. As
+ondas vasomotoras da Figura 18.11 B são frequentemente observadas em
+registros experimentais de pressão, embora, em geral, sejam muito menos
+intensas do que as mostradas na figura. Elas são provocadas principalmente
+pela oscilação do reflexo barorreceptor. Ou seja, a pressão alta excita os
+barorreceptores, que então inibem o sistema nervoso simpático, baixando a
+pressão alguns segundos depois. A diminuição da pressão, por sua vez, reduz
+a estimulação dos barorreceptores e permite que o centro vasomotor volte a
+ser ativado, levando a pressão para um valor alto. A resposta não é
+instantânea e sofre um atraso de alguns segundos. Essa pressão elevada,
+então, inicia outro ciclo, e a oscilação continua.
+O reflexo quimiorreceptor também pode oscilar para provocar o mesmo
+tipo de ondas. Esse reflexo geralmente oscila ao mesmo tempo que o reflexo
+barorreceptor. Provavelmente desempenha o principal papel na geração de
+ondas vasomotoras quando a pressão arterial está na faixa de 40 a 80 mmHg
+porque, nesta faixa baixa, o controle quimiorreceptor da circulação torna-se
+mais potente, enquanto o controle dos barorreceptores está mais fraco.
+
+--- [Pág. 713] ---
+Figura 18.11 A. Ondas vasomotoras causadas pela oscilação da resposta
+isquêmica do SNC. B. Ondas vasomotoras causadas pela oscilação do reflexo
+barorreceptor.
+Oscilação da resposta isquêmica do SNC. O registro na Figura
+18.11 A é o resultado de oscilação no mecanismo de resposta isquêmica do
+SNC para o controle da pressão. Nesse experimento, a pressão do líquido
+cefalorraquidiano foi aumentada para 160 mmHg, o que comprimiu os vasos
+cerebrais e desencadeou a resposta de pressão isquêmica do SNC para até
+200 mmHg. Quando a pressão arterial alcançou um valor tão alto, a isquemia
+cerebral foi aliviada e o sistema nervoso simpático foi inativado. Como
+resultado, a pressão arterial caiu rapidamente para um valor muito mais
+baixo, causando novamente isquemia cerebral. A isquemia então deflagrou
+outro aumento de pressão. Novamente, a isquemia foi aliviada, e novamente
+a pressão caiu. Essa resposta se repetiu ciclicamente enquanto a pressão do
+líquido cefalorraquidiano permaneceu elevada.
+Assim, qualquer mecanismo reflexo de controle de pressão pode oscilar
+se a intensidade do feedback for forte o suficiente e se houver um atraso
+entre a excitação do receptor de pressão e a resposta de pressão subsequente.
+As ondas vasomotoras demonstram que os reflexos nervosos que controlam
+a pressão arterial obedecem aos mesmos princípios aplicáveis a sistemas de
+controle mecânicos e elétricos. Por exemplo, se a resposta de feedback for
+muito intensa no mecanismo de orientação do piloto automático de um
+avião, e também houver atraso no tempo de resposta desse mecanismo, o
+avião oscilará lateralmente, em vez de seguir um curso reto.
+
+--- [Pág. 714] ---
+Bibliografia
+Cowley AW Jr: Long-term control of arterial blood pressure. Physiol Rev 72:231,
+1992.
+Dampney RA: Central neural control of the cardiovascular system: current
+perspectives. Adv Physiol Educ 40:283, 2016.
+DiBona GF: Sympathetic nervous system and hypertension. Hypertension 61:556,
+2013.
+Fisher JP, Young CN, Fadel PJ: Autonomic adjustments to exercise in humans.
+Compr Physiol 5:475, 2015.
+Freeman R, Abuzinadah AR, Gibbons C, Jones P, Miglis MG, Sinn DI: Orthostatic
+hypotension: JACC state-of-the-art review. J Am Coll Cardiol 72:1294, 2018.
+Grassi G, Mark A, Esler M: The sympathetic nervous system alterations in human
+hypertension. Circ Res 116:976, 2015.
+Guyenet PG: Regulation of breathing and autonomic outflows by chemoreceptors.
+Compr Physiol 4:1511, 2014.
+Guyenet PG: The sympathetic control of blood pressure. Nat Rev Neurosci 7:335,
+2006.
+Guyenet PG, Abbott SB, Stornetta RL: The respiratory chemoreception conundrum:
+light at the end of the tunnel? Brain Res 1511:126, 2013.
+Guyenet PG, Stornetta RL, Holloway BB, Souza GMPR, Abbott SBG: Rostral
+ventrolateral medulla and hypertension. Hypertension 72:559, 2018.
+Guyton AC: Arterial Pressure and Hypertension. Philadelphia: WB Saunders, 1980.
+Hall JE, do Carmo JM, da Silva AA, Wang Z, Hall ME: Obesity-induced
+hypertension: interaction of neurohumoral and renal mechanisms. Circ Res
+116:991, 2015.
+Jardine DL, Wieling W, Brignole M, Lenders JWM, Sutton R, Stewart J: The
+pathophysiology of the vasovagal response. Heart Rhythm 15:921, 2018
+Lohmeier TE, Hall JE: Device-based neuromodulation for resistant hypertension
+therapy. Circ Res 124:1071, 2019.
+Lohmeier TE, Iliescu R: The baroreflex as a long-term controller of arterial pressure.
+Physiology (Bethesda) 30:148, 2015.
+Mansukhani MP, Wang S, Somers VK: Chemoreflex physiology and implications for
+sleep apnoea: insights from studies in humans. Exp Physiol 100:130, 2015.
+Mueller PJ, Clifford PS, Crandall CG, Smith SA, Fadel PJ: Integration of central and
+peripheral regulation of the circulation during exercise: Acute and chronic
+adaptations. Compr Physiol 8:103, 2017.
+
+--- [Pág. 715] ---
+Prabhakar NR: Carotid body chemoreflex: a driver of autonomic abnormalities in
+sleep apnoea. Exp Physiol 101(8):975, 2016.
+Toledo C, Andrade DC, Lucero C, Schultz HD, Marcus N, Retamal M, Madrid C, Del
+Rio R: Contribution of peripheral and central chemoreceptors to sympatho-
+excitation in heart failure. J Physiol 595:43, 2017.

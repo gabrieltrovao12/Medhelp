@@ -1,3 +1,4 @@
-google-antigravity
+pymupdf
+genanki
 pydantic
-uv
+python-dotenv

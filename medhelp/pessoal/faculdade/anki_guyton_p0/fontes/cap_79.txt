@@ -1,0 +1,1688 @@
+--- [Pág. 3034] ---
+O pâncreas, além de suas funções digestivas, secreta dois hormônios
+importantes, a insulina e o glucagon, que são cruciais para a regulação do
+metabolismo da glicose, dos lipídios e das proteínas. Apesar de o pâncreas
+secretar outros hormônios, tais como a amilina, a somatostatina e o
+polipeptídio pancreático, suas funções não estão bem estabelecidas. O
+principal objetivo deste capítulo é discutir os papéis fisiológicos da insulina
+e do glucagon, e a fisiopatologia das doenças, especialmente do diabetes
+melito, que é causado por secreção ou atividade anormal desses hormônios.
+Anatomia e ͅ siologia do pâncreas
+O pâncreas é composto por dois tipos principais de tecidos, como
+mostrado na Figura 79.1: (1) os ácinos, que secretam o suco digestivo no
+duodeno, e (2) as ilhotas pancreáticas (ilhotas de Langerhans), que
+secretam a insulina e o glucagon diretamente no sangue. As secreções
+digestivas do pâncreas são discutidas no Capítulo 65.
+O pâncreas humano tem entre 1 e 2 milhões de ilhotas pancreáticas.
+Cada ilhota tem cerca de 0,3 milímetro de diâmetro e se organiza em
+torno de pequenos capilares, nos quais suas células secretam seus
+
+--- [Pág. 3035] ---
+hormônios. As ilhotas contêm três tipos principais de células – células
+alfa, beta e delta –, que são distintas entre si por suas características
+morfológicas e de coloração.
+As células beta, que constituem cerca de 60% de todas as células das
+ilhotas, situam-se principalmente no centro de cada ilhota e secretam
+insulina e amilina, um hormônio que muitas vezes é secretado com a
+insulina, embora sua função não seja bem compreendida. As células alfa,
+cerca de 25% do total, secretam glucagon, e as delta, cerca de 10% do
+total, somatostatina. Além disso, pelo menos um outro tipo de célula, a
+célula PP, está presente em pequena quantidade nas ilhotas e secreta um
+hormônio chamado de polipeptídio pancreático.
+As estreitas inter-relações desses tipos de células nas ilhotas
+pancreáticas permitem a comunicação intercelular e o controle direto da
+secreção de alguns dos hormônios por outros hormônios. Por exemplo, a
+insulina inibe a secreção de glucagon, a amilina inibe a secreção de
+insulina e a somatostatina inibe a secreção de insulina e de glucagon.
+INSULINA E SEUS EFEITOS METABÓLICOS
+A insulina foi isolada pela primeira vez no pâncreas em 1922, por Banting e
+Best, e, quase da noite para o dia, a perspectiva para pacientes com casos
+graves de diabetes melito, que apresentavam declínio rápido na saúde e
+morte prematura, mudou. Historicamente, a insulina tem sido associada ao
+“açúcar no sangue”, e é verdade, a insulina tem efeitos profundos no
+metabolismo dos carboidratos. Contudo, são as anormalidades do
+metabolismo da gordura que causam condições como acidose e
+arteriosclerose, que também são importantes causas de morbidade e morte
+em pacientes com diabetes melito. Pacientes com diabetes prolongado e não
+tratado têm a capacidade de sintetizar proteínas diminuída, fato que leva ao
+
+--- [Pág. 3036] ---
+consumo dos tecidos e a muitos distúrbios funcionais celulares. Portanto,
+está claro que a insulina afeta o metabolismo de lipídios e proteínas quase
+tanto quanto afeta o de carboidratos.
+A INSULINA É UM HORMÔNIO ASSOCIADO À
+ABUNDÂNCIA DE ENERGIA
+Conforme discutirmos a insulina nas próximas páginas, ficará evidente que
+a secreção de insulina está associada à abundância de energia. Ou seja,
+quando a dieta de uma pessoa inclui uma abundância de alimentos que
+fornecem energia, principalmente quantidades excessivas de carboidratos,
+aumenta a secreção de insulina. Por sua vez, a insulina desempenha um
+papel importante no armazenamento do excesso de energia. No caso do
+excesso de carboidratos, a insulina faz com que eles sejam armazenados sob
+a forma de glicogênio, principalmente no fígado e nos músculos. Além
+disso, todo o excesso de carboidratos que não pode ser armazenado na
+forma de glicogênio é convertido sob o estímulo da insulina em gorduras e
+armazenado no tecido adiposo. No caso das proteínas, a insulina exerce
+efeito direto na promoção da captação de aminoácidos pelas células e na sua
+conversão em proteínas. Além disso, inibe o catabolismo das proteínas que
+já se encontram nas células.
+
+--- [Pág. 3037] ---
+Figura 79.1 Anatomia fisiológica de uma ilhota pancreática do pâncreas.
+QUÍMICA E SÍNTESE DE INSULINA
+A insulina humana, que tem um peso molecular de 5.808, é composta por
+duas cadeias de aminoácidos, como ilustrado na Figura 79.2. Estão
+conectadas por ligações dissulfeto. Quando as duas cadeias de aminoácidos
+se separam, a atividade funcional da insulina é perdida.
+A insulina é sintetizada nas células beta pelo maquinário normal para a
+síntese de proteínas, conforme explicado no Capítulo 3, começando com a
+tradução do RNA da insulina pelos ribossomos ligados ao retículo
+endoplasmático para formar uma pré-proinsulina. Essa pré-proinsulina
+inicial apresenta peso molecular de cerca de 11.500, sendo então clivada no
+retículo endoplasmático, para formar a proinsulina, cujo peso molecular é
+de cerca de 9 mil, e consiste em três cadeias de peptídios: A, B e C. A maior
+parte da proinsulina é novamente clivada no complexo de Golgi, para
+formar a insulina, que é composta pelas cadeias A e B, conectadas por
+ligações dissulfeto, e o peptídio da cadeia C, chamado de peptídio conector
+
+--- [Pág. 3038] ---
+(peptídio C). A insulina e o peptídio C são revestidos nos grânulos
+secretores e secretados em quantidades equimolares. Aproximadamente de
+5 a 10% do produto final secretado se encontra ainda na forma de
+proinsulina.
+
+--- [Pág. 3039] ---
+Figura 79.2 Esquema da molécula de proinsulina humana, que é clivada no
+complexo de Golgi das células beta pancreáticas para formar peptídio conector
+(peptídio C) e insulina, que é composta por cadeias A e B, conectadas por pontes
+dissulfeto. O peptídio C e a insulina são armazenados em grânulos e secretados
+em quantidades equimolares, junto com uma pequena quantidade de proinsulina.
+A proinsulina e o peptídio C praticamente não têm atividade insulínica.
+No entanto, o peptídio C se liga a uma estrutura da membrana, mais
+provavelmente a um receptor da membrana acoplado à proteína G, e induz a
+ativação de pelo menos dois sistemas enzimáticos, sódio-potássio
+trifosfatase de adenosina e óxido nítrico sintase endotelial. Apesar de ambas
+as enzimas terem múltiplas funções fisiológicas, a importância do peptídio
+C na regulação dessas enzimas é ainda incerta.
+Os níveis de peptídio C podem ser medidos por radioimunoensaio nos
+pacientes diabéticos tratados com insulina, para determinar quanto de sua
+insulina natural ainda está sendo produzida. Pacientes com diabetes tipo 1,
+incapazes de produzir a insulina, têm normalmente níveis muito reduzidos
+de peptídio C.
+Quando a insulina é secretada na corrente sanguínea, ela circula quase
+inteiramente em sua forma livre. Uma vez que a sua meia-vida plasmática é
+de, em média, apenas cerca de 6 minutos, ela é, em sua maior parte,
+removida da circulação dentro de 10 a 15 minutos. Exceto pela porção da
+insulina que se liga a receptores nas células-alvo, o restante é degradado
+pela enzima insulinase, principalmente no fígado, em menor quantidade nos
+rins e músculos, e, menos ainda, na maioria dos outros tecidos. Essa rápida
+remoção do plasma é importante, pois, às vezes, sua rápida desativação bem
+como sua ativação são fundamentais para o controle das funções da
+insulina.
+
+--- [Pág. 3040] ---
+ATIVAÇÃO DOS RECEPTORES DAS CÉLULAS-ALVO
+PELA INSULINA E OS EFEITOS CELULARES
+RESULTANTES
+Para iniciar seus efeitos nas células-alvo, a insulina, primeiramente, liga-se
+e ativa um receptor proteico de membrana com peso molecular de cerca de
+300 mil (ver Figura 79.3). É o receptor ativado que causa os efeitos
+subsequentes.
+O receptor de insulina é uma combinação de quatro subunidades
+unidas por ligações dissulfeto: duas subunidades alfa, que se situam
+inteiramente ao lado externo da membrana celular, e duas subunidades
+beta, que penetram através da membrana, projetando-se no citoplasma
+celular. A insulina se liga às subunidades alfa do lado externo da célula;
+mas, por causa das ligações com as subunidades beta, as porções das
+subunidades beta que se projetam para o interior da célula se tornam
+autofosforiladas. Por isso, o receptor de insulina é um exemplo de receptor
+ligado à enzima, o que é discutido no Capítulo 75. A autofosforilação das
+subunidades beta do receptor ativa uma tirosinoquinase local, que, por sua
+vez, causa a fosforilação de diversas outras enzimas intracelulares, inclusive
+do grupo chamado de substratos do receptor de insulina (IRS). Diferentes
+tipos de IRS (p. ex., IRS-1, IRS-2, e IRS-3) são expressos em diferentes
+tecidos. O efeito global é a ativação de algumas dessas enzimas e, ao
+mesmo tempo, a inativação de outras. Dessa forma, a insulina direciona a
+maquinaria metabólica intracelular para produzir os efeitos desejados no
+metabolismo de carboidratos, lipídios e proteínas. Os principais efeitos
+finais da estimulação da insulina são os seguintes:
+
+--- [Pág. 3041] ---
+1.
+Figura 79.3 Desenho esquemático do receptor de insulina. A insulina se liga à
+subunidade α de seu receptor, que causa a autofosforilação da subunidade β do
+receptor, que, por sua vez, induz a atividade da tirosinoquinase. A atividade do
+receptor tirosinoquinase inicia uma cascata de fosforilação celular que aumenta
+ou diminui a atividade das enzimas, incluindo substratos do receptor de insulina,
+que medeiam os efeitos sobre o metabolismo da glicose, da gordura e da
+proteína. Por exemplo, transportadores de glicose são movidos para a membrana
+celular para auxiliar a entrada da glicose na célula.
+Alguns segundos após a insulina se ligar a seus receptores de
+membrana, as membranas de cerca de 80% das células do corpo
+aumentam significativamente sua captação de glicose. Essa ação é
+
+--- [Pág. 3042] ---
+2.
+3.
+4.
+especialmente verdadeira para as células musculares e adiposas, mas
+não para a maioria dos neurônios no cérebro. A glicose transportada
+nas células é imediatamente fosforilada e torna-se um substrato para
+todas as funções metabólicas usuais dos carboidratos. Acredita-se que
+o aumento no transporte da glicose resulte da translocação de múltiplas
+vesículas intracelulares para as membranas celulares; essas vesículas
+contêm múltiplas moléculas de proteínas transportadoras de glicose,
+que se ligam à membrana celular e facilitam a captação de glicose nas
+células. Quando a insulina não está mais disponível, essas vesículas se
+separam da membrana celular dentro de 3 a 5 minutos, e retornam para
+o interior da célula para serem utilizadas repetidamente, conforme
+necessário.
+A membrana celular fica mais permeável a muitos dos aminoácidos,
+íons potássio e fosfato, levando a um aumento do transporte dessas
+substâncias para a célula.
+Efeitos mais lentos ocorrem durante os 10 a 15 minutos seguintes, para
+modificar os níveis de atividade de muitas das enzimas metabólicas
+intracelulares. Esses efeitos resultam, principalmente, da alteração do
+estado de fosforilação das enzimas.
+Efeitos ainda mais lentos continuam a ocorrer por horas e até vários
+dias. Eles resultam da variação da velocidade de tradução dos RNAs
+mensageiros nos ribossomos, para formar novas proteínas e de efeitos
+ainda mais lentos devido à variação da transcrição do DNA no núcleo
+celular. Dessa forma, a insulina remodela muito da maquinaria
+enzimática celular até atingir seus efeitos metabólicos.
+EFEITO DA INSULINA SOBRE O METABOLISMO
+DOS CARBOIDRATOS
+Imediatamente após uma refeição rica em carboidratos, a glicose absorvida
+pelo sangue causa uma rápida secreção de insulina, o que é discutido em
+
+--- [Pág. 3043] ---
+detalhes posteriormente neste capítulo. A insulina, por sua vez, causa
+captação, armazenamento e utilização rápidos da glicose por quase todos os
+tecidos do organismo, mas, principalmente, pelos músculos, pelo tecido
+adiposo e pelo fígado.
+A insulina promove a captação e o metabolismo da glicose nos
+músculos
+Durante grande parte do dia, o tecido muscular depende não somente da
+glicose como fonte de energia, mas também dos ácidos graxos. O principal
+motivo para essa dependência de ácidos graxos consiste no fato de que a
+membrana muscular em repouso é apenas ligeiramente permeável à glicose,
+exceto quando a fibra muscular é estimulada pela insulina; entre as
+refeições, a quantidade de insulina secretada é insuficiente para promover a
+entrada de quantidades significativas de glicose nas células musculares.
+No entanto, sob duas condições os músculos utilizam grandes
+quantidades de glicose. Uma delas é durante a realização de exercícios
+físicos moderados ou intensos. Essa utilização de glicose não requer uma
+grande quantidade de insulina, porque a contração muscular aumenta a
+translocação da proteína transportadora de glicose 4 (GLUT 4) dos
+depósitos intracelulares para a membrana celular, que, por sua vez, facilita a
+difusão de glicose na célula.
+A segunda condição para a utilização muscular de uma grande
+quantidade de glicose ocorre nas poucas horas após uma refeição. Nesse
+período, a concentração de glicose no sangue fica bastante elevada, e o
+pâncreas secreta grandes quantidades de insulina. Essa insulina adicional
+provoca o transporte rápido de glicose para as células musculares, o que faz
+com que a célula muscular utilize glicose preferencialmente aos ácidos
+graxos, como será discutido adiante.
+Armazenamento de glicogênio no músculo. Se os músculos não
+forem exercitados após a refeição, e, ainda assim, a glicose for transportada
+
+--- [Pág. 3044] ---
+abundantemente para as células musculares, então a maior parte da glicose é
+armazenada sob a forma de glicogênio muscular, em vez de ser utilizada
+como energia, até o limite de concentração de 2 a 3%. O glicogênio pode
+ser utilizado posteriormente como energia pelo músculo. O glicogênio é
+especialmente útil durante períodos curtos de uso de energia extrema pelos
+músculos e, até mesmo, para fornecer picos de energia anaeróbica por
+alguns minutos, por meio da conversão glicolítica do glicogênio em ácido
+láctico, o que pode ocorrer até mesmo na ausência de oxigênio.
+Efeito quantitativo da insulina para facilitar o transporte de glicose
+através da membrana da célula muscular
+O efeito quantitativo da insulina para facilitar o transporte da glicose
+através da membrana da célula muscular é demonstrado pelos resultados
+experimentais evidenciados na Figura 79.4. A curva inferior denominada
+“controle” exibe a concentração de glicose livre medida dentro da célula,
+demonstrando que a concentração de glicose permaneceu quase zero apesar
+do aumento da concentração de glicose extracelular até 750 mg/100 mℓ. Em
+contraste, a curva rotulada “insulina” demonstra que a concentração de
+glicose intracelular subiu até 400 mg/100 m ℓ quando a insulina foi
+adicionada. Assim, fica claro que a insulina pode aumentar o transporte de
+glicose para a célula muscular em repouso por pelo menos 15 vezes.
+
+--- [Pág. 3045] ---
+Figura 79.4 Efeito da insulina no aumento da concentração de glicose no interior
+das células musculares. Observe que, na ausência de insulina (controle), a
+concentração de glicose intracelular permanece próxima de zero, apesar das
+altas concentrações de glicose extracelular. (Dados de Eisenstein AB: The
+Biochemical Aspects of Hormone Action. Boston: Little, Brown, 1964.)
+A insulina promove a captação, o armazenamento e a utilização da
+glicose pelo fígado
+Um dos efeitos mais importantes da insulina é fazer com que a maior parte
+da glicose absorvida após uma refeição seja armazenada rapidamente no
+fígado sob a forma de glicogênio. Então, entre as refeições, quando o
+alimento não está disponível e a glicemia começa a cair, a secreção de
+insulina diminuirá rapidamente, e o glicogênio do fígado é novamente
+convertido em glicose, que é liberada de volta ao sangue para impedir que a
+concentração de glicose caia a níveis muito baixos.
+O mecanismo pelo qual a insulina provoca a captação e o
+armazenamento da glicose no fígado inclui diversas etapas, quase
+simultâneas:
+
+--- [Pág. 3046] ---
+1.
+2.
+3.
+1.
+2.
+3.
+A insulina inativa a fosforilase hepática, a principal enzima que causa
+a quebra do glicogênio do fígado em glicose. Essa inativação impede a
+clivagem do glicogênio armazenado nas células hepáticas.
+A insulina aumenta a captação de glicose do sangue pelas células
+hepáticas, intensificando a atividade da enzima glicoquinase, uma das
+enzimas que provocam a fosforilação inicial da glicose, depois que ela
+se difunde pelas células hepáticas. Uma vez fosforilada, a glicose fica
+temporariamente retida dentro das células do fígado, porque a glicose
+fosforilada não pode se difundir de volta através da membrana celular.
+A insulina aumenta as atividades das enzimas que promovem a síntese
+de glicogênio, incluindo, especialmente, a glicogênio sintase. Essa
+enzima é responsável pela polimerização das unidades de
+monossacarídeos, para formar as moléculas de glicogênio.
+O efeito global de todas essas ações é aumentar a quantidade de
+glicogênio no fígado. O glicogênio pode aumentar até o total de,
+aproximadamente, 5 a 6% da massa do fígado, o que é equivalente a quase
+100 gramas de glicogênio armazenado em todo o fígado.
+A glicose é liberada do fígado entre as refeições. Quando o nível
+de glicose no sangue começa a baixar entre as refeições, vários eventos
+acontecem, fazendo com que o fígado libere glicose de volta ao sangue
+circulante:
+A diminuição da glicose sanguínea faz com que o pâncreas reduza sua
+secreção de insulina.
+A ausência de insulina, então, reverte todos os efeitos relacionados
+anteriormente para o armazenamento de glicogênio, interrompendo,
+essencialmente, a continuação da síntese de glicogênio no fígado e
+impedindo a captação adicional de glicose sanguínea pelo fígado.
+A ausência de insulina (com o aumento de glucagon, que será
+discutido mais adiante) ativa a enzima fosforilase, que causa a
+
+--- [Pág. 3047] ---
+4.
+clivagem do glicogênio em glicose fosfato.
+A enzima glicose fosfatase, inibida pela insulina, é então ativada pela
+ausência de insulina e faz com que o radical fosfato seja retirado da
+glicose; isso possibilita a difusão de glicose livre de volta para o
+sangue.
+Assim, o fígado remove a glicose do sangue quando ela está presente
+em quantidade excessiva após uma refeição, e a devolve ao sangue quando
+a concentração da glicose sanguínea diminui, no intervalo entre as
+refeições. Normalmente, cerca de 60% da glicose das refeições são
+armazenados dessa forma no fígado e, então, retornam posteriormente para
+a corrente sanguínea.
+A insulina promove a conversão do excesso de glicose em
+ácidos graxos e inibe a gliconeogênese no fígado. Quando a
+quantidade de glicose que entra no fígado é maior do que pode ser
+armazenado sob a forma de glicogênio ou do que pode ser utilizado para o
+metabolismo local dos hepatócitos, a insulina promove a conversão de todo
+esse excesso de glicose em ácidos graxos. Esses ácidos graxos são
+posteriormente empacotados sob a forma de triglicerídios em lipoproteínas
+de densidade muito baixa, que são transportadas pelo sangue para o tecido
+adiposo, onde são depositados como gordura.
+A insulina também inibe a gliconeogênese, principalmente por
+diminuir as quantidades e as atividades de que as enzimas hepáticas
+precisam para a gliconeogênese. No entanto, parte desse efeito é causada
+por ação da insulina, que reduz a liberação de aminoácidos dos músculos e
+de outros tecidos extra-hepáticos e, por sua vez, a disponibilidade desses
+precursores necessários para a gliconeogênese. Esse fenômeno é discutido
+adiante, em relação ao efeito da insulina no metabolismo das proteínas.
+
+--- [Pág. 3048] ---
+A ausência de efeito da insulina na captação e na utilização da
+glicose pelo cérebro
+O cérebro é bastante diferente da maioria dos outros tecidos do corpo, em
+que a insulina apresenta pouco efeito sobre a captação ou a utilização de
+glicose. Em vez disso, a maioria das células cerebrais é permeável à
+glicose e pode utilizá-la sem a intermediação de insulina.
+As células cerebrais também são bastante diferentes da maioria das
+outras células do corpo, pois utilizam apenas glicose como fonte de energia
+e só podem utilizar, com dificuldade, outros substratos para obtenção de
+energia, tais como as gorduras. Portanto, é essencial que o nível de glicose
+no sangue sempre se mantenha acima do nível crítico, que é uma das
+funções mais importantes do sistema de controle de glicose sérica. Quando
+o nível da glicose no sangue cai muito, na faixa compreendida entre 20 e 50
+mg/100 m ℓ, desenvolvem-se os sintomas de choque hipoglicêmico,
+caracterizado por irritabilidade nervosa progressiva, que leva ao desmaio,
+convulsões e até ao coma.
+Efeito da insulina no metabolismo dos carboidratos em outras
+células
+A insulina aumenta o transporte e a utilização de glicose pela maioria das
+outras células do organismo (com exceção da maior parte das células
+cerebrais, conforme observado) da mesma maneira que afeta o transporte e
+a utilização de glicose nas células musculares. O transporte de glicose para
+as células adiposas fornece, principalmente, substrato para a porção glicerol
+da molécula de gordura. Portanto, desse modo indireto, a insulina promove
+a deposição de gordura nessas células.
+EFEITO DA INSULINA NO METABOLISMO DA
+GORDURA
+
+--- [Pág. 3049] ---
+1.
+2.
+Embora os efeitos da insulina no metabolismo das gorduras não sejam tão
+visíveis como os efeitos agudos no metabolismo dos carboidratos, eles
+apresentam, a longo prazo, uma importância equivalente. Especialmente
+drástico é o efeito a longo prazo da deficiência de insulina, por causar
+aterosclerose extrema, muitas vezes levando a ataques cardíacos, acidentes
+vasculares cerebrais e a outros acidentes vasculares. Primeiramente, no
+entanto, vamos discutir os efeitos agudos da insulina no metabolismo das
+gorduras.
+A insulina promove a síntese e o armazenamento de gordura. A
+insulina tem vários efeitos que levam ao armazenamento de gordura no
+tecido adiposo. Primeiro, a insulina aumenta a utilização de glicose pela
+maioria dos tecidos do corpo, o que diminui automaticamente a utilização
+de gordura, funcionando, assim, como um poupador de gordura. Contudo, a
+insulina também promove a síntese de ácidos graxos, especialmente quando
+mais carboidratos do que pode ser utilizado como fonte de energia são
+ingeridos, fornecendo o substrato para a síntese de gordura. Quase toda essa
+síntese ocorre nas células hepáticas, e os ácidos graxos são, então,
+transportados do fígado pelas lipoproteínas plasmáticas para serem
+armazenados nas células adiposas. Os seguintes fatores levam ao aumento
+da síntese de ácidos graxos no fígado:
+A insulina aumenta o transporte de glicose para as células do fígado.
+Depois que a concentração de glicogênio no fígado atinge 5 a 6%, a
+síntese adicional de glicogênio é inibida. A partir daí, toda a glicose
+adicional que penetra nas células hepáticas torna-se disponível para
+formar gordura. A glicose é, primeiramente, transformada em piruvato,
+na via glicolítica, e o piruvato subsequentemente é convertido em
+acetil coenzima A (acetil-CoA), substrato a partir do qual os ácidos
+graxos são sintetizados.
+Um excesso de íons citrato e isocitrato é formado pelo ciclo do ácido
+cítrico quando quantidades excessivas de glicose são utilizadas para
+
+--- [Pág. 3050] ---
+3.
+1.
+2.
+energia. Esses íons, então, apresentam um efeito direto na ativação da
+acetil-CoA carboxilase, a enzima necessária para realizar a
+carboxilação da acetil-CoA, de modo a formar malonil-CoA, o
+primeiro estágio da síntese de ácidos graxos.
+A maioria dos ácidos graxos é, então, sintetizada no interior do fígado
+e usada para formar triglicerídios, que são a forma usual de
+armazenamento de gordura. Eles são liberados das células hepáticas
+para o sangue nas lipoproteínas. A insulina ativa a lipase lipoproteica
+nas paredes dos capilares do tecido adiposo, que quebra os
+triglicerídios, formando outra vez ácidos graxos, requisito para que
+possam ser absorvidos pelas células adiposas, onde são novamente
+convertidos em triglicerídios e armazenados.
+Papel da insulina no armazenamento de gordura nas células
+adiposas. A insulina tem dois outros efeitos essenciais que são
+necessários para o armazenamento de gordura nas células adiposas:
+A insulina inibe a ação da lipase hormônio-sensível. A lipase é a
+enzima que provoca a hidrólise dos triglicerídios previamente
+armazenados nas células adiposas. Portanto, a liberação dos ácidos
+graxos do tecido adiposo para o sangue circulante é inibida.
+A insulina promove o transporte da glicose através da membrana
+celular para o interior das células adiposas, da mesma forma que
+promove o transporte da glicose para as células musculares. Parte
+dessa glicose é, então, utilizada para sintetizar quantidades mínimas de
+ácidos graxos; porém, o mais importante é que ela também forma uma
+grande quantidade de α-glicerol fosfato. Essa substância produz o
+glicerol que se associa aos ácidos graxos para formar triglicerídios, que
+são a forma de armazenamento de gordura nas células adiposas.
+Portanto, quando a insulina não está disponível, até mesmo as reservas
+de grandes quantidades de ácidos graxos transportados do fígado nas
+lipoproteínas são praticamente bloqueadas.
+
+--- [Pág. 3051] ---
+A deͅ ciência de insulina aumenta o uso de gordura para a obtenção
+de energia
+Todos os aspectos da lipólise e de seu uso como fonte de energia ficam
+muito aumentados na ausência de insulina. Essa potencialização ocorre,
+mesmo normalmente entre as refeições, quando a secreção de insulina é
+mínima, mas torna-se extrema em pessoas com diabetes melito quando a
+secreção de insulina é quase zero.
+A deficiência de insulina causa lipólise da gordura armazenada
+e liberação de ácidos graxos livres. Na ausência de insulina, todos os
+efeitos da insulina observados, que causam o armazenamento de gordura,
+são revertidos. O efeito mais importante é que a enzima lipase hormônio-
+sensível se torna fortemente ativada nas células adiposas. Essa ativação
+causa a hidrólise dos triglicerídios armazenados, liberando grandes
+quantidades de ácidos graxos e glicerol no sangue circulante.
+Consequentemente, a concentração plasmática dos ácidos graxos livres
+começa a aumentar em minutos. Esses ácidos graxos livres, então, tornam-
+se o principal substrato de energia utilizado, essencialmente, por todos os
+tecidos do corpo, exceto pelo cérebro.
+A Figura 79.5 mostra o efeito da ausência de insulina nas
+concentrações plasmáticas dos ácidos graxos livres, da glicose e do ácido
+acetoacético. Observe que, quase imediatamente após a remoção do
+pâncreas, a concentração de ácidos graxos livres no plasma começa a subir,
+ainda mais rapidamente do que a concentração de glicose.
+A deficiência de insulina aumenta as concentrações de
+colesterol e de fosfolipídios plasmáticos. O excesso de ácidos
+graxos no plasma, associado à deficiência de insulina, também promove a
+conversão hepática de alguns dos ácidos graxos em fosfolipídios e
+colesterol, dois dos principais produtos do metabolismo da gordura. Essas
+duas substâncias, junto com o excesso de triglicerídios formados ao mesmo
+tempo no fígado, são, então, liberadas para o sangue nas lipoproteínas.
+
+--- [Pág. 3052] ---
+Ocasionalmente, as lipoproteínas plasmáticas aumentam em até três vezes
+na ausência de insulina, fazendo com que a concentração total de lipídios
+plasmáticos fique maior que a porcentagem normal de 0,6%. Essa elevada
+concentração de lipídios – especialmente a elevada concentração de
+colesterol – promove o desenvolvimento de aterosclerose em pessoas com
+diabetes grave.
+Figura 79.5 Efeito da remoção do pâncreas nas concentrações aproximadas de
+glicose no sangue, ácidos graxos livres no plasma e ácido acetoacético.
+A utilização excessiva de gorduras durante a deficiência de
+insulina causa cetose e acidose. A deficiência de insulina também
+forma quantidades excessivas de ácido acetoacético nas células hepáticas.
+Na ausência de insulina, mas na presença de uma grande quantidade de
+ácidos graxos nas células do fígado, o mecanismo de transporte da carnitina
+que leva os ácidos graxos para as mitocôndrias torna-se cada vez mais
+ativado. Na mitocôndria, a betaoxidação dos ácidos graxos ocorre
+
+--- [Pág. 3053] ---
+rapidamente, liberando quantidades extremas de acetil-CoA. Uma grande
+parte desse excesso de acetil-CoA é, então, condensada para formar ácido
+acetoacético, que é liberado no sangue circulante. A maior parte do ácido
+acetoacético passa para as células periféricas, onde é novamente convertido
+em acetil-CoA e utilizado como energia da maneira usual.
+Ao mesmo tempo, a ausência de insulina também deprime a utilização
+de ácido acetoacético em tecidos periféricos. Por isso, tanto ácido
+acetoacético é liberado pelo fígado que nem tudo pode ser metabolizado
+pelos tecidos. Como mostrado na Figura 79.5, a concentração de ácido
+acetoacético aumenta durante os dias seguintes à interrupção da secreção de
+insulina, atingindo, às vezes, concentrações de 10 mEq/ℓ ou mais, o que é
+um estado grave de acidose dos líquidos corporais.
+Conforme explicado no Capítulo 69, parte do ácido acetoacético
+também é convertida em ácido β-hidroxibutírico e acetona. Essas duas
+substâncias, junto com o ácido acetoacético, são chamadas de corpos
+cetônicos, e sua presença em grande quantidade nos líquidos corporais é
+chamada de cetose. Veremos mais adiante que, no diabetes grave, o ácido
+acetoacético e o ácido β-hidroxibutírico podem causar acidose grave e
+coma, que pode levar à morte.
+EFEITO DA INSULINA NO METABOLISMO DAS
+PROTEÍNAS E NO CRESCIMENTO
+A insulina promove a síntese e o armazenamento de proteínas
+Proteínas, carboidratos e gorduras são armazenados nos tecidos durante as
+poucas horas após uma refeição, quando quantidades excessivas de
+nutrientes estão disponíveis no sangue circulante; a insulina é necessária
+para que esse armazenamento ocorra. A maneira pela qual a insulina realiza
+o armazenamento de proteínas não é tão bem compreendida quanto os
+
+--- [Pág. 3054] ---
+1.
+2.
+3.
+4.
+5.
+mecanismos de armazenamento de glicose e de gordura. Alguns fatos são
+descritos a seguir:
+A insulina estimula o transporte de muitos dos aminoácidos para as
+células. Os aminoácidos mais intensamente transportados são: valina,
+leucina, isoleucina, tirosina e fenilalanina. Assim, a insulina divide
+com o hormônio de crescimento a capacidade de aumentar a captação
+de aminoácidos nas células. No entanto, os aminoácidos afetados não
+são necessariamente os mesmos.
+A insulina aumenta a tradução do RNA mensageiro, formando,
+portanto, novas proteínas. A insulina “aciona” a maquinaria
+ribossômica e, na ausência de insulina, os ribossomos param de
+funcionar, quase como se a insulina acionasse um mecanismo de “liga-
+desliga”.
+Durante um período mais longo, a insulina também aumenta a taxa de
+transcrição de sequências genéticas selecionadas de DNA no núcleo
+celular, formando, assim, maior quantidade de RNA e acarretando uma
+síntese ainda maior de proteínas – promovendo, especialmente, uma
+vasta gama de enzimas envolvidas no armazenamento de carboidratos,
+gorduras e proteínas.
+A insulina inibe o catabolismo de proteínas, diminuindo a liberação de
+aminoácidos das células, especialmente das células musculares.
+Presumivelmente, isso resulta da capacidade de a insulina reduzir a
+degradação normal das proteínas pelos lisossomos celulares.
+No fígado, a insulina deprime a gliconeogênese, diminuindo a
+atividade das enzimas que a promovem. Como os substratos mais
+utilizados na síntese de glicose pela gliconeogênese são os
+aminoácidos plasmáticos, essa supressão da gliconeogênese conserva
+os aminoácidos nas reservas de proteínas do corpo.
+
+--- [Pág. 3055] ---
+Em resumo, a insulina promove a formação de proteínas e previne sua
+degradação.
+A deͅ ciência de insulina causa depleção de proteínas e aumento dos
+aminoácidos plasmáticos
+Praticamente todo o armazenamento de proteínas é cessado quando a
+insulina não está disponível. Assim, o catabolismo de proteínas aumenta, a
+síntese proteica cessa e uma grande quantidade de aminoácidos é lançada
+no plasma. A concentração de aminoácidos plasmáticos aumenta
+consideravelmente, e a maior parte do excesso de aminoácidos é utilizada
+diretamente como energia e como substrato para a gliconeogênese. Essa
+degradação dos aminoácidos também leva ao aumento da excreção de ureia
+na urina. O desperdício de proteínas resultante é um dos efeitos mais graves
+do diabetes melito. Isso pode levar a situações de fraqueza extrema, bem
+como à alteração de diversas funções dos órgãos.
+A insulina e o hormônio de crescimento interagem de modo
+sinérgico para promover o crescimento
+Como a insulina é necessária para a síntese de proteínas, ela também é
+essencial para o crescimento do animal, como o hormônio de crescimento.
+Conforme mostrado na Figura 79.6, um rato pancreatectomizado e
+hipofisectomizado, sem tratamento, quase não cresce. Além disso, a
+administração do hormônio de crescimento ou da insulina, isoladamente,
+quase não provoca nenhum crescimento. No entanto, a combinação desses
+hormônios causa um crescimento drástico. Assim, parece que os dois
+hormônios funcionam sinergicamente para promover o crescimento, cada
+um desempenhando uma função específica peculiar. Talvez uma pequena
+parte dessa necessidade de ambos os hormônios resulte do fato de que cada
+
+--- [Pág. 3056] ---
+hormônio promove a captação celular de uma diferente seleção de
+aminoácidos, todos necessários para o crescimento.
+MECANISMOS DE SECREÇÃO DE INSULINA
+A Figura 79.7 mostra os mecanismos celulares básicos da secreção de
+insulina pelas células beta pancreáticas em resposta ao aumento da
+concentração de glicose no sangue, que é o controlador primário da
+secreção de insulina. As células beta têm um grande número de
+transportadores de glicose que permitem o influxo de glicose que é
+proporcional à concentração plasmática na faixa fisiológica. Uma vez nas
+células, a glicose é fosforilada pela glicoquinase em glicose-6-fosfato. Essa
+fosforilação parece ser a etapa limitante para o metabolismo da glicose nas
+células beta e é considerada como o principal mecanismo de detecção de
+glicose e de ajuste da quantidade de insulina secretada, em relação aos
+níveis de glicose plasmática.
+Figura 79.6 Efeito do hormônio de crescimento, da insulina e do hormônio de
+crescimento com a insulina, no crescimento de um rato pancreatectomizado e
+hipofisectomizado.
+
+--- [Pág. 3057] ---
+Figura 79.7 Os mecanismos básicos de estimulação da glicose pela secreção de
+insulina pelas células beta do pâncreas. GLUT, transportador de glicose.
+A glicose-6-fosfato é subsequentemente oxidada de modo a formar
+trifosfato de adenosina (ATP), que fecha canais de potássio inibidos por
+ATP da célula. O fechamento dos canais de potássio despolariza a
+membrana celular, abrindo, assim, os canais de cálcio controlados por
+voltagem, que são sensíveis às mudanças na voltagem da membrana. Esse
+efeito produz um influxo de cálcio, que estimula a fusão das vesículas
+contendo insulina com a membrana celular e a secreção da insulina no
+líquido extracelular por exocitose.
+Outros nutrientes, tais como certos aminoácidos, também podem ser
+metabolizados pelas células beta para aumentar os níveis de ATP
+
+--- [Pág. 3058] ---
+intracelular e estimular a secreção de insulina. Alguns hormônios, tais como
+glucagon, 
+peptídio-1 
+semelhante 
+ao 
+glucagon 
+(GLP-1), 
+peptídio
+insulinotrópico dependente de glicose (peptídio inibidor gástrico) e a
+acetilcolina, aumentam os níveis de cálcio intracelular por meio de outras
+vias de sinalização e aumentam o efeito da glicose, embora não apresentem
+grandes efeitos na secreção de insulina na ausência de glicose. Outros
+hormônios, incluindo a somatostatina e a noradrenalina (por meio da
+ativação de receptores alfa-adrenérgicos), inibem a exocitose da insulina.
+Os fármacos da classe das sulfonilureias estimulam a secreção de
+insulina por meio da ligação com os canais de potássio sensíveis ao ATP,
+bloqueando sua atividade. Esse mecanismo resulta em um efeito
+despolarizante, que desencadeia a secreção de insulina, o que torna esses
+medicamentos úteis para estimular a secreção de insulina em pacientes com
+diabetes tipo 2, como discutiremos mais adiante. A Tabela 79.1 resume
+alguns dos fatores que podem aumentar ou diminuir secreção de insulina.
+CONTROLE DA SECREÇÃO DE INSULINA
+Acreditava-se no passado que a secreção de insulina era controlada quase
+inteiramente pela concentração de glicose no sangue. No entanto, à medida
+que se aprendeu mais a respeito das funções metabólicas da insulina no
+metabolismo das proteínas e gorduras, ficou claro que os aminoácidos e
+outros fatores plasmáticos também desempenham papéis importantes no
+controle da secreção de insulina (ver Tabela 79.1).
+O aumento da glicose no sangue estimula a secreção de
+insulina. Nos níveis normais de glicose sanguínea em jejum entre 80 e 90
+mg/100 mℓ, a secreção de insulina é mínima – na ordem de 25 ng/min/kg de
+peso corporal, nível que apresenta uma ligeira atividade fisiológica. Se a
+concentração de glicose no sangue for repentinamente aumentada para um
+nível de dois a três vezes o normal, e for mantida nesse nível alto, a
+secreção de insulina aumentará acentuadamente em dois estágios, conforme
+
+--- [Pág. 3059] ---
+ilustrado na Figura 79.8, considerando-se as alterações na concentração de
+insulina plasmática.
+Tabela 79.1 Fatores e condições que aumentam ou diminuem a secreção de
+insulina.
+Aumento de secreção de insulina
+Diminuição da
+secreção de
+insulina
+Aumento da glicose sanguínea
+Aumento de ácidos graxos livre no sangue
+Aumento de aminoácidos no sangue
+Hormônios gastrointestinais (gastrina, colecistoquinina, secretina, GIP, GLP-
+1)
+Glucagon, hormônio de crescimento, cortisol
+Estimulação parassimpática; acetilcolina
+Estimulação beta-adrenérgica
+Resistência à insulina; obesidade
+Medicamentos à base de sulfonilureia (gliburida, tolbutamida)
+Diminuição da
+glicose
+sanguínea
+Jejum
+Somatostatina
+Atividade alfa-
+adrenérgica
+Leptina
+Figura 79.8 Elevação da concentração de insulina plasmática após um súbito
+aumento da glicose sanguínea em duas a três vezes a faixa normal. Observe
+uma rápida elevação inicial na concentração de insulina e, em seguida, um
+
+--- [Pág. 3060] ---
+1.
+2.
+aumento tardio e continuado na concentração, começando de 15 a 20 minutos
+mais tarde.
+A concentração de insulina no plasma aumenta quase 10 vezes, dentro
+de 3 a 5 minutos após a elevação aguda da glicose no sangue. Esse
+aumento resulta da liberação imediata da insulina pré-formada das
+células beta das ilhotas pancreáticas. No entanto, a elevada taxa inicial
+de secreção não é mantida; pelo contrário, a concentração de insulina
+diminui cerca da metade, no sentido de seu nível normal, após 5 a 10
+minutos.
+Começando por volta de 15 minutos, a secreção de insulina aumenta
+pela segunda vez e atinge um novo patamar em 2 a 3 horas, dessa vez
+geralmente com uma secreção ainda maior do que na fase inicial. Essa
+secreção resulta da liberação adicional da insulina pré-formada e da
+ativação do sistema enzimático, que sintetiza e libera nova insulina das
+células.
+Relação de feedback entre a concentração de glicose
+sanguínea e a taxa de secreção de insulina. Com a concentração de
+glicose acima de 100 mg/100 mℓ de sangue, a secreção de insulina aumenta
+rapidamente, atingindo seu pico entre 10 e 25 vezes o nível basal, com
+concentrações de glicose no sangue entre 400 e 600 mg/100 mℓ, conforme
+mostrado na Figura 79.9. Assim, o aumento da secreção de insulina durante
+um estímulo de glicose é drástico, tanto na sua rapidez como no nível
+elevado de secreção que é alcançado. Além disso, a interrupção da secreção
+de insulina é igualmente rápida, ocorrendo dentro de 3 a 5 minutos após a
+diminuição na concentração de glicose sanguínea de volta ao nível de
+jejum.
+
+--- [Pág. 3061] ---
+Figura 79.9 Secreção aproximada de insulina em diferentes níveis plasmáticos
+de glicose.
+Essa resposta da secreção de insulina a uma concentração elevada de
+glicose sanguínea fornece um mecanismo de feedback extremamente
+importante para a regulação da concentração de glicose sanguínea. Ou seja,
+qualquer aumento na glicemia aumenta a secreção de insulina, e a insulina,
+por sua vez, aumenta a taxa de transporte de glicose para o fígado, para os
+músculos e para outras células, reduzindo, assim, a concentração de glicose
+no sangue de volta até o valor normal.
+Outros fatores que estimulam a secreção de insulina
+Aminoácidos. Alguns dos aminoácidos têm um efeito semelhante ao
+excesso de glicose sanguínea na estimulação da secreção de insulina. Os
+mais potentes desses aminoácidos são a arginina e a lisina. Esse efeito
+difere do estímulo da secreção da insulina pela glicose da seguinte
+maneira: os aminoácidos administrados na ausência de um aumento da
+glicose sanguínea causam apenas um pequeno aumento da secreção de
+
+--- [Pág. 3062] ---
+insulina. No entanto, quando administrados ao mesmo tempo que a
+concentração plasmática de glicose está elevada, a secreção induzida de
+insulina pode chegar a duplicar na presença de quantidades excessivas de
+aminoácidos. Assim, os aminoácidos potencializam fortemente o estímulo
+da glicose na secreção de insulina.
+O estímulo da secreção de insulina por aminoácidos é importante
+porque a insulina, por sua vez, promove o transporte de aminoácidos para
+as células dos tecidos, bem como a formação intracelular de proteínas. Ou
+seja, a insulina é importante para a utilização adequada do excesso de
+aminoácidos, da mesma maneira que é importante para a utilização de
+carboidratos.
+Hormônios gastrointestinais. Uma mistura de vários hormônios
+gastrointestinais importantes – gastrina, secretina, colecistoquinina,
+peptídio-1 semelhante ao glucagon (GLP-1) e o peptídio insulinotrópico
+dependente de glicose (GIP) – pode provocar aumentos moderados na
+secreção de insulina. Dois desses hormônios, GLP-1 e GIP, parecem ser os
+mais potentes e são frequentemente chamados de incretinas, porque
+aumentam a taxa de liberação de insulina das células beta pancreáticas
+em resposta a um aumento na glicose plasmática. Eles também inibem a
+secreção de glucagon das células alfa das ilhotas pancreáticas.
+Esses hormônios são liberados no trato gastrointestinal depois que a
+pessoa consome uma refeição. Eles então causam um aumento
+“antecipatório” da insulina plasmática, em preparação para a glicose e
+para os aminoácidos que serão absorvidos na refeição. Esses hormônios
+gastrointestinais, geralmente, atuam da mesma maneira que os
+aminoácidos para aumentar a sensibilidade da resposta à insulina ao
+aumento da glicose sanguínea, quase dobrando a secreção de insulina, à
+medida que o nível de glicose no sangue aumenta. Como discutido
+
+--- [Pág. 3063] ---
+posteriormente neste capítulo, vários fármacos foram desenvolvidos para
+simular ou potencializar as ações das incretinas para o tratamento do
+diabetes melito.
+Outros hormônios e o sistema nervoso autônomo. Outros
+hormônios que aumentam diretamente a secreção de insulina ou que
+potencializam o estímulo da glicose para a secreção de insulina incluem o
+glucagon, o hormônio de crescimento (GH), o cortisol e, em menor
+intensidade, a progesterona e o estrogênio. A importância dos efeitos
+estimulantes desses hormônios deve-se ao fato de que a secreção
+prolongada de qualquer um deles, em grandes quantidades, pode levar à
+exaustão das células beta das ilhotas pancreáticas e, assim, aumentar o
+risco de desenvolvimento de diabetes melito. De fato, o diabetes
+geralmente ocorre em pessoas que recebem altas doses farmacológicas de
+alguns desses hormônios. O diabetes é, particularmente, comum em
+pessoas com gigantismo ou acromegalia que apresentam tumores
+secretores de hormônio de crescimento, bem como em pessoas cujas
+glândulas adrenais produzam uma quantidade excessiva de
+glicocorticoides.
+As ilhotas do pâncreas são ricamente inervadas por nervos simpáticos
+e parassimpáticos. A estimulação dos nervos parassimpáticos, que se
+dirigem ao pâncreas, é capaz de aumentar a secreção de insulina durante
+condições hiperglicêmicas, enquanto a estimulação dos nervos simpáticos
+pode aumentar a secreção de glucagon e diminuir a secreção de insulina
+durante a hipoglicemia. Acredita-se que as concentrações de glicose sejam
+detectadas por neurônios especializados do hipotálamo e do tronco
+encefálico, bem como por células detectoras de glicose em localizações
+periféricas, como no fígado.
+
+--- [Pág. 3064] ---
+O PAPEL DA INSULINA (E DE OUTROS
+HORMÔNIOS) EM “ALTERNAR” ENTRE O
+METABOLISMO DE CARBOIDRATOS E O DE
+LIPÍDIOS
+A partir das discussões anteriores, deve estar claro que a insulina promove a
+utilização dos carboidratos para a obtenção de energia, ao mesmo tempo
+que diminui a utilização de gorduras. Por outro lado, a ausência de insulina
+provoca a utilização das gorduras principalmente pela exclusão da
+utilização da glicose, exceto pelo tecido cerebral. Além disso, o sinal que
+controla esse mecanismo de alternância é, principalmente, a concentração
+de glicose no sangue. Quando a concentração de glicose está baixa, a
+secreção de insulina é suprimida, e os lipídios são usados quase que
+exclusivamente para energia em todos os lugares, exceto no cérebro.
+Quando a concentração de glicose está alta, a secreção de insulina é
+estimulada, e os carboidratos são usados no lugar dos lipídios. O excesso de
+glicose no sangue é armazenado na forma de glicogênio hepático, de
+gordura hepática e de glicogênio muscular. Portanto, um dos papéis
+funcionais mais importantes da insulina no organismo é controlar qual
+desses dois elementos será utilizado pelas células como fonte de energia.
+Pelo 
+menos 
+quatro 
+outros 
+hormônios 
+conhecidos 
+também
+desempenham papéis importante nesse mecanismo de alternância: o
+hormônio de crescimento (GH), produzido pela adeno-hipófise; o cortisol,
+pelo córtex adrenal; a adrenalina, pela medula adrenal; e o glucagon, pelas
+células alfa das ilhotas pancreáticas, no pâncreas. O glucagon é discutido na
+próxima seção deste capítulo. Tanto o GH como o cortisol são secretados
+em resposta à hipoglicemia, e ambos inibem a utilização celular de glicose
+enquanto promovem a utilização de gordura. Contudo, os efeitos de ambos
+os hormônios se desenvolvem lentamente, geralmente necessitando de
+muitas horas para a expressão máxima.
+
+--- [Pág. 3065] ---
+A adrenalina é especialmente importante no aumento da concentração
+de glicose plasmática durante períodos de estresse, quando o sistema
+nervoso simpático está excitado. Contudo, a adrenalina age de forma
+diferente dos outros hormônios, na medida em que aumenta a concentração
+plasmática de ácidos graxos simultaneamente. As razões para esses efeitos
+são as seguintes: (1) a adrenalina apresenta o efeito potente de provocar a
+glicogenólise no fígado, liberando grandes quantidades de glicose no
+sangue em minutos, e (2) também tem um efeito lipolítico direto nas células
+adiposas, pois ativa a lipase sensível a hormônio do tecido adiposo,
+aumentando significativamente a concentração de ácidos graxos no sangue.
+Quantitativamente, o aumento dos ácidos graxos é bem superior ao aumento
+da 
+glicose 
+sanguínea. 
+Em 
+consequência, 
+a 
+adrenalina 
+aumenta
+especialmente a utilização dos lipídios nos estados de estresse, como
+exercícios, choque circulatório e ansiedade.
+GLUCAGON E SUAS FUNÇÕES
+O glucagon, um hormônio secretado pelas células alfa das ilhotas
+pancreáticas quando a concentração de glicose sanguínea cai, apresenta
+diversas funções diametralmente opostas às da insulina. A mais importante
+delas é aumentar a concentração de glicose sanguínea, um efeito que é
+oposto ao da insulina.
+Assim como a insulina, o glucagon é um grande polipeptídio. Tem
+peso molecular de 3.485 e é composto por uma cadeia de 29 aminoácidos.
+Após a injeção de glucagon purificado em um animal, ocorre um profundo
+efeito hiperglicêmico. Somente 1 μg/kg de glucagon já pode elevar a
+concentração de glicose no sangue em torno de 20 mg/100 mℓ de sangue
+(25% aumento) em cerca de 20 minutos. Por essa razão, o glucagon é
+também chamado de hormônio hiperglicêmico.
+EFEITOS NO METABOLISMO DA GLICOSE
+
+--- [Pág. 3066] ---
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+Os principais efeitos do glucagon no metabolismo da glicose são (1) quebra
+de glicogênio hepático (glicogenólise) e (2) aumento da gliconeogênese no
+fígado. Esses dois efeitos aumentam, significativamente, a disponibilidade
+de glicose para o outros órgãos do organismo.
+O glucagon provoca a glicogenólise e o aumento da concentração da
+glicose sanguínea
+O efeito mais drástico do glucagon é sua capacidade de causar glicogenólise
+no fígado, que por sua vez aumenta a concentração de glicose sanguínea em
+minutos. Essa função ocorre por intermédio da seguinte cascata complexa
+de eventos:
+O glucagon ativa a adenililciclase na membrana celular hepática.
+Essa ativação leva à formação de monofosfato cíclico de adenosina.
+Que ativa a proteína reguladora da proteinoquinase.
+Que ativa a proteinoquinase.
+Que ativa a fosforilase quinase b.
+Que converte a fosforilase b em fosforilase a.
+O que promove a degradação do glicogênio em glicose-1-fosfato.
+Que é, então, desfosforilada, e a glicose é liberada das células
+hepáticas.
+Essa sequência de eventos é extremamente importante por vários
+motivos. Primeiro, é uma as funções mais estudadas do monofosfato cíclico
+de adenosina (AMPc) como segundo mensageiro. Em segundo lugar,
+demonstra um sistema de cascata em que cada produto subsequente é
+produzido em maior quantidade do que o anterior. Portanto, representa um
+mecanismo de amplificação potente. Esse tipo de mecanismo de
+amplificação é amplamente utilizado pelo organismo para controlar muitos,
+se não a maioria, dos sistemas metabólicos celulares, causando, muitas
+
+--- [Pág. 3067] ---
+vezes, amplificação de até um milhão de vezes na resposta. Esse
+mecanismo explica como apenas alguns microgramas de glucagon podem
+fazer com que o nível de glicose no sangue duplique ou aumente ainda mais
+em alguns minutos.
+A infusão de glucagon por cerca de 4 horas pode levar a uma
+glicogenólise hepática tão intensa, que todas as reservas do fígado se
+esgotam.
+O glucagon aumenta a gliconeogênese
+Mesmo depois de o consumo de todo o glicogênio do fígado ter sido
+exaurido sob a influência do glucagon, a contínua infusão desse hormônio
+ainda causa hiperglicemia contínua. Essa hiperglicemia resulta do efeito do
+glucagon de aumentar a captação de aminoácidos pelas células do fígado, e
+então, converter muitos dos aminoácidos em glicose por gliconeogênese.
+Esse efeito é produzido por meio da ativação de várias enzimas necessárias
+para o transporte de aminoácidos e para a gliconeogênese, especialmente
+para a ativação do sistema enzimático para a conversão de piruvato em
+fosfoenolpiruvato, etapa que limita a gliconeogênese.
+Outros efeitos do glucagon
+A maioria dos outros efeitos do glucagon ocorre apenas quando sua
+concentração sobe bem acima do máximo normalmente encontrado no
+sangue. Talvez o efeito mais importante seja que o glucagon ativa a lipase
+das células adiposas, disponibilizando quantidades aumentadas de ácidos
+graxos disponíveis para os sistemas de energia do corpo. O glucagon
+também inibe o armazenamento de triglicerídios no fígado, fato que impede
+o fígado de remover ácidos graxos do sangue; isso também ajuda na
+disponibilização de quantidades adicionais de ácidos graxos para outros
+tecidos do corpo.
+
+--- [Pág. 3068] ---
+O glucagon em altas concentrações também (1) aumenta o força do
+coração; (2) aumenta o fluxo sanguíneo em alguns tecidos, especialmente
+nos rins; (3) aumenta a secreção biliar; e (4) inibe a secreção de ácido
+gástrico. Possivelmente, esses efeitos do glucagon apresentam uma
+importância menor no funcionamento normal do organismo, quando
+comparados aos seus efeitos sobre a glicose.
+REGULAÇÃO DA SECREÇÃO DE GLUCAGON
+O aumento da glicose sanguínea inibe a secreção de glucagon.
+A concentração de glicose no sangue é, sem dúvida, o fator mais potente
+que controla a secreção de glucagon. Observe especificamente, no entanto,
+que o efeito da concentração de glicose sanguínea sobre a secreção de
+glucagon está exatamente na direção oposta do efeito da glicose na
+secreção de insulina.
+Isso é demonstrado na Figura 79.10. Pode-se observar que a redução
+da concentração de glicose sanguínea do seu nível normal de jejum, de
+cerca de 90 mg/100 m ℓ de sangue, até níveis hipoglicêmicos, pode
+aumentar em várias vezes a concentração plasmática do glucagon. Por outro
+lado, o aumento da glicose sanguínea para níveis hiperglicêmicos diminui a
+concentração do glucagon plasmático. Assim, na hipoglicemia, o glucagon
+é secretado em grandes quantidades e, então, aumenta muito a saída de
+glicose do fígado, realizando a importante função de corrigir a
+hipoglicemia.
+O aumento de aminoácidos no sangue estimula a secreção de
+glucagon. Altas concentrações de aminoácidos, como ocorrem no sangue
+após uma refeição contendo proteína (especialmente os aminoácidos
+alanina e arginina), estimulam a secreção de glucagon. Esse é o mesmo
+efeito que os aminoácidos apresentam no estímulo da secreção de insulina.
+Assim, nesse caso, o glucagon e a insulina não apresentam respostas
+opostas. A importância do estímulo da secreção do glucagon pelos
+
+--- [Pág. 3069] ---
+aminoácidos decorre do fato de que o glucagon promove a conversão rápida
+dos aminoácidos em glicose, deixando ainda mais glicose disponível para
+os tecidos.
+Figura 79.10 Concentração aproximada de glucagon no plasma em diferentes
+níveis de glicose sanguínea.
+O exercício intenso estimula a secreção de glucagon. Em
+exercícios físicos exaustivos, a concentração plasmática de glucagon
+aumenta, muitas vezes, de quatro a cinco vezes. A causa desse aumento não
+é bem compreendida, pois a concentração de glicose sanguínea não
+necessariamente cai. Um efeito benéfico do glucagon é que ele previne a
+diminuição da glicose sanguínea.
+Um dos fatores que podem aumentar a secreção do glucagon durante o
+exercício é o aumento dos aminoácidos circulantes. Outros fatores, tais
+como o estímulo beta-adrenérgico nas ilhotas pancreáticas, também podem
+ter uma participação.
+A somatostatina inibe a secreção de glucagon e insulina
+
+--- [Pág. 3070] ---
+1.
+2.
+3.
+As células delta das ilhotas pancreáticas secretam o hormônio
+somatostatina, um polipeptídio de 14 aminoácidos que tem meia-vida
+extremamente curta, de apenas 3 minutos na circulação sanguínea. Quase
+todos os fatores relacionados à ingestão de alimentos estimulam a
+secreção de somatostatina. Esses fatores incluem (1) aumento da glicose
+no sangue, (2) aumento dos aminoácidos, (3) ácidos graxos aumentados e
+(4) concentrações aumentadas de vários hormônios gastrointestinais
+liberados do trato gastrointestinal superior, em resposta à ingestão de
+alimentos.
+Por sua vez, a somatostatina apresenta efeitos inibitórios múltiplos,
+como veremos a seguir:
+A somatostatina atua localmente nas ilhotas pancreáticas para
+deprimir a secreção de insulina e glucagon.
+A somatostatina diminui a motilidade do estômago, do duodeno e
+da vesícula biliar.
+A somatostatina diminui a secreção e a absorção no trato
+gastrointestinal.
+Ao reunir essas informações, foi sugerido que o principal papel da
+somatostatina é prolongar o período durante o qual os nutrientes
+alimentares são assimilados no sangue. Ao mesmo tempo, o efeito da
+somatostatina na redução da secreção de insulina e glucagon reduz a
+utilização dos nutrientes absorvidos pelos tecidos, evitando o consumo
+imediato dos alimentos e, portanto, tornando-os disponíveis por um
+período mais longo.
+A somatostatina é a mesma substância química que o hormônio
+inibidor do hormônio de crescimento, secretado no hipotálamo, que
+suprime a secreção do hormônio de crescimento pela adeno-hipóͅ se.
+
+--- [Pág. 3071] ---
+1.
+2.
+RESUMO DA REGULAÇÃO DA GLICOSE SANGUÍNEA
+A concentração de glicose no sangue, no indivíduo normal, está
+estritamente controlada, geralmente entre 80 e 90 mg/100 mℓ de sangue na
+pessoa em jejum, todas as manhãs, antes do café da manhã. Essa
+concentração aumenta para 120 a 140 mg/100 mℓ durante a primeira hora
+depois de uma refeição, mas os sistemas de feedback para controlar a
+glicose no sangue reestabelecem rapidamente sua concentração de volta aos
+níveis de controle, geralmente dentro de 2 horas após a última absorção de
+carboidratos. Por outro lado, na ausência de alimentação, a função da
+gliconeogênese do fígado produz a glicose necessária para manter o nível
+sérico de glicose no sangue no período de jejum.
+Os mecanismos para atingir esse alto grau de controle foram
+apresentados neste capítulo e se resumem do seguinte modo:
+O fígado funciona como um importante sistema tampão da glicose
+sanguínea. Assim, quando a glicose no sangue sobe a uma
+concentração elevada após uma refeição, e a secreção de insulina
+também aumenta, até cerca de dois terços da glicose absorvida pelo
+intestino são rapidamente armazenados como glicogênio no fígado.
+Então, durante as horas seguintes, quando tanto a concentração de
+glicose sanguínea quanto a secreção de insulina caem, o fígado libera a
+glicose de volta no sangue. Dessa forma, o fígado diminui as
+flutuações da concentração de glicose sanguínea para cerca de um
+terço do que ocorreria de uma outra forma. Na verdade, em pacientes
+com doença hepática grave, torna-se quase impossível manter uma
+faixa estreita de concentração de glicose no sangue.
+Tanto a insulina quanto o glucagon funcionam como importantes
+sistemas de controle de feedback para manter a concentração normal
+de glicose no sangue. Quando a concentração de glicose aumenta
+
+--- [Pág. 3072] ---
+3.
+4.
+muito, a secreção aumentada de insulina faz com que a concentração
+de glicose no sangue diminua em direção a valores normais. Por outro
+lado, uma diminuição na glicose sanguínea estimula a secreção de
+glucagon; o glucagon então age na direção oposta para aumentar a
+glicose até o normal. Na maioria das condições normais, o mecanismo
+de feedback da insulina é mais importante do que o mecanismo do
+glucagon, mas, em alguns casos de falta de ingestão ou utilização
+excessiva de glicose durante o exercício e outras situações de estresse,
+o mecanismo do glucagon também se torna valioso.
+Na hipoglicemia grave, o efeito direto dos baixos níveis de glicose
+sanguínea no hipotálamo estimula o sistema nervoso simpático. A
+adrenalina secretada pelas glândulas adrenais aumenta ainda mais a
+liberação de glicose pelo fígado, o que também ajuda a proteger contra
+uma hipoglicemia grave.
+Finalmente, ao longo de um período de horas e dias, tanto o GH como
+o cortisol são secretados em resposta à hipoglicemia prolongada, e
+ambos diminuem a utilização de glicose pela maioria das células do
+corpo, convertendo-a, então, para maior utilização de gordura. Esse
+processo também ajuda a concentração de glicose sanguínea a retornar
+ao normal.
+A importância da regulação da glicose sanguínea. Alguém pode
+perguntar: “Por que é tão importante manter a concentração constante de
+glicose sanguínea, se particularmente a maioria dos tecidos pode utilizar
+gorduras e proteínas como fonte de energia, na ausência de glicose?” A
+resposta é que a glicose é o único nutriente que normalmente pode ser
+usado pelo cérebro, pela retina e pelo epitélio germinativo das gônadas em
+quantidade suficiente para supri-los de forma otimizada com a energia
+requerida. Portanto, é importante manter a concentração da glicose
+sanguínea em níveis suficientes para fornecer essa nutrição necessária.
+A maior parte da glicose formada pela gliconeogênese durante o
+período interdigestivo é utilizada no metabolismo neural. Na verdade, é
+
+--- [Pág. 3073] ---
+1.
+2.
+3.
+4.
+1.
+2.
+importante que o pâncreas não secrete insulina durante esse tempo; caso
+contrário, os escassos suprimentos de glicose disponíveis iriam para os
+músculos e outros tecidos periféricos, deixando o cérebro sem uma fonte
+nutritiva.
+Também é importante que a concentração de glicose no sangue não
+aumente muito por vários motivos:
+A glicose contribui de forma importante para a pressão osmótica no
+líquido extracelular, e, se a sua concentração aumentar para valores
+excessivos, pode ocorrer uma considerável desidratação celular.
+Um nível excessivamente elevado de concentração de glicose
+sanguínea provoca a perda de glicose na urina.
+A perda de glicose na urina também causa diurese osmótica pelos rins,
+o que pode deixar o corpo sem os seus líquidos e eletrólitos.
+Aumentos a longo prazo da glicose sanguínea causam lesões em
+diversos tecidos, especialmente nos vasos sanguíneos. A lesão vascular
+associada ao diabetes melito descontrolado leva a um risco aumentado
+de ataque cardíaco, AVC, doença renal em estágio final e cegueira.
+Diabetes melito
+O diabetes melito é uma síndrome do metabolismo defeituoso de
+carboidratos, lipídios e proteínas causada pela ausência de secreção de
+insulina ou pela diminuição da sensibilidade dos tecidos à insulina.
+Existem dois tipos gerais de diabetes melito:
+Diabetes tipo 1, também chamado de diabetes melito
+insulinodependente, causado pela ausência de secreção de insulina.
+Diabetes tipo 2, também chamado de diabetes melito não
+insulinodependente, causado pela diminuição da sensibilidade dos
+
+--- [Pág. 3074] ---
+tecidos-alvo ao efeito metabólico da insulina. Essa sensibilidade
+reduzida à insulina é frequentemente chamada de resistência
+insulínica.
+Em ambos os tipos de diabetes melito, o metabolismo de todos os
+principais nutrientes está alterado. O efeito básico da ausência de insulina
+ou da resistência a ela no metabolismo da glicose é impedir a captação
+eͅ ciente e a utilização da glicose pela maioria das células do corpo, exceto
+as do cérebro. Como resultado, aumenta a concentração de glicose
+sanguínea, a utilização celular da glicose cai cada vez mais, e a utilização
+dos lipídios e das proteínas aumenta.
+Diabetes tipo 1: deͅ ciência de produção de insulina pelas células
+beta do pâncreas
+Lesões das células beta do pâncreas ou doenças que prejudiquem a
+produção de insulina podem levar ao diabetes tipo 1. As infecções virais ou
+doenças autoimunes podem estar envolvidas na destruição das células
+beta em muitos pacientes portadores de diabetes tipo 1, embora a
+hereditariedade também desempenhe um papel importante na
+determinação da suscetibilidade das células beta à sua destruição, em
+consequência dessas agressões. Em alguns casos, as pessoas podem ter
+uma tendência hereditária para a degeneração das células beta, mesmo
+sem apresentar infecções virais ou doenças autoimunes.
+O início usual do diabetes tipo 1 ocorre por volta dos 14 anos nos
+EUA, e por isso é frequentemente chamado de diabetes melito
+infantojuvenil. No entanto, o diabetes tipo 1 pode ocorrer em qualquer
+idade, incluindo a idade adulta, após a manifestação de distúrbios que
+levam à destruição das células beta pancreáticas. O diabetes tipo 1 pode
+se desenvolver abruptamente, ao longo de um período de alguns dias ou
+
+--- [Pág. 3075] ---
+semanas, com três sequelas principais: (1) aumento dos níveis de glicose
+sanguínea, (2) aumento da utilização dos lipídios como fonte de energia e
+para a formação de colesterol pelo fígado, e (3) depleção das proteínas do
+organismo. Aproximadamente 5 a 10% das pessoas com diabetes melito
+apresentam o tipo 1 da doença.
+A concentração de glicose sanguínea atinge níveis elevados no
+diabetes melito. A ausência de insulina reduz a eͅ ciência da utilização
+periférica de glicose e aumenta a produção de glicose, elevando a glicose
+plasmática para cerca de 300 a 1.200 mg/100 mℓ. O aumento da glicose
+plasmática, então, apresenta vários efeitos adversos por todo o corpo.
+O aumento da glicose sanguínea provoca perda de glicose na
+urina. Os altos níveis de glicose no sangue fazem com que mais glicose
+chegue aos túbulos renais em quantidades maiores do que aquela que
+pode ser reabsorvida, e o excesso de glicose é eliminado na urina,
+conforme explicado no Capítulo 28. Isso ocorre, normalmente, quando a
+concentração de glicose sanguínea ͅ ca acima de cerca de 200 mg/100 mℓ,
+o nível que é chamado de “limiar” sanguíneo para o aparecimento de
+glicose na urina. Quando o nível de glicose sanguínea atinge entre 300 e
+500 mg/100 mℓ – valores comuns em pessoas com diabetes grave não
+tratado – 100 ou mais gramas de glicose podem ser perdidos na urina a
+cada dia.
+O aumento da glicose sanguínea causa desidratação. Níveis de
+glicose sanguínea extremamente altos (chegando, às vezes, até 8 a 10
+vezes do seu valor normal em diabetes grave não tratado) podem causar
+uma grave desidratação celular em todo o corpo. Essa desidratação ocorre,
+em parte, porque a glicose não se difunde facilmente através dos poros
+das membranas celulares, e o aumento da pressão osmótica nos líquidos
+extracelulares causa transferência osmótica de água para fora das células.
+
+--- [Pág. 3076] ---
+Além do efeito direto de desidratação celular devido ao excesso de
+glicose, a perda de glicose na urina causa diurese osmótica, isto é, o efeito
+osmótico da glicose nos túbulos renais reduz muito a reabsorção tubular
+de líquidos. O efeito geral é a perda maciça de líquido na urina,
+ocasionando desidratação do líquido extracelular, que, por sua vez, causa
+desidratação compensatória do líquido intracelular. Por isso, a poliúria
+(excreção excessiva de urina), as desidratações intra e extracelular e o
+aumento da sede (polidipsia) são sintomas clássicos do diabetes.
+A alta concentração crônica de glicose causa lesão tecidual.
+Quando a glicose sanguínea é mal controlada durante longos períodos no
+diabetes melito, os vasos sanguíneos, em vários tecidos de todo o corpo,
+começam a funcionar de forma anormal e passam por mudanças
+estruturais que resultam em aporte inadequado de sangue para os
+tecidos. Essa situação, por sua vez, leva ao aumento do risco de ataque
+cardíaco, derrame, doença renal em estágio ͅ nal, retinopatia e cegueira,
+isquemia e gangrena nos membros.
+A alta concentração crônica de glicose também causa danos a muitos
+outros tecidos. Por exemplo, neuropatia periférica, que consiste no
+funcionamento anormal dos nervos periféricos, e disfunções do sistema
+nervoso autônomo são complicações frequentes do diabetes melito crônico
+descontrolado. Essas anormalidades podem resultar em alterações dos
+re͆ exos cardiovasculares, deterioração do controle da bexiga, diminuição
+da sensibilidade nas extremidades e outros sintomas de lesões nos nervos
+periféricos.
+Os mecanismos precisos que causam lesão tecidual no diabetes não
+são bem compreendidos, mas provavelmente envolvem vários efeitos das
+altas concentrações de glicose e outras anormalidades metabólicas nas
+proteínas do endotélio vascular e das células musculares lisas, bem como
+
+--- [Pág. 3077] ---
+de outros tecidos. Além disso, a hipertensão, secundária à lesão renal, e a
+aterosclerose, 
+secundária 
+ao 
+metabolismo 
+lipídico 
+anormal,
+frequentemente se desenvolvem em pacientes portadores de diabetes e
+ampliͅ cam a lesão tecidual causada pela glicose elevada.
+O diabetes melito causa o aumento da utilização dos lipídios e a
+acidose metabólica. A mudança do metabolismo de carboidratos para o
+metabolismo de lipídios no diabetes aumenta a liberação de cetoácidos –
+tais como o ácido acetoacético e o ácido β-hidroxibutírico – no plasma
+mais rapidamente do que as células teciduais são capazes de captá-los e
+oxidá-los. Como resultado, a acidose metabólica se desenvolve, devido ao
+excesso de cetoácidos, o que, por sua vez, em associação à desidratação,
+pode causar acidose grave. Esse cenário leva rapidamente ao coma
+diabético e à morte, a menos que o paciente seja tratado imediatamente
+com grandes quantidades de insulina.
+Todas as compensações ͅ siológicas usuais que ocorrem na acidose
+metabólica ocorrem também na acidose diabética, conforme discutido no
+Capítulo 31. Entre elas incluem-se respiração rápida e profunda, que
+provoca aumento da expiração de dióxido de carbono; esse mecanismo
+age como um tampão para a acidose, mas também esgota os estoques de
+bicarbonato do líquido extracelular. Os rins compensam diminuindo a
+excreção de bicarbonato e gerando novo bicarbonato, que é devolvido ao
+líquido extracelular.
+Embora a acidose extrema ocorra apenas nos casos mais graves de
+diabetes não controlado, quando o pH do sangue cai abaixo de 7, o coma
+acidótico e a morte podem ocorrer dentro de horas. As alterações globais
+nos eletrólitos do sangue como consequência de acidose diabética grave
+são mostradas na Figura 79.11.
+
+--- [Pág. 3078] ---
+Figura 79.11 Alterações dos constituintes sanguíneos no coma diabético,
+mostrando valores normais (barras azuis) e valores de coma diabético (barras
+vermelhas).
+O uso excessivo de lipídios no fígado, por um longo tempo, provoca a
+presença de uma grande quantidade de colesterol no sangue circulante e
+o aumento da deposição do colesterol nas paredes arteriais. Essa situação
+leva a arteriosclerose, à aterosclerose e a outras lesões vasculares, como
+discutido anteriormente.
+O diabetes causa depleção das proteínas do organismo. A
+incapacidade de utilização da glicose como fonte de energia leva ao
+aumento da utilização e à diminuição do armazenamento de proteínas e
+
+--- [Pág. 3079] ---
+lipídios. Portanto, uma pessoa portadora de diabetes melito grave não
+tratada apresenta perda de peso rápida e astenia (falta de energia), apesar
+de comer grandes quantidades de alimentos (polifagia). Sem tratamento,
+essas anormalidades metabólicas podem provocar o consumo grave dos
+tecidos corporais e o óbito, em poucas semanas.
+Tratamento do diabetes tipo 1. O tratamento eͅ caz do diabetes
+melito tipo 1 requer a administração de uma quantidade suͅ ciente de
+insulina para que o paciente tenha o metabolismo de carboidratos,
+gorduras e proteínas o mais normal possível. A insulina está disponível em
+várias formas. A insulina chamada de “regular” tem uma duração de ação
+de 3 a 8 horas, enquanto outras formas de insulina (precipitada com zinco
+ou com vários derivados de proteínas) são absorvidas lentamente a partir
+do local da injeção e, portanto, têm efeitos que duram de 10 a 48 horas.
+Normalmente, um paciente com diabetes tipo 1 grave recebe uma dose
+única de uma insulina de longa duração por dia para aumentar o
+metabolismo geral dos carboidratos ao longo do dia. Quantidades
+adicionais de insulina regular são então administradas durante o dia
+quando o nível de glicose sanguínea tende a subir muito, como na hora
+das refeições. Assim, cada paciente é tratado de forma individualizada.
+No passado, a insulina utilizada para o tratamento era derivada do
+pâncreas de animais. No entanto, a insulina humana produzida pelo
+processo de DNA recombinante tornou-se mais amplamente utilizada,
+pois alguns pacientes desenvolveram imunidade e sensibilidade à insulina
+animal, limitando sua eͅ cácia.
+Diabetes tipo 2: resistência aos efeitos metabólicos da insulina. O
+diabetes tipo 2 é muito mais comum do que o diabetes tipo 1, sendo
+responsável por cerca de 90 a 95% de todos os casos de diabetes melito.
+Na maioria dos casos, ocorre o aparecimento de diabetes tipo 2 depois dos
+
+--- [Pág. 3080] ---
+30 anos, geralmente entre 50 e 60 anos, e a evolução da doença é gradual.
+Portanto, essa síndrome é frequentemente descrita como diabetes do
+adulto. Nos últimos anos, no entanto, tem havido um aumento constante
+no número de indivíduos mais jovens, alguns mais jovens do que 20 anos,
+com diabetes tipo 2. Essa tendência parece estar relacionada
+principalmente ao aumento da prevalência de obesidade, o fator de risco
+mais importante para o diabetes tipo 2 em crianças, assim como em
+adultos.
+A obesidade, a resistência à insulina e a “síndrome metabólica”
+geralmente precedem o desenvolvimento do diabetes tipo 2. O
+diabetes tipo 2, em contraste com o diabetes tipo 1, está associado ao
+aumento da concentração plasmática de insulina. A hiperinsulinemia
+ocorre como uma resposta compensatória das células beta do pâncreas à
+resistência à insulina, uma sensibilidade diminuída dos tecidos-alvo aos
+efeitos metabólicos da insulina. A diminuição da sensibilidade à insulina
+prejudica a utilização e o armazenamento de carboidratos, aumentando o
+nível da glicose sanguínea e estimulando o aumento compensatório da
+secreção de insulina.
+O desenvolvimento da resistência à insulina e do metabolismo
+alterado da glicose é geralmente um processo gradual, começando com
+excesso de ganho de peso e obesidade. Alguns estudos sugerem que
+indivíduos obesos têm menos receptores de insulina, especialmente no
+músculo esquelético, no fígado e no tecido adiposo. No entanto, a maior
+parte da resistência à insulina parece ser causada por anormalidades nas
+vias de sinalização que ligam a ativação do receptor a diversos efeitos
+celulares. As alterações da sinalização da insulina podem estar
+intimamente relacionadas aos efeitos tóxicos do acúmulo de lipídios nos
+
+--- [Pág. 3081] ---
+tecidos, como músculo esquelético e fígado, como resultado do ganho de
+peso excessivo.
+A resistência insulínica faz parte de uma cascata de distúrbios que
+frequentemente é chamada de “síndrome metabólica”. Algumas das
+características da síndrome metabólica incluem (1) obesidade,
+especialmente acúmulo de gordura abdominal; (2) resistência à insulina;
+(3) hiperglicemia em jejum; (4) anormalidades lipídicas, tais como
+aumento dos triglicerídios no sangue e diminuição da lipoproteína de alta
+densidade; e (5) hipertensão. Todas as características da síndrome
+metabólica estão intimamente relacionadas ao acúmulo em excesso de
+tecido adiposo na cavidade abdominal ao redor das vísceras.
+O papel da resistência insulínica em contribuir para alguns dos
+componentes da síndrome metabólica é incerto, embora seja claro que a
+resistência à insulina seja a principal causa do aumento da concentração
+de glicose no sangue. A principal consequência adversa da síndrome
+metabólica é a doença cardiovascular, incluindo aterosclerose e lesões em
+diversos órgãos do corpo. Vários das anormalidades metabólicas
+associadas à síndrome aumentam o risco de doença cardiovascular, e a
+resistência à insulina predispõe ao desenvolvimento de diabetes melito
+tipo 2, que também é uma das principais causas de doenças
+cardiovasculares.
+Outros fatores que podem causar resistência à insulina e diabetes
+tipo 2. Embora a maioria dos pacientes com diabetes tipo 2 esteja acima
+do peso ou apresente um acúmulo substancial de gordura visceral, a
+resistência à insulina grave e o diabetes tipo 2 também podem ocorrer
+como resultado de outras condições genéticas ou adquiridas que
+prejudicam a sinalização da insulina nos tecidos periféricos (ver Tabela
+79.2)
+
+--- [Pág. 3082] ---
+A síndrome do ovário policístico (SOP), por exemplo, está associada ao
+aumento marcante na produção de androgênios ovarianos e à resistência
+à insulina. É um dos distúrbios endócrinos mais comuns em mulheres,
+afetando aproximadamente 6% de todas as mulheres durante sua vida
+reprodutiva. Embora a patogênese da SOP permaneça incerta, a
+resistência à insulina e a hiperinsulinemia são encontradas em
+aproximadamente 80% das mulheres afetadas. As consequências a longo
+prazo incluem aumento do risco de diabetes melito, aumento da
+concentração lipídica no sangue e doenças cardiovasculares.
+A formação excessiva de glicocorticoides (síndrome de Cushing) ou de
+hormônio de crescimento (acromegalia) também diminui a sensibilidade
+de vários tecidos aos efeitos metabólicos da insulina e pode levar ao
+desenvolvimento de diabetes melito. As causas genéticas da obesidade e
+da resistência insulínica, se forem bastante graves, também podem levar
+ao diabetes tipo 2, assim como a muitas outras características da
+síndrome metabólica, incluindo a doença cardiovascular.
+Desenvolvimento de diabetes tipo 2 na vigência de resistência
+insulínica prolongada. Nos casos de resistência insulínica prolongada e
+grave, até mesmo os níveis aumentados de insulina não são suͅ cientes
+para manter a regulação normal da glicose. Como consequência,
+encontra-se uma hiperglicemia moderada após a ingestão de
+carboidratos, nos estágios iniciais da doença.
+Nos estágios mais avançados do diabetes tipo 2, as células beta
+pancreáticas tornam-se “exauridas” ou lesadas, e são incapazes de
+produzir insulina suͅ ciente para impedir a hiperglicemia mais grave,
+especialmente depois que a pessoa ingere uma refeição rica em
+carboidratos.
+
+--- [Pág. 3083] ---
+Tabela 79.2 Algumas causas da resistência à insulina.
+•   Obesidade/excesso de peso (especialmente excesso de adiposidade visceral)
+•   Excesso de glicocorticoides (síndrome de Cushing ou terapia com esteroide)
+•   Excesso de hormônio de crescimento (acromegalia)
+•   Gravidez, diabetes gestacional
+•   Doença do ovário policístico
+•   Lipodistroͅ a (adquirida ou genética; associada ao acúmulo de lipídios no fígado)
+•   Autoanticorpos ao receptor de insulina
+•   Mutações do receptor de insulina
+•   Mutações do receptor ativado por proliferadores de peroxissoma (PPARγ)
+•   Mutações que causam obesidade genética (p. ex., mutações no receptor de melanocortina)
+•   Hemocromatose (uma doença hereditária que causa acúmulo de ferro tecidual)
+O diabetes melito clinicamente signiͅ cativo pode não se desenvolver
+em algumas pessoas obesas, embora tenham marcada resistência à
+insulina e aumentos superiores ao normal da glicose sanguínea após uma
+refeição; aparentemente, nessas pessoas, o pâncreas produz insulina
+suͅ ciente para prevenir anormalidades graves do metabolismo da glicose.
+Em outras pessoas obesas, no entanto, o pâncreas gradualmente ͅ ca
+exaurido de secretar grandes quantidades de insulina ou ͅ ca daniͅ cado
+por fatores associados ao acúmulo de lipídios no pâncreas, e ocorre o
+diabetes melito. Alguns estudos sugerem que fatores genéticos
+desempenham papel importante na determinação da capacidade do
+pâncreas de um indivíduo de manter a alta produção de insulina ao longo
+de muitos anos, necessária para evitar as anormalidades graves do
+metabolismo da glicose no diabetes tipo 2.
+Tratamento do diabetes tipo 2 por meio de modiͅ cações no estilo
+de vida, aumento da sensibilidade à insulina e aumento da
+secreção de insulina. Em muitos casos, o diabetes tipo 2 pode ser
+
+--- [Pág. 3084] ---
+tratado de forma eͅ caz, pelo menos nos estágios iniciais, com
+modiͅ cações no estilo de vida, como: aumento da atividade física,
+restrição calórica e redução de peso, sem que seja necessária a
+administração exógena de insulina. Fármacos que aumentam a
+sensibilidade à insulina, tais como as tiazolidinedionas, fármacos que
+suprimem a produção de glicose no fígado, como a metformina, ou
+fármacos que provocam a liberação adicional da insulina pelo pâncreas,
+tais como as sulfonilureias, também podem ser utilizados. No entanto, nos
+estágios mais avançados do diabetes tipo 2, a administração de insulina é,
+geralmente, necessária para controlar a glicemia.
+Foram desenvolvidos fármacos que simulam as ações da incretina
+GLP-1 para o tratamento do diabetes tipo 2. Esses medicamentos
+aumentam a secreção de insulina e se destinam a ser utilizados em
+conjunto com outros medicamentos antidiabéticos. Outra abordagem
+terapêutica consiste em inibir a enzima dipeptidil peptidase 4 (DPP-4), que
+inativa GLP-1 e GIP. Ao bloquear as ações de DPP-4, os efeitos das
+incretinas GLP-1 e GIP podem ser prolongados, conduzindo a uma
+elevação da secreção de insulina e a um melhor controle dos níveis de
+glicose sanguínea.
+Tratamento do diabetes tipo 2 por meio da inibição do
+cotransportador de sódio-glicose 2 (SGLT 2). Conforme discutido no
+Capítulo 28, aproximadamente 90% da glicose ͅ ltrada pelos capilares
+glomerulares renais são reabsorvidos dos túbulos proximais pelo
+cotransportador de sódio-glicose 2 (SGLT2). Diversos medicamentos,
+chamados de gli͆ ozinas, foram desenvolvidos para o tratamento do
+diabetes tipo 2, inibindo SGLT2. Esses inibidores de SGLT2 reduzem
+signiͅ cativamente a reabsorção renal de glicose, causando grandes
+quantidades de glicose a serem excretadas na urina, reduzindo, assim, a
+
+--- [Pág. 3085] ---
+concentração de glicose sanguínea. Os inibidores de SGLT2 são
+frequentemente usados em combinação com outros fármacos que
+aumentam a sensibilidade à insulina ou que estimulam a secreção de
+insulina. Ensaios clínicos têm mostrado que eles fornecem proteção contra
+doenças cardiovasculares e renais em pacientes com diabetes.
+Além de aumentarem a excreção de glicose, os inibidores de SGLT2
+também causam uma diurese acentuada devido ao efeito osmótico da
+glicose remanescente nos túbulos renais. A diurese pode ser benéͅ ca por
+causar pequenas reduções na pressão sanguínea em pacientes com
+diabetes tipo 2, que costumam sofrer de hipertensão, mas também pode
+aumentar o risco de desidratação e de hipotensão em pacientes que já
+estão tomando outros diuréticos e medicações anti-hipertensivas.
+Tratamento cirúrgico do diabetes tipo 2. Em muitas pessoas que
+sofrem de obesidade grave e diabetes tipo 2, regimes de tratamento
+focados em dieta, exercícios e farmacoterapia não produzem reduções
+adequadas na adiposidade e glicose no sangue. Nesses casos, vários
+procedimentos de cirurgias bariátricas podem ser utilizados para reduzir a
+massa de gordura e alcançar o controle da glicemia. Os dois
+procedimentos mais utilizados, o bypass gástrico e a gastrectomia vertical
+(discutidos no Capítulo 72), são frequentemente chamados de “cirurgia
+metabólica”, pois muitos pacientes que se submetem a essas operações
+experimentam a remissão completa do diabetes e não precisam mais de
+medicamentos antidiabéticos. Melhoras nos níveis de glicose sanguínea,
+lipídios e pressão arterial costumam ocorrer dentro de alguns dias ou
+semanas após a cirurgia, sugerindo que os mecanismos para esses
+benefícios cardiovasculares e metabólicos podem se estender além da
+perda de peso e redução da adiposidade. No entanto, fatores ͅ siológicos
+
+--- [Pág. 3086] ---
+que contribuem para os efeitos metabólicos favoráveis desses
+procedimentos cirúrgicos ainda não são claros.
+Diagnóstico do diabetes melito: aspectos ͅ siológicos
+A Tabela 79.3 compara algumas das características clínicas do diabetes
+melito tipo 1 e tipo 2. Os métodos usuais de diagnóstico do diabetes são
+baseados em vários testes químicos de urina e sangue.
+Tabela 79.3 Características clínicas de pacientes com diabetes melito tipo 1 e tipo
+2.
+Características
+Tipo 1
+Tipo 2
+Idade de início
+Geralmente abaixo dos 20
+anos
+Geralmente acima dos 30
+anos
+Massa corporal
+Pequena (consumida) a
+normal
+Obesidade visceral
+Insulina plasmática
+Baixa ou ausente
+Inicialmente de normal a
+elevada
+Glucagon plasmático
+Elevado, pode ser suprimido
+Elevado, resistente à
+supressão
+Glicose plasmática
+Aumentada
+Aumentada
+Sensibilidade à insulina
+Normal
+Reduzida
+Tratamento
+Insulina
+Perda de peso, cirurgia
+bariátrica,
+tiazolidinedionas,
+metformina,
+sulfonilureias, inibidores
+de SGLT2, insulina
+
+--- [Pág. 3087] ---
+SGLT2, cotransportador de sódio-glicose 2.
+Glicose urinária. Exames simples ou testes laboratoriais quantitativos
+mais complicados podem ser usados para determinar a quantidade de
+glicose eliminada na urina. Em geral, uma pessoa não diabética elimina
+quantidades indetectáveis de glicose, enquanto uma pessoa com diabetes
+elimina glicose em quantidades variáveis, de pequenas a grandes,
+segundo a gravidade da doença e a ingestão de carboidratos.
+Concentrações de glicose sanguínea no jejum e níveis de insulina.
+A concentração de glicose no sangue em jejum no início da manhã é
+normalmente de 80 a 90 mg/100 mℓ, e 115 mg/100 mℓ é considerado o
+limite superior da normalidade. O nível de glicose sanguínea em jejum
+acima desse valor geralmente indica diabetes melito ou pelo menos uma
+acentuada resistência à insulina e pré-diabetes.
+Em pessoas portadoras de diabetes tipo 1, os níveis de insulina no
+plasma são muito baixos ou indetectáveis durante o jejum e mesmo após
+uma refeição. Em pessoas com diabetes tipo 2, a concentração de insulina
+plasmática pode ser várias vezes mais alta do que o normal e, geralmente,
+aumenta em maior grau após a ingestão de uma carga padrão de glicose,
+durante o teste de tolerância à glicose (ver a próxima seção).
+Hemoglobina glicada. Quando os níveis de glicose sanguínea ͅ cam
+elevados por períodos prolongados, a glicose se liga à hemoglobina nas
+hemácias para formar a hemoglobina glicada, frequentemente chamada
+de hemoglobina A1c (HbA1c). Maior hiperglicemia ocorre, mais glicose se
+liga à hemoglobina, e, uma vez que a hemoglobina é glicada, ela
+permanece assim por toda a vida da célula. Portanto, o acúmulo de HbA1c
+em uma hemácia re͆ ete a concentração média de glicose à qual célula foi
+
+--- [Pág. 3088] ---
+exposta durante seu ciclo de vida. Como a vida útil média das hemácias é
+de cerca de 120 dias, e as células têm uma expectativa de vida variável, o
+teste HbA1c é usado principalmente para avaliar as concentrações médias
+de glicose sanguínea considerando os 3 meses anteriores e pode fornecer
+um teste diagnóstico para diabetes melito ou um teste de avaliação do
+controle glicêmico em pessoas com diabetes.
+Teste de tolerância à glicose. Conforme demonstrado pela curva
+inferior na Figura 79.12, chamada de “curva de tolerância à glicose”,
+quando uma pessoa normal, em jejum, ingere 1 grama de glicose por
+quilograma de peso corporal, o nível de glicose sanguínea aumenta de
+cerca de 90 mg/100 mℓ para 120 a 140 mg/100 mℓ, e volta para o nível
+abaixo do normal em cerca de 2 horas.
+Figura 79.12 Curva glicêmica em uma pessoa normal e em um paciente com
+diabetes.
+Em uma pessoa portadora de diabetes, a concentração de glicose
+sanguínea em jejum está quase sempre acima de 115 mg/100 m ℓ e
+
+--- [Pág. 3089] ---
+frequentemente está acima de 140 mg/100 mℓ. Além disso, os resultados
+do teste de tolerância à glicose estão, quase sempre, anormais. Após a
+ingestão de glicose, essas pessoas apresentam uma elevação muito acima
+da prevista para o seu nível de glicose sanguínea, conforme demonstrado
+na curva superior da Figura 79.12, e o nível de glicose volta ao seu valor
+de controle somente após 4 a 6 horas; além disso, não chega a cair abaixo
+do nível de controle. A queda lenta dessa curva e sua incapacidade de cair
+abaixo do nível de controle demonstra que (1) o aumento normal na
+secreção de insulina após a ingestão de glicose não ocorre, ou (2) a pessoa
+apresenta uma redução da sensibilidade à insulina. O diagnóstico de
+diabetes melito, geralmente, pode ser estabelecido com base em uma
+curva como essa, e os tipos 1 e 2 do diabetes podem ser distinguidos um
+do outro por dosagens de insulina plasmática. A insulina plasmática
+estará baixa ou indetectável no diabetes tipo 1 e aumentada no diabetes
+tipo 2.
+Hálito cetônico. Conforme ressaltado no Capítulo 69, pequenas
+quantidades de ácido acetoacético no sangue, que aumenta muito no
+diabetes grave, são convertidas em acetona. A acetona é volátil e é
+vaporizada no ar expirado. Consequentemente, pode-se frequentemente
+estabelecer um diagnóstico de diabetes melito tipo 1 simplesmente
+sentindo o cheiro de acetona no hálito de um paciente. Além disso, os
+cetoácidos podem ser detectados por meios químicos na urina, e sua
+quantiͅ cação ajuda na determinação da gravidade do diabetes. Nos
+estágios iniciais do diabetes tipo 2, no entanto, os cetoácidos geralmente
+não são produzidos em uma quantidade excessiva. Porém, quando a
+resistência à insulina se torna grave e há um grande aumento da
+utilização de gorduras como fonte de energia, os cetoácidos são
+produzidos em pessoas com diabetes tipo 2.
+
+--- [Pág. 3090] ---
+Relação do tratamento com a aterosclerose e com a doença renal
+crônica. Principalmente por causa da hipertensão e dos altos níveis de
+colesterol circulante e de outros lipídios em pacientes diabéticos, a
+aterosclerose, a arteriosclerose, a doença coronariana grave, a doença
+renal crônica e múltiplas lesões microcirculatórias se desenvolvem muito
+mais facilmente do que em pessoas não diabéticas. Na verdade, as
+pessoas que apresentam diabetes não controlado durante a infância têm
+probabilidade de morrer de doenças cardiovasculares no início da idade
+adulta.
+Nos primeiros dias do tratamento do diabetes, a tendência era
+reduzir intensamente os carboidratos na dieta para minimizar a
+necessidade de insulina. Essa abordagem impedia que a glicose sanguínea
+aumentasse demais e atenuava a perda da glicose pela urina, mas não
+evitava a ocorrência de muitas anormalidades no metabolismo dos
+lipídios. Consequentemente, a tendência atual é permitir que o paciente
+consuma uma dieta com uma quantidade de carboidratos praticamente
+normal e administre insulina suͅ ciente para metabolizá-los. Essa
+abordagem diminui o metabolismo lipídico e deprime os altos níveis de
+colesterol sérico.
+Considerando que as complicações do diabetes, como a aterosclerose,
+o aumento da suscetibilidade à infecção, a retinopatia diabética, a
+catarata, a hipertensão e a doença renal crônica, são intimamente
+associadas aos níveis de lipídios e glicose no sangue, a maioria dos
+médicos também prescreve fármacos hipolipemiantes para ajudar a
+prevenir esses distúrbios.
+Insulinoma | Hiperinsulinismo
+Embora a produção excessiva de insulina ocorra muito mais raramente do
+que o diabetes, ocasionalmente pode ser uma consequência de um
+
+--- [Pág. 3091] ---
+adenoma de uma ilhota pancreática. Cerca de 10 a 15% desses adenomas
+são malignos, e, ocasionalmente, metástases derivadas das ilhotas
+pancreáticas espalham-se por toda parte do corpo, causando uma enorme
+produção de insulina, tanto pelo câncer primário, como pelos
+metastáticos. Na verdade, alguns desses pacientes necessitavam de mais
+de 1.000 g de glicose a cada 24 horas para prevenir a hipoglicemia.
+Choque insulínico e hipoglicemia. Como já enfatizado, o sistema
+nervoso central, normalmente, obtém essencialmente toda sua energia do
+metabolismo da glicose, e a insulina não é necessária para sua utilização.
+No entanto, se os altos níveis de insulina ͅ zerem com que a glicose
+sanguínea caia para valores muito baixos, o metabolismo do sistema
+nervoso central ͅ cará deprimido. Consequentemente, nos pacientes
+portadores de tumores secretores de insulina ou nos pacientes portadores
+de diabetes que administram muita insulina a si mesmos, ocorre uma
+síndrome chamada de choque insulínico, descrita a seguir.
+Quando o nível de glicose sanguínea atinge a faixa de 50 a 70
+mg/100 mℓ, o sistema nervoso central geralmente se torna excitável,
+porque esse grau de hipoglicemia sensibiliza a atividade neuronal. Às
+vezes, ocorrem várias formas de alucinações, mas, frequentemente, o
+paciente simplesmente experimenta nervosismo extremo, tremor por
+todo o corpo e sudorese profusa. Conforme o nível de glicose sanguínea
+cai para 20 a 50 mg/100 mℓ, é provável que ocorram convulsões clônicas e
+perda de consciência. Conforme o nível de glicose cai ainda mais, as
+convulsões cessam, e apenas um estado de coma permanece. É difícil
+distinguir apenas pela observação clínica entre o coma diabético, como
+resultado de acidose causada por falta de insulina, e o coma devido à
+hipoglicemia, causado pelo excesso de insulina. O hálito cetônico e a
+
+--- [Pág. 3092] ---
+respiração rápida e profunda do coma diabético não estão presentes nas
+pessoas em coma hipoglicêmico.
+O tratamento adequado para um paciente com choque hipoglicêmico
+ou em coma é a administração intravenosa imediata de grandes
+quantidades de glicose. Esse tratamento, geralmente, traz o paciente de
+volta do choque dentro de um minuto ou pouco mais. Além disso, a
+administração de glucagon (ou, menos eͅ cazmente, de adrenalina) pode
+causar glicogenólise no fígado e, assim, aumentar o nível de glicose no
+sangue de modo extremamente rápido. Se o tratamento não for
+administrado imediatamente, é frequente ocorrer lesão permanente nas
+células neuronais do sistema nervoso central.
+Bibliografia
+Alicic RZ, Neumiller JJ, Johnson EJ, et al: Sodium-glucose cotransporter 2
+inhibition and diabetic kidney disease. Diabetes 68:248, 2019.
+Andersen A, Lund A, Knop FK, Vilsbøll T: Glucagon-like peptide 1 in health and
+disease. Nat Rev Endocrinol 14:390, 2018.
+Bentsen MA, Mirzadeh Z, Schwartz MW: Revisiting how the brain senses glucose
+-and why. Cell Metab 29:11, 2018.
+Capozzi ME, DiMarchi RD, Tschöp MH, et al: Targeting the incretin/glucagon
+system with triagonists to treat diabetes. Endocr Rev 39:719, 2018.
+Clemmensen C, Finan B, Müller TD, et al: Emerging hormonal-based combination
+pharmacotherapies for the treatment of metabolic diseases. Nat Rev Endocrinol
+15:90, 2019.
+DiMeglio LA, Evans-Molina C, Oram RA: Type 1 diabetes. Lancet 391:2449, 2018.
+Gancheva S, Jelenik T, Álvarez-Hernández E, Roden M: Interorgan metabolic
+crosstalk in human insulin resistance. Physiol Rev 98:1371, 2018.
+Haeusler RA, McGraw TE, Accili D: Biochemical and cellular properties of insulin
+receptor signalling. Nat Rev Mol Cell Biol 19:31, 2018.
+Kahn CR, Wang G, Lee KY: Altered adipose tissue and adipocyte function in the
+pathogenesis of metabolic syndrome. J Clin Invest 129:3990, 2019.
+
+--- [Pág. 3093] ---
+Klip A, McGraw TE, James DE: Thirty sweet years of GLUT4. J Biol Chem
+294:11369, 2019.
+Lee YS, Wollam J, Olefsky JM: An integrated view of immunometabolism. Cell
+172(1-2):22, 2018.
+Mann JP, Savage DB: What lipodystrophies teach us about the metabolic
+syndrome. J Clin Invest 130:4009, 2019.
+Müller TD, Finan B, Clemmensen C, et al: The new biology and pharmacology of
+glucagon. Physiol Rev 97:721, 2017.
+Oram RA, Sims EK, Evans-Molina C: Beta cells in type 1 diabetes: mass and
+function; sleeping or dead? Diabetologia 62:567, 2019.
+Pareek M, Schauer PR, Kaplan LM, et al: Metabolic surgery: weight loss, diabetes,
+and beyond. J Am Coll Cardiol 71:670, 2018.
+Petersen MC, Shulman GI: Mechanisms of insulin action and insulin resistance.
+Physiol Rev 98:2133, 2018.
+Rorsman P, Ashcroft FM: Pancreatic β-cell electrical activity and insulin secretion:
+of mice and men. Physiol Rev 98:117, 2018.
+Ruegsegger GN, Creo AL, Cortes TM, Dasari S, Nair KS: Altered mitochondrial
+function in insulin-deficient and insulin-resistant states. J Clin Invest 128:3671,
+2018.
+Taylor R, Al-Mrabeh A, Sattar N: Understanding the mechanisms of reversal of
+type 2 diabetes. Lancet Diabetes Endocrinol 7:726, 2019.
+Viner R, White B, Christie D: Type 2 diabetes in adolescents: a severe phenotype
+posing major clinical challenges and public health burden. Lancet 389:2252,
+2017.
+Wright EM, Loo DD, Hirayama BA: Biology of human sodium glucose transporters.
+Physiol Rev 91:733, 2011.
+Yang Q, Vijayakumar A, Kahn BB: Metabolites as regulators of insulin sensitivity
+and metabolism. Nat Rev Mol Cell Biol 19:654, 2018.

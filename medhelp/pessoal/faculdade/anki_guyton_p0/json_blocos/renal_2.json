@@ -1,0 +1,565 @@
+{
+  "bloco": "renal_2",
+  "area": "Renal e Líquidos Corporais",
+  "deck": "Fisiologia::Renal e Líquidos Corporais",
+  "capitulos": [
+    {
+      "numero": 28,
+      "titulo": "Reabsorção e Secreção Tubulares Renais",
+      "cards": [
+        {
+          "id": "G14-C28-01",
+          "tipo": "cloze",
+          "subtopico": "Bomba Na⁺/K⁺-ATPase basolateral",
+          "frente": "A força motriz central da reabsorção tubular renal é a {{c1::Na⁺/K⁺-ATPase basolateral}}, que mantém a [Na⁺] intracelular baixa e o potencial intracelular negativo (≈ −70 mV), impulsionando o {{c2::transporte ativo secundário}} na membrana apical.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> O gradiente eletroquímico de Na⁺ gerado pela bomba basolateral alimenta o cotransporte (glicose, aminoácidos, fosfato) e o contratransporte (Na⁺/H⁺) apicais.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-02",
+          "tipo": "cloze",
+          "subtopico": "Transporte máximo e limiar renal da glicose",
+          "frente": "O transporte máximo (T<sub>m</sub>) global de glicose nos túbulos proximais é de cerca de {{c1::375 mg/min}}, porém a glicosúria já aparece quando a glicemia excede o limiar renal de {{c2::180–200 mg/dL}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Com TFG de 125 mL/min e glicemia normal de 100 mg/dL, a carga filtrada é 125 mg/min (muito abaixo do T<sub>m</sub>), resultando em reabsorção de 100% da glicose.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-03",
+          "tipo": "basico",
+          "subtopico": "Splay da curva de titulação da glicose",
+          "frente": "Por que a glicosúria surge quando a carga filtrada atinge ≈ 225–250 mg/min (glicemia ≈ 180–200 mg/dL), antes do T<sub>m</sub> global de ≈ 375 mg/min?",
+          "verso": "Devido ao fenômeno do <b>desvio (splay)</b>: há heterogeneidade na capacidade de transporte entre os néfrons (alguns saturam mais cedo que outros) e os carreadores SGLT têm afinidade finita antes da saturação plena.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> O limiar renal corresponde à saturação dos néfrons de menor capacidade; o T<sub>m</sub> global só é atingido quando todos os néfrons saturam (glicemia ≈ 300 mg/dL).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-04",
+          "tipo": "cloze",
+          "subtopico": "Reabsorção no túbulo proximal",
+          "frente": "O túbulo proximal reabsorve cerca de {{c1::65%}} do Na⁺ e da H₂O filtrados de forma {{c2::isosmótica}}, além de ~100% da glicose (via SGLT2 no segmento inicial e SGLT1 no tardio) e dos aminoácidos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> SGLT2 (1 Na⁺:1 glicose) reabsorve ~90% da glicose e é o alvo das gliflozinas (iSGLT2); SGLT1 (2 Na⁺:1 glicose) reabsorve os ~10% restantes.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-05",
+          "tipo": "cloze",
+          "subtopico": "Contratransporte Na⁺/H⁺ e HCO₃⁻ no TP",
+          "frente": "Na primeira metade do túbulo proximal, o Na⁺ é reabsorvido em grande parte pelo contratransportador apical {{c1::Na⁺/H⁺ (NHE3)}}, que secreta H⁺ e permite a reabsorção de cerca de {{c2::85% do HCO₃⁻ filtrado}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Na segunda metade do TP, com a queda do HCO₃⁻ luminal e elevação da [Cl⁻], predomina a reabsorção de NaCl (paracelular e via trocadores Cl⁻/base).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-06",
+          "tipo": "basico",
+          "subtopico": "Secreção de ácidos e bases orgânicas",
+          "frente": "Onde ocorre a secreção tubular de ácidos orgânicos (como PAH, urato, penicilina e furosemida) e qual sua implicação farmacológica?",
+          "verso": "Ocorre no <b>túbulo proximal</b> por transportadores de ânions orgânicos (OATs) saturáveis, o que gera <b>competição farmacológica</b> (ex.: probenecida bloqueia a secreção de penicilina e eleva sua meia-vida).",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> O TP também secreta cátions/bases orgânicas (como creatinina e cimetidina) via OCTs, sendo o principal sítio renal de eliminação de toxinas e fármacos ligados a proteínas.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-07",
+          "tipo": "cloze",
+          "subtopico": "Alça de Henle: permeabilidade à água",
+          "frente": "Na alça de Henle, o ramo descendente fino é {{c1::altamente permeável à H₂O}} (reabsorve ~20% da água filtrada), enquanto o ramo ascendente espesso é {{c2::praticamente impermeável à H₂O}} (segmento diluidor).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Por reabsorver ~25% do Na⁺, Cl⁻ e K⁺ sem reabsorver água, o ramo ascendente espesso torna o fluido tubular hiposmótico e gera o gradiente medular hipertônico.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-08",
+          "tipo": "cloze",
+          "subtopico": "NKCC2 e potencial luminal positivo",
+          "frente": "No ramo ascendente espesso da alça de Henle, o cotransportador apical {{c1::Na⁺-K⁺-2Cl⁻ (NKCC2)}} promove a reabsorção eletroneutra de solutos, e o retorno de K⁺ ao lúmen (via ROMK) gera um potencial luminal de {{c2::+8 mV}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> A mutação com perda de função do NKCC2 ou do canal ROMK causa a síndrome de Bartter (fenótipo semelhante ao uso crônico de furosemida).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-09",
+          "tipo": "basico",
+          "subtopico": "Reabsorção paracelular na alça de Henle",
+          "frente": "Qual é a função do potencial elétrico luminal positivo (+8 mV) no ramo ascendente espesso da alça de Henle?",
+          "verso": "Impulsiona a <b>reabsorção paracelular</b> de cátions — especialmente os divalentes <b>Ca²⁺ e Mg²⁺</b> (além de Na⁺) — através das junções estreitas (claudinas).",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Ao bloquear o NKCC2, os diuréticos de alça abolem esse potencial positivo, aumentando a excreção urinária de Ca²⁺ e Mg²⁺ (hipercalciúria e hipomagnesemia).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-10",
+          "tipo": "cloze",
+          "subtopico": "Túbulo contorcido distal inicial",
+          "frente": "O túbulo contorcido distal (TCD) inicial é {{c1::impermeável à H₂O e à ureia}} e reabsorve ~5% do NaCl filtrado por meio do cotransportador apical {{c2::Na⁺-Cl⁻ (NCC)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> O TCD inicial continua a diluição do fluido tubular; o bloqueio do NCC pelos tiazídicos (ou mutação na síndrome de Gitelman) prejudica a capacidade de diluir a urina.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-11",
+          "tipo": "cloze",
+          "subtopico": "Células principais do coletor cortical",
+          "frente": "Nas células principais do TCD final e ducto coletor cortical, a {{c1::aldosterona}} estimula a reabsorção de Na⁺ (via ENaC) e a secreção de K⁺ (via ROMK), enquanto o {{c2::ADH}} insere aquaporina-2 (AQP2) na membrana apical para reabsorver H₂O.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Sem ADH, o ducto coletor é quase impermeável à água (urina diluída); com ADH (via receptor V₂/AMPc), a AQP2 permite a reabsorção osmótica de água.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-12",
+          "tipo": "basico",
+          "subtopico": "Células intercaladas α e β",
+          "frente": "Diferencie a função das <b>células intercaladas tipo α</b> e <b>tipo β</b> no TCD final e ducto coletor cortical.",
+          "verso": "<ul><li><b>Tipo α (acidose):</b> secretam H⁺ (via H⁺-ATPase e H⁺/K⁺-ATPase apicais) e reabsorvem HCO₃⁻ e K⁺.</li><li><b>Tipo β (alcalose):</b> secretam HCO₃⁻ (trocador apical Cl⁻/HCO₃⁻) e reabsorvem H⁺.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> As células intercaladas constituem a defesa final renal contra desvios do equilíbrio ácido-básico, ajustando finamente a excreção líquida de ácido ou base.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-13",
+          "tipo": "cloze",
+          "subtopico": "Ducto coletor medular e ureia",
+          "frente": "No ducto coletor medular interno, o ADH aumenta não apenas a permeabilidade à água (via AQP2), mas também a reabsorção de {{c1::ureia}} (via transportadores {{c2::UT-A1/UT-A3}}), reforçando a hiperosmolaridade medular.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> A ureia reciclada responde por ~40–50% da osmolaridade do interstício medular interno, essencial para gerar urina maximamente concentrada (~1200 mOsm/L).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-14",
+          "tipo": "cloze",
+          "subtopico": "Diuréticos: inibidores da AC e de alça",
+          "frente": "Os inibidores da anidrase carbônica (ex.: acetazolamida) bloqueiam a reabsorção de {{c1::NaHCO₃ no túbulo proximal}}, enquanto os diuréticos de alça (ex.: furosemida) inibem o {{c2::NKCC2 no ramo ascendente espesso}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Os diuréticos de alça são os mais potentes (bloqueiam ~25% do Na⁺ filtrado e abolem o gradiente medular), enquanto a acetazolamida é fraca e provoca acidose metabólica hiperclorêmica.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-15",
+          "tipo": "cloze",
+          "subtopico": "Diuréticos: tiazídicos e poupadores de K⁺",
+          "frente": "Os tiazídicos inibem o cotransportador {{c1::Na⁺-Cl⁻ (NCC)}} no TCD inicial; já os poupadores de K⁺ atuam nas células principais bloqueando os canais {{c2::ENaC}} (amilorida/triantereno) ou antagonizando o receptor de aldosterona (espironolactona).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Os poupadores de K⁺ têm efeito natriurético modesto (atuam onde restam apenas 2–3% do Na⁺ filtrado), mas são valiosos contra hipocalemia e no hiperaldosteronismo.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-16",
+          "tipo": "basico",
+          "subtopico": "Diuréticos e balanço de potássio",
+          "frente": "Por que diuréticos de alça e tiazídicos causam <b>hipocalemia</b>, ao passo que bloqueadores de ENaC e antagonistas da aldosterona causam <b>retenção de K⁺</b>?",
+          "verso": "Alça/tiazídicos aumentam o fluxo e a oferta de Na⁺ ao coletor (além de elevar a aldosterona) → ↑ entrada de Na⁺ via ENaC → lúmen mais negativo → ↑ secreção de K⁺. Os poupadores bloqueiam ENaC ou a aldosterona, reduzindo esse gradiente elétrico.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> O aumento de aldosterona por contração de volume também estimula a H⁺-ATPase nas células intercaladas α, contribuindo para a alcalose metabólica por diuréticos.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-17",
+          "tipo": "basico",
+          "subtopico": "Balanço glomerulotubular",
+          "frente": "O que é o <b>balanço glomerulotubular</b> e qual sua função na homeostase do néfron?",
+          "verso": "É a capacidade intrínseca dos túbulos (principalmente do TP) de <b>aumentar a taxa de reabsorção em proporção direta ao aumento da TFG</b> (mantendo ~65% reabsorvidos), evitando sobrecarga dos segmentos distais.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Independe de hormônios; decorre de alterações nas forças físicas peritubulares (↑ π<sub>c</sub>) e da maior oferta luminal de solutos cotransportados com Na⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-18",
+          "tipo": "basico",
+          "subtopico": "Forças físicas peritubulares e fração de filtração",
+          "frente": "Como o aumento da <b>fração de filtração (FF = TFG / FPR)</b> por constrição da arteríola eferente altera as forças peritubulares (P<sub>c</sub> e π<sub>c</sub>) e a reabsorção no túbulo proximal?",
+          "verso": "<b>π<sub>c</sub> peritubular:</b> ↑ (plasma pós-glomerular mais concentrado em proteínas).<br><b>P<sub>c</sub> peritubular:</b> ↓ (maior resistência eferente).<br><b>Resultado:</b> ↑ força de reabsorção líquida no túbulo proximal.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> A angiotensina II aumenta a reabsorção proximal tanto por esse mecanismo hemodinâmico (↑ FF → ↑ π<sub>c</sub> e ↓ P<sub>c</sub>) quanto por estimulação direta do trocador NHE3.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-19",
+          "tipo": "basico",
+          "subtopico": "Natriurese por pressão e capilares peritubulares",
+          "frente": "Por qual mecanismo físico peritubular o aumento da pressão arterial reduz a reabsorção tubular de Na⁺ e H₂O (natriurese por pressão)?",
+          "verso": "↑ PA eleva discretamente a P<sub>c</sub> peritubular → ↑ pressão hidrostática do interstício renal → ↑ <b>retrodifusão de Na⁺ e H₂O</b> para o lúmen através das junções estreitas → ↓ reabsorção líquida.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Somado à supressão de angiotensina II, esse efeito faz pequenas elevações da PA aumentarem acentuadamente a excreção de sódio e água.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-20",
+          "tipo": "cloze",
+          "subtopico": "Equação do clearance renal",
+          "frente": "O clearance (depuração) renal de uma substância X é dado pela fórmula {{c1::C<sub>X</sub> = (U<sub>X</sub> × V) / P<sub>X</sub>}}, que expressa o {{c2::volume de plasma completamente depurado de X por minuto}} (mL/min).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> U<sub>X</sub> = concentração urinária, V = fluxo urinário (mL/min) e P<sub>X</sub> = concentração plasmática; o numerador (U<sub>X</sub> × V) equivale à taxa de excreção urinária.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-21",
+          "tipo": "cloze",
+          "subtopico": "Estimativa da TFG: inulina e creatinina",
+          "frente": "O padrão-ouro para medir a TFG é o clearance de {{c1::inulina}} (livremente filtrada, não reabsorvida nem secretada), enquanto na prática clínica usa-se a {{c2::creatinina}} (que sofre pequena secreção tubular, superestimando levemente a TFG real).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> A queda da TFG para metade eleva aproximadamente ao dobro a creatinina plasmática no estado de equilíbrio (relação inversa hiperbólica).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-22",
+          "tipo": "basico",
+          "subtopico": "Clearance de PAH e fluxo plasmático renal",
+          "frente": "Por que o clearance de <b>PAH (ácido para-amino-hipúrico)</b> estima o fluxo plasmático renal (FPR) efetivo, e como se calcula o FPR real?",
+          "verso": "Porque o PAH (em baixas doses) é livremente filtrado e <b>~90% secretado</b> no túbulo proximal em uma única passagem (taxa de extração ≈ 0,9).<br><b>FPR real = C<sub>PAH</sub> / taxa de extração de PAH</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> A partir do FPR e do hematócrito (Ht), obtém-se o fluxo sanguíneo renal total: FSR = FPR / (1 − Ht).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        },
+        {
+          "id": "G14-C28-23",
+          "tipo": "basico",
+          "subtopico": "Interpretação do clearance em relação à inulina",
+          "frente": "Para uma substância livremente filtrada no glomérulo, o que indica <b>C<sub>X</sub> &lt; C<sub>inulina</sub></b> versus <b>C<sub>X</sub> &gt; C<sub>inulina</sub></b>?",
+          "verso": "<ul><li><b>C<sub>X</sub> &lt; C<sub>inulina</sub>:</b> há <b>reabsorção líquida</b> (ex.: glicose [C = 0], Na⁺, ureia).</li><li><b>C<sub>X</sub> &gt; C<sub>inulina</sub>:</b> há <b>secreção líquida</b> (ex.: PAH, creatinina).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 28:</b> Se C<sub>X</sub> = C<sub>inulina</sub>, não há reabsorção nem secreção líquidas (ou ambas se equivalem exatamente).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap28"]
+        }
+      ]
+    },
+    {
+      "numero": 30,
+      "titulo": "Regulação Renal de K⁺, Ca²⁺, Fosfato e Mg²⁺; Controle Integrado da Volemia e do Volume Extracelular",
+      "cards": [
+        {
+          "id": "G14-C30-01",
+          "tipo": "cloze",
+          "subtopico": "Distribuição corporal do K⁺",
+          "frente": "Cerca de {{c1::98%}} do K⁺ corporal encontra-se no LIC (≈ 140 mEq/L) e apenas {{c2::2%}} no LEC (≈ 4,2 mEq/L; normal 3,5–5,0 mEq/L).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Como a concentração extracelular é muito baixa, pequenas entradas ou saídas de K⁺ no LEC alteram drasticamente a razão [K⁺]<sub>i</sub>/[K⁺]<sub>e</sub> e o potencial de repouso (risco de arritmias).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-02",
+          "tipo": "cloze",
+          "subtopico": "Deslocamento de K⁺ para o LIC",
+          "frente": "Os principais fatores que deslocam K⁺ do LEC para o LIC (reduzindo a calemia) são: {{c1::insulina}}, estímulo {{c2::β₂-adrenérgico}}, aldosterona e alcalose.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Insulina e agonistas β₂ (ex.: salbutamol) ativam diretamente a Na⁺/K⁺-ATPase, sendo usados como medidas rápidas de redistribuição no tratamento da hipercalemia aguda.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-03",
+          "tipo": "basico",
+          "subtopico": "Deslocamento de K⁺ para o LEC",
+          "frente": "Quais os principais fatores que promovem o deslocamento de K⁺ do <b>LIC para o LEC</b> (causando hipercalemia)?",
+          "verso": "<ul><li>Deficiência de insulina e uso de β-bloqueadores.</li><li>Acidose metabólica mineral (inorgânica).</li><li>Hiperosmolaridade plasmática (arrasto osmótico de água e K⁺).</li><li>Lise celular (rabdomiólise/hemólise) e exercício extenuante.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Na cetoacidose diabética, a deficiência de insulina e a hiperosmolaridade causam hipercalemia plasmática apesar da depleção corporal total de K⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-04",
+          "tipo": "cloze",
+          "subtopico": "Manejo tubular do K⁺",
+          "frente": "Cerca de {{c1::65%}} do K⁺ filtrado é reabsorvido no túbulo proximal e ~25% no ramo ascendente espesso da alça de Henle; a regulação fina da excreção renal de K⁺ ocorre por {{c2::secreção nas células principais}} do TCD final e ducto coletor cortical.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Em caso de depleção grave de K⁺, a secreção nas células principais cessa e as células intercaladas α reabsorvem K⁺ via H⁺/K⁺-ATPase apical.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-05",
+          "tipo": "cloze",
+          "subtopico": "Estímulos da secreção renal de K⁺",
+          "frente": "Os 4 grandes estímulos da secreção de K⁺ pelas células principais do ducto coletor são: {{c1::↑ [K⁺] no LEC}}, {{c2::↑ aldosterona}}, ↑ fluxo tubular distal (e oferta de Na⁺) e alcalose.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> O aumento da [K⁺] no LEC estimula diretamente a secreção de aldosterona na zona glomerulosa da adrenal e aumenta a atividade da Na⁺/K⁺-ATPase e dos canais ROMK.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-06",
+          "tipo": "basico",
+          "subtopico": "Fluxo tubular distal e secreção de K⁺",
+          "frente": "Por que o aumento do <b>fluxo tubular distal e da oferta de Na⁺</b> (ex.: dieta hipersódica ou diuréticos de alça/tiazídicos) aumenta a secreção de K⁺ no ducto coletor?",
+          "verso": "1) O maior fluxo <b>lava o K⁺ secretado</b>, mantendo baixo o [K⁺] luminal e alto o gradiente de difusão célula→lúmen.<br>2) A maior entrada de Na⁺ via ENaC torna o lúmen mais negativo e ativa a Na⁺/K⁺-ATPase.",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Esse mecanismo explica o \"paradoxo da aldosterona\": dieta rica em Na⁺ aumenta o fluxo distal (tendendo a perder K⁺), mas suprime a aldosterona, mantendo a excreção de K⁺ quase estável.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-07",
+          "tipo": "basico",
+          "subtopico": "Acidose metabólica aguda vs. crônica e K⁺",
+          "frente": "Como a <b>acidose metabólica aguda</b> difere da <b>acidose metabólica crônica</b> quanto ao efeito sobre a secreção renal de K⁺?",
+          "verso": "<ul><li><b>Aguda:</b> <b>↓ secreção de K⁺</b> (o excesso de H⁺ inibe diretamente a Na⁺/K⁺-ATPase e os canais ROMK).</li><li><b>Crônica:</b> pode <b>↑ excreção de K⁺</b> (inibe reabsorção proximal de NaCl/H₂O → ↑ fluxo distal e ↑ aldosterona).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Na alcalose aguda ocorre o inverso: ↑ atividade da Na⁺/K⁺-ATPase e maior permeabilidade dos canais ROMK, elevando a excreção urinária de K⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-08",
+          "tipo": "cloze",
+          "subtopico": "Regulação renal do Ca²⁺",
+          "frente": "Embora ~65% do Ca²⁺ filtrado seja reabsorvido no TP e ~25–30% no ramo ascendente espesso, a regulação fina ocorre no {{c1::TCD}} (e ramo ascendente espesso), onde o {{c2::PTH}} estimula a reabsorção ativa transcelular de Ca²⁺.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> A contração de volume do LEC e a alcalose metabólica também elevam a reabsorção de Ca²⁺, enquanto a expansão de volume e a acidose metabólica aumentam a calciúria.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-09",
+          "tipo": "basico",
+          "subtopico": "Tiazídicos vs. diuréticos de alça na calciúria",
+          "frente": "Contraste o efeito dos <b>tiazídicos</b> e dos <b>diuréticos de alça</b> sobre a calciúria e explique o mecanismo de cada um.",
+          "verso": "<ul><li><b>Tiazídicos (↓ calciúria):</b> ao inibir NCC no TCD, reduzem [Na⁺]<sub>i</sub> e aceleram o trocador basolateral Na⁺/Ca²⁺ (além de ↑ reabsorção proximal por contração de volume).</li><li><b>Alça (↑ calciúria):</b> ao inibir NKCC2, abolem o potencial luminal +8 mV, reduzindo a reabsorção paracelular de Ca²⁺.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Por isso, tiazídicos são usados na prevenção de nefrolitíase cálcica (hipercalciúria idiopática), enquanto furosemida auxilia no tratamento da hipercalcemia aguda.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-10",
+          "tipo": "cloze",
+          "subtopico": "Regulação renal do fosfato",
+          "frente": "O fosfato filtrado é reabsorvido principalmente no {{c1::túbulo proximal}} (~75–80%) por cotransporte Na⁺-fosfato (mecanismo de transbordamento/T<sub>m</sub>); o {{c2::PTH}} inibe esse transportador, reduzindo o T<sub>m</sub> e causando fosfatúria.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> O FGF-23 também inibe a reabsorção proximal de fosfato e a síntese de calcitriol; como o T<sub>m</sub> fica muito próximo da carga filtrada normal, qualquer excesso de fosfato é rapidamente excretado.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-11",
+          "tipo": "cloze",
+          "subtopico": "Sítio principal de reabsorção do Mg²⁺",
+          "frente": "Diferentemente de Na⁺ e Ca²⁺ (predomínio no TP), o principal sítio de reabsorção renal de Mg²⁺ (~65% da carga filtrada) é o {{c1::ramo ascendente espesso da alça de Henle}}, por via {{c2::paracelular}} impulsionada pelo potencial luminal positivo.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Por depender do potencial gerado pelo NKCC2, diuréticos de alça (e hipercalcemia, via receptor sensor de cálcio CaSR) provocam intensa magnesiúria e hipomagnesemia.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-12",
+          "tipo": "cloze",
+          "subtopico": "Controle integrado do volume LEC",
+          "frente": "O mecanismo central de longo prazo que iguala a excreção renal de Na⁺ e H₂O à ingestão é a {{c1::natriurese e diurese por pressão}}, modulada por fatores neuro-humorais como {{c2::SRAA, sistema nervoso simpático, ANP e ADH}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> Quando o SRAA está intacto, grandes variações na ingestão de Na⁺ alteram muito pouco a PA, porque a supressão de angiotensina II e aldosterona inclina a curva de natriurese por pressão.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-13",
+          "tipo": "basico",
+          "subtopico": "Ação integrada do SRAA na hipovolemia",
+          "frente": "Como a <b>angiotensina II</b> e a <b>aldosterona</b> atuam em conjunto nos rins para restaurar o volume do LEC na hipovolemia?",
+          "verso": "<ul><li><b>Angiotensina II:</b> constrição eferente (↓ P<sub>c</sub> e ↑ π<sub>c</sub> peritubular), estimulação direta do NHE3 no TP e estímulo à síntese de aldosterona.</li><li><b>Aldosterona:</b> ↑ expressão de ENaC e Na⁺/K⁺-ATPase nas células principais → retenção de Na⁺ e H₂O.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> A ativação simpática renal complementa essa resposta promovendo vasoconstrição renal, liberação de renina (via β₁) e reabsorção tubular direta de Na⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        },
+        {
+          "id": "G14-C30-14",
+          "tipo": "basico",
+          "subtopico": "Peptídeo natriurético atrial (ANP) e ADH",
+          "frente": "Qual é o estímulo para liberação do <b>ANP</b> e como ele reduz o volume do LEC em oposição ao SRAA e ao ADH?",
+          "verso": "<b>Estímulo:</b> estiramento dos átrios pela hipervolemia.<br><b>Ações:</b> dilata a arteríola aferente e contrai a eferente (↑ TFG), inibe a reabsorção de Na⁺ no ducto coletor e suprime a secreção de renina, aldosterona e ADH.",
+          "extra": "<b>Guyton 14ª ed., Cap. 30:</b> O ANP atua via GMPc; já o ADH é essencial para manter a osmolaridade, mas em hipovolemia grave (>10%) sua liberação não-osmótica ajuda a preservar o volume retendo água.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap30"]
+        }
+      ]
+    },
+    {
+      "numero": 31,
+      "titulo": "Regulação Ácido-Básica",
+      "cards": [
+        {
+          "id": "G14-C31-01",
+          "tipo": "cloze",
+          "subtopico": "pH arterial normal e [H⁺]",
+          "frente": "O pH normal do sangue arterial situa-se entre {{c1::7,35 e 7,45}} (média 7,40), o que corresponde a uma concentração de H⁺ de apenas {{c2::≈ 40 nEq/L}} (0,00004 mEq/L).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Os limites de pH arterial compatíveis com a vida por mais que algumas horas são de aproximadamente 6,8 a 8,0; o pH venoso/intersticial é ≈ 7,35 pela maior PCO₂.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-02",
+          "tipo": "cloze",
+          "subtopico": "3 sistemas de defesa ácido-básica",
+          "frente": "As 3 linhas de defesa do equilíbrio ácido-básico são: 1) {{c1::tampões químicos}} (atuam em frações de segundo), 2) {{c2::centro respiratório}} (atua em minutos) e 3) rins (atuam em horas a dias, com maior potência corretiva).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Os tampões não eliminam H⁺ do organismo — apenas o ligam temporariamente até que os pulmões eliminem CO₂ (ácido volátil) e os rins excretem ácidos fixos.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-03",
+          "tipo": "cloze",
+          "subtopico": "Equação de Henderson-Hasselbalch",
+          "frente": "Na equação de Henderson-Hasselbalch para o tampão bicarbonato, {{c1::pH = 6,1 + log([HCO₃⁻] / [0,03 × PCO₂])}}, em que 0,03 mmol/L/mmHg é o coeficiente de solubilidade do CO₂ (razão fisiológica HCO₃⁻ / CO₂ dissolvido = {{c2::20 : 1}}).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Com HCO₃⁻ = 24 mEq/L e PCO₂ = 40 mmHg (0,03 × 40 = 1,2 mmol/L), tem-se pH = 6,1 + log(20) = 6,1 + 1,3 = 7,4.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-04",
+          "tipo": "basico",
+          "subtopico": "Potência do tampão bicarbonato no LEC",
+          "frente": "Por que o sistema tampão bicarbonato é o principal tampão do LEC, apesar de seu pK (6,1) estar distante do pH arterial (7,4)?",
+          "verso": "Porque funciona como um <b>sistema aberto</b>: seus dois componentes são regulados de forma independente e contínua — a <b>PCO₂ pelos pulmões</b> e o <b>HCO₃⁻ pelos rins</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Em um sistema fechado, a potência tamponante máxima ocorreria na faixa pK ± 1 (5,1–7,1); a abertura para os pulmões e rins multiplica a eficácia do sistema bicarbonato.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-05",
+          "tipo": "cloze",
+          "subtopico": "Tampão fosfato",
+          "frente": "O sistema tampão fosfato (H₂PO₄⁻ / HPO₄²⁻) possui pK = {{c1::6,8}}, tendo papel secundário no LEC (baixa concentração), mas alta importância nos {{c2::túbulos renais e no LIC}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Nos túbulos renais, o fosfato se concentra pela reabsorção de água e o pH tubular cai em direção a 6,8, maximizando sua eficiência como acidez titulável.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-06",
+          "tipo": "cloze",
+          "subtopico": "Tampão proteico e hemoglobina",
+          "frente": "Os tampões mais abundantes do organismo são as {{c1::proteínas intracelulares}} (60–70% do tamponamento químico total) e a {{c2::hemoglobina}} nas hemácias, cujos resíduos de histidina possuem pK próximo ao pH fisiológico.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> A desoxi-hemoglobina é um ácido mais fraco (melhor tampão de H⁺) que a oxi-hemoglobina, facilitando o transporte de CO₂ dos tecidos aos pulmões (efeito Haldane).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-07",
+          "tipo": "basico",
+          "subtopico": "Regulação respiratória do pH",
+          "frente": "Como alterações da ventilação alveolar modificam o pH arterial, e qual a eficiência da compensação respiratória frente a um distúrbio metabólico?",
+          "verso": "<ul><li><b>Hipoventilação:</b> ↑ PCO₂ → ↓ pH (acidose respiratória).</li><li><b>Hiperventilação:</b> ↓ PCO₂ → ↑ pH (alcalose respiratória).</li><li><b>Eficiência:</b> corrige 50–75% do desvio metabólico (ganho de feedback de 1 a 3), sem normalizar totalmente o pH.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Dobrar a ventilação alveolar eleva o pH em ≈ 0,23 unidade; reduzi-la a 1/4 reduz o pH em ≈ 0,4 unidade.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-08",
+          "tipo": "cloze",
+          "subtopico": "3 mecanismos renais ácido-básicos",
+          "frente": "Os rins regulam o pH por 3 mecanismos: 1) secreção de H⁺ para {{c1::reabsorver quase 100% do HCO₃⁻ filtrado}}, 2) excreção de H⁺ ligado a tampões urinários como {{c2::acidez titulável e NH₄⁺}} (gerando novo HCO₃⁻) e 3) secreção de HCO₃⁻ na alcalose.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Diariamente os rins filtram ≈ 4320 mEq de HCO₃⁻ e precisam excretar ≈ 80 mEq de ácidos fixos não voláteis (ácido sulfúrico e fosfórico do metabolismo proteico).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-09",
+          "tipo": "cloze",
+          "subtopico": "Reabsorção de HCO₃⁻ no túbulo proximal",
+          "frente": "No túbulo proximal (~85% do HCO₃⁻ filtrado), o H⁺ secretado pelo trocador {{c1::NHE3}} combina-se com o HCO₃⁻ luminal formando H₂CO₃ → CO₂ + H₂O (catalisado pela {{c2::anidrase carbônica}} luminal); o CO₂ difunde para a célula e regenera HCO₃⁻ para o sangue.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Na reabsorção de HCO₃⁻ filtrado, o H⁺ secretado retorna à célula sob forma de H₂O/CO₂ — logo, não há excreção líquida de ácido nem ganho de \"novo\" HCO₃⁻.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-10",
+          "tipo": "basico",
+          "subtopico": "Acidez titulável e geração de novo HCO₃⁻",
+          "frente": "Como a ligação do H⁺ secretado ao tampão fosfato (HPO₄²⁻) na luz tubular gera um <b>novo HCO₃⁻</b> para o sangue?",
+          "verso": "Após reabsorver todo o HCO₃⁻ filtrado, o H⁺ secretado une-se ao HPO₄²⁻ luminal formando <b>H₂PO₄⁻ (excretado na urina)</b>; para cada H⁺ eliminado nessa forma, <b>1 novo HCO₃⁻</b> gerado intracelularmente é devolvido ao sangue.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Esse processo repõe o HCO₃⁻ consumido no tamponamento de ácidos fixos no LEC; na acidose normal, responde por ≈ 30–40 mEq/dia de ácido excretado.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-11",
+          "tipo": "cloze",
+          "subtopico": "Amoniogênese no túbulo proximal",
+          "frente": "Na amoniogênese do túbulo proximal, o metabolismo de 1 molécula de {{c1::glutamina}} produz 2 íons {{c2::NH₄⁺}} (secretados no lúmen via trocador Na⁺/NH₄⁺) e 2 novos íons HCO₃⁻ (reabsorvidos para o sangue).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Parte do NH₄⁺ é reabsorvida na alça de Henle (via NKCC2) para a medula e secretada no ducto coletor como NH₃ + H⁺ → NH₄⁺ (aprisionamento por difusão).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-12",
+          "tipo": "basico",
+          "subtopico": "Adaptação renal na acidose metabólica crônica",
+          "frente": "Por que a <b>amoniogênese (excreção de NH₄⁺)</b> — e não a acidez titulável — é o principal mecanismo adaptativo renal na acidose metabólica crônica?",
+          "verso": "Porque a excreção de acidez titulável é limitada pela oferta de fosfato filtrado, enquanto a acidose crônica estimula intensamente o metabolismo da glutamina no TP, elevando a excreção de NH₄⁺ em até <b>5–10 vezes</b> (até ~500 mEq/dia).",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Na doença renal crônica, a perda de massa nefrônica reduz a amoniogênese, sendo a principal causa da acidose metabólica urêmica.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-13",
+          "tipo": "cloze",
+          "subtopico": "Células intercaladas α e β no equilíbrio ácido-básico",
+          "frente": "No túbulo coletor, as células intercaladas {{c1::tipo α}} respondem à acidose secretando H⁺ via bomba {{c2::H⁺-ATPase}} apical (transporte ativo primário), enquanto as células tipo β respondem à alcalose secretando HCO₃⁻ no lúmen.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> A aldosterona estimula diretamente a H⁺-ATPase das células intercaladas α, explicando por que o hiperaldosteronismo cursa com alcalose metabólica.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-14",
+          "tipo": "basico",
+          "subtopico": "pH urinário mínimo e tampões urinários",
+          "frente": "Qual é o pH urinário mínimo atingido pelos rins humanos e por que os tampões urinários (fosfato e NH₃) são indispensáveis para excretar a carga ácida diária?",
+          "verso": "O pH urinário mínimo é <b>≈ 4,5</b> (limite de gradiente da H⁺-ATPase das células α, ~900:1). Sem fosfato e NH₃ captando H⁺ livre, apenas fração mínima de ácido (<0,1 mEq/L) seria excretada antes de travar a bomba.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Na acidose tubular renal distal (tipo 1), há defeito na H⁺-ATPase das células intercaladas α, impedindo a acidificação urinária (pH urinário permanece &gt; 5,5 apesar da acidemia).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-15",
+          "tipo": "basico",
+          "subtopico": "Os 4 distúrbios ácido-básicos primários",
+          "frente": "Nos 4 distúrbios ácido-básicos primários simples, qual é a alteração primária e em que direção ocorre a resposta compensatória esperada?",
+          "verso": "<ul><li><b>Acidose/Alcalose metabólica:</b> ↓/↑ HCO₃⁻ primário → pulmões ↓/↑ PCO₂.</li><li><b>Acidose/Alcalose respiratória:</b> ↑/↓ PCO₂ primária → rins ↑/↓ HCO₃⁻.</li></ul>A compensação move ambos no <b>mesmo sentido</b> e raramente normaliza por completo o pH.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Se HCO₃⁻ e PCO₂ se movem em direções opostas (ou a compensação foge da faixa esperada), há distúrbio ácido-básico misto.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-16",
+          "tipo": "cloze",
+          "subtopico": "Fórmula de Winter (acidose metabólica)",
+          "frente": "Na acidose metabólica, a compensação respiratória esperada é calculada pela fórmula de Winter: {{c1::PCO₂ esperada = (1,5 × [HCO₃⁻]) + 8 ± 2 mmHg}} (equivalente a ↓ PCO₂ de ≈ {{c2::1,2 mmHg}} para cada ↓ 1 mEq/L de HCO₃⁻).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Se a PCO₂ medida estiver acima da esperada, há acidose respiratória associada (fadiga/hipoventilação); se abaixo, há alcalose respiratória associada (ex.: intoxicação por salicilato).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-17",
+          "tipo": "basico",
+          "subtopico": "Acidose respiratória aguda vs. crônica",
+          "frente": "Qual é o aumento compensatório esperado de <b>[HCO₃⁻]</b> para cada elevação de 10 mmHg na PCO₂ na acidose respiratória <b>aguda</b> versus <b>crônica</b>?",
+          "verso": "<ul><li><b>Aguda:</b> ↑ <b>1 mEq/L</b> de HCO₃⁻ (apenas tamponamento químico intracelular/hemoglobina).</li><li><b>Crônica (&gt;3–5 dias):</b> ↑ <b>3,5–4 mEq/L</b> de HCO₃⁻ (ativação renal da secreção de H⁺ e amoniogênese).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Causas clássicas incluem depressão do centro respiratório (opioides) na forma aguda e DPOC avançada na forma crônica.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-18",
+          "tipo": "basico",
+          "subtopico": "Alcalose respiratória aguda vs. crônica",
+          "frente": "Qual é a redução compensatória esperada de <b>[HCO₃⁻]</b> para cada queda de 10 mmHg na PCO₂ na alcalose respiratória <b>aguda</b> versus <b>crônica</b>?",
+          "verso": "<ul><li><b>Aguda:</b> ↓ <b>2 mEq/L</b> de HCO₃⁻ (tamponamento químico rápido).</li><li><b>Crônica:</b> ↓ <b>4–5 mEq/L</b> de HCO₃⁻ (↓ reabsorção proximal de HCO₃⁻ e ↑ secreção pelas células intercaladas β).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Ocorre por hiperventilação (ansiedade, hipoxemia em grandes altitudes, sepse, gravidez); a alcalose respiratória crônica é o único distúrbio que pode aproximar muito o pH da faixa normal.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-19",
+          "tipo": "basico",
+          "subtopico": "Compensação respiratória na alcalose metabólica",
+          "frente": "Qual é a resposta respiratória esperada na <b>alcalose metabólica</b> e por que ela é fisiologicamente limitada?",
+          "verso": "Há <b>hipoventilação</b> com ↑ PCO₂ de ≈ <b>0,7 mmHg</b> para cada ↑ 1 mEq/L de HCO₃⁻. É limitada porque a queda da PaO₂ (hipoxemia) estimula os quimiorreceptores periféricos e impede hipoventilação excessiva.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Por essa limitação, a PCO₂ compensatória na alcalose metabólica pura raramente ultrapassa 55–60 mmHg.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-20",
+          "tipo": "basico",
+          "subtopico": "Geração e manutenção da alcalose metabólica",
+          "frente": "Por que vômitos persistentes e uso de diuréticos de alça/tiazídicos não apenas geram, mas também <b>mantêm</b> a alcalose metabólica?",
+          "verso": "A perda de HCl (vômitos) ou H⁺ (diuréticos) gera alcalose; a <b>contração de volume</b> (↑ Ang II/aldosterona), a <b>hipocloremia</b> e a <b>hipocalemia</b> estimulam a reabsorção proximal de HCO₃⁻ e a secreção distal de H⁺, impedindo os rins de excretar o excesso de base.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Por isso, essas alcaloses são \"cloro-responsivas\": a reposição de NaCl e KCl corrige a volemia, suprime o SRAA e permite a excreção renal do HCO₃⁻ excedente.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-21",
+          "tipo": "cloze",
+          "subtopico": "Ânion gap plasmático",
+          "frente": "O ânion gap (AG) plasmático é calculado por {{c1::AG = [Na⁺] − ([Cl⁻] + [HCO₃⁻])}}, com valor normal de {{c2::8 a 16 mEq/L}} (média ≈ 12 mEq/L), refletindo os ânions não mensurados do plasma (sobretudo albumina).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Na hipoalbuminemia, o AG basal cai (~2,5 mEq/L para cada redução de 1 g/dL de albumina abaixo de 4 g/dL), devendo ser corrigido para não mascarar uma acidose com AG elevado.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-22",
+          "tipo": "cloze",
+          "subtopico": "Acidose metabólica com ânion gap elevado",
+          "frente": "Na acidose metabólica com {{c1::ânion gap elevado (normoclorêmica)}}, ocorre acúmulo de ácidos fixos não-clorídricos — como na {{c2::cetoacidose diabética, acidose láctica, uremia ou intoxicação por salicilatos/metanol/etilenoglicol}} — cujos ânions substituem o HCO₃⁻ consumido.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Como o ânion do ácido acumulado (lactato, β-hidroxibutirato, fosfatos/sulfatos) não é mensurado no cálculo padrão, o [Cl⁻] permanece normal e o AG sobe proporcionalmente à queda do HCO₃⁻.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        },
+        {
+          "id": "G14-C31-23",
+          "tipo": "basico",
+          "subtopico": "Acidose metabólica hiperclorêmica (AG normal)",
+          "frente": "Por que a <b>diarreia grave</b> e a <b>acidose tubular renal (ATR)</b> causam acidose metabólica com <b>ânion gap normal (hiperclorêmica)</b>?",
+          "verso": "Porque ocorre <b>perda direta de HCO₃⁻</b> (nas fezes ou na urina) sem acúmulo de ânions não mensurados; para preservar a eletroneutralidade, o organismo retém <b>Cl⁻</b> na mesma proporção em que perde HCO₃⁻.",
+          "extra": "<b>Guyton 14ª ed., Cap. 31:</b> Como a soma ([Cl⁻] + [HCO₃⁻]) permanece constante, o ânion gap não se eleva (outra causa clássica é o uso de acetazolamida).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap31"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "bloco": "renal_1",
+  "area": "Renal e Líquidos Corporais",
+  "deck": "Fisiologia::Renal e Líquidos Corporais",
+  "capitulos": [
+    {
+      "numero": 25,
+      "titulo": "Regulação dos Compartimentos de Líquidos Corporais: Extracelular e Intracelular; Edema",
+      "cards": [
+        {
+          "id": "G14-C25-01",
+          "tipo": "cloze",
+          "subtopico": "Água Corporal Total",
+          "frente": "No adulto jovem (homem de 70 kg), a <b>água corporal total (ACT)</b> corresponde a ≈ 60% do peso corporal (~42 L), distribuída em {{c1::40% no líquido intracelular (LIC, ~28 L)}} e {{c2::20% no líquido extracelular (LEC, ~14 L)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> A fração de ACT é menor em mulheres (~50%), idosos e obesos devido à maior proporção de tecido adiposo (baixo teor de água).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-02",
+          "tipo": "cloze",
+          "subtopico": "Subcompartimentos do LEC e Sangue",
+          "frente": "O LEC (20% do peso corporal) divide-se em {{c1::15% de líquido intersticial (~11 L)}} e {{c2::5% de plasma (~3 L)}}; já o volume sanguíneo total equivale a ≈ 7% do peso corporal (~5 L).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> O plasma equivale a cerca de 1/4 do LEC e o interstício a 3/4. O sangue (~5 L) soma ~3 L de plasma (LEC) e ~2 L de eritrócitos (LIC), com hematócrito normal ≈ 40%.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-03",
+          "tipo": "cloze",
+          "subtopico": "Composição Iônica LEC vs. LIC",
+          "frente": "Na composição eletrolítica dos compartimentos, predominam no <b>LEC</b> os íons {{c1::Na⁺, Cl⁻ e HCO₃⁻}}, enquanto no <b>LIC</b> predominam {{c2::K⁺, Mg²⁺, fosfatos e proteínas}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Valores típicos: LEC [Na⁺] ≈ 142 mEq/L e [K⁺] ≈ 4,2 mEq/L; LIC [K⁺] ≈ 140 mEq/L e [Na⁺] ≈ 10–14 mEq/L. O gradiente é mantido pela bomba Na⁺/K⁺-ATPase.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-04",
+          "tipo": "cloze",
+          "subtopico": "Diluição de Indicadores",
+          "frente": "Pelo princípio da diluição de indicadores (V = massa / concentração), mede-se a <b>ACT</b> com {{c1::água marcada (³H₂O ou D₂O) ou antipirina}} e o <b>LEC</b> com {{c2::inulina, manitol ou ¹²⁵I-iotalamato}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> O indicador deve distribuir-se uniformemente apenas no compartimento-alvo, sem ser metabolizado ou excretado rapidamente (ou descontando-se a perda urinária).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-05",
+          "tipo": "basico",
+          "subtopico": "Cálculo de Plasma, LIC e Interstício",
+          "frente": "Quais indicadores medem diretamente o <b>volume plasmático</b> e como são calculados indiretamente o <b>LIC</b> e o <b>líquido intersticial</b>?",
+          "verso": "<b>Volume plasmático:</b> azul de Evans (T-1824) ou albumina marcada com ¹²⁵I (permanecem no espaço intravascular).<br><b>LIC:</b> ACT − LEC.<br><b>Líquido intersticial:</b> LEC − Volume plasmático.",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> O volume sanguíneo total também pode ser calculado por V<sub>sangue</sub> = V<sub>plasma</sub> / (1 − Hematócrito) ou diretamente com eritrócitos marcados com ⁵¹Cr.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-06",
+          "tipo": "cloze",
+          "subtopico": "Osmolaridade Plasmática",
+          "frente": "A osmolaridade plasmática normal situa-se em {{c1::≈ 282–300 mOsm/L}} (corrigida ≈ 282 mOsm/L), sendo cerca de 80% determinada por {{c2::Na⁺ e Cl⁻}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> A diferença entre ~300 mOsm/L (soma bruta) e ~282 mOsm/L decorre das atrações eletrostáticas entre íons. Fórmula clínica: Osm ≈ 2 × [Na⁺] + Glicose/18 + Ureia/6.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-07",
+          "tipo": "basico",
+          "subtopico": "Osmolaridade vs. Tonicidade",
+          "frente": "Por que a <b>ureia</b> eleva a osmolaridade plasmática total, mas não altera a <b>tonicidade (osmolaridade efetiva)</b>, diferentemente de Na⁺ e glicose?",
+          "verso": "A ureia é um <b>soluto permeável</b> que atravessa livremente a membrana celular, igualando-se entre LEC e LIC sem gerar fluxo líquido de água.<br>Já Na⁺ e glicose (na falta de insulina) são <b>solutos impermeáveis (osmóis efetivos)</b> que retêm água no LEC e desidratam as células.",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Por isso, na uremia há hiperosmolaridade sem desidratação celular, ao passo que na cetoacidose/estado hiperosmolar hiperglicêmico a glicose causa hipertonicidade e hiponatremia dilucional.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-08",
+          "tipo": "basico",
+          "subtopico": "Darrow-Yannet — Solução Isotônica",
+          "frente": "No diagrama de <b>Darrow-Yannet</b>, quais são os efeitos da infusão de solução <b>isotônica</b> (NaCl 0,9%) sobre o volume e a osmolaridade do LEC e do LIC?",
+          "verso": "<b>LEC:</b> ↑ volume; osmolaridade inalterada.<br><b>LIC:</b> volume e osmolaridade inalterados (não há gradiente osmótico transcelular).",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Trata-se de expansão isosmótica restrita ao LEC, motivo pelo qual cristaloides isotônicos são usados na reposição volêmica intravascular e intersticial.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-09",
+          "tipo": "basico",
+          "subtopico": "Darrow-Yannet — Solução Hipertônica",
+          "frente": "No diagrama de <b>Darrow-Yannet</b>, quais são os efeitos da infusão de solução <b>hipertônica</b> (ex.: NaCl 3%) sobre o volume e a osmolaridade do LEC e do LIC?",
+          "verso": "<b>Osmolaridade:</b> ↑ igualmente no LEC e no LIC após equilíbrio.<br><b>Volume:</b> ↑↑ no LEC e ↓ no LIC (saída osmótica de água do LIC para o LEC).",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> A expansão do LEC supera o volume infundido porque a hipertonicidade extrai água das células — base fisiológica do uso de salina hipertônica no edema cerebral.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-10",
+          "tipo": "basico",
+          "subtopico": "Darrow-Yannet — Solução Hipotônica",
+          "frente": "No diagrama de <b>Darrow-Yannet</b>, quais são os efeitos da infusão de solução <b>hipotônica</b> (ex.: água livre ou NaCl 0,45%) sobre o volume e a osmolaridade do LEC e do LIC?",
+          "verso": "<b>Osmolaridade:</b> ↓ igualmente no LEC e no LIC.<br><b>Volume:</b> ↑ no LEC e ↑ no LIC (entrada osmótica de água do LEC para o interior das células).",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Como o LIC representa 2/3 da ACT, a maior parte da água livre adicionada desloca-se para dentro das células, expandindo mais o LIC do que o LEC.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-11",
+          "tipo": "cloze",
+          "subtopico": "Darrow-Yannet — Contrações Isosmótica e Hiperosmótica",
+          "frente": "Diarreia ou hemorragia provocam {{c1::contração isosmótica (↓ LEC, LIC e osmolaridade normais)}}, enquanto sudorese excessiva ou diabetes insipidus provocam {{c2::contração hiperosmótica (↓ LEC, ↓ LIC e ↑ osmolaridade)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Na perda de líquido hipotônico ou água livre (hipernatremia), a hiperosmolaridade do LEC desidrata as células — no SNC, a retração neuronal abrupta eleva o risco de hemorragia intracraniana.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-12",
+          "tipo": "cloze",
+          "subtopico": "Darrow-Yannet — Insuficiência Adrenal vs. SIADH",
+          "frente": "A insuficiência adrenal (deficiência de aldosterona com perda renal de Na⁺) causa {{c1::contração hiposmótica (↓ LEC, ↑ LIC, ↓ osmolaridade)}}, enquanto a SIADH (excesso de ADH) causa {{c2::expansão hiposmótica (↑ LEC, ↑ LIC, ↓ osmolaridade)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Ambas cursam com hiponatremia e edema celular (↑ LIC), mas diferem no estado volêmico do LEC: hipovolemia na doença de Addison vs. euvolemia/leve hipervolemia na SIADH.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-13",
+          "tipo": "basico",
+          "subtopico": "Hiponatremia Aguda e Edema Cerebral",
+          "frente": "Por que a <b>hiponatremia aguda</b> grave (&lt;115–120 mEq/L) desencadeia sintomas neurológicos graves, convulsões e risco de herniação cerebral?",
+          "verso": "A queda rápida da osmolaridade do LEC cria gradiente osmótico que desloca água para dentro dos neurônios e astrócitos.<br>Como a caixa craniana é rígida, o edema celular eleva rapidamente a pressão intracraniana antes de ocorrer adaptação osmótica.",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Um aumento de apenas ~10% no volume encefálico já pode causar herniação pelo forame magno. Na hipernatremia crônica corrigida rápido demais, ocorre o mesmo risco de edema cerebral.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-14",
+          "tipo": "cloze",
+          "subtopico": "Correção Rápida da Hiponatremia Crônica",
+          "frente": "Na hiponatremia crônica, o cérebro adapta-se eliminando eletrólitos e osmóis orgânicos; corrigir o Na⁺ plasmático rápido demais provoca {{c1::desidratação osmótica dos oligodendrócitos/neurônios}}, com risco de {{c2::mielinólise pontina central (síndrome de desmielinização osmótica)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Por essa adaptação osmótica lenta, a correção da hiponatremia crônica deve ser gradual (em geral ≤ 8–10 mEq/L em 24 h) para evitar desmielinização irreversível.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-15",
+          "tipo": "basico",
+          "subtopico": "Edema Intracelular",
+          "frente": "Quais são os <b>3 principais mecanismos</b> fisiopatológicos do <b>edema intracelular</b>?",
+          "verso": "<ul><li><b>Hiponatremia</b> (redução da osmolaridade do LEC com entrada osmótica de água).</li><li><b>Depressão metabólica</b> (ex.: isquemia/hipóxia) reduzindo a atividade da bomba Na⁺/K⁺-ATPase → acúmulo intracelular de Na⁺ e água.</li><li><b>Inflamação tecidual</b>, que aumenta diretamente a permeabilidade da membrana celular ao Na⁺.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Sem energia (ATP) para bombear Na⁺ para fora, o Na⁺ acumula-se no citoplasma e atrai água por osmose, causando tumefação celular precoce na isquemia.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-16",
+          "tipo": "cloze",
+          "subtopico": "Edema Extracelular",
+          "frente": "O <b>edema extracelular</b> resulta do acúmulo de líquido no espaço intersticial por {{c1::↑ filtração capilar (↑ P<sub>c</sub>, ↓ π<sub>p</sub> ou ↑ K<sub>f</sub>)}} ou por {{c2::falha da drenagem linfática (linfedema)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Exemplos clássicos: insuficiência cardíaca/obstrução venosa (↑ P<sub>c</sub>), síndrome nefrótica/cirrose (↓ π<sub>p</sub>), sepse/queimaduras (↑ K<sub>f</sub>) e filariose ou esvaziamento axilar (bloqueio linfático).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        },
+        {
+          "id": "G14-C25-17",
+          "tipo": "basico",
+          "subtopico": "Fatores de Segurança contra Edema",
+          "frente": "Quais são os <b>3 mecanismos</b> que compõem o fator de segurança total (≈ 17 mmHg) contra o desenvolvimento de <b>edema extracelular</b>?",
+          "verso": "<ul><li><b>Baixa complacência intersticial</b> na faixa de pressão negativa (≈ 3 mmHg).</li><li><b>Aumento do fluxo linfático</b> em 10 a 50 vezes (≈ 7 mmHg).</li><li><b>Lavagem (washdown) de proteínas intersticiais</b>, diminuindo π<sub>i</sub> (≈ 7 mmHg).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 25:</b> Somente quando a pressão hidrostática intersticial torna-se positiva (&gt;0 mmHg) a complacência tecidual aumenta abruptamente, permitindo acúmulo maciço de líquido livre (edema com cacifo).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap25"]
+        }
+      ]
+    },
+    {
+      "numero": 27,
+      "titulo": "Filtração Glomerular, Fluxo Sanguíneo Renal e seu Controle",
+      "cards": [
+        {
+          "id": "G14-C27-01",
+          "tipo": "cloze",
+          "subtopico": "TFG e Fluxo Sanguíneo Renal",
+          "frente": "Em adultos saudáveis, a <b>taxa de filtração glomerular (TFG)</b> média é de {{c1::≈ 125 mL/min (180 L/dia)}} e o <b>fluxo sanguíneo renal (FSR)</b> é de {{c2::≈ 1100 mL/min (~22% do débito cardíaco)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Embora os rins representem apenas ~0,4% do peso corporal, recebem fluxo sanguíneo altíssimo (~98% no córtex) para sustentar a elevada taxa de filtração glomerular.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-02",
+          "tipo": "cloze",
+          "subtopico": "Fração de Filtração",
+          "frente": "A <b>fração de filtração (FF)</b> corresponde à razão {{c1::FF = TFG / FPR}} (fluxo plasmático renal ≈ 625 mL/min), com valor fisiológico normal de {{c2::≈ 20% (0,20)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Cerca de 20% do plasma que entra nos capilares glomerulares é filtrado para a cápsula de Bowman; alterações na FF alteram diretamente a π<sub>c</sub> dos capilares peritubulares e a reabsorção proximal.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-03",
+          "tipo": "cloze",
+          "subtopico": "Barreira de Filtração Glomerular",
+          "frente": "A barreira de filtração glomerular possui 3 camadas: (1) {{c1::endotélio capilar fenestrado}}, (2) membrana basal rica em {{c2::colágeno e proteoglicanos de carga negativa}} e (3) podócitos com pedicelos e fendas de filtração.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Apesar das 3 camadas, a membrana glomerular filtra centenas de vezes mais água e solutos do que capilares sistêmicos comuns, impedindo quase totalmente a passagem de proteínas plasmáticas.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-04",
+          "tipo": "basico",
+          "subtopico": "Seletividade à Albumina",
+          "frente": "Por que a <b>albumina</b> (diâmetro ≈ 6 nm) praticamente não é filtrada no glomérulo, embora seja menor que os poros das fenestrações (≈ 8 nm)?",
+          "verso": "Porque a albumina possui <b>carga negativa</b> e sofre forte <b>repulsão eletrostática</b> pelos proteoglicanos aniônicos da membrana basal e das demais camadas da barreira glomerular.",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Na nefropatia por lesão mínima, a perda das cargas negativas da membrana basal permite albuminúria maciça (proteinúria seletiva) mesmo sem grandes lesões estruturais visíveis à microscopia óptica.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-05",
+          "tipo": "cloze",
+          "subtopico": "Equação de Starling Glomerular",
+          "frente": "A equação de Starling para a filtração glomerular é {{c1::TFG = K<sub>f</sub> × (P<sub>G</sub> − P<sub>B</sub> − π<sub>G</sub>)}}, na qual K<sub>f</sub> representa o {{c2::coeficiente de filtração glomerular}} (permeabilidade hidráulica × área capilar, ≈ 12,5 mL/min/mmHg).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> A pressão coloidosmótica na cápsula de Bowman (π<sub>B</sub>) é considerada ≈ 0 mmHg em condições normais. Doenças crônicas como hipertensão e diabetes reduzem o K<sub>f</sub> por espessamento da membrana basal e perda de área capilar.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-06",
+          "tipo": "cloze",
+          "subtopico": "Pressões Glomerulares Normais",
+          "frente": "Nos capilares glomerulares, os valores médios das forças de Starling são P<sub>G</sub> ≈ {{c1::60 mmHg}}, P<sub>B</sub> ≈ 18 mmHg e π<sub>G</sub> ≈ 32 mmHg, gerando uma pressão efetiva de filtração (P<sub>ef</sub>) de {{c2::≈ 10 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Ao longo do capilar glomerular, a saída de filtrado livre de proteínas eleva π<sub>G</sub> de ≈ 28 mmHg (extremidade aferente) para ≈ 36 mmHg (extremidade eferente), com média de ≈ 32 mmHg.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-07",
+          "tipo": "basico",
+          "subtopico": "Alterações em PB e πG",
+          "frente": "Qual o efeito sobre a <b>TFG</b> causado por: (1) obstrução ureteral por cálculo renal e (2) redução da concentração plasmática de proteínas (hipoalbuminemia)?",
+          "verso": "<ul><li><b>Obstrução ureteral:</b> ↑ P<sub>B</sub> (pressão hidrostática na cápsula de Bowman) → ↓ P<sub>ef</sub> → <b>↓ TFG</b>.</li><li><b>Hipoalbuminemia:</b> ↓ π<sub>G</sub> → ↑ P<sub>ef</sub> → <b>↑ TFG</b>.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> A obstrução urinária prolongada causa hidronefrose e pode levar à perda irreversível de néfrons. Já o aumento da fração de filtração eleva π<sub>G</sub> ao longo do capilar, tendendo a limitar a TFG.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-08",
+          "tipo": "basico",
+          "subtopico": "Arteríola Aferente (Constrição vs. Dilatação)",
+          "frente": "Como a <b>constrição</b> e a <b>dilatação</b> isoladas da <b>arteríola aferente</b> modificam o FSR, a P<sub>G</sub>, a TFG e a FF?",
+          "verso": "<b>Constrição aferente:</b> ↓ FSR, ↓ P<sub>G</sub>, ↓ TFG (FF praticamente inalterada).<br><b>Dilatação aferente:</b> ↑ FSR, ↑ P<sub>G</sub>, ↑ TFG (FF praticamente inalterada).",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Na arteríola aferente, FSR e TFG variam na mesma direção e em proporção semelhante, mantendo a fração de filtração (TFG/FPR) relativamente estável.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-09",
+          "tipo": "basico",
+          "subtopico": "Efeito Bifásico da Constrição Eferente",
+          "frente": "Explique o <b>efeito bifásico</b> da constrição da <b>arteríola eferente</b> (moderada vs. grave) sobre FSR, P<sub>G</sub>, TFG e FF.",
+          "verso": "<b>Constrição eferente moderada:</b> ↓ FSR, ↑ P<sub>G</sub> → <b>↑ TFG</b> e ↑↑ FF.<br><b>Constrição eferente grave (&gt;3×):</b> ↓↓ FSR aumenta muito a concentração proteica no glomérulo → ↑↑ π<sub>G</sub> supera o ↑ P<sub>G</sub> → <b>↓ TFG</b> (com FF ainda ↑).",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Esse efeito bifásico explica por que níveis fisiológicos de Ang II preservam a TFG durante hipoperfusão, enquanto vasoconstrição eferente extrema passa a reduzir a TFG.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-10",
+          "tipo": "cloze",
+          "subtopico": "Dilatação da Arteríola Eferente",
+          "frente": "A <b>dilatação isolada da arteríola eferente</b> (como ocorre com IECA ou BRA) promove {{c1::↑ FSR e ↓ P<sub>G</sub>}}, levando a {{c2::↓ TFG e ↓ fração de filtração (FF)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Ao reduzir a resistência pós-glomerular, o sangue escoa mais facilmente do capilar glomerular, baixando a pressão hidrostática intraglomerular (P<sub>G</sub>).",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-11",
+          "tipo": "basico",
+          "subtopico": "Farmacologia — AINEs e Prostaglandinas",
+          "frente": "Qual o mecanismo fisiopatológico da queda da TFG induzida por <b>AINEs</b> em pacientes hipovolêmicos ou com insuficiência cardíaca?",
+          "verso": "Na hipoperfusão renal, prostaglandinas (PGE₂ e PGI₂) dilatam a <b>arteríola aferente</b> para amortecer a vasoconstrição simpática e por Ang II.<br>Os AINEs inibem a síntese de prostaglandinas → vasoconstrição aferente sem oposição → <b>↓↓ FSR e ↓↓ TFG</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Em indivíduos saudáveis e euvolêmicos, AINEs têm pouco impacto basal sobre a TFG, mas tornam-se altamente nefrotóxicos quando a perfusão renal depende da vasodilatação aferente mediada por PGE₂/PGI₂.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-12",
+          "tipo": "basico",
+          "subtopico": "Farmacologia — IECA/BRA",
+          "frente": "Por que <b>IECA/BRA</b> são nefroprotetores na <b>nefropatia diabética</b>, mas podem causar lesão renal aguda na <b>estenose bilateral de artéria renal</b>?",
+          "verso": "Ambos bloqueiam a Ang II e dilatam a <b>arteríola eferente</b>, reduzindo P<sub>G</sub>:<br><ul><li><b>Nefropatia diabética:</b> reduz a hiperfiltração e a hipertensão intraglomerular, diminuindo proteinúria e glomeruloesclerose.</li><li><b>Estenose bilateral:</b> a TFG depende da constrição eferente por Ang II; sua dilatação derruba abruptamente P<sub>G</sub> e TFG.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> O mesmo risco agudo ocorre na estenose da artéria renal de um rim único funcionante; uma leve elevação inicial de creatinina (&lt;30%) sem estenose bilateral reflete apenas a redução hemodinâmica esperada de P<sub>G</sub>.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-13",
+          "tipo": "cloze",
+          "subtopico": "Controle Simpático e Hormonal Vasoconstritor",
+          "frente": "A <b>noradrenalina</b> (via α₁) e a <b>endotelina</b> contraem arteríolas {{c1::aferentes e eferentes (↓ FSR e ↓ TFG)}}, enquanto a <b>angiotensina II</b> contrai preferencialmente a arteríola {{c2::eferente}}, preservando a TFG na hipoperfusão.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> A ativação simpática intensa (ex.: hemorragia grave) reduz drasticamente FSR e TFG. A arteríola aferente é protegida da ação constritora da Ang II pela liberação local de NO e prostaglandinas.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-14",
+          "tipo": "cloze",
+          "subtopico": "Autacóides Vasodilatadores Renais",
+          "frente": "O {{c1::óxido nítrico (NO)}} derivado do endotélio e as prostaglandinas {{c2::PGE₂ e PGI₂}} promovem vasodilatação renal (sobretudo aferente), mantendo o FSR basal e protegendo o glomérulo contra vasoconstrição excessiva.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> A inibição da síntese de NO eleva a resistência vascular renal, reduz a excreção de sódio e eleva a pressão arterial; a bradicinina também atua como vasodilatador renal estimulando NO e prostaglandinas.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-15",
+          "tipo": "cloze",
+          "subtopico": "Autorregulação Renal — Faixa de PAM",
+          "frente": "A <b>autorregulação renal</b> mantém o FSR e a TFG relativamente estáveis para variações da pressão arterial média (PAM) entre {{c1::≈ 80 e 170 mmHg}}, evitando flutuações extremas na excreção urinária de {{c2::água e sódio}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Sem autorregulação, um aumento de 25% na PAM elevaria a TFG em ~45 L/dia, podendo depletar rapidamente o volume extracelular se a reabsorção tubular não acompanhasse.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-16",
+          "tipo": "cloze",
+          "subtopico": "Mecanismo Miogênico",
+          "frente": "No <b>mecanismo miogênico</b> da autorregulação renal, a elevação da PAM estira a parede da {{c1::arteríola aferente}}, abrindo canais de Ca²⁺ mecanossensíveis e gerando {{c2::vasoconstrição reflexa}} que estabiliza FSR e P<sub>G</sub>.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> Esse mecanismo intrínseco da musculatura lisa vascular age em segundos e protege os capilares glomerulares contra lesão por hiperpressão durante picos transitórios da pressão arterial.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        },
+        {
+          "id": "G14-C27-17",
+          "tipo": "basico",
+          "subtopico": "Feedback Tubuloglomerular",
+          "frente": "Como o <b>feedback tubuloglomerular</b> (via mácula densa) atua para restaurar a TFG quando ocorre <b>redução</b> da oferta de NaCl no túbulo distal inicial?",
+          "verso": "A mácula densa detecta ↓ NaCl e dispara 2 respostas coordenadas:<br><ul><li><b>↓ liberação de adenosina (e ATP)</b> → vasodilatação da <b>arteríola aferente</b> (↑ P<sub>G</sub>).</li><li><b>↑ liberação de renina</b> pelas células justaglomerulares → ↑ Ang II → vasoconstrição da <b>arteríola eferente</b> (↑ P<sub>G</sub>).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 27:</b> No sentido oposto (↑ NaCl na mácula densa por ↑ TFG), ocorre ↑ adenosina contraindo a arteríola aferente e ↓ renina/Ang II dilatando a eferente, reduzindo P<sub>G</sub> e normalizando a TFG.",
+          "tags": ["fisiologia", "guyton", "P0", "renal", "guyton::cap27"]
+        }
+      ]
+    }
+  ]
+}

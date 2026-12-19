@@ -1,0 +1,1908 @@
+--- [Pág. 1253] ---
+A regulação do equilíbrio do íon hidrogênio (H+) assemelha-se, em alguns
+aspectos, à regulação de outros íons do organismo. Por exemplo, é preciso
+que haja equilíbrio entre a ingestão ou produção de H+ e sua remoção
+resultante do organismo a fim de se atingir a homeostase. Ademais, como
+ocorre com outros íons, os rins exercem um papel-chave na regulação da
+eliminação de H+ do organismo. Todavia, o controle preciso da
+concentração de H+ no líquido extracelular envolve muito mais do que sua
+simples eliminação pelos rins. Múltiplos mecanismos de tamponamento de
+ácidos e bases envolvendo o sangue, células e pulmões também são
+essenciais à manutenção de concentrações normais de H+ nos líquidos extra
+e intracelular.
+Neste capítulo, consideraremos os mecanismos que regulam a
+concentração de H+, com ênfase especial na secreção renal de H+ e na
+reabsorção, produção e excreção de íons bicarbonato (HCO3
+–), um dos
+principais componentes dos sistemas de controle acidobásico dos líquidos
+corporais.
+A CONCENTRAÇÃO DO ÍON HIDROGÊNIO É REGULADA
+COM PRECISÃO
+
+--- [Pág. 1254] ---
+A regulação precisa do íon H+ é essencial porque as atividades de quase
+todos os sistemas enzimáticos do organismo são influenciadas por sua
+concentração. Portanto, alterações na concentração de H+ alteram
+praticamente todas as funções celulares.
+Comparado a outros íons, a concentração de H+ nos líquidos corporais
+normalmente é mantida em nível baixo. Por exemplo, a concentração de
+sódio do líquido extracelular (142 mEq/ℓ) equivale a cerca de 3,5 milhões
+de vezes a concentração normal de H+, cuja média é de apenas 0,00004
+mEq/ ℓ. Também é importante denotar que a variação normal da
+concentração de H+ do líquido extracelular equivale a somente um
+milionésimo da variação normal da concentração de sódio (Na+). Desse
+modo, a precisão com que ocorre regulação de H+ enfatiza sua importância
+às diversas funções celulares.
+ÁCIDOS E BASES: DEFINIÇÃO E SIGNIFICADO
+Um íon hidrogênio é um próton livre liberado de um átomo de hidrogênio.
+Moléculas que contêm átomos de hidrogênio e podem liberá-lo em solução
+são referidas como ácidos. Um exemplo é o ácido clorídrico (HCl), que se
+ioniza em água para formar íons hidrogênio (H+) e íons cloreto (Cl–). Da
+mesma forma, o ácido carbônico (H2CO3) se ioniza em água para formar H+
+e íons bicarbonato (HCO3
+–).
+Uma base é um íon ou molécula que pode aceitar H+. Por exemplo,
+HCO3
+– é uma base porque pode se combinar com H+ para formar H2CO3.
+Similarmente, HPO4
+2– é uma base porque pode aceitar um H+ para formar
+H2PO4
+–. As proteínas do organismo também funcionam como bases porque
+alguns dos aminoácidos que as compõem possuem carga negativa receptiva
+a H+. A proteína hemoglobina das hemácias e proteínas de outras células
+estão entre as mais importantes bases do organismo.
+Os termos base e álcali são empregados frequentemente como
+sinônimos. Um álcali é uma molécula formada pela combinação de um ou
+
+--- [Pág. 1255] ---
+mais metais alcalinos – como sódio, potássio e lítio – com um íon altamente
+básico como a hidroxila (OH–). A porção básica dessas moléculas reage
+rapidamente com H+ para removê-lo da solução, funcionando, desse modo,
+como bases típicas. Por motivos semelhantes, o termo alcalose refere-se à
+remoção excessiva de H+ dos líquidos corporais, ao contrário de sua adição
+excessiva, que recebe o nome de acidose.
+Ácidos e bases podem ser fortes e fracos. Um ácido forte, como o
+HCl, dissocia-se rapidamente e libera quantidades especialmente grandes de
+H+ em solução. Ácidos fracos como H2CO3 são menos propensos a
+dissociar seus íons e, portanto, liberam H+ com menos vigor. Uma base
+forte reage rápida e fortemente com H+, removendo-o rapidamente da
+solução. Um exemplo típico é a OH–, que reage com H+ para formar água
+(H2O). Uma típica base fraca é o HCO3
+– porque se liga a H+ de forma muito
+mais fraca do que a OH–. A maioria dos ácidos e bases do líquido
+extracelular envolvidos no equilíbrio acidobásico normal são fracos. Os
+mais importantes discutidos aqui são o ácido carbônico (H2CO3) e a base
+HCO3
+–.
+Concentração de H+ e pH normal dos líquidos corporais e
+alterações que ocorrem na acidose e na alcalose. A concentração
+de H+ do sangue é normalmente mantida dentro de limites rígidos ao redor
+do valor normal de 0,00004 mEq/ℓ (40 nEq/ℓ). Variações normais ocorrem
+somente entre 3 e 5 nEq/ℓ, porém, em condições extremas, a concentração
+pode variar de 10 nEq/ℓ a 160 nEq/ℓ sem levar à morte.
+Como a concentração de H+ é normalmente baixa e como esses
+números muito pequenos são difíceis de trabalhar, costuma-se expressar a
+concentração de H+ em uma escala logarítmica utilizando unidades de pH.
+O pH relaciona-se com a concentração real de H+ por meio da seguinte
+fórmula (concentração de H+ ou [H+] expressa em equivalentes por litro):
+
+--- [Pág. 1256] ---
+Por exemplo, a [H+] normal é de 40 nEq/ ℓ (0,00000004 Eq/ ℓ).
+Portanto, o pH normal equivale a:
+pH = – log [0,00000004]
+pH = 7,4                     
+Com essa fórmula, pode-se observar que o pH é inversamente
+proporcional à concentração de H+. Ou seja, um pH baixo corresponde a
+uma alta concentração de H+, ao passo que o pH alto corresponde a uma
+baixa concentração de H+.
+O pH normal do sangue arterial é igual a 7,4, enquanto o pH do sangue
+venoso e líquidos intersticiais é de cerca de 7,35 em virtude da quantidade
+extra de dióxido de carbono (CO2) liberado pelos tecidos para formar
+H2CO3 nesses líquidos (ver Tabela 31.1). Como o pH normal do sangue
+arterial é igual a 7,4, considera-se que um indivíduo esteja em acidemia
+quando o pH cai significativamente abaixo desse valor e que esteja em
+alcalemia quando o pH aumenta acima de 7,4. O limite inferior de pH sob o
+qual uma pessoa pode viver por mais que algumas horas é 6,8, sendo o
+limite superior próximo de 8,0.
+O pH intracelular é em geral discretamente mais baixo que o pH
+plasmático, pois o metabolismo celular produz ácido, especialmente H2CO3.
+Dependendo do tipo de células, o pH do líquido intracelular foi estimado
+entre 6,0 e 7,4. A hipóxia tecidual e o mau aporte sanguíneo aos tecidos
+podem causar acúmulo de ácidos e diminuição do pH intracelular. Os
+termos acidose e alcalose descrevem os processos que levam a acidemia e
+alcalemia, respectivamente.
+Tabela 31.1 pH e concentração de H+ dos líquidos corporais.
+Concentração de H+
+(mEq/ℓ)
+pH
+Líquido extracelular
+
+--- [Pág. 1257] ---
+• Sangue arterial
+• 4,0 × 10–5
+• 7,40
+• Sangue venoso
+• 4,5 × 10–5
+• 7,35
+• Líquido intersticial
+• 4,5 × 10–5
+• 7,35
+Líquido intracelular
+1 × 10–3 a 4 × 10–5
+6,0 a 7,4
+Urina
+3 × 10–2 a 1 × 10–5
+4,5 a 8,0
+HCl gástrico
+160
+0,8
+O pH da urina pode variar de 4,5 a 8,0, dependendo do estado
+acidobásico do líquido extracelular. Conforme discutido mais adiante, os
+rins exercem um papel fundamental na correção de anormalidades da
+concentração extracelular de H+ por meio da excreção de ácidos ou bases
+em taxas variáveis.
+Um exemplo extremo de líquido corporal ácido é o HCl secretado no
+estômago pelas células oxínticas (parietais) da mucosa gástrica, conforme
+discutido no Capítulo 65. A concentração de H+ dessas células é
+aproximadamente 4 milhões de vezes maior do que a do sangue, com pH
+igual a 0,8. No restante deste capítulo, discutiremos a regulação da
+concentração de H+ do líquido extracelular.
+DEFESA CONTRA MUDANÇAS NA CONCENTRAÇÃO DE H+:
+TAMPÕES, PULMÕES E RINS
+Três sistemas primários regulam a concentração de H+ dos líquidos
+corporais: (1) os sistemas tampão acidobásico químicos dos líquidos
+corporais, que imediatamente se combinam com um ácido ou uma base
+para impedir mudanças excessivas na concentração de H+; (2) o centro
+respiratório, que regula a remoção de CO2 (e, portanto, H2CO3) do líquido
+
+--- [Pág. 1258] ---
+extracelular; e (3) os rins, que podem excretar urina ácida ou alcalina,
+reajustando, dessa forma, a concentração normal de H+ do líquido
+extracelular durante a acidose ou alcalose.
+Quando ocorre uma mudança na concentração de H+, os sistemas
+tampão dos líquidos corporais reagem dentro de segundos para minimizar
+essas alterações. Sistemas tampão não eliminam nem adicionam H+ no
+organismo, somente o mantêm aprisionado até que o equilíbrio seja
+restabelecido.
+A segunda linha de defesa, o sistema respiratório, atua dentro de
+alguns minutos para eliminar CO2 e, consequentemente, H2CO3 do
+organismo.
+Essas duas primeiras linhas de defesa impedem que a concentração de
+H+ se altere exageradamente até que a terceira e mais lenta linha de defesa,
+os rins, possam eliminar o excesso de ácidos ou bases do organismo.
+Embora os rins sejam relativamente lentos em sua resposta comparados às
+demais defesas, atuando ao longo de horas até vários dias, são, certamente,
+o mais poderoso dos sistemas de regulação de ácidos e bases.
+TAMPONAMENTO DO ÍON HIDROGÊNIO (H+) NOS LÍQUIDOS
+CORPORAIS
+Um tampão é qualquer substância que pode se ligar ao H+ de forma
+reversível. A fórmula geral da reação de tamponamento é a seguinte:
+Nesse exemplo, um H+ livre combina-se com o tampão para formar um
+ácido fraco (H tampão), o qual pode permanecer na forma de molécula
+indissociada ou dissociar-se novamente em tampão e H+. Quando a
+concentração de H+ aumenta, a reação é forçada para a direita, com mais H+
+se ligando ao tampão, enquanto este estiver disponível. Ao contrário,
+
+--- [Pág. 1259] ---
+quando a concentração de H+ diminui, a reação desvia-se para a esquerda,
+ocorrendo liberação de H+ do tampão. Dessa forma são minimizadas as
+alterações na concentração de H+.
+A importância dos tampões dos líquidos corporais pode ser
+rapidamente percebida quando se consideram a baixa concentração de H+
+dos líquidos corporais e as quantidades relativamente grandes de ácidos
+produzidos pelo organismo a cada dia. Cerca de 80 miliequivalentes de H+
+são ingeridos ou produzidos diariamente pelo metabolismo, ao passo que a
+concentração de H+ dos líquidos corporais é de apenas 0,00004 mEq/ℓ. Sem
+tamponamento, a produção e ingestão diária de ácidos causaria alterações
+letais na concentração de H+ dos líquidos corporais.
+A ação dos tampões pode talvez ser mais bem explicada considerando-
+se o sistema tampão quantitativamente mais importante do líquido
+extracelular – o sistema tampão bicarbonato.
+SISTEMA TAMPÃO BICARBONATO
+O sistema tampão bicarbonato consiste em uma solução aquosa contendo
+dois ingredientes: (1) um ácido fraco, H2CO3; e (2) um sal de bicarbonato,
+como o bicarbonato de sódio (NaHCO3).
+O H2CO3 é formado no organismo por meio da reação do CO2 com
+H2O:
+Essa reação é lenta, formando quantidades muito pequenas de H2CO3
+sem a presença da enzima anidrase carbônica. Essa enzima é especialmente
+abundante nas paredes dos alvéolos pulmonares, onde ocorre liberação de
+CO2, e também nas células epiteliais dos túbulos renais, onde o CO2 reage
+com H2O para formar H2CO3.
+
+--- [Pág. 1260] ---
+O H2CO3 se ioniza fracamente formando pequenas quantidades de H+ e
+HCO3
+–:
+O segundo componente do sistema, o sal de bicarbonato, existe
+predominantemente como NaHCO3 no líquido extracelular. O NaHCO3 é
+quase completamente ionizado em HCO3
+– e Na+, como segue:
+Agora, completando o sistema, tem-se o seguinte:
+Em razão da fraca dissociação do H2CO3, a concentração de H+ é
+extremamente baixa.
+Quando um ácido forte, como o HCl, é adicionado à solução de
+tampão bicarbonato, o aumento da liberação de H+ do ácido (HCl → H+ +
+Cl–) é tamponado pelo HCO3
+–:
+↑ H+ + HCO3
+– → H2CO3 → CO2 + H2O
+Como resultado, forma-se mais H2CO3, causando aumento da
+produção de CO2 e H2O. A partir dessas reações, percebe-se que o H+ do
+ácido forte HCl reage com o HCO3
+– para formar o ácido muito fraco H2CO3
+que, por sua vez, forma CO2 e H2O. O excesso de CO2 estimula
+sobremaneira a respiração, que o elimina do líquido extracelular.
+As reações opostas ocorrem quando uma base forte, como hidróxido
+de sódio (NaOH), é adicionada à solução de tampão bicarbonato:
+NaOH + H2CO3 → NaHCO3 + H2O
+
+--- [Pág. 1261] ---
+Nesse caso, a OH– da base NaOH combina-se com o H2CO3 para
+formar mais HCO3
+–. Portanto, a base fraca NaHCO3 substitui a base forte
+NaOH. Ao mesmo tempo, ocorre diminuição da concentração de H2CO3
+(decorrente da sua reação com NaOH), fazendo com que mais CO2 se
+combine com H2O para substituir o H2CO3:
+O resultado, portanto, é uma tendência de redução dos níveis de CO2
+do sangue, embora essa redução cause inibição da respiração e diminua a
+taxa de expiração de CO2. O aumento ocorrido na concentração de HCO3
+–
+do sangue é compensado pelo aumento de sua excreção renal.
+Dinâmica quantitativa do sistema tampão bicarbonato
+Todos os ácidos, incluindo o H2CO3, ionizam-se em algum grau. A partir de
+considerações de equilíbrio das massas, as concentrações de H+ e HCO3
+–
+são proporcionais à concentração de H2CO3:
+Para qualquer ácido, a concentração do ácido em relação a seus íons
+dissociados deͅ ne-se pela constante de dissociação, K´.
+Essa equação indica que, em uma solução de H2CO3, a quantidade de
+H+ livre é igual a
+
+--- [Pág. 1262] ---
+A concentração de H2CO3 indissociado não pode ser mensurada, pois
+ele rapidamente se dissocia em CO2 e H2O ou em H+ e HCO3
+–. Todavia, o CO2
+dissolvido no sangue é diretamente proporcional à quantidade de H2CO3
+indissociada. Desse modo, a equação 2 pode ser reescrita como:
+A constante de dissociação (K) da equação 3 equivale a apenas 1/400
+da constante de dissociação (K´) da equação 2, visto que a razão da
+proporção entre H2CO3 e CO2 é de 1:400.
+A equação 3 está redigida em termos da quantidade total de CO2
+dissolvida em solução. Todavia, a maioria dos laboratórios clínicos
+mensura a pressão parcial de CO2 do sangue (PCO2) em vez da quantidade
+real de CO2. Felizmente, a quantidade de CO2 presente no sangue é uma
+função linear da PCO2 multiplicada pelo coeͅ ciente de solubilidade do CO2.
+Sob condições ͅ siológicas, o coeͅ ciente de solubilidade do CO2 é igual a
+0,03 mmol/mmHg em temperatura corporal. Isso signiͅ ca que 0,03
+milimol de H2CO3 está presente no sangue para cada mmHg mensurado de
+PCO2. Portanto, pode-se reescrever a equação 3 da seguinte forma:
+Equação 
+de 
+Henderson-Hasselbalch. 
+Conforme 
+discutido
+anteriormente, é costumeiro expressar a concentração de H+ em unidades
+
+--- [Pág. 1263] ---
+de pH em vez de sua concentração real. É válido lembrar que pH = –log
+H+.
+A constante de dissociação (pK) pode ser expressa de forma similar.
+pK = –log K
+Portanto, pode-se expressar a concentração de H+ da equação 4 em
+unidades de pH removendo-se o logaritmo negativo da equação, o que
+resulta na seguinte fórmula:
+Sendo assim,
+Em lugar de trabalhar com um logaritmo negativo, pode-se alterar o
+sinal do logaritmo e inverter numerador e denominador no último termo,
+utilizando a lei dos logaritmos, para chegar à seguinte fórmula:
+Para o sistema tampão bicarbonato, o pK equivale a 6,1 e a equação 7
+pode ser reescrita como segue:
+
+--- [Pág. 1264] ---
+A equação 8 é a equação de Henderson-Hasselbalch, que permite o
+cálculo do pH de uma solução a partir do conhecimento da concentração
+molar de HCO3
+– e da PCO2.
+Com a equação de Henderson-Hasselbalch, ͅ ca evidente que um
+aumento na concentração de HCO3
+– causa elevação do pH, desviando o
+equilíbrio acidobásico para a alcalose. Já o aumento na PCO2 causa redução
+do pH, desviando o equilíbrio acidobásico para a acidose.
+A equação de Henderson-Hasselbalch, além de deͅ nir os
+determinantes da regulação normal do pH e do equilíbrio acidobásico do
+líquido extracelular, fornece uma visão geral do controle ͅ siológico da
+composição de ácidos e bases do líquido extracelular. Conforme discutido
+mais adiante, a concentração de HCO3
+– é regulada principalmente pelos rins,
+ao passo que a PCO2 do líquido extracelular é controlada pela frequência
+respiratória. O aumento da frequência respiratória permite aos pulmões
+remover CO2 do plasma, enquanto a diminuição da respiração permite que
+a PCO2 aumente. A homeostase ͅ siológica normal dos ácidos e bases
+resulta dos esforços coordenados dos pulmões e rins, ocorrendo distúrbios
+sempre que um ou ambos os mecanismos de controle estiverem
+comprometidos, alterando ou a concentração de HCO3
+– ou a PCO2 do
+líquido extracelular.
+Quando distúrbios do equilíbrio acidobásico resultam de uma
+alteração primária na concentração de HCO3
+– do líquido extracelular,
+recebem o nome de distúrbios acidobásicos metabólicos. Portanto, a
+acidose causada por uma diminuição primária da concentração de HCO3
+–
+denomina-se acidose metabólica, ao passo que a alcalose causada por
+aumento primário da concentração de HCO3
+– denomina-se alcalose
+metabólica. Já a acidose causada por aumento da PCO2 recebe o nome de
+
+--- [Pág. 1265] ---
+acidose respiratória, ao passo que a alcalose causada por diminuição da
+PCO2 recebe o nome de alcalose respiratória.
+Curva de titulação do sistema tampão bicarbonato. A Figura 31.1
+demonstra as mudanças do pH do líquido extracelular quando a razão
+entre HCO3
+– e CO2 desse compartimento sofre alteração. Quando as
+concentrações desses dois componentes se igualam, o lado direito da
+equação 8 torna-se o log de 1, que é igual a 0. Portanto, quando os dois
+componentes do sistema tampão são iguais, o pH da solução será igual ao
+pK (6,1) do sistema tampão bicarbonato. Quando se adiciona base ao
+sistema, parte do CO2 dissolvido converte-se em HCO3
+–, causando
+aumento na razão entre HCO3
+– e CO2 e elevando o pH, conforme
+evidenciado pela equação de Henderson-Hasselbalch. Já no caso da
+adição de ácido, ocorre tamponamento pelo HCO3
+–, que será convertido
+em CO2 dissolvido, diminuindo a razão entre HCO3
+– e CO2 e reduzindo o pH
+do líquido extracelular.
+Poder de tamponamento determinado pela quantidade e
+concentração relativa dos componentes do tampão. A partir da
+curva de titulação da Figura 31.1, diversos pontos tornam-se aparentes.
+Primeiro, o pH do sistema é igual ao pK quando cada um dos componentes
+(HCO3
+– e CO2) equivale a 50% da concentração total do sistema tampão.
+Segundo, o sistema tampão é mais eͅ ciente na parte central da curva,
+onde o pH se aproxima do pK do sistema. Esse fenômeno signiͅ ca que a
+alteração do pH para qualquer quantidade de ácido ou base adicionada ao
+sistema será menor quando o pH estiver próximo do pK do sistema. O
+sistema tampão continua sendo razoavelmente eͅ ciente para 1,0 unidade
+de pH de cada lado o pK que, para o caso do bicarbonato, será de
+aproximadamente 5,1 a 7,1 unidades. Além desses limites, o poder de
+
+--- [Pág. 1266] ---
+tamponamento rapidamente diminui. Ademais, quando todo o CO2
+houver sido convertido em HCO3
+– ou quando o HCO3
+– houver sido
+convertido em CO2, o sistema não terá mais poder de tamponamento.
+Figura 31.1 Curva de titulação do sistema tampão bicarbonato demonstrando o
+pH do líquido extracelular quando as porcentagens de tampão na forma de
+HCO3
+– e CO2 (ou H2CO3) se alteram.
+A concentração absoluta dos tampões também constitui um
+importante fator na determinação do poder de tamponamento de um
+dado sistema. Com concentrações baixas de tampão, basta adicionar à
+solução uma pequena quantidade de ácido ou base para alterar
+consideravelmente seu pH.
+O sistema tampão bicarbonato é o mais importante tampão
+extracelular. A partir da curva de titulação demonstrada na Figura
+31.1, não se esperaria que o sistema tampão bicarbonato fosse tão
+
+--- [Pág. 1267] ---
+potente, por duas razões. Primeiro, o pH do líquido extracelular equivale a
+cerca de 7,4, ao passo que o pK do sistema tampão bicarbonato é 6,1, o
+que signiͅ ca que há aproximadamente 20 vezes mais tampão bicarbonato
+na forma de HCO3
+– do que na forma de CO2 dissolvido. Por essa razão, esse
+sistema funciona na porção da curva onde a inclinação é mais baixa, com
+baixo poder de tamponamento. Segundo, as concentrações dos dois
+elementos do sistema bicarbonato, CO2 e HCO3
+–, não são altas.
+Apesar dessas características, o sistema tampão bicarbonato é o mais
+potente tampão extracelular do organismo. Esse aparente paradoxo se
+deve principalmente ao fato de os dois elementos do sistema, HCO3
+– e CO2,
+serem regulados, respectivamente, pelos rins e pulmões, conforme
+discutido mais adiante. Como resultado dessa regulação, o pH do líquido
+extracelular pode ser controlado de forma precisa pela taxa relativa de
+remoção do excesso de HCO3
+– pelos rins e pela taxa de remoção do CO2
+pelos pulmões.
+SISTEMA TAMPÃO FOSFATO
+Embora o sistema tampão fosfato não seja o principal tampão do líquido
+extracelular, ele exerce um importante papel no tamponamento do líquido
+tubular renal e líquidos intracelulares.
+Os principais elementos do sistema tampão fosfato são o H2PO4
+– e o
+HPO4
+2–. Quando um ácido forte como o HCl é adicionado à mistura dessas
+duas substâncias, o hidrogênio se liga à base HPO4
+2– para convertê-la em
+H2PO4
+–.
+HCl + Na2HPO4 → NaH2PO4 + NaCl
+
+--- [Pág. 1268] ---
+O resultado dessa reação é a substituição do ácido forte, HCl, por uma
+quantidade adicional de ácido fraco, NaH2PO4, minimizando a diminuição
+do pH.
+Quando uma base forte, como NaOH, é adicionada ao sistema tampão,
+a OH– é tamponada pelo H2PO4
+– para formar quantidades adicionais de
+HPO4
+2– + H2O:
+NaOH + NaH2PO4 → Na2 HPO4 + H2O
+Nesse caso, a base forte NaOH é substituída por uma base fraca,
+Na2HPO4, causando somente um discreto aumento no pH.
+O sistema tampão fosfato tem pK igual a 6,8, não tão distante do pH
+normal de 7,4 dos líquidos corporais, o que permite ao sistema funcionar
+próximo de seu potencial máximo de tamponamento. Todavia, sua
+concentração é baixa no líquido extracelular, correspondendo a somente 8%
+da concentração do tampão bicarbonato. Portanto, o poder de
+tamponamento total do sistema fosfato no líquido extracelular é muito
+menor do que o do sistema bicarbonato.
+Ao contrário de seu menor papel como tampão extracelular, o sistema
+tampão fosfato é especialmente importante nos líquidos tubulares dos rins
+por duas razões: (1) o fosfato geralmente se torna muito concentrado nos
+túbulos, aumentando o poder de tamponamento do sistema; e (2) o líquido
+tubular geralmente apresenta pH consideravelmente mais baixo que o
+líquido extracelular, trazendo a faixa funcional do tampão mais próximo de
+seu pK (6,8).
+O sistema tampão fosfato também é importante no tamponamento do
+líquido intracelular porque sua concentração nesse líquido é muitas vezes
+mais alta que no líquido extracelular. Ademais, o pH do líquido intracelular
+é mais baixo que o do líquido extracelular, aproximando-se do pK do
+tampão fosfato em comparação com o meio extracelular.
+
+--- [Pág. 1269] ---
+PROTEÍNAS SÃO IMPORTANTES TAMPÕES
+INTRACELULARES
+As proteínas estão entre os tampões mais abundantes no organismo em
+razão de sua alta concentração, especialmente nas células. O pH das células,
+embora ligeiramente menor do que o do líquido extracelular, modifica-se
+em proporção aproximada à do pH do líquido extracelular. Ocorre discreta
+difusão de H+ e HCO3
+– através da membrana celular, embora esses íons
+demandem muitas horas para atingir um equilíbrio com o líquido
+extracelular, exceto quando se trata de hemácias. O CO2, entretanto, pode se
+difundir rapidamente através de todas as membranas celulares. Essa difusão
+de elementos do sistema tampão bicarbonato altera o pH do líquido
+intracelular quando o pH extracelular se modifica. Por esse motivo, os
+sistemas tampão das células ajudam a prevenir alterações do pH
+extracelular, embora levem muitas horas para atingir sua máxima eficácia.
+Na hemácia, a hemoglobina (Hb) funciona como um importante
+tampão, como segue:
+Aproximadamente 60 a 70% do tamponamento químico total dos
+líquidos corporais ocorrem dentro das células, sendo grande parte desse
+tamponamento resultante de proteínas plasmáticas. Contudo, exceto pelas
+hemácias, a taxa lenta com que os íons H+ e HCO3
+– se movem através das
+membranas celulares em geral retarda por muitas horas a capacidade
+máxima de tamponamento das proteínas intracelulares frente a
+anormalidades acidobásicas.
+Além da alta concentração de proteínas nas células, outro fator que
+contribui com seu poder de tamponamento é o fato de que os pHs de muitos
+desses sistemas de proteínas são próximos do pH intracelular.
+
+--- [Pág. 1270] ---
+Princípio iso-hídrico: todos os tampões de uma solução comum
+encontram-se em equilíbrio, com a mesma concentração de H+
+A discussão sobre os sistemas tampão tem sido conduzida como se cada
+um trabalhasse individualmente nos líquidos corporais. Todavia, todos
+trabalham em conjunto porque o H+ é comum a todas as reações de todos
+os sistemas. Portanto, sempre que ocorre mudança na concentração de H+
+do líquido extracelular, o equilíbrio de todos os sistemas tampão se altera
+ao mesmo tempo. Esse fenômeno recebe o nome de princípio iso-hídrico e
+é ilustrado pela seguinte fórmula:
+K1, K2 e K3 são as constantes de dissociação de três respectivos ácidos –
+HA1, HA2 e HA3 – e A1, A2 e A3 são as concentrações dos íons negativos
+livres que constituem a base dos três sistemas tampão.
+A implicação desse princípio é que qualquer condição que modiͅ que
+o equilíbrio de um sistema tampão também irá alterar o equilíbrio de
+todos os demais, porque os sistemas na realidade tamponam-se entre si,
+transferindo H+ de um para outro.
+REGULAÇÃO RESPIRATÓRIA DO EQUILÍBRIO ACIDOBÁSICO
+A segunda linha de defesa contra distúrbios do equilíbrio acidobásico é o
+controle da concentração de CO2 extracelular pelos pulmões. Um aumento
+na ventilação elimina CO2 do líquido extracelular que, por ação de massas,
+diminui a concentração de H+. Da mesma forma, a diminuição da ventilação
+aumenta a concentração de CO2 e H+ do líquido extracelular.
+
+--- [Pág. 1271] ---
+A EXPIRAÇÃO PULMONAR DE CO2 EQUILIBRA SUA
+PRODUÇÃO METABÓLICA
+O CO2 é produzido continuamente no organismo por processos metabólicos
+intracelulares. Após sua formação, o CO2 difunde-se das células para os
+líquidos intersticiais e sangue, sendo transportado pelo fluxo sanguíneo até
+os pulmões, onde se difunde para os alvéolos e para a atmosfera durante a
+ventilação pulmonar. Cerca de 1,2 mol/ℓ de CO2 encontra-se normalmente
+dissolvido no líquido extracelular, o que corresponde à PCO2 de 40 mmHg.
+Se a taxa de produção metabólica de CO2 aumentar, a PCO2 do líquido
+extracelular também aumentará. Da mesma forma, a diminuição da taxa
+metabólica reduzirá a PCO2. Se a frequência da ventilação pulmonar
+aumentar, o CO2 será expelido pelos pulmões, causando redução da PCO2 do
+líquido extracelular. Portanto, alterações na ventilação pulmonar ou na taxa
+de produção de CO2 pelos tecidos podem alterar a PCO2 do líquido
+extracelular.
+O AUMENTO DA VENTILAÇÃO ALVEOLAR REDUZ
+A CONCENTRAÇÃO DE H+ DO LÍQUIDO
+EXTRACELULAR E AUMENTA O pH
+Se a produção metabólica de CO2 permanecer constante, o único outro fator
+que afetará a PCO2 do líquido extracelular será a frequência da ventilação
+alveolar. Quanto maior a frequência, menor a PCO2. Como discutido
+anteriormente, quando ocorre aumento da concentração de CO2, as
+concentrações de H2CO3 e de H+ também aumentam, causando queda do pH
+extracelular.
+A Figura 31.2 demonstra as alterações aproximadas do pH sanguíneo
+que são causadas pelo aumento ou diminuição da frequência de ventilação
+alveolar. Observe que o aumento da ventilação alveolar até o dobro de seu
+
+--- [Pág. 1272] ---
+normal eleva o pH do líquido extracelular em cerca de 0,23 unidade. Se o
+pH dos líquidos corporais for igual a 7,4 com ventilação alveolar normal,
+dobrar a frequência da ventilação elevará o pH até 7,63. Da mesma forma, a
+diminuição da ventilação para um quarto de seu normal diminuirá o pH em
+0,45 unidade. Ou seja, a partir de um pH de 7,4 com ventilação normal,
+reduzir a ventilação para um quarto do normal causará queda do pH para
+6,95. Como a frequência de ventilação alveolar pode se modificar em alto
+grau, desde 0 até 15 vezes seu normal, pode-se facilmente compreender a
+magnitude com que o pH dos líquidos corporais pode ser modificado pelo
+sistema respiratório.
+O AUMENTO DA CONCENTRAÇÃO DE H+
+ESTIMULA A VENTILAÇÃO ALVEOLAR
+Não somente a frequência da ventilação influencia a concentração de H+ por
+meio de alterações na PCO2 dos líquidos corporais, como também a própria
+concentração de H+ afeta a frequência da ventilação alveolar. Desse modo, a
+Figura 31.3 demonstra que a frequência ventilatória aumenta quatro a cinco
+vezes em relação ao normal conforme ocorre diminuição do pH desde o
+normal de 7,4 até o valor bastante ácido de 7,0. Por outro lado, o aumento
+do pH acima de 7,4 causa diminuição da frequência de ventilação. A
+alteração da frequência ventilatória por unidade alterada no pH é muito
+maior em níveis baixos de pH (correspondentes a uma concentração de H+
+alta) comparada a níveis de pH mais altos. O motivo é que, à medida que a
+frequência de ventilação alveolar diminui como resultado de um aumento
+do pH (diminuição da concentração de H+), ocorre diminuição também da
+quantidade de oxigênio adicionada ao sangue, com consequente redução da
+pressão parcial de oxigênio (PO2) sanguínea, o que estimula a ventilação.
+Portanto, a compensação respiratória para o aumento do pH é muito menos
+eficiente do que a resposta a uma redução significativa do pH.
+
+--- [Pág. 1273] ---
+Figura 31.2 Alteração do pH do líquido extracelular causada por aumento ou
+diminuição na frequência de ventilação alveolar, expressada em múltiplos de seu
+normal.
+Figura 31.3 Efeito do pH sanguíneo sobre a frequência de ventilação alveolar.
+
+--- [Pág. 1274] ---
+Controle da concentração de H+ pelo sistema respiratório por
+meio de feedback. Como o aumento da concentração de H+ estimula a
+respiração e o aumento desta, por sua vez, reduz a concentração de H+, o
+sistema respiratório atua como um controlador da concentração de H+ típico
+por feedback negativo:
+Ou seja, sempre que a concentração de H+ aumentar acima do normal,
+o sistema respiratório será estimulado e ocorrerá aumento da ventilação
+alveolar. Esse mecanismo reduz a PCO2 do líquido extracelular e restabelece
+a concentração normal de H+. Da mesma forma, se a concentração de H+
+cair abaixo do normal, o centro respiratório será deprimido, a ventilação
+alveolar diminuirá e a concentração de H+ se elevará de volta até o normal.
+Embora a alcalose tenda a deprimir os centros respiratórios, a resposta é em
+geral menos vigorosa e menos previsível do que a resposta à acidose
+metabólica. A hipoxemia associada à diminuição da ventilação alveolar
+eventualmente ativa quimiorreceptores sensíveis a oxigênio que tendem a
+estimular a ventilação e limitar a compensação respiratória da alcalose
+metabólica.
+Eficiência do controle respiratório na concentração de H+. O
+controle respiratório não pode restabelecer a concentração de H+ normal
+quando o distúrbio que alterou o pH é externo ao sistema respiratório.
+Normalmente, o mecanismo respiratório para controle da concentração de
+H+ tem eficácia aproximada de 50 a 75%, o que corresponde a um ganho de
+feedback de 1 a 3 para a acidose metabólica. Ou seja, se o pH diminuir
+abruptamente devido à adição de ácido ao líquido extracelular, indo de 7,4
+para 7,0, o sistema respiratório poderá restabelecer o pH a um valor de
+aproximadamente 7,2 a 7,3. Essa resposta ocorre dentro de 3 a 12 minutos.
+Conforme discutido anteriormente, as respostas respiratórias à alcalose
+
+--- [Pág. 1275] ---
+metabólica são limitadas pela hipoxemia associada à diminuição da
+ventilação alveolar.
+Poder de tamponamento do sistema respiratório. A regulação
+respiratória do equilíbrio acidobásico é um tipo de sistema tampão
+fisiológico porque atua rapidamente, impedindo que a concentração de H+
+se modifique exageradamente até que a resposta lenta dos rins possa
+eliminar o distúrbio. Em geral, o poder de tamponamento total do sistema
+respiratório equivale a uma a duas vezes o poder de tamponamento de todos
+os demais tampões químicos do líquido extracelular juntos. Ou seja, uma
+quantidade de ácidos ou bases uma a duas vezes maior que a tamponada
+pelos tampões químicos poderá ser normalmente tamponada por esse
+mecanismo.
+O comprometimento da função pulmonar pode causar acidose
+respiratória. Discutiu-se até aqui o papel do mecanismo respiratório
+normal como meio de tamponar alterações na concentração de H+. Todavia,
+anormalidades da respiração também podem causar alterações nessa
+concentração. Por exemplo, o comprometimento da função pulmonar, como
+no enfisema grave, reduz a capacidade pulmonar de eliminar CO2, o que
+causa seu acúmulo no líquido extracelular e uma tendência à acidose
+respiratória. Ademais, haverá comprometimento da capacidade de
+responder à acidose metabólica devido a um impedimento da diminuição
+compensatória da PCO2 que normalmente ocorreria com o aumento da
+ventilação. Nessas circunstâncias, os rins representam o único mecanismo
+fisiológico remanescente para restaurar o pH normal após o tamponamento
+químico do líquido extracelular.
+CONTROLE RENAL DO EQUILÍBRIO ACIDOBÁSICO
+Os rins controlam o equilíbrio acidobásico por meio da excreção de urina
+ácida ou básica. A excreção de urina ácida reduz a quantidade de ácidos no
+
+--- [Pág. 1276] ---
+líquido extracelular, enquanto a excreção de urina básica remove bases do
+líquido extracelular.
+O mecanismo geral por meio do qual os rins excretam urina ácida ou
+básica é descrito a seguir. Grandes quantidades de HCO3
+– são filtradas
+continuamente para os túbulos e, se forem excretadas na urina, removerão
+bases do sangue. Grandes quantidades de H+ também são secretadas no
+lúmen tubular pelas células epiteliais tubulares, removendo ácidos do
+sangue. Se ocorrer maior secreção de H+ do que filtração de HCO3
+–, haverá
+perda resultante de ácidos do líquido extracelular. Da mesma forma, se
+ocorrer maior filtração de HCO3
+– do que secreção de H+, haverá perda
+resultante de bases.
+A cada dia, o organismo produz cerca de 80 mEq de ácidos não
+voláteis, principalmente a partir do metabolismo proteico. Esses ácidos
+recebem o nome de não voláteis porque não se trata do H2CO3 e, portanto,
+não podem ser excretados pelos pulmões. O mecanismo primário de
+remoção desses ácidos do organismo é a excreção renal. Os rins também
+devem impedir a perda de bicarbonato na urina, tarefa quantitativamente
+mais importante do que a excreção de ácidos não voláteis. Por dia, os rins
+filtram cerca de 4.320 mEq de HCO3
+– (180 ℓ/dia × 24 mEq/ ℓ). Sob
+condições normais, praticamente todo esse HCO3
+– é reabsorvido dos
+túbulos, o que preserva o sistema tampão primário do líquido extracelular.
+Conforme discutido mais adiante, tanto a reabsorção de HCO3
+– quanto
+a excreção de H+ são realizadas por meio do processo de secreção de H+
+pelos túbulos. Visto que o HCO3
+– necessita reagir com um H+ secretado
+para formar H2CO3 antes de ser reabsorvido, 4.320 mEq de H+ deverão ser
+secretados por dia apenas para permitir a reabsorção do HCO3
+– filtrado.
+Assim, 80 mEq adicionais de H+ deverão ser secretados a fim de depurar o
+organismo dos ácidos não voláteis produzidos por dia, totalizando uma
+secreção diária de 4.400 mEq de H+ para o líquido tubular.
+Quando ocorre redução da concentração de H+ do líquido extracelular
+(alcalose), os rins normalmente secretam menos H+ e deixam de reabsorver
+
+--- [Pág. 1277] ---
+todo o HCO3
+– filtrado, o que aumenta a excreção de HCO3
+–. Como o HCO3
+–
+normalmente tampona o H+ do líquido extracelular, essa perda equivale à
+adição de um H+ ao líquido extracelular. Portanto, na alcalose, a remoção de
+HCO3
+– eleva a concentração extracelular de H+ em direção ao normal.
+Já na acidose, os rins secretam H+ adicional e não excretam HCO3
+– na
+urina, reabsorvendo todo o HCO3
+– filtrado e produzindo novo HCO3
+–, que é
+devolvido ao líquido extracelular. Essa ação diminui a concentração de H+
+do líquido extracelular em direção ao normal.
+Portanto, os rins regulam a concentração de H+ do líquido
+extracelular por meio de três mecanismos fundamentais: (1) secreção de
+H+; (2) reabsorção do HCO3
+– filtrado; e (3) produção de novo HCO3
+–.
+Todos esses processos são alcançados por meio dos mesmos mecanismos
+básicos, conforme será discutido nas seções a seguir.
+SECREÇÃO DE H+ E REABSORÇÃO DE HCO3
+– PELOS
+TÚBULOS RENAIS
+A secreção do íon H+ e a reabsorção do íon HCO3
+– ocorrem em
+praticamente todas as partes dos túbulos, exceto nos segmentos delgados
+ascendente e descendente da alça de Henle. A Figura 31.4 resume a
+reabsorção HCO3
+– ao longo do túbulo. Deve-se ter em mente que, para
+cada HCO3
+– reabsorvido, um H+ necessita ser secretado.
+
+--- [Pág. 1278] ---
+Figura 31.4 Reabsorção de HCO3
+– em diferentes segmentos do túbulo renal.
+Estão demonstradas as porcentagens da carga filtrada de HCO3
+– que são
+absorvidas pelos diversos segmentos tubulares, bem como o número de
+miliequivalentes reabsorvidos por dia sob condições normais.
+Aproximadamente 80 a 90% da reabsorção de HCO3
+– (e secreção de
+H+) ocorrem no túbulo proximal, de forma que somente uma pequena
+quantidade de HCO3
+– flui para os túbulos distais e ductos coletores.
+Conforme discutido anteriormente, o mecanismo de reabsorção de HCO3
+–
+também envolve secreção tubular de H+, embora diferentes segmentos
+tubulares realizem essa tarefa de diferentes formas.
+
+--- [Pág. 1279] ---
+SECREÇÃO DE H+ POR TRANSPORTE ATIVO
+SECUNDÁRIO NA PORÇÃO INICIAL DOS
+SEGMENTOS TUBULARES DISTAIS
+As células epiteliais do túbulo proximal, segmento ascendente espesso da
+alça de Henle e início do túbulo distal secretam H+ para o líquido tubular
+por meio de um contratransporte entre sódio e hidrogênio, conforme
+demonstrado pela Figura 31.5. Essa secreção ativa secundária de H+ é
+acoplada ao transporte de Na+ para dentro da célula na membrana luminal
+por meio da proteína trocadora de sódio-hidrogênio, cuja energia para
+secreção de H+ contra o gradiente de concentração provém de um gradiente
+favorável de sódio que promove seu movimento para dentro da célula. Esse
+gradiente é estabelecido pela bomba de sódio-potássio (Na+/K+ ATPase) da
+membrana basolateral. Cerca de 95% do bicarbonato são reabsorvidos dessa
+forma, o que requer secreção de aproximadamente 4.000 mEq de H+ por dia
+pelos túbulos. Esse mecanismo, contudo, pode estabelecer um pH mínimo
+de apenas 6,7. O líquido tubular somente se torna muito ácido nos túbulos
+coletores e ductos coletores, podendo levar o pH da urina até 4,5.
+
+--- [Pág. 1280] ---
+Figura 31.5 Demonstração dos mecanismos celulares das seguintes funções: (1)
+secreção ativa de H+ para o túbulo renal; (2) reabsorção tubular de HCO3
+– por
+meio da combinação com H+ para formar H2CO3, que se dissocia em CO2 e H2O;
+e (3) reabsorção de Na+ em troca de secreção de H+. Esse padrão de secreção
+de H+ ocorre no túbulo proximal, segmento ascendente espesso da alça de
+Henle e início do túbulo distal.
+A Figura 31.5 demonstra como o processo de secreção de H+ promove
+reabsorção de HCO3
+–. O processo secretório inicia-se com a difusão de CO2
+para as células tubulares ou sua produção metabólica por células epiteliais
+tubulares. Sob a influência da enzima anidrase carbônica, o CO2 combina-
+se com H2O para formar H2CO3, que se dissocia em HCO3
+– e H+. O H+ é
+secretado da célula para o lúmen tubular por meio de contratransporte
+sódio-hidrogênio. Ou seja, quando o Na+ se move do lúmen tubular para o
+interior da célula, ele primeiro se combina com uma proteína carreadora no
+bordo luminal da membrana celular; ao mesmo tempo, um H+ do interior da
+célula combina-se com a proteína carreadora. O Na+ move-se para a célula a
+favor de um gradiente de concentração estabelecido pela bomba Na+/K+
+ATPase da membrana basolateral. O gradiente para movimento de Na+ para
+a célula fornece energia para mover o H+ na direção oposta, de dentro da
+célula para o lúmen tubular.
+O HCO3
+– produzido dentro da célula (quando o H+ se dissocia do
+H2CO3) move-se através da membrana basolateral para o líquido intersticial
+e para o sangue do capilar peritubular. O resultado final é que, para cada H+
+secretado no lúmen tubular, um HCO3
+– adentra o sangue.
+O HCO3
+– FILTRADO É REABSORVIDO POR
+INTERAÇÃO COM H+ NOS TÚBULOS
+Íons HCO3
+– não penetram imediatamente na membrana luminal das células
+tubulares renais, de forma que o HCO3
+– filtrado pelo glomérulo não pode
+
+--- [Pág. 1281] ---
+ser reabsorvido diretamente. Sua reabsorção ocorre por meio de um
+processo especial em que o HCO3
+– primeiro se combina com H+ para
+formar H2CO3, o qual eventualmente se torna CO2 e H2O, conforme
+demonstrado na Figura 31.5.
+Essa reabsorção de HCO3
+– é iniciada por uma reação nos túbulos entre
+o HCO3
+– filtrado pelo glomérulo e o H+ secretado pelas células tubulares. O
+H2CO3 formado, por sua vez, dissocia-se em CO2 e H2O. O CO2 pode
+mover-se facilmente através da membrana tubular, difundindo-se
+instantaneamente para a célula tubular, onde ele irá se recombinar com H2O
+sob a influência da anidrase carbônica, para produzir uma nova molécula de
+H2CO3. Esse H2CO3 irá se dissociar para formar HCO3
+– e H+ e o primeiro
+irá então se difundir através da membrana basolateral para o líquido
+intersticial, onde será transferido para o sangue do capilar peritubular. O
+transporte de HCO3
+– através da membrana basolateral é facilitado por dois
+mecanismos: (1) pelo cotransporte Na+-HCO3
+– nos túbulos proximais; e (2)
+pela troca entre Cl– e HCO3
+– nos segmentos finais do túbulo proximal,
+segmento ascendente espesso da alça de Henle e nos túbulos e ductos
+coletores.
+Portanto, cada vez que um H+ é formado na célula epitelial tubular,
+um HCO3
+– também é formado e liberado para o sangue. O efeito final
+dessas reações é a “reabsorção” de HCO3
+– dos túbulos, embora o HCO3
+–
+que de fato adentra o líquido extracelular não seja o mesmo que foi filtrado
+para os túbulos. A reabsorção do HCO3
+– filtrado não resulta em secreção
+resultante de H+, pois o H+ secretado se combina com o HCO3
+– filtrado, não
+sendo, portanto, excretado.
+O HCO3
+– é titulado em contraposição ao H+ nos túbulos. Sob
+condições normais, a taxa de secreção tubular de H+ aproxima-se de 4.400
+mEq/dia e a taxa de filtração de HCO3
+– é de cerca de 4.320 mEq/dia.
+Portanto, esses íons adentram os túbulos em quantidades praticamente
+iguais, com ambos se combinando para formar CO2 e H2O. Desse modo,
+
+--- [Pág. 1282] ---
+diz-se que o HCO3
+– e o H+ normalmente se “titulam” (se quantificam) um
+ao outro nos túbulos.
+O processo de titulação não é precisamente exato porque em geral há
+um discreto excesso de H+ nos túbulos para ser excretado na urina. Esse
+excesso (cerca de 80 mEq/dia) depura o organismo de ácidos não voláteis
+produzidos pelo metabolismo. Conforme já discutido, a maior parte desse
+H+ não é excretada na forma de H+ livre, mas combinada a outros tampões
+urinários, especialmente o fosfato e a amônia.
+Quando há um excesso de HCO3
+– em relação ao H+ na urina, como
+ocorre na alcalose metabólica, esse excesso permanece nos túbulos e é
+eventualmente excretado na urina, o que ajuda a corrigir a alcalose
+metabólica.
+Já na acidose, há excesso de H+ em relação ao HCO3
+–, causando
+reabsorção de todo o HCO3
+–. O excesso de H+ passa para a urina em
+combinação com tampões urinários, especialmente fosfato e amônia, sendo
+eventualmente excretado na forma de sais. Portanto, o mecanismo básico
+por meio do qual os rins corrigem a acidose ou a alcalose é a titulação
+incompleta de H+ contra HCO3
+–, deixando um ou outro passar para a urina e
+ser removido do líquido extracelular.
+SECREÇÃO ATIVA PRIMÁRIA DE H+ NAS CÉLULAS
+INTERCALARES NA PORÇÃO FINAL DOS TÚBULOS
+DISTAIS E DOS TÚBULOS COLETORES
+O epitélio tubular, desde o final dos túbulos distais até todas as demais
+porções do sistema tubular, secreta H+ por meio de transporte ativo
+primário. As características desse transporte diferem das discutidas para o
+túbulo proximal, alça de Henle e início do túbulo distal.
+O mecanismo da secreção ativa primária de H+ foi discutido no
+Capítulo 28 e é aqui demonstrado na Figura 31.6. Esse mecanismo ocorre
+
+--- [Pág. 1283] ---
+na membrana luminal da célula tubular, onde o H+ é transportado
+diretamente por proteínas específicas, uma hidrogênio-ATPase e uma
+hidrogênio-potássio ATPase. A energia necessária para o bombeamento do
+H+ provém da quebra de ATP em difosfato de adenosina.
+A secreção ativa primária de H+ ocorre em tipos especiais de células
+denominadas células intercalares tipo A do final do túbulo distal e túbulos
+coletores. A secreção de hidrogênio dessas células é realizada em duas
+etapas: (1) o CO2 dissolvido na célula combina-se com H2O para formar
+H2CO3; e (2) o H2CO3 dissocia-se em HCO3
+–, que é reabsorvido para o
+sangue, e H+, que é secretado para o túbulo por ação das bombas
+hidrogênio-ATPase e hidrogênio-potássio ATPase. Para cada H+ secretado,
+ocorre reabsorção de um HCO3
+–, de forma similar ao processo dos túbulos
+proximais. A principal diferença é que o H+ se move através da membrana
+luminal por ação de uma bomba ativa de H+ em vez de um sistema de
+contratransporte, como ocorre nas porções iniciais do néfron.
+
+--- [Pág. 1284] ---
+Figura 31.6 Secreção ativa de H+ através da membrana luminal das células
+epiteliais intercalares tipo A do final dos túbulos distais e túbulos coletores.
+Células tipo A contêm uma bomba hidrogênio-trifosfatase de adenosina (ATPase)
+e uma hidrogênio-potássio ATPase na membrana luminal, secretando H+ ao
+mesmo tempo que reabsorvem HCO3
+– e K+ na acidose. Observe que um HCO3
+–
+é reabsorvido para cada H+ secretado e um Cl– é passivamente secretado
+juntamente com o H+.
+Embora a secreção de H+ do final do túbulo distal e túbulo coletor
+corresponda a somente cerca de 5% de todo o H+ secretado, esse
+mecanismo é importante na formação da urina com acidez máxima. Nos
+túbulos proximais, a concentração de H+ pode ser aumentada até somente
+três a quatro vezes e o pH pode diminuir até apenas cerca de 6,7, embora
+grandes quantidades de H+ sejam secretadas por esse segmento do néfron.
+Contudo, a concentração de H+ pode aumentar até 900 vezes nos túbulos
+coletores. Esse mecanismo reduz o pH do líquido tubular para cerca de 4,5,
+limite inferior de pH que pode ser atingido em rins normais.
+A COMBINAÇÃO DO EXCESSO DE H+ COM OS TAMPÕES
+FOSFATO E AMÔNIA NO TÚBULO GERA NOVOS ÍONS HCO3
+–
+Quando o H+ é secretado em proporção maior do que a de HCO3
+– filtrado
+para o líquido tubular, somente uma pequena parte do excesso de H+ poderá
+ser excretada em sua forma iônica (H+) na urina. Isso ocorre porque o pH
+mínimo da urina situa-se ao redor de 4,5, que corresponde a uma
+concentração de H+ de 10–4,5 mEq/ℓ, ou 0,03 mEq/ℓ. Portanto, para cada
+litro de urina formada, pode ser excretado no máximo 0,03 mEq/ℓ de H+
+livre. Para excretar os 80 mEq de ácidos não voláteis formados pelo
+metabolismo por dia, seriam necessários cerca de 2.667 ℓ de urina se o H+
+permanecesse livre em solução.
+A excreção de grandes quantidades de H+ (ocasionalmente podendo
+chegar até 500 mEq/dia) na urina é realizada primariamente por meio da
+
+--- [Pág. 1285] ---
+combinação de H+ com tampões do líquido tubular. Os mais importantes
+são o tampão fosfato e a amônia. Outros sistemas tampão mais fracos, como
+urato e citrato, possuem menor importância.
+Quando o H+ é titulado contra HCO3
+– no líquido tubular, ocorre
+reabsorção de um HCO3
+– para cada H+ secretado, conforme já discutido.
+Todavia, quando há excesso de H+ no líquido tubular, esse H+ se combina
+com tampões que não HCO3
+–, o que leva à produção de novos HCO3
+–
+também capazes de adentrar a corrente sanguínea. Portanto, quando o H+
+está presente em excesso no líquido tubular, os rins não somente
+reabsorvem todo o HCO3
+– filtrado, como também produzem novo HCO3
+–,
+auxiliando na reposição do HCO3
+– perdido do líquido extracelular durante a
+acidose. Nas próximas duas seções, serão discutidos os mecanismos por
+meio dos quais os tampões fosfato e amônia contribuem com a produção de
+novos HCO3
+–.
+O TAMPÃO FOSFATO CARREIA EXCESSO DE H+
+PARA A URINA E PRODUZ NOVOS HCO3
+–
+O sistema tampão fosfato é composto por HPO4
+2– e H2PO4
+–. Ambos se
+tornam concentrados no líquido tubular porque a água é normalmente
+reabsorvida em maior grau que o fosfato pelos túbulos. Portanto, embora o
+fosfato não seja um importante tampão do líquido extracelular, é um tampão
+muito mais eficiente no líquido tubular.
+Outro fator que torna o fosfato importante como tampão tubular é o
+fato de o pK desse sistema ser ligeiramente ácido e o pH urinário ser
+próximo do pK do sistema. Sendo assim, nos túbulos, o tampão fosfato
+normalmente funciona próximo de sua faixa de pH mais eficiente.
+A Figura 31.7 demonstra a sequência de eventos por meio dos quais o
+H+ é excretado combinado com o tampão fosfato e o mecanismo de adição
+de novo HCO3
+– ao sangue. O processo de secreção de H+ para os túbulos é o
+mesmo já descrito anteriormente. Contanto que exista um excesso de
+
+--- [Pág. 1286] ---
+HCO3
+– no líquido tubular, a maior parte do H+ secretado se combinará com
+o HCO3
+–. Todavia, uma vez que todo o HCO3
+– tenha sido reabsorvido e já
+não esteja mais disponível para se combinar com H+, qualquer excesso de
+H+ passará a se combinar com HPO4
+2– e com outros tampões tubulares.
+Após a formação de H2PO4
+– pela combinação entre H+ e HPO4
+2– ocorrerá
+sua excreção na urina como um sal (NaH2PO4), que carreará consigo o
+excesso de H+.
+Existe uma importante diferença nessa sequência da excreção de H+
+em relação à discutida previamente. Neste último caso, o HCO3
+– produzido
+pela célula tubular e que adentra o sangue peritubular representa um ganho
+resultante de HCO3
+– pelo sangue, em vez de um simples substituto do
+HCO3
+– filtrado. Portanto, sempre que um H+ secretado para o lúmen do
+túbulo se combina com um tampão que não o HCO3
+–, o efeito resultante é a
+adição de um novo HCO3
+– ao sangue. Esse processo demonstra um dos
+mecanismos com que os rins conseguem repor os estoques de HCO3
+– do
+líquido extracelular.
+Sob condições normais, grande parte do fosfato filtrado é reabsorvida,
+com somente 30 a 40 mEq/dia permanecendo disponíveis para tamponar o
+H+. Ou seja, grande parte do tamponamento do excesso de H+ do líquido
+tubular na acidose ocorre por ação do sistema tampão amônia.
+EXCREÇÃO DO EXCESSO DE H+ E PRODUÇÃO DE
+NOVO HCO3
+– PELO SISTEMA TAMPÃO AMÔNIA
+Um segundo sistema tampão do líquido tubular que é ainda mais importante
+quantitativamente do que o tampão fosfato é composto pela amônia (NH3) e
+o íon amônio (NH4
++). O íon amônio é sintetizado a partir da glutamina, que
+advém principalmente do metabolismo de aminoácidos no fígado. A
+glutamina que chega aos rins é transportada para as células epiteliais dos
+túbulos proximais, segmento ascendente espesso da alça de Henle e túbulos
+distais (Figura 31.8). Uma vez dentro da célula, cada molécula de
+
+--- [Pág. 1287] ---
+glutamina é metabolizada em uma série de reações para formar dois NH4
++ e
+dois HCO3
+–. O NH4
++ é secretado para o lúmen tubular por um mecanismo
+de contratransporte em troca de sódio, que é reabsorvido. O HCO3
+– é
+transportado através da membrana basolateral juntamente com o Na+
+reabsorvido para o líquido intersticial, de onde será captado pelos capilares
+peritubulares. Sendo assim, para cada molécula de glutamina metabolizada
+nos túbulos proximais, dois NH4
++ serão secretados para a urina e dois
+HCO3
+– serão reabsorvidos para o sangue. O HCO3
+– produzido nesse
+processo consiste em um novo HCO3
+–.
+Figura 31.7 Tamponamento do H+ secretado pelo fosfato filtrado (NaHPO4).
+Observe que um novo HCO3
+– retorna ao sangue para cada NaHPO4 que reage
+com o H+ secretado.
+Nos túbulos coletores, a adição de NH4
++ ao líquido tubular ocorre por
+meio de um mecanismo diferente (Figura 31.9). Aqui, o H+ é secretado
+ativamente pela membrana tubular para o lúmen, onde se combina com NH3
+para formar NH4
++, que será excretado. Os ductos coletores são permeáveis à
+
+--- [Pág. 1288] ---
+NH3, que pode se difundir facilmente para o lúmen. Todavia, a membrana
+luminal dessa porção dos túbulos é muito menos permeável ao NH4
++.
+Portanto, após a reação entre H+ e NH3 para formar NH4
++, este último
+permanece aprisionado no lúmen tubular e é eliminado na urina. Para cada
+NH4
++ excretado, um novo HCO3
+– é produzido e adicionado ao sangue.
+A acidose crônica aumenta a excreção de NH4
++. Uma das
+características mais importantes do sistema tampão renal amônio-amônia é
+que ele está sujeito a controle fisiológico. Um aumento na concentração de
+H+ do líquido extracelular estimula o metabolismo da glutamina e, portanto,
+aumenta a formação de NH4
++ e novo HCO3
+– que será usado para tamponar
+H+. A diminuição na concentração de H+ tem efeito oposto.
+Figura 31.8 Produção e secreção do íon amônio (NH4
++) pelas células tubulares
+proximais. A glutamina é metabolizada na célula, gerando NH4
++ e HCO3
+–. O
+NH4
++ é secretado para o lúmen por um trocador Na+-NH4
++. Para cada molécula
+de glutamina metabolizada, dois NH4
++ são produzidos e secretados e dois
+HCO3
+– são devolvidos ao sangue.
+
+--- [Pág. 1289] ---
+Figura 31.9 Tamponamento da secreção de H+ pela amônia (NH3) nos túbulos
+coletores. A NH3 difunde-se para o lúmen tubular, onde reage com o H+
+secretado para formar NH4
++, que é excretado na urina. Para cada NH4
++
+excretado, um novo HCO3
+– é formado nas células tubulares e devolvido para o
+sangue.
+Sob condições normais, a quantidade de H+ eliminado pelo sistema
+tampão amônia corresponde a cerca de 50% dos ácidos excretados e 50%
+do HCO3
+– novo formado pelos rins. Contudo, na acidose crônica, a taxa de
+excreção de NH4
++ pode aumentar até 500 mEq/dia. Portanto, na acidose
+crônica, o mecanismo dominante de eliminação de ácidos é a excreção de
+NH4
++. Esse processo também proporciona o mais importante mecanismo de
+produção de novo bicarbonato durante a acidose crônica.
+QUANTIFICAÇÃO DA EXCREÇÃO RENAL DE ÁCIDOS E
+BASES
+
+--- [Pág. 1290] ---
+Com base nos princípios discutidos anteriormente, podemos quantificar a
+excreção resultante de ácido pelos rins ou o acréscimo total ou a eliminação
+de HCO3
+– do sangue como detalhado a seguir.
+A excreção de bicarbonato é calculada em função da multiplicação do
+fluxo urinário pela concentração urinária de HCO3
+–, indicando quão rápido
+os rins removem HCO3
+– do sangue, que seria o mesmo que adicionar um H+
+ao sangue. Na alcalose, a perda de HCO3
+– ajuda a restabelecer o pH normal
+do plasma.
+A quantidade de HCO3
+– novo adicionado ao sangue em qualquer
+momento equivale à quantidade de H+ secretado que permanece no lúmen
+tubular com tampões urinários não bicarbonato. Conforme discutido
+previamente, as fontes primárias de tampões urinários não bicarbonato são
+o NH4
++ e o fosfato. Ou seja, parte do HCO3
+– adicionado ao sangue (e do H+
+excretado pelo NH4
++) é calculada por meio da mensuração da excreção de
+NH4
++ (fluxo urinário multiplicado pela concentração de NH4
++ da urina).
+O restante de tampão não bicarbonato e não NH4
++ excretado na urina é
+mensurado determinando-se um valor conhecido como ácido titulável. A
+quantidade de ácido titulável da urina é mensurada titulando-se a urina com
+uma base forte, como NaOH, até um pH de 7,4, que é o pH normal do
+plasma e do filtrado glomerular. Esse processo reverte os eventos que
+ocorreram no lúmen tubular quando o líquido tubular foi titulado pelo H+
+secretado. Ou seja, o número de miliequivalentes de NaOH necessários para
+devolver o pH a 7,4 equivale ao número de miliequivalentes de H+ que
+foram adicionados ao líquido tubular e se combinaram com o fosfato e
+outros tampões orgânicos. A mensuração do ácido titulável não inclui o H+
+associado ao NH4
++ porque o pK da reação amônia-amônio é igual a 9,2,
+fazendo com que a titulação com NaOH até um pH 7,4 não remova o H+ do
+NH4
++.
+Portanto, a excreção resultante de ácidos pelos rins pode ser avaliada
+da seguinte forma:
+
+--- [Pág. 1291] ---
+Excreção resultante de ácidos = Excreção de NH4
++ + Ácido titulável urinário –
+Excreção de HCO3
+–
+A razão para a subtração da excreção de HCO3
+– é que a perda de
+HCO3
+– equivale à adição de H+ ao sangue. A fim de manter o equilíbrio
+acidobásico, a excreção resultante de ácidos deve se igualar à produção de
+ácidos não voláteis do organismo.
+Na 
+acidose, 
+a 
+excreção 
+resultante 
+de 
+ácidos 
+aumenta
+significativamente, especialmente em razão do aumento da excreção de
+NH4
++, que remove ácidos do sangue. A excreção resultante também se
+iguala à taxa de adição resultante de HCO3
+– ao sangue. Ou seja, na acidose,
+há adição resultante de HCO3
+– ao sangue conforme ocorre excreção de
+mais NH4
++ e ácido titulável na urina.
+Já na alcalose, o ácido titulável e a excreção de NH4
++ decaem a zero,
+ao passo que ocorre aumento da excreção de HCO3
+–. Portanto, na alcalose,
+há uma secreção resultante negativa de ácidos, o que significa que há perda
+resultante de HCO3
+– do sangue, que equivale à adição de H+ ao sangue, com
+nenhuma produção de novo HCO3
+– pelos rins.
+REGULAÇÃO DA SECREÇÃO TUBULAR RENAL DE H+
+Conforme discutido previamente, a secreção de H+ pelo epitélio tubular é
+necessária para que ocorra reabsorção de HCO3
+– e produção de novo HCO3
+–
+associado à formação de ácido titulável. Portanto, a taxa de secreção de H+
+deve ser cuidadosamente regulada para permitir aos rins exercer sua função
+na homeostase acidobásica de forma eficiente. Sob condições normais, os
+túbulos renais devem secretar no mínimo uma quantidade de H+ suficiente
+para reabsorver todo o HCO3
+– filtrado e ainda restar H+ suficiente para ser
+excretado como ácido titulável ou NH4
++, a fim de depurar o organismo dos
+ácidos não voláteis produzidos diariamente pelo metabolismo.
+
+--- [Pág. 1292] ---
+Na alcalose, a secreção tubular de H+ diminui até um nível tão baixo
+que a reabsorção de HCO3
+– deixa de ser completa, permitindo que os rins
+aumentem a excreção de HCO3
+–. O ácido titulável e a amônia não são
+excretados na alcalose pois não há excesso de H+ disponível para ser
+combinado com tampões não bicarbonato. Sendo assim, não ocorre adição
+de novo HCO3
+– ao sangue na alcalose.
+Já no caso da acidose, a secreção tubular de H+ aumenta o suficiente
+para reabsorver todo o HCO3
+– filtrado e ainda restar H+ suficiente para
+excretar grandes quantidades de NH4
++ e ácido titulável, contribuindo com a
+adição de grandes quantidades de novo HCO3
+– ao líquido extracelular total
+do organismo. Os estímulos mais importantes para o aumento da secreção
+de H+ pelos túbulos durante a acidose são: (1) o aumento na PCO2 do
+líquido extracelular durante a acidose respiratória; e (2) o aumento da
+concentração de H+ do líquido extracelular (redução do pH) durante a
+acidose respiratória ou metabólica.
+As células tubulares respondem diretamente ao aumento da PCO2 do
+sangue, como ocorre na acidose respiratória, com um aumento na taxa de
+secreção de H+. O aumento da PCO2 sistêmica leva ao aumento da PCO2 das
+células tubulares, causando aumento da formação de H+ nessas células, as
+quais, por sua vez, estimularão a secreção de H+. O segundo fator que
+estimula a secreção de H+ é o aumento de sua concentração no líquido
+tubular (redução do pH).
+Um fator especial que pode aumentar a secreção de H+ em algumas
+condições fisiopatológicas é o excesso da secreção de aldosterona. A
+aldosterona estimula a secreção de H+ pelas células intercalares tipo A dos
+túbulos e ductos coletores. Sendo assim, com secreção excessiva de
+aldosterona, como no caso de pacientes com síndrome de Conn, ocorre
+aumento da secreção de H+ para o líquido tubular, consequentemente,
+aumentando a quantidade de HCO3
+– que será adicionada ao sangue. Essa
+ação geralmente causa alcalose em pacientes com secreção excessiva de
+aldosterona.
+
+--- [Pág. 1293] ---
+As células tubulares em geral respondem à redução da concentração de
+H+ (alcalose) com diminuição de sua secreção. Essa diminuição na secreção
+resulta da PCO2 baixa no meio extracelular, como ocorre na alcalose
+respiratória, ou de uma redução na concentração de H+, como ocorre na
+alcalose tanto respiratória quanto metabólica.
+A Tabela 31.2 resume os principais fatores que influenciam a secreção
+de H+ e a reabsorção de HCO3
+–. Alguns desses fatores não se relacionam
+diretamente com a regulação do equilíbrio acidobásico. Por exemplo, a
+secreção de H+ é acoplada à reabsorção de Na+ pelo trocador Na+/H+ do
+túbulo proximal e segmento ascendente espesso da alça de Henle. Portanto,
+fatores que estimulam a reabsorção de Na+, como redução do volume de
+líquido extracelular e aumento dos níveis de angiotensina II (Ang II),
+podem também aumentar a secreção de H+ e a reabsorção de HCO3
+– de
+forma secundária.
+Tabela 31.2 Fatores do plasma ou do líquido extracelular que aumentam ou
+diminuem a secreção de H+ e a reabsorção de HCO3– pelos túbulos renais.
+Aumentam a secreção de H+ e a
+reabsorção de HCO3
+–
+Diminuem a secreção de H+ e a
+reabsorção de HCO3
+–
+↑ PCO2
+↓ PCO2
+↑ H+, ↓ HCO3
+–
+↓ H+, ↑ HCO3
+–
+↓ Volume do líquido extracelular
+↑ Volume do líquido extracelular
+↑ Angiotensina II
+↓ Angiotensina II
+↑ Aldosterona
+↓ Aldosterona
+Hipopotassemia
+Hiperpotassemia
+
+--- [Pág. 1294] ---
+A depleção do volume do líquido extracelular estimula a reabsorção de
+sódio pelos túbulos renais e aumenta tanto a secreção de H+ quanto a
+reabsorção de HCO3
+– por meio de múltiplos mecanismos, incluindo os
+seguintes: (1) aumento dos níveis de Ang II, que estimula diretamente a
+atividade da troca entre Na+ e H+ nos túbulos renais; e (2) aumento dos
+níveis de aldosterona, que estimula a secreção de H+ pelas células
+intercalares dos túbulos coletores corticais. Ou seja, a depleção de volume
+do líquido extracelular tende a provocar alcalose em virtude do excesso de
+secreção de H+ e reabsorção de HCO3
+–.
+Alterações na concentração plasmática de potássio também podem
+influenciar a secreção de H+, sendo que a hipopotassemia estimula essa
+secreção no túbulo proximal e a hiperpotassemia a inibe. A diminuição da
+concentração plasmática de potássio tende a aumentar a concentração de H+
+nas células tubulares renais. Isso, por sua vez, estimula a secreção de H+ e a
+reabsorção de HCO3
+–, causando alcalose. Já a hiperpotassemia reduz a
+secreção de H+ e a reabsorção de HCO3
+–, tendendo a causar acidose.
+CORREÇÃO RENAL DA ACIDOSE: AUMENTO DA EXCREÇÃO
+DE H+ E ADIÇÃO DE HCO3
+– AO LÍQUIDO EXTRACELULAR
+Agora que já estão descritos os mecanismos de secreção de H+ e reabsorção
+de HCO3
+– pelos rins, podemos explicar como os rins reajustam o pH do
+líquido extracelular quando ocorre anormalidade de seus valores.
+Referindo-se à equação 8, a equação de Henderson-Hasselbalch, pode-
+se observar que a acidose ocorre quando a razão de HCO3
+– em relação ao
+CO2 do líquido extracelular diminui, reduzindo o pH. Se essa razão decair
+em função de uma queda do HCO3
+–, a acidose receberá o nome de acidose
+metabólica. Se o pH diminuir em função de um aumento da PCO2, a acidose
+receberá o nome de acidose respiratória.
+
+--- [Pág. 1295] ---
+A ACIDOSE DIMINUI A RELAÇÃO HCO3
+–/H+ DO
+LÍQUIDO TUBULAR RENAL
+Tanto a acidose respiratória quanto a metabólica causam redução da relação
+HCO3
+–/H+ do líquido tubular renal. O resultado é um excesso de H+ nos
+túbulos renais, causando reabsorção completa de HCO3
+– com H+ adicional
+ainda disponível para se combinar com os tampões urinários NH4
++ e
+HPO4
+2–. Portanto, na acidose, os rins reabsorvem todo o HCO3
+– filtrado e
+contribuem formando novo HCO3
+– e ácido titulável.
+Na acidose metabólica, ocorre excesso de H+ em relação ao HCO3
+– no
+líquido tubular, primariamente em razão da diminuição da concentração de
+HCO3
+– do líquido extracelular, com consequente redução da filtração
+glomerular de HCO3
+–.
+Já na acidose respiratória, o excesso de H+ do líquido tubular deve-se
+principalmente ao aumento da PCO2 do líquido extracelular, que estimula a
+secreção de H+.
+Conforme discutido previamente, na acidose crônica, seja ela
+respiratória ou metabólica, ocorre aumento da produção de NH4
++, que
+contribui para aumentar a excreção de H+ e adicionar novo HCO3
+– ao
+líquido extracelular. Em caso de acidose crônica grave, pode ocorrer
+excreção de até 500 mEq/dia de H+ na urina, principalmente na forma de
+NH4
++. Essa excreção, por sua vez, contribui com a adição de até 500
+mEq/dia de novo HCO3
+– ao sangue.
+Portanto, na acidose crônica, o aumento da secreção de H+ pelos
+túbulos ajuda a eliminar seu excesso do organismo e aumenta a quantidade
+de HCO3
+– do líquido extracelular. Esse processo aumenta a porção HCO3
+–
+do sistema tampão bicarbonato, o que, segundo a equação de Henderson-
+Hasselbalch, auxilia na elevação do pH e corrige a acidose. Se a acidose for
+mediada metabolicamente, a compensação adicional dos pulmões causará
+diminuição da PCO2, também participando da correção do quadro.
+
+--- [Pág. 1296] ---
+A Tabela 31.3 resume as características do líquido extracelular
+associadas à acidose respiratória e metabólica, bem como à alcalose
+respiratória e metabólica, que serão discutidas na próxima seção. Observe
+que, na acidose respiratória, ocorrem redução do pH, aumento da
+concentração extracelular de H+ e aumento da PCO2, que constitui a causa
+base da acidose. A resposta compensatória é o aumento do HCO3
+–
+plasmático causado pela adição de novo HCO3
+– ao líquido extracelular
+pelos rins. O aumento do HCO3
+– ajuda a atenuar o aumento da PCO2,
+restabelecendo o pH normal do plasma.
+Na acidose metabólica, também ocorrem redução do pH e aumento da
+concentração de H+ do líquido extracelular. Porém, nesse caso, a
+anormalidade primária é a diminuição do HCO3
+– plasmático. A
+compensação primária inclui o aumento da frequência ventilatória, que
+diminui a PCO2, e compensação renal, que ajuda a minimizar a queda
+inicial da concentração de HCO3
+– por meio da adição de novo HCO3
+– ao
+líquido extracelular.
+Tabela 31.3 Características do líquido extracelular nos distúrbios acidobásicos
+primários.a
+pH
+H+
+PCO2
+HCO3
+–
+Normal
+7,4
+40 mEq/ℓ
+40 mmHg
+24 mEq/ℓ
+Acidose
+respiratória
+↓
+↑
+↑↑
+↑
+Alcalose
+respiratória
+↑
+↓
+↓↓
+↓
+Acidose
+metabólica
+↓
+↑
+↓
+↓↓
+Alcalose
+↑
+↓
+↑
+↑↑
+
+--- [Pág. 1297] ---
+metabólica
+aO evento primário está indicado pelas setas duplas (↑↑ ou ↓↓). Observe que os distúrbios acidobásicos respiratórios
+são iniciados por aumento ou diminuição na PCO2, ao passo que os distúrbios metabólicos são iniciados por aumento ou
+diminuição do HCO3
+–.
+CORREÇÃO RENAL DA ALCALOSE: REDUÇÃO DA
+SECREÇÃO TUBULAR DE H+ E AUMENTO DA EXCREÇÃO DE
+HCO3
+–
+As respostas compensatórias à alcalose são basicamente opostas às que
+ocorrem na acidose. Na alcalose, ocorre aumento da proporção de HCO3
+–
+em relação ao CO2 no líquido extracelular, causando elevação do pH
+(redução da concentração de H+), como evidenciado pela equação de
+Henderson-Hasselbalch.
+A ALCALOSE AUMENTA A RELAÇÃO HCO3
+–/H+ NO
+FILTRADO TUBULAR RENAL
+Seja a alcalose causada por anormalidades metabólicas ou respiratórias, ela
+está associada a um aumento na relação HCO3
+–/H+ do líquido tubular renal.
+O efeito resultante disso é um excesso de HCO3
+– que não pode ser
+reabsorvido pelos túbulos, sendo, portanto, excretado na urina. Desse modo,
+a excreção renal remove o HCO3
+– do líquido extracelular na alcalose, o que
+seria o mesmo efeito de adicionar um H+ ao líquido extracelular. Esse
+processo ajuda a restabelecer a concentração de H+ e o pH normais.
+A Tabela 31.3 demonstra as características gerais do líquido
+extracelular na alcalose respiratória e metabólica. Na alcalose respiratória,
+ocorre aumento do pH e diminuição da concentração de H+ do líquido
+extracelular. A causa da alcalose é a diminuição da PCO2 plasmática,
+causada pela hiperventilação. A diminuição da PCO2 leva à redução da
+secreção tubular de H+ nos rins. Consequentemente, não há H+ suficiente no
+
+--- [Pág. 1298] ---
+líquido tubular para reagir com todo o HCO3
+– filtrado. Portanto, o HCO3
+–
+que não reagir com H+ não será reabsorvido, sendo excretado na urina. Isso
+resulta na redução da concentração plasmática de HCO3
+– e correção da
+alcalose. Ou seja, a resposta compensatória a uma diminuição primária da
+PCO2 na alcalose respiratória é a redução da concentração plasmática de
+HCO3
+–, causada pelo aumento da excreção renal de HCO3
+–.
+Na alcalose metabólica, também há diminuição da concentração
+plasmática de H+ e aumento do pH. A causa da alcalose metabólica, porém,
+é o aumento da concentração de HCO3
+– do líquido extracelular. Esse
+aumento é parcialmente compensado por uma redução da frequência
+respiratória, que eleva a PCO2 e auxilia no restabelecimento do pH do
+líquido extracelular. Ademais, o aumento da concentração de HCO3
+– do
+líquido extracelular aumenta a carga filtrada de HCO3
+– que, por sua vez,
+causa um excesso de HCO3
+– em relação ao H+ secretado no líquido tubular
+renal. Esse excesso acaba não sendo reabsorvido porque não há H+
+disponível para reagir com o HCO3
+–, ocorrendo sua excreção urinária. Na
+alcalose metabólica, a compensação primária é a diminuição da
+ventilação, que eleva a PCO2 e aumenta a excreção renal de HCO3
+–, o que
+ajuda a compensar o aumento inicial da concentração de HCO3
+– do líquido
+extracelular.
+Causas clínicas dos distúrbios acidobásicos
+A acidose respiratória resulta de diminuição da ventilação e
+aumento da PCO2
+A partir da discussão anterior, torna-se óbvio que qualquer fator que
+reduza a frequência respiratória também aumenta a PCO2 do líquido
+extracelular. Isso causa um aumento das concentrações de H2CO3 e H+,
+
+--- [Pág. 1299] ---
+resultando em acidose. Como a acidose é causada por uma anormalidade
+respiratória, denomina-se acidose respiratória.
+A acidose respiratória pode ocorrer por condições patológicas que
+lesionem os centros respiratórios ou que diminuam a capacidade
+pulmonar de eliminar CO2. Por exemplo, a lesão do centro respiratório no
+bulbo pode causar acidose respiratória. A obstrução das vias de passagem
+do trato respiratório, pneumonia, enͅ sema ou redução da área de
+superfície pulmonar, bem como qualquer fator que interͅ ra com a troca
+de gases entre sangue e ar alveolar, pode causar acidose respiratória.
+Na acidose respiratória, as respostas compensatórias disponíveis
+incluem: (1) os tampões dos líquidos corporais; e (2) os rins, que requerem
+muitos dias para compensar o distúrbio.
+A alcalose respiratória resulta de aumento da ventilação e
+redução da PCO2
+A alcalose respiratória é causada pela ventilação pulmonar excessiva. Isso
+raramente ocorre em condições físicas patológicas. Todavia, uma pessoa
+com psiconeurose pode ocasionalmente aumentar sua respiração ao
+ponto de provocar alcalose.
+Um tipo ͅ siológico de alcalose respiratória ocorre quando um
+indivíduo ascende até altitudes elevadas. O conteúdo de oxigênio mais
+baixo estimula a respiração, que causa perda de CO2 e desenvolvimento de
+discreta alcalose respiratória. Os principais meios de compensação são
+também os tampões químicos dos líquidos corporais e a capacidade dos
+rins de aumentar a excreção de HCO3
+–.
+A acidose metabólica resulta da diminuição da concentração de
+HCO3
+– do líquido extracelular
+
+--- [Pág. 1300] ---
+A denominação acidose metabólica refere-se a todos os tipos de acidose
+que não aquela causada pelo excesso de CO2 nos líquidos corporais. A
+acidose metabólica pode resultar de diversas causas gerais: (1)
+incapacidade dos rins de excretar ácidos metabólicos produzidos
+normalmente no organismo; (2) formação de quantidades excessivas de
+ácidos metabólicos no organismo; (3) adição de ácidos metabólicos ao
+organismo por meio de ingestão ou infusão de ácidos; e (4) perda de
+bases dos líquidos corporais, cujo efeito é o mesmo da adição de ácidos
+aos líquidos corporais. Algumas condições especíͅ cas que podem causar
+acidose metabólica encontram-se descritas nas seções que seguem.
+Acidose tubular renal. A acidose tubular renal resulta de um defeito na
+secreção renal de H+, na reabsorção de HCO3
+–, ou em ambas. Esses
+distúrbios são, em geral, de dois tipos: (1) comprometimento da
+reabsorção tubular renal de HCO3
+–, causando perda de HCO3
+– na urina; ou
+(2) incapacidade do mecanismo tubular de secreção de H+ de estabelecer
+uma urina ácida normal, causando excreção de urina alcalina. Nesses
+casos, são excretadas quantidades inadequadas de ácido titulável e NH4
++,
+resultando em acúmulo de ácidos nos líquidos corporais. Algumas causas
+de acidose tubular renal incluem insuͅ ciência renal crônica, insuͅ ciência
+da secreção de aldosterona (doença de Addison) e muitos distúrbios
+hereditários ou adquiridos que prejudicam a função tubular, como a
+síndrome de Fanconi (Capítulo 32).
+Diarreia. A diarreia grave é provavelmente a causa mais frequente de
+acidose metabólica. A causa dessa acidose é a perda de grandes
+quantidades de bicarbonato de sódio nas fezes. As secreções
+gastrointestinais normalmente contêm grandes quantidades de
+bicarbonato, de forma que a diarreia resulta em perda de HCO3
+– do
+
+--- [Pág. 1301] ---
+organismo, cujo efeito é o mesmo da perda de grandes quantidades de
+bicarbonato pela urina. Essa forma de acidose metabólica pode ser grave e
+levar à morte, especialmente em crianças pequenas.
+Vômito de conteúdo intestinal. O vômito de somente conteúdo
+gástrico causaria perda de ácidos e tendência de alcalose, visto que as
+secreções gástricas são muito ácidas. Todavia, quando se vomitam
+grandes quantidades de conteúdo mais profundo do trato
+gastrointestinal, ocorre perda de bicarbonato, resultando em acidose
+metabólica da mesma maneira que ocorre na diarreia.
+Diabetes melito. O diabetes melito é causado pela falta de secreção de
+insulina pelo pâncreas (diabetes tipo 1) ou insuͅ ciência da secreção de
+insulina em compensar a diminuição da sensibilidade a seus efeitos
+(diabetes tipo 2). Na ausência de insulina suͅ ciente, o metabolismo
+normal da glicose torna-se prejudicado. Isso causa quebra de parte da
+gordura em ácido acetoacético, que é metabolizado pelos tecidos para
+servir como fonte energética em lugar da glicose. No diabetes melito
+grave, os níveis sanguíneos de ácido acetoacético podem se tornar muito
+altos, causando grave acidose metabólica. Na tentativa de compensar essa
+acidose, grandes quantidades de ácidos são excretadas na urina – por
+vezes chegando até 500 mmol/dia.
+Ingestão de ácidos. É raro ingerir grandes quantidades de ácidos em
+alimentos normais. Todavia, pode ocorrer acidose metabólica grave com a
+ingestão de alguns compostos tóxicos ácidos. Algumas dessas substâncias
+incluem compostos acetilsalicílicos (p. ex., ácido acetilsalicílico) e álcool
+metílico (ou etanol), que forma ácido fórmico após ser metabolizado.
+Insuͅ ciência renal crônica. Quando a função renal se encontra
+signiͅ cativamente reduzida, ocorre acúmulo de ânions de ácidos fracos
+
+--- [Pág. 1302] ---
+nos líquidos corporais, os quais deveriam ser excretados pelos rins.
+Ademais, a taxa de ͅ ltração glomerular reduzida diminui a excreção de
+fosfatos e NH4
++, o que reduz a quantidade de HCO3
+– que é devolvida aos
+líquidos corporais. Portanto, a insuͅ ciência renal crônica pode ocorrer
+associada a uma acidose metabólica grave.
+A alcalose metabólica resulta do aumento da concentração de
+HCO3
+– no líquido extracelular
+A retenção excessiva de HCO3
+– ou a perda de H+ do organismo causa
+alcalose metabólica. A alcalose metabólica não é tão comum quanto a
+acidose metabólica, mas algumas de suas causas estão descritas nas
+seções seguintes.
+Administração de diuréticos (exceto inibidores da anidrase
+carbônica). Todos os diuréticos causam aumento do ͆ uxo de líquidos
+pelos túbulos, geralmente nos túbulos distais e coletores. Esse efeito leva
+a um aumento na reabsorção de Na+ nessas porções do néfron. Como a
+reabsorção de sódio nessa região é acoplada à secreção de H+, seu
+aumento também eleva a secreção de H+ e a reabsorção de bicarbonato. A
+diminuição do volume do líquido extracelular associada ao uso de
+diuréticos também está associada ao aumento da formação de Ang II e
+aldosterona, ambas responsáveis por estimular a secreção de H+ e a
+reabsorção de HCO3
+–. Essas alterações levam ao desenvolvimento de
+alcalose, caracterizada pelo aumento da concentração de bicarbonato no
+líquido extracelular.
+Excesso de aldosterona. Quando ocorre secreção de grandes
+quantidades de aldosterona pelas glândulas adrenais, desenvolve-se um
+leve quadro de alcalose metabólica. Conforme discutido anteriormente, a
+aldosterona promove extensa reabsorção de Na+ nos túbulos distais e
+
+--- [Pág. 1303] ---
+coletores, ao mesmo tempo que estimula a secreção de H+ e a reabsorção
+de HCO3
+– pelas células intercalares dos túbulos coletores. Esse aumento da
+secreção de H+ e da reabsorção de HCO3
+– leva a um quadro de alcalose
+metabólica.
+Vômito de conteúdo gástrico. O vômito de conteúdo somente gástrico,
+sem perda de conteúdo gastrointestinal mais baixo, causa perda do HCl
+secretado pela mucosa gástrica. O resultado ͅ nal é a perda de ácidos do
+líquido extracelular e o desenvolvimento de alcalose metabólica. Esse tipo
+de alcalose ocorre especialmente em neonatos com estenose de piloro
+causada por hipertroͅ a do esfíncter pilórico.
+Ingestão de fármacos alcalinos. Uma causa comum de alcalose
+metabólica é a ingestão de fármacos alcalinos, como o bicarbonato de
+sódio, durante o tratamento de gastrite ou úlcera péptica.
+Tratamento da acidose ou da alcalose
+O melhor tratamento para a acidose ou alcalose é a correção da condição
+que causou a anormalidade. Isso com frequência é difícil, especialmente
+em doenças crônicas que comprometem a função pulmonar ou renal.
+Nessas circunstâncias, diversos agentes podem ser utilizados para
+neutralizar o excesso de ácidos ou bases no líquido extracelular.
+A ͅ m de neutralizar o excesso de ácidos, pode-se ingerir por via oral
+uma grande quantidade de bicarbonato de sódio. O bicarbonato de sódio é
+absorvido pelo trato gastrointestinal para o sangue, aumentando a porção
+HCO3
+– do sistema tampão bicarbonato, o que causa aumento do pH em
+direção ao normal. Também é possível fornecer bicarbonato de sódio por
+infusão intravenosa, embora se utilizem normalmente outras substâncias
+em vista dos riscos de efeitos ͅ siológicos perigosos desse tratamento,
+como lactato de sódio e gliconato de sódio. As porções lactato e gliconato
+
+--- [Pág. 1304] ---
+das moléculas são metabolizadas pelo organismo, deixando o sódio do
+líquido extracelular na forma de bicarbonato de sódio e aumentando o pH
+extracelular em direção a seu normal.
+Para o tratamento da alcalose, pode-se administrar cloreto de amônio
+por via oral. Após sua absorção para o sangue, a porção amônia é
+convertida no fígado em ureia. Essa reação libera HCl, que imediatamente
+reage com os tampões dos líquidos corporais para desviar a concentração
+de H+ na direção acidiͅ cante. O cloreto de amônio pode ser
+ocasionalmente infundido por via intravenosa, embora o NH4
++ seja muito
+tóxico, o que torna esse procedimento perigoso. O tratamento mais
+adequado é reverter a causa base da alcalose. Por exemplo, se a alcalose
+metabólica está associada a uma depleção de volume do líquido
+extracelular sem insuͅ ciência cardíaca, a reposição do volume por meio de
+infusão de solução salina isotônica será benéͅ ca em corrigir a alcalose.
+Mensurações clínicas e análise dos distúrbios acidobásicos
+A terapia adequada para os distúrbios acidobásicos requer um diagnóstico
+correto. Os distúrbios acidobásicos simples descritos anteriormente podem
+ser diagnosticados por meio da análise de três mensurações do sangue
+arterial: pH, concentração plasmática de HCO3
+– e PCO2.
+O diagnóstico dos distúrbios acidobásicos simples envolve diversos
+passos, conforme demonstrado na Figura 31.10. Pela análise do pH,
+pode-se determinar se o distúrbio é uma acidose ou alcalose. O pH menor
+que 7,4 indica acidose e o pH maior que 7,4 indica alcalose.
+O segundo passo é examinar a PCO2 plasmática e as concentrações de
+HCO3
+–. O valor normal da PCO2 gira em torno de 40 mmHg e do HCO3
+– em
+torno de 24 mEq/ℓ. Se o distúrbio foi caracterizado como uma acidose e a
+PCO2 plasmática estiver aumentada, deve haver um componente
+
+--- [Pág. 1305] ---
+respiratório nessa acidose. Após a compensação renal, a concentração
+plasmática de HCO3
+– na acidose respiratória tenderia a aumentar acima do
+normal. Portanto, os valores esperados para uma acidose respiratória
+simples seriam diminuição do pH, aumento da PCO2 e aumento da
+concentração de HCO3
+– do plasma após compensação parcial pelos rins.
+Já para a acidose metabólica, haveria também diminuição do pH do
+plasma. Todavia, a anormalidade primária seria a diminuição da
+concentração plasmática de HCO3
+–. Portanto, se o pH baixo estiver
+associado a uma concentração baixa de HCO3
+–, deve haver um
+componente metabólico na acidose. Na acidose metabólica simples, a PCO2
+diminui em razão da compensação parcial respiratória, ao contrário da
+acidose respiratória, em que a PCO2 se apresenta aumentada. Ou seja, na
+acidose metabólica simples, deve-se esperar pH baixo, concentração
+plasmática de HCO3
+– diminuída e redução da PCO2 após compensação
+respiratória parcial.
+
+--- [Pág. 1306] ---
+Figura 31.10 Análise de distúrbios acidobásicos simples. Se as respostas
+compensatórias forem notavelmente diferentes das demonstradas na parte
+inferior da figura, deve-se suspeitar de um distúrbio acidobásico misto.
+Os procedimentos para se categorizarem os tipos de alcalose
+envolvem os mesmos passos básicos. Primeiro, a alcalose implica um
+aumento no pH do plasma. Se esse aumento estiver associado à
+diminuição da PCO2, deve haver um componente respiratório na alcalose.
+Se o aumento do pH ocorrer associado ao aumento do HCO3
+–, deve haver
+um componente metabólico na alcalose. Portanto, na alcalose respiratória
+simples, espera-se encontrar aumento do pH, diminuição da PCO2 e
+diminuição da concentração de HCO3
+– do plasma. Já na alcalose metabólica
+simples, espera-se encontrar aumento do pH, aumento do HCO3
+– e aumento
+da PCO2 do plasma.
+
+--- [Pág. 1307] ---
+Distúrbios acidobásicos complexos e emprego do nomograma
+ácido-base para seu diagnóstico
+Em alguns casos, os distúrbios não vêm acompanhados de respostas
+compensatórias adequadas. Quando essa situação ocorre, a anormalidade
+recebe o nome de distúrbio acidobásico misto, o que signiͅ ca que há duas
+ou mais causas base para o distúrbio. Por exemplo, um paciente com pH
+baixo seria categorizado como um quadro de acidose. Se o distúrbio for
+mediado por via metabólica, também haveria baixa concentração
+plasmática de HCO3
+– e, após compensação respiratória adequada, baixa
+PCO2. Contudo, se o pH diminuído e a concentração de HCO3
+– baixa
+estiverem associados a um aumento da PCO2, suspeitar-se-ia de um
+componente respiratório e também um componente metabólico na
+acidose. Portanto, esse distúrbio seria categorizado como acidose mista.
+Pode ser o caso, por exemplo, de um paciente com perda aguda de HCO3
+–
+pelo trato gastrointestinal em razão de diarreia (acidose metabólica) e
+com enͅ sema (acidose respiratória).
+Um método conveniente para se diagnosticarem distúrbios
+acidobásicos é o nomograma ácido-base, conforme demonstrado na
+Figura 31.11. Esse diagrama pode ser empregado para determinar o tipo
+de acidose ou alcalose, bem como sua gravidade. Nesse diagrama, o pH, a
+concentração de HCO3
+– e a PCO2 se intersectam de acordo com a equação
+de Henderson-Hasselbalch. O círculo aberto central demonstra os valores
+normais e os desvios que podem ser considerados dentro de uma faixa
+normal. As áreas sombreadas demonstram o intervalo de conͅ ança de
+95% para os limites das compensações normais que ocorrem em
+distúrbios metabólicos e respiratórios simples.
+Ao utilizar esse diagrama, deve-se admitir haver decorrido tempo
+suͅ ciente para uma resposta compensatória completa, que corresponde a
+
+--- [Pág. 1308] ---
+cerca de 6 a 12 horas para as compensações respiratórias dos distúrbios
+metabólicos primários e 3 a 5 dias para as compensações metabólicas dos
+distúrbios respiratórios primários. Se um valor estiver dentro da área
+sombreada, isso sugere que existe um distúrbio acidobásico simples. Já os
+valores de pH, bicarbonato ou PCO2 fora da área sombreada sugerem que o
+paciente possa apresentar um distúrbio acidobásico misto.
+É importante reconhecer que o valor dentro da área sombreada nem
+sempre signiͅ ca que haja um distúrbio acidobásico simples. Com isso em
+mente, os diagramas ácido-base podem ser utilizados como meio rápido
+de determinar o tipo especíͅ co e a gravidade do distúrbio acidobásico.
+Por exemplo, admita-se que o plasma arterial de um paciente
+demonstre os seguintes valores: pH = 7,30; concentração plasmática de
+HCO3
+– = 12,0 mEq/ℓ; e PCO2 plasmática = 25 mmHg. Com esses valores,
+pode-se olhar para o diagrama e descobrir que o paciente apresenta uma
+acidose metabólica simples, com resposta compensatória adequada que
+diminui a PCO2 de seu valor normal de 40 para 25 mmHg.
+
+--- [Pág. 1309] ---
+Figura 31.11 Nomograma ácido-base demonstrando o pH do sangue arterial, o
+HCO3
+– do plasma arterial e os valores de PCO2. O círculo aberto central
+demonstra os limites aproximados do estado acidobásico de um indivíduo
+normal. As áreas sombreadas demonstram os limites aproximados das
+compensações normais causadas por distúrbios metabólicos e respiratórios
+simples. Com valores situados fora das áreas sombreadas, deve-se suspeitar de
+distúrbio acidobásico misto. (Modificada de Cogan MG, Rector FC Jr: Acid-Base
+Disorders in the Kidney, 3rd ed. Philadelphia: WB Saunders, 1986.)
+Um segundo exemplo seria um paciente com os seguintes valores: pH
+= 7,15; concentração plasmática de HCO3
+– = 17 mEq/ ℓ; e PCO2 = 50
+mmHg. Nesse exemplo, o paciente apresenta acidose e parece haver um
+
+--- [Pág. 1310] ---
+componente metabólico porque a concentração plasmática de HCO3
+– é
+menor que o normal de 24 mEq/ℓ. Todavia, a compensação respiratória
+que normalmente diminuiria a PCO2 está ausente, com PCO2 ligeiramente
+aumentada acima de seu normal de 40 mmHg. Esse achado é consistente
+com um distúrbio misto que inclui acidose metabólica com componente
+também respiratório.
+O nomograma ácido-base serve como um meio rápido de avaliar o
+tipo e a gravidade dos distúrbios que podem contribuir com valores
+anormais de pH, PCO2 e concentração plasmática de bicarbonato. No
+cenário clínico, a história do paciente e outros achados físicos também
+fornecem importantes pistas para as causas e tratamento dos distúrbios
+acidobásicos.
+Utilização do hiato aniônico (anion gap) para diagnosticar
+distúrbios acidobásicos
+As concentrações de ânions e cátions do plasma devem se igualar a ͅ m de
+manter neutralidade elétrica. Portanto, não há um real hiato aniônico no
+plasma. Todavia, somente alguns cátions e ânions podem ser mensurados
+rotineiramente no laboratório clínico. O cátion normalmente mensurado é
+o Na+ e os ânions normalmente mensurados são o Cl– e o HCO3
+–. O hiato
+aniônico – que consiste em apenas um conceito diagnóstico – é a
+diferença entre os ânions não mensurados e os cátions não mensurados,
+que pode ser estimada da seguinte forma:
+Hiato aniônico do plasma  = [Na+] – [HCO3
+–] – [Cl–]
+                        = 144 – 24 – 108 = 12 mEq/ℓ
+O hiato aniônico aumentará se os ânions não mensurados aumentarem ou
+se os cátions não mensurados diminuírem. Os mais importantes cátions
+não mensurados incluem cálcio, magnésio e potássio. Já os mais
+
+--- [Pág. 1311] ---
+importantes ânions não mensurados incluem albumina, fosfato, sulfato e
+outros ânions orgânicos. Em geral, os ânions não mensurados excedem os
+cátions não mensurados, de forma que o hiato aniônico resulta em 8 a 16
+mEq/ℓ.
+O hiato aniônico do plasma é utilizado principalmente no diagnóstico
+de diferentes causas de acidose metabólica. Na acidose metabólica, a
+concentração plasmática de HCO3
+– está diminuída. Se a concentração
+plasmática de sódio não se alterar, os ânions (Cl– ou um ânion não
+mensurado) aumentarão para manter a neutralidade elétrica. Se o Cl–
+plasmático aumentar proporcionalmente à queda do HCO3
+– plasmático, o
+hiato aniônico permanecerá normal. Isso em geral recebe a denominação
+de acidose metabólica hiperclorêmica.
+Se a redução do HCO3
+– plasmático não for acompanhada pelo
+aumento do Cl–, os níveis de ânions não mensurados deverão estar
+aumentados, havendo, dessa forma, um aumento no hiato aniônico
+calculado. A acidose metabólica causada por excesso de ácidos não
+voláteis (exceto HCl), como a acidose láctica ou a cetoacidose, é associada
+ao aumento do hiato aniônico plasmático em vista de uma queda do
+HCO3
+– não correspondida por um igual aumento no Cl–. Alguns exemplos
+de acidose metabólica associada a hiato aniônico normal ou aumentado
+encontram-se demonstrados na Tabela 31.4. Por meio do cálculo do
+hiato aniônico, podem-se limitar o espectro de algumas das potenciais
+causas de acidose metabólica.
+Tabela 31.4 Acidose metabólica associada a hiato aniônico plasmático normal ou
+aumentado.
+Aumento do hiato aniônico
+(normocloremia)
+Hiato aniônico normal (hipercloremia)
+
+--- [Pág. 1312] ---
+Diabetes melito (cetoacidose)
+Diarreia
+Acidose láctica
+Acidose tubular renal
+Insuͅ ciência renal crônica
+Inibidores de anidrase carbônica
+Intoxicação por ácido acetilsalicílico
+Doença de Addison
+Intoxicação por metanol
+Intoxicação por etilenoglicol
+Inanição
+Bibliografia
+Batlle D, Arruda J: Hyperkalemic forms of renal tubular acidosis: clinical and
+pathophysiological aspects. Adv Chronic Kidney Dis 25:321, 2018.
+Breton S, Brown D: Regulation of luminal acidification by the V-ATPase.
+Physiology (Bethesda) 28:318, 2013.
+Brown D, Wagner CA: Molecular mechanisms of acid-base sensing by the kidney.
+J Am Soc Nephrol 23:774, 2012.
+Curthoys NP, Moe OW: Proximal tubule function and response to acidosis. Clin J
+Am Soc Nephrol 9:1627, 2014.
+DeCoursey TE: Voltage-gated proton channels: molecular biology, physiology, and
+pathophysiology of the H(V) family. Physiol Rev 93:599, 2013.
+Hamm LL, Nakhoul N, Hering-Smith KS: Acid-base homeostasis. Clin J Am Soc
+Nephrol 10:2232, 2015.
+Kamel KS, Halperin ML: Acid-base problems in diabetic ketoacidosis. N Engl J
+Med 372:546, 2015.
+Kraut JA, Madias NE: Differential diagnosis of nongap metabolic acidosis: value of
+a systematic approach. Clin J Am Soc Nephrol 7:671, 2012.
+Kurtz I: Renal tubular acidosis: H+/base and ammonia transport abnormalities and
+clinical syndromes. Adv Chronic Kidney Dis 25:334, 2018.
+Kurtz I: Molecular mechanisms and regulation of urinary acidification. Compr
+Physiol 4:1737, 2014.
+
+--- [Pág. 1313] ---
+Nagami GT, Hamm LL: Regulation of acid-base balance in chronic kidney disease.
+Adv Chronic Kidney Dis 24:274, 2017.
+Palmer BF, Clegg DJ: Electrolyte and acid-base disturbances in patients with
+diabetes mellitus. N Engl J Med 373:548, 2015.
+Purkerson JM, Schwartz GJ: The role of carbonic anhydrases in renal physiology.
+Kidney Int 71:103, 2007.
+Roy A, Al-bataineh MM, Pastor-Soler NM: Collecting duct intercalated cell function
+and regulation. Clin J Am Soc Nephrol 10:305, 2015.
+Seifter JL: Integration of acid-base and electrolyte disorders. N Engl J Med
+371:1821, 2014.
+Seifter JL, Chang HY: Extracellular acid-base balance and ion transport between
+body fluid compartments. Physiology (Bethesda) 32:367, 2017.
+Uduman J, Yee J: Pseudo-renal tubular acidosis: conditions mimicking renal
+tubular acidosis. Adv Chronic Kidney Dis 25:358, 2018.
+Vallés PG, Batlle D: Hypokalemic distal renal tubular acidosis. Adv Chronic Kidney
+Dis 25:303, 2018.
+Vandenberg RJ, Ryan RM: Mechanisms of glutamate transport. Physiol Rev
+93:1621, 2013.
+Weiner ID, Verlander JW: Ammonia transporters and their role in acid-base
+balance. Physiol 97:465, 2017.

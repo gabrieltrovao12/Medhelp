@@ -1,0 +1,1050 @@
+--- [Pág. 1025] ---
+FILTRAÇÃO GLOMERULAR: O PRIMEIRO PASSO NA
+FORMAÇÃO DA URINA
+O primeiro passo na formação da urina é a filtração de grandes quantidades
+de líquido através dos capilares glomerulares para a cápsula de Bowman –
+quase 180 ℓ/dia. A maior parte desse filtrado é reabsorvida, restando apenas
+cerca de 1 ℓ de líquido para ser excretado a cada dia, embora a taxa de
+excreção renal de líquidos seja altamente variável, dependendo da ingestão.
+A alta taxa de filtração glomerular depende de um alto fluxo sanguíneo
+renal, assim como de propriedades especiais das membranas dos capilares
+glomerulares. Neste capítulo, discutiremos as forças físicas que determinam
+a taxa de filtração glomerular (TFG), bem como os mecanismos fisiológicos
+que regulam essa taxa e o fluxo sanguíneo renal.
+COMPOSIÇÃO DO FILTRADO GLOMERULAR
+Assim como a maioria dos capilares, os capilares do glomérulo são
+relativamente impermeáveis às proteínas, de forma que o líquido filtrado
+(denominado filtrado glomerular) é, em essência, livre de proteínas e
+elementos celulares, incluindo hemácias. As concentrações dos demais
+
+--- [Pág. 1026] ---
+constituintes do filtrado glomerular, incluindo a maioria dos sais e
+moléculas orgânicas, assemelham-se às suas concentrações plasmáticas.
+Exceções a essa generalização incluem algumas substâncias de baixo peso
+molecular, como cálcio e ácidos graxos, os quais não são filtrados
+livremente por serem parcialmente ligados a proteínas plasmáticas. Por
+exemplo, quase metade do cálcio plasmático e a maior parte dos ácidos
+graxos do plasma encontram-se ligados a proteínas, sendo essa fração
+ligada não filtrada nos capilares glomerulares.
+A TAXA DE FILTRAÇÃO GLOMERULAR
+CORRESPONDE A CERCA DE 20% DO FLUXO
+SANGUÍNEO RENAL
+Os capilares glomerulares, similarmente a outros capilares, filtram líquido
+em uma taxa determinada pelos seguintes fatores: (1) equilíbrio entre as
+forças hidrostáticas e coloidosmóticas que atuam através da membrana
+capilar; e (2) coeficiente de filtração capilar (Kf), produto da
+permeabilidade e área de superfície de filtração dos capilares. Os capilares
+glomerulares têm taxa de filtração muito mais alta do que a maioria dos
+capilares em virtude da alta pressão hidrostática glomerular e do alto Kf. No
+homem adulto médio, a TFG é de aproximadamente 125 mℓ/min, ou 180
+ℓ/dia. A fração do fluxo plasmático renal que é filtrada (fração de filtração)
+gira em torno de 20%, ou seja, cerca de 20% do plasma que flui através do
+rim é filtrado nesses capilares (ver Figura 27.1).
+A filtração é calculada da seguinte forma:
+Fração de filtração = TFG/Fluxo plasmático renal
+
+--- [Pág. 1027] ---
+Figura 27.1 Valores médios do fluxo plasmático renal total (FPR), taxa de
+filtração glomerular (TFG), reabsorção tubular (REAB) e fluxo urinário. O FPR
+equivale ao fluxo sanguíneo renal × (1 – hematócrito). Observe que a TFG gira
+em torno de 20% do FPR, ao passo que o fluxo urinário corresponde a menos
+que 1% da TFG. Portanto, mais que 99% do líquido filtrado é normalmente
+absorvido. A fração de filtração é igual a TFG/FPR.
+MEMBRANA GLOMERULAR
+A membrana capilar glomerular é similar à de outros capilares, exceto por
+apresentar três (em vez de duas) camadas principais: (1) o endotélio dos
+capilares; (2) uma membrana basal; e (3) uma camada de células epiteliais
+
+--- [Pág. 1028] ---
+(podócitos) que circundam a superfície externa da membrana basal do
+capilar (ver Figura 27.2).
+Juntas, essas camadas perfazem a barreira de filtração que, embora
+tenha três níveis, filtra centenas de vezes mais água e solutos do que a
+membrana de um capilar usual. Mesmo com essa alta taxa de filtração, a
+membrana capilar glomerular normalmente filtra somente uma pequena
+quantidade de proteínas plasmáticas.
+A alta taxa de filtração através da membrana capilar glomerular deve-
+se, em parte, às suas características especiais. O endotélio capilar é
+perfurado por milhares de pequenos orifícios denominados fenestras, que
+lembram os capilares fenestrados encontrados no fígado, embora sejam
+menores. Porém, mesmo com fenestrações relativamente maiores, as
+proteínas celulares endoteliais são ricamente carregadas com carga
+negativa, o que dificulta a passagem de proteínas plasmáticas.
+Ao redor do endotélio há a membrana basal, que consiste em uma rede
+de colágeno e fibrilas de proteoglicanos com amplos espaços através dos
+quais grandes quantidades de água e pequenos solutos são filtrados. A
+membrana basal dificulta muito a filtração de proteínas plasmáticas, em
+parte pelas fortes cargas negativas associadas aos proteoglicanos.
+
+--- [Pág. 1029] ---
+Figura 27.2 A. Ultraestrutura básica dos capilares glomerulares. B. Seção
+transversa da membrana capilar glomerular e seus principais componentes:
+endotélio capilar, membrana basal e epitélio (podócitos).
+A porção final da membrana glomerular consiste em uma camada de
+células epiteliais (podócitos) que revestem a superfície externa do
+glomérulo. Esses podócitos não são contínuos, eles têm longos processos
+que lembram pés (podos) que circulam a superfície externa dos capilares
+(ver Figura 27.2). Os processos podais dessa membrana são separados por
+espaços denominados poros em fenda, através dos quais flui o filtrado
+glomerular. As células epiteliais, que possuem em sua estrutura proteínas
+
+--- [Pág. 1030] ---
+cuja carga também é negativa, fornecem restrição adicional à filtração de
+proteínas plasmáticas. Portanto, todas as camadas do capilar glomerular
+promovem uma barreira contra a filtração de proteínas plasmáticas, porém
+permitem rápida filtração de água e da maioria dos solutos do plasma.
+Filtrabilidade dos solutos inversamente proporcional ao seu
+tamanho. A membrana do capilar glomerular é mais espessa do que a da
+maioria dos capilares, porém também mais porosa, filtrando líquidos em
+taxa mais alta. Apesar da alta taxa de filtração, a barreira de filtração
+glomerular é seletiva na determinação de quais moléculas serão filtradas,
+com base em seu tamanho e carga elétrica.
+A Tabela 27.1 lista o efeito do tamanho molecular sobre a
+filtrabilidade de diferentes moléculas. Uma filtrabilidade igual a 1,0
+significa que a substância é filtrada tão livremente quanto a água, enquanto
+uma filtrabilidade de 0,75 significa que a substância é filtrada a uma
+velocidade de 75% a da água. Observe que os eletrólitos como sódio e
+pequenos compostos orgânicos, como a glicose, são filtrados livremente.
+Conforme o peso molecular se aproxima do peso da albumina, a
+filtrabilidade rapidamente decai, aproximando-se de zero.
+Tabela 27.1 Filtrabilidade de substâncias pelos capilares glomerulares com base
+no peso molecular.
+Substância
+Peso molecular
+Filtrabilidade
+Água
+18
+1,0
+Sódio
+23
+1,0
+Glicose
+180
+1,0
+Inulina
+5.500
+1,0
+Mioglobina
+17.000
+0,75
+
+--- [Pág. 1031] ---
+Albumina
+69.000
+0,005
+Moléculas grandes com carga negativa são filtradas com
+menos facilidade que moléculas de carga positiva com igual
+tamanho. O diâmetro molecular da proteína plasmática albumina é de
+apenas cerca de 6 nanômetros, ao passo que os poros da membrana
+glomerular têm cerca de 8 nanômetros (80 angstroms [Å]). Contudo, a
+albumina tem filtração restrita em razão da sua carga negativa e da repulsão
+eletrostática exercida pelas cargas negativas dos proteoglicanos da parede
+capilar glomerular.
+A Figura 27.3 demonstra como as cargas elétricas afetam a filtração
+de dextranas de diferentes pesos moleculares pelo glomérulo. Dextranas são
+polissacarídeos que podem ser produzidos como moléculas neutras ou com
+carga positiva ou negativa. Observe que, para um dado raio molecular,
+moléculas de carga positiva serão filtradas muito mais rapidamente que
+moléculas de carga negativa. Dextranas neutras também são filtradas mais
+prontamente que dextranas de carga negativa com igual peso molecular. O
+motivo dessas diferenças na filtrabilidade é que as cargas negativas da
+membrana basal e dos podócitos promovem um importante meio de
+restrição às moléculas grandes com carga negativa, incluindo as proteínas
+plasmáticas.
+
+--- [Pág. 1032] ---
+Figura 27.3 Efeito do raio e da carga elétrica da molécula de dextrana sobre sua
+filtrabilidade pelos capilares glomerulares. Um valor 1 indica que a substância é
+filtrada tão livremente quanto a água, ao passo que o valor 0 indica que não
+ocorre filtração. Dextranas são polissacarídeos que podem ser produzidos como
+moléculas neutras ou com cargas negativas ou positivas e pesos moleculares
+variados.
+Nefropatia por lesão mínima e aumento da permeabilidade
+glomerular às proteínas plasmáticas. Na nefropatia por lesão
+mínima, os glomérulos tornam-se mais permeáveis às proteínas plasmáticas,
+ainda que aparentem estar normais quando observados em um microscópio
+óptico padrão. Contudo, ao serem visualizados em alta magnificação com
+microscópico eletrônico, em geral demonstram podócitos achatados com
+processos podais que podem estar separados da membrana basal glomerular
+(supressão de podócitos).
+As causas da nefropatia por lesão mínima são incertas, mas podem
+estar, em parte, associadas a uma resposta imunológica anormalmente
+exacerbada, com secreção de citocinas das células T, as quais lesionam os
+podócitos, causando aumento da sua permeabilidade a algumas proteínas de
+
+--- [Pág. 1033] ---
+baixo peso molecular, especialmente a albumina. Esse aumento de
+permeabilidade permite filtração de proteínas pelos capilares glomerulares e
+sua excreção na urina, condição denominada proteinúria ou albuminúria. A
+nefropatia por lesão mínima é mais comum em crianças pequenas, porém
+também ocorre em adultos, especialmente em portadores de outras doenças
+autoimunes.
+DETERMINANTES DA TAXA DE FILTRAÇÃO GLOMERULAR
+A TFG é determinada pelos seguintes fatores: (1) soma das forças
+hidrostáticas e coloidosmóticas existentes na membrana glomerular, que
+gera a pressão resultante de filtração; e (2) o Kf glomerular.
+Matematicamente, a TFG equivale ao produto entre Kf e a pressão
+resultante de filtração:
+TFG = Kf × Pressão resultante de filtração
+A pressão resultante de filtração representa a soma das forças
+hidrostáticas e coloidosmóticas que favorecem ou se opõem à filtração
+através dos capilares glomerulares (ver Figura 27.4). Essas forças incluem:
+(1) a pressão hidrostática dentro dos capilares glomerulares (pressão
+hidrostática glomerular, PG), que favorece a filtração; (2) a pressão
+hidrostática da cápsula de Bowman (PB), fora dos capilares, que se opõe à
+filtração; (3) a pressão coloidosmótica das proteínas plasmáticas do capilar
+glomerular (πG), que se opõe à filtração; e (4) a pressão coloidosmótica das
+proteínas da cápsula de Bowman (πB), que favorecem a filtração. Sob
+condições normais, a concentração de proteínas no filtrado glomerular é tão
+baixa que a pressão coloidosmótica do líquido da cápsula de Bowman é
+considerada zero.
+Portanto, a TFG pode ser expressa como:
+TFG = Kf × (PG – PB – πG + πB)
+
+--- [Pág. 1034] ---
+Embora os valores normais dos determinantes da TFG não tenham sido
+mensurados diretamente em humanos, já foram estimados em animais,
+como cães e ratos. Com base nos resultados desses estudos em animais,
+acredita-se que as forças normais aproximadas que favorecem e se opõem à
+filtração glomerular de humanos sejam (ver Figura 27.4):
+ 
+Forças que favorecem a ͅ ltração (mmHg)
+Pressão hidrostática glomerular
+60
+Pressão coloidosmótica da cápsula de Bowman
+0
+Forças que se opõem à ͅ ltração (mmHg)
+Pressão hidrostática da cápsula de Bowman
+18
+Pressão coloidosmótica do capilar glomerular
+32
+Figura 27.4 Resumo das forças que causam a filtração pelos capilares
+glomerulares. Os valores demonstrados são estimativas para humanos
+saudáveis.
+
+--- [Pág. 1035] ---
+Assim, a pressão de filtração resultante = 60 – 18 – 32 = +10 mmHg.
+Alguns desses valores podem mudar notavelmente sob diferentes
+condições fisiológicas, enquanto outros se alteram principalmente nas
+enfermidades, conforme será discutido mais adiante.
+O AUMENTO DO COEFICIENTE DE FILTRAÇÃO
+CAPILAR GLOMERULAR ELEVA A TAXA DE
+FILTRAÇÃO GLOMERULAR
+O Kf é uma medida do produto entre a condutividade hidráulica e área de
+superfície dos capilares glomerulares. Não é possível mensurá-lo
+diretamente, porém é possível estimá-lo experimentalmente dividindo-se a
+TFG pela pressão resultante de filtração:
+Kf = TFG/Pressão resultante de filtração
+Como a TFG total de ambos os rins é de aproximadamente 125
+mℓ/min e a pressão de filtração resultante é de 10 mmHg, calcula-se o Kf
+normal em cerca de 12,5 m ℓ/min por mmHg de pressão de filtração.
+Quando expresso por 100 gramas de peso renal, situa-se em torno de 4,2
+mℓ/min/mmHg, valor cerca de 400 vezes maior que o Kf da maioria dos
+capilares do organismo. O Kf médio de muitos outros tecidos do organismo
+não ultrapassa 0,01 m ℓ/min/mmHg/100 g. Esse alto Kf dos capilares
+glomerulares contribui para sua rápida taxa de filtração de líquidos.
+Embora o aumento do Kf eleve a TFG e sua diminuição também
+reduza a TFG, alterações do Kf provavelmente não proporcionam um
+mecanismo primário para a regulação diária normal da TFG. Algumas
+doenças, todavia, reduzem o Kf por meio da redução do número de capilares
+glomerulares funcionais (o que reduz a área de superfície de filtração) ou
+pelo aumento da espessura da membrana capilar glomerular e redução de
+sua condutividade hidráulica. Por exemplo, a hipertensão crônica não
+
+--- [Pág. 1036] ---
+controlada pode gradualmente diminuir o Kf por aumentar a espessura da
+membrana basal dos capilares glomerulares e, eventualmente, lesioná-los
+tão gravemente a ponto de causar a perda da sua função.
+O AUMENTO DA PRESSÃO HIDROSTÁTICA DA
+CÁPSULA DE BOWMAN REDUZ A TAXA DE
+FILTRAÇÃO GLOMERULAR
+Mensurações diretas da pressão hidrostática da cápsula de Bowman e de
+diferentes pontos do túbulo proximal em experimentos com animais
+utilizando micropipetas sugerem que uma estimativa razoável desse valor
+em humanos seja de aproximadamente 18 mmHg sob condições normais. O
+aumento dessa pressão diminui a TFG, ao passo que sua diminuição
+aumenta a TFG. Contudo, alterações da pressão da cápsula de Bowman
+normalmente não constituem meio primário de regulação da TFG.
+Em alguns estados patológicos associados à obstrução do trato
+urinário, 
+a 
+pressão 
+da 
+cápsula 
+de 
+Bowman 
+pode 
+aumentar
+significativamente, causando grave redução da TFG. Por exemplo, a
+precipitação do cálcio ou ácido úrico pode levar à formação de cálculos que
+se alojam no trato urinário, frequentemente no ureter, obstruindo o fluxo de
+urina e aumentando a pressão da cápsula de Bowman. Essa situação diminui
+a TFG e pode causar hidronefrose (distensão e dilatação da pelve e cálices
+renais), com a lesão, ou mesmo destruição, do rim caso a obstrução não seja
+aliviada.
+O AUMENTO DA PRESSÃO COLOIDOSMÓTICA
+CAPILAR GLOMERULAR REDUZ A TAXA DE
+FILTRAÇÃO GLOMERULAR
+
+--- [Pág. 1037] ---
+Conforme o sangue passa da arteríola aferente através dos capilares
+glomerulares até as arteríolas eferentes, a concentração de proteínas
+plasmáticas aumenta cerca de 20% (ver Figura 27.5). O motivo desse
+aumento é que cerca de um quinto do líquido dos capilares é filtrado para a
+cápsula de Bowman, o que causa concentração das proteínas plasmáticas
+glomerulares que não são filtradas. Admitindo-se que a pressão
+coloidosmótica normal do plasma que adentra os capilares glomerulares
+gire em torno de 28 mmHg, esse valor geralmente aumenta para cerca de 36
+mmHg quando o sangue alcança a extremidade eferente dos capilares.
+Portanto, a pressão coloidosmótica média das proteínas plasmáticas do
+capilar glomerular situa-se entre 28 e 36 mmHg, ou aproximadamente 32
+mmHg.
+Dois fatores influenciam a pressão coloidosmótica do capilar
+glomerular: (1) a pressão coloidosmótica plasmática arterial; e (2) a fração
+de plasma filtrada pelos capilares glomerulares (fração de filtração). O
+aumento da pressão coloidosmótica plasmática arterial aumenta a pressão
+coloidosmótica do capilar glomerular, o que tende a reduzir a TFG.
+Figura 27.5 Aumento da pressão coloidosmótica do plasma que flui através do
+capilar glomerular. Normalmente, cerca de um quinto do líquido dos capilares
+glomerulares é filtrado para a cápsula de Bowman, tornando concentradas as
+
+--- [Pág. 1038] ---
+proteínas plasmáticas que não são filtradas. Aumentos na fração de filtração
+(taxa de filtração glomerular/fluxo plasmático renal) elevam a taxa de crescimento
+da pressão coloidosmótica do plasma ao longo do capilar glomerular; reduções
+na fração de filtração têm efeito oposto.
+O aumento da fração de filtração também concentra as proteínas
+plasmáticas e aumenta a pressão coloidosmótica glomerular (ver Figura
+27.5). Como a fração de filtração define-se como TFG dividida pelo fluxo
+plasmático renal, a fração de filtração pode ser aumentada pelo incremento
+da TFG ou pela diminuição do fluxo plasmático renal. Por exemplo, uma
+diminuição no fluxo plasmático renal sem alteração inicial da TFG tenderia
+a aumentar a fração de filtração, o que por sua vez aumentaria a pressão
+coloidosmótica do capilar glomerular e reduziria a TFG. Por essa razão,
+alterações do fluxo sanguíneo renal podem influenciar a TFG
+independentemente das alterações sofridas pela pressão hidrostática
+glomerular.
+Com o aumento do fluxo sanguíneo renal, ocorre inicialmente filtração
+de menor fração a partir dos capilares glomerulares, causando aumento
+mais lento na pressão coloidosmótica do capilar glomerular e menor efeito
+inibitório sobre a TFG. Consequentemente, mesmo com pressão
+hidrostática glomerular constante, maior fluxo sanguíneo no glomérulo
+tende a aumentar a TFG e menor fluxo sanguíneo no glomérulo tende a
+diminuí-la.
+O AUMENTO DA PRESSÃO HIDROSTÁTICA DO
+CAPILAR GLOMERULAR ELEVA A TAXA DE
+FILTRAÇÃO GLOMERULAR
+A pressão hidrostática do capilar glomerular já foi estimada em cerca de 60
+mmHg sob condições normais. Alterações nesse valor constituem o
+principal meio de regulação fisiológica da TFG. Aumentos na pressão
+
+--- [Pág. 1039] ---
+hidrostática glomerular elevam a TFG, ao passo que diminuições resultam
+em redução da TFG.
+A pressão hidrostática glomerular é determinada por três variáveis,
+cada qual sob controle fisiológico: (1) pressão arterial; (2) resistência
+arteriolar aferente; e (3) resistência arteriolar eferente.
+O aumento da pressão arterial tende a aumentar a pressão hidrostática
+glomerular e, por conseguinte, a TFG. Entretanto, conforme discutido mais
+adiante, esse efeito é atenuado por mecanismos autorregulatórios que
+mantêm pressão glomerular relativamente constante diante de flutuações da
+pressão arterial.
+O aumento da resistência das arteríolas aferentes diminui a pressão
+hidrostática glomerular e a TFG (ver Figura 27.6). Da mesma forma, a
+dilatação das arteríolas aferentes aumenta a pressão hidrostática glomerular
+e a TFG.
+A constrição das arteríolas eferentes aumenta a resistência ao fluxo de
+saída dos capilares glomerulares. Esse mecanismo eleva a pressão
+hidrostática glomerular e, contanto que o fluxo sanguíneo renal não seja
+muito reduzido pelo aumento da resistência eferente, a TFG sofre um
+ligeiro aumento (ver Figura 27.6). Todavia, como a vasoconstrição da
+arteríola eferente também diminui o fluxo sanguíneo renal, a fração de
+filtração e a pressão coloidosmótica glomerular aumentam conforme
+aumenta a resistência arteriolar eferente. Sendo assim, no caso de constrição
+grave da arteríola eferente (com aumento maior que cerca de três vezes sua
+resistência arteriolar), o aumento da pressão coloidosmótica excede o
+aumento da pressão hidrostática capilar causado pela constrição arteriolar
+eferente. Nessa situação, a força resultante de filtração diminui, causando
+redução da TFG.
+
+--- [Pág. 1040] ---
+Figura 27.6 Efeito do aumento da resistência arteriolar aferente (RA, quadro
+superior) ou eferente (RE, quadro inferior) sobre o fluxo sanguíneo renal, pressão
+hidrostática glomerular (PG) e taxa de filtração glomerular (TFG).
+Portanto, a constrição da arteríola eferente produz efeito bifásico sobre
+a TFG (ver Figura 27.7). Níveis moderados de constrição causam aumento
+discreto na TFG, já níveis graves provocam redução da TFG. A causa
+primária da eventual diminuição da TFG é descrita a seguir. Com a maior
+gravidade da constrição eferente e o aumento da concentração de proteínas
+plasmáticas, ocorre uma rápida elevação não linear da pressão
+coloidosmótica, causada pelo efeito Donnan; quanto maior a concentração
+de proteínas, mais rapidamente a pressão coloidosmótica se eleva em
+virtude da interação de íons ligados às proteínas plasmáticas, os quais
+também exercem efeito osmótico, como discutido no Capítulo 16.
+
+--- [Pág. 1041] ---
+Em suma, a constrição das arteríolas aferentes reduz a TFG. Já o efeito
+da constrição das arteríolas eferentes depende da gravidade da constrição;
+quando leve, ocorre aumento da TFG e, quando grave (aumentando a
+resistência em mais de três vezes), há uma tendência de redução da TFG.
+A Tabela 27.2 resume os fatores que podem diminuir a TFG.
+FLUXO SANGUÍNEO RENAL
+Em um homem de 70 kg, o fluxo sanguíneo combinado de ambos os rins é
+de aproximadamente 1.100 mℓ/min, ou cerca de 22% do débito cardíaco.
+Considerando que os dois rins correspondem a apenas 0,4% do peso
+corporal, 
+logo 
+se 
+percebe 
+que 
+recebem 
+um 
+fluxo 
+sanguíneo
+desproporcionalmente alto, em comparação com os demais órgãos.
+Assim como com outros tecidos, o fluxo sanguíneo traz nutrientes e
+remove produtos de excreção dos rins. Todavia, o alto fluxo renal excede
+sobremaneira essa necessidade. O propósito desse fluxo adicional é suprir
+plasma suficiente para as altas taxas de filtração glomerular necessárias à
+regulação precisa dos volumes e da concentração de solutos dos líquidos
+corporais. Como se pode esperar, os mecanismos que regulam o fluxo
+sanguíneo renal estão intimamente ligados ao controle da TFG e das
+funções dos rins.
+
+--- [Pág. 1042] ---
+Figura 27.7 Efeito da alteração da resistência arteriolar aferente ou eferente
+sobre a taxa de filtração glomerular e o fluxo sanguíneo renal.
+Tabela 27.2 Fatores que podem diminuir a taxa de filtração glomerular.
+Determinantes
+físicosa
+Causas ͅ siológicas ou ͅ siopatológicas
+↓Kf → ↓TFG
+Doença renal, diabetes melito, hipertensão, envelhecimento
+↑PB → ↓TFG
+Obstrução do trato urinário (p. ex., cálculos renais)
+
+--- [Pág. 1043] ---
+↑πG → ↓TFG
+↓ Fluxo sanguíneo renal, aumento das proteínas plasmáticas
+↓PG → ↓TFG
+↓PA → ↓PG
+ 
+↓ Pressão arterial (pequeno efeito apenas, em razão da autorregulação)
+↓RE → ↓PG
+↓ Angiotensina II (fármacos que bloqueiam a formação de angiotensina II)
+↑RA → ↓PG
+↑ Atividade simpática, hormônios vasoconstritores (p. ex., noradrenalina,
+endotelina)
+aMudanças opostas nos determinantes geralmente resultam em aumento da TFG. Kf: coeͅ ciente de ͅ ltração glomerular;
+PA: pressão arterial sistêmica; PB: pressão hidrostática da cápsula de Bowman; πG: pressão coloidosmótica do capilar
+glomerular; PG: pressão hidrostática do capilar glomerular; RA: resistência arteriolar aferente; RE: resistência arteriolar
+eferente; TFG: taxa de ͅ ltração glomerular.
+FLUXO SANGUÍNEO E CONSUMO DE OXIGÊNIO
+RENAL
+Por grama de peso, os rins normalmente consomem oxigênio a uma taxa
+equivalente ao dobro da taxa do encéfalo, porém seu fluxo sanguíneo é
+quase sete vezes maior que o fluxo do encéfalo. Portanto, o oxigênio
+fornecido aos rins excede sobremaneira suas necessidades metabólicas, de
+modo que a taxa de extração arteriovenosa de oxigênio é relativamente
+baixa comparada à da maioria dos tecidos.
+Uma grande fração do oxigênio consumido pelos rins relaciona-se à
+alta taxa de reabsorção ativa de sódio nos túbulos renais. Se o fluxo
+sanguíneo renal e a TFG diminuírem, menos sódio será filtrado, menos
+sódio será reabsorvido e menos oxigênio será consumido. Portanto, o
+consumo de oxigênio dos rins varia proporcionalmente à reabsorção de
+sódio tubular, que, por sua vez, está intimamente ligada à TFG e à
+quantidade de sódio filtrada (ver Figura 27.8). Se a filtração glomerular
+cessar completamente, a reabsorção de sódio também cessará, de forma que
+
+--- [Pág. 1044] ---
+o consumo de oxigênio decairá para cerca de um quarto do normal. Esse
+consumo residual de oxigênio reflete as necessidades metabólicas básicas
+das células renais.
+Figura 27.8 Relação entre o consumo de oxigênio e a reabsorção de sódio nos
+rins do cão. (De Kramer K, Deetjen P: [Relation of renal oxygen consumption to
+blood supply and glomerular filtration during variations of blood pressure.]
+Pflugers Arch Physiol 271:782, 1960.)
+DETERMINANTES DO FLUXO SANGUÍNEO RENAL
+O fluxo sanguíneo renal (FSR) é determinado pelo gradiente de pressão
+através da vasculatura renal (diferença entre as pressões hidrostáticas da
+artéria renal e da veia renal) dividido pela resistência vascular renal total:
+
+--- [Pág. 1045] ---
+A pressão da artéria renal é quase igual à pressão arterial sistêmica, ao
+passo que a pressão da veia renal se situa por volta de 3 a 4 mmHg na
+maioria das condições. Assim como em outros leitos vasculares, a
+resistência vascular total através dos rins é determinada pela soma das
+resistências em segmentos vasculares individuais, incluindo as artérias,
+arteríolas, capilares e veias (Tabela 27.3).
+A maior parte da resistência vascular renal reside em três segmentos
+principais – artérias interlobulares, arteríolas aferentes e arteríolas eferentes.
+A resistência desses vasos é controlada pelo sistema nervoso simpático,
+vários hormônios e mecanismos de controle renal interno locais, que serão
+discutidos mais adiante. Um aumento na resistência de qualquer um dos
+segmentos vasculares dos rins tende a reduzir o fluxo sanguíneo renal, ao
+passo que uma diminuição na resistência vascular aumenta o fluxo
+sanguíneo renal, se as pressões da artéria e veia renal permanecerem
+constantes.
+Embora alterações na pressão arterial exerçam certa influência sobre o
+fluxo sanguíneo renal, os rins possuem mecanismos eficazes de manutenção
+do fluxo sanguíneo e TFG relativamente constantes dentro de uma faixa de
+pressão arterial de 80 a 170 mmHg, processo denominado autorregulação.
+Essa capacidade de autorregulação ocorre por meio de mecanismos
+intrínsecos aos rins, como discutido mais adiante neste capítulo.
+Tabela 27.3 Pressões e resistências vasculares aproximadas na circulação de um
+rim normal.
+Vaso
+Pressão no vaso
+(mmHg)
+Porcentagem da
+resistência vascular
+renal total
+Início
+Fim
+Artéria renal
+100
+100
+Cerca de 0
+
+--- [Pág. 1046] ---
+Artérias interlobares, arqueadas e
+interlobulares
+Cerca de
+100
+85
+Cerca de 16
+Arteríola aferente
+85
+60
+Cerca de 26
+Capilares glomerulares
+60
+59
+Cerca de 1
+Arteríola eferente
+59
+18
+Cerca de 43
+Capilares peritubulares
+18
+8
+Cerca de 10
+Veias interlobares, arqueadas e
+interlobulares
+8
+4
+Cerca de 4
+Veia renal
+4
+Cerca de 4
+Cerca de 0
+O FLUXO SANGUÍNEO NOS VASOS RETOS DA
+MEDULA RENAL É BAIXO COMPARADO AO FLUXO
+RENAL CORTICAL
+A porção externa do rim, ou seu córtex, recebe a maior parte do fluxo
+sanguíneo renal. O fluxo sanguíneo da medula corresponde a apenas cerca
+de 1 a 2% do fluxo renal total. O fluxo medular é suprido por uma porção
+especializada do sistema capilar peritubular, chamada vasos retos. Esses
+vasos descendem para a medula paralelamente às alças de Henle e depois
+retornam pelo mesmo trajeto ao córtex para drenarem para o sistema
+venoso. Conforme discutido no Capítulo 29, os vasos retos desempenham
+um importante papel em permitir que os rins formem urina concentrada.
+CONTROLE FISIOLÓGICO DA FILTRAÇÃO GLOMERULAR E
+FLUXO SANGUÍNEO RENAL
+
+--- [Pág. 1047] ---
+O determinante da TFG mais variável e suscetível ao controle fisiológico é
+a pressão hidrostática glomerular. Essa variável sofre influência do sistema
+nervoso simpático, hormônios, autacoides (substâncias vasoativas liberadas
+nos rins com ação local) e outros controles por feedback intrínsecos dos
+rins.
+A ATIVAÇÃO INTENSA DO SISTEMA NERVOSO
+SIMPÁTICO REDUZ A TAXA DE FILTRAÇÃO
+GLOMERULAR
+Em essência, todos os vasos sanguíneos renais, incluindo as arteríolas
+aferente e eferente, são ricamente inervados por fibras nervosas simpáticas.
+A ativação intensa desses nervos pode causar vasoconstrição das arteríolas
+renais e diminuir o fluxo sanguíneo renal e a TFG. A estimulação simpática
+moderada ou leve exerce pouca influência sobre o fluxo e a TFG. Por
+exemplo, a ativação reflexa do sistema nervoso simpático resultante de
+reduções moderadas na pressão sofrida pelos barorreceptores do seio
+carotídeo ou receptores cardiopulmonares tem pouca influência sobre o
+fluxo sanguíneo renal ou a TFG. Todavia, conforme discutido no Capítulo
+28, mesmo aumentos discretos na atividade simpática dos rins podem
+estimular a liberação de renina e aumentar a reabsorção tubular renal,
+causando diminuição da excreção de sódio e água.
+Os nervos simpáticos renais parecem ser os mais importantes fatores
+na redução da TFG durante distúrbios agudos graves que duram minutos a
+horas, como ocorre na reação de defesa, na isquemia cerebral ou na
+hemorragia grave.
+CONTROLE HORMONAL E PARÁCRINO DA
+CIRCULAÇÃO RENAL
+
+--- [Pág. 1048] ---
+Diversos hormônios e autacoides (moléculas com ação parácrina, isto é,
+local) podem influenciar a TFG e o fluxo sanguíneo renal, conforme
+resumido na Tabela 27.4.
+Tabela 27.4 Hormônios e autacoides que influenciam a taxa de filtração
+glomerular (TFG).
+Noradrenalina
+↓
+Adrenalina
+↓
+Endotelina
+↓
+Angiotensina II
+↔ (impede a ↓)
+Óxido nítrico derivado do endotélio
+↑
+Prostaglandinas
+↑
+A noradrenalina, a adrenalina e a endotelina causam constrição
+dos vasos sanguíneos renais e diminuem a taxa de filtração
+glomerular. Hormônios que causam constrição das arteríolas aferentes e
+eferentes, diminuindo a TFG e o fluxo sanguíneo renal, incluem a
+noradrenalina e a adrenalina liberadas pela medula adrenal. Em geral, os
+níveis desses hormônios se equiparam à atividade do sistema nervoso
+simpático. Dessa forma, a noradrenalina e a adrenalina exercem pouca
+influência sobre a hemodinâmica renal, exceto sob condições associadas a
+uma ativação intensa do sistema nervoso simpático, como na hemorragia
+grave.
+Outro vasoconstritor, a endotelina, é um peptídeo que pode ser
+liberado por células endoteliais de vasos lesionados dos rins ou de outros
+tecidos. O papel fisiológico desse autacoide não é totalmente
+compreendido. Contudo, a endotelina pode contribuir com a hemostasia
+(minimização da perda de sangue) quando um vaso é rompido, o que
+
+--- [Pág. 1049] ---
+lesiona o endotélio e causa liberação desse potente vasoconstritor. Os níveis
+de endotelina plasmática também aumentam em muitas doenças associadas
+a lesões vasculares, como na toxemia da gestação, insuficiência renal aguda
+e uremia crônica, podendo contribuir com a vasoconstrição renal e redução
+da TFG em algumas dessas condições fisiopatológicas.
+A angiotensina II causa constrição preferencialmente das
+arteríolas eferentes na maioria das condições fisiológicas. Um
+potente vasoconstritor renal, a angiotensina II, pode ser considerada um
+hormônio circulante e um autacoide produzido localmente, ou um
+sinalizador parácrino, visto que é produzida nos rins e na circulação
+sistêmica. Receptores para angiotensina II estão presentes em praticamente
+todos os vasos sanguíneos dos rins. Contudo, os vasos pré-glomerulares,
+especialmente as arteríolas aferentes, parecem apresentar relativa proteção
+contra a constrição mediada pela angiotensina II na maioria das condições
+fisiológicas associadas à ativação do sistema renina-angiotensina, como na
+dieta com baixo teor de sódio ou na diminuição da pressão de perfusão
+renal, devida a uma estenose da artéria renal. Essa proteção se deve à
+liberação de vasodilatadores, especialmente o óxido nítrico e as
+prostaglandinas, os quais atuam contra os efeitos vasoconstritores da
+angiotensina II nesses vasos.
+As arteríolas eferentes, por sua vez, são altamente sensíveis à
+angiotensina II. Como sua ação promove constrição preferencialmente das
+arteríolas eferentes na maior parte das condições fisiológicas, o aumento
+dos níveis de angiotensina II eleva a pressão hidrostática glomerular ao
+mesmo tempo que reduz o fluxo sanguíneo renal. É preciso lembrar que o
+aumento da formação de angiotensina II geralmente ocorre em
+circunstâncias associadas a diminuição da pressão arterial ou depleção de
+volume, ambos capazes de diminuir a TFG. Nesses casos, o maior nível de
+angiotensina II, ao produzir constrição de arteríolas eferentes, auxilia na
+prevenção da redução da pressão hidrostática glomerular e TFG. Ao mesmo
+tempo, a redução do fluxo sanguíneo renal causada pela constrição das
+
+--- [Pág. 1050] ---
+arteríolas eferentes contribui para diminuir o fluxo através dos capilares
+peritubulares, o que por sua vez aumenta a reabsorção de sódio e água,
+conforme discutido no Capítulo 28.
+Portanto, níveis elevados de angiotensina II que ocorrem na dieta com
+baixo teor de sódio ou na depleção de volume auxiliam na manutenção da
+TFG e excreção normal de produtos de excreção do metabolismo, como
+ureia e creatinina, as quais dependem da filtração glomerular para serem
+excretadas. Ao mesmo tempo, a constrição das arteríolas eferentes induzida
+pela angiotensina II aumenta a reabsorção tubular de sódio e água,
+auxiliando na recuperação da volemia e da pressão arterial. Esse efeito que
+auxilia na autorregulação da TFG será discutido com mais detalhes mais
+adiante neste capítulo.
+O óxido nítrico derivado do endotélio reduz a resistência
+vascular renal e aumenta a taxa de filtração glomerular. Um
+autacoide que reduz a resistência vascular renal e é liberado pelo endotélio
+vascular de todo o organismo é o óxido nítrico derivado do endotélio. Um
+nível basal de produção de óxido nítrico parece ser importante para a
+manutenção da vasodilatação dos rins e a excreção normal de sódio e água.
+Portanto, a administração de fármacos que inibem sua formação aumenta a
+resistência vascular renal e diminui a TFG e a excreção urinária de sódio,
+causando, por fim, aumento da pressão arterial. Em alguns pacientes
+hipertensos ou com aterosclerose, a lesão do endotélio vascular e a perda da
+produção normal de óxido nítrico podem contribuir com o aumento da
+vasoconstrição renal e da pressão arterial.
+As prostaglandinas e a bradicinina reduzem a resistência
+vascular renal e tendem a aumentar a taxa de filtração
+glomerular. Prostaglandinas (PGE2 e PGI2) e bradicinina funcionam
+como autacoides que causam vasodilatação, aumento do fluxo sanguíneo
+renal e aumento da TFG. Essas substâncias são discutidas no Capítulo 17.
+Embora esses vasodilatadores não pareçam ter grande importância na
+regulação do fluxo sanguíneo renal ou TFG em condições normais, podem
+
+--- [Pág. 1051] ---
+atenuar os efeitos vasoconstritores renais dos nervos simpáticos ou da
+angiotensina II, especialmente seus efeitos sobre as arteríolas aferentes.
+Opondo-se à vasoconstrição das arteríolas aferentes, as prostaglandinas
+auxiliam na prevenção de reduções excessivas da TFG e do fluxo sanguíneo
+renal. Sob condições de estresse, como na depleção de volume ou após uma
+cirurgia, a administração de fármacos anti-inflamatórios não esteroidais
+(AINEs) como o ácido acetilsalicílico, que inibe a síntese de
+prostaglandinas, pode causar significativa redução da TFG.
+AUTORREGULAÇÃO DA TAXA DE FILTRAÇÃO GLOMERULAR
+E FLUXO SANGUÍNEO RENAL
+Os mecanismos de feedback intrínsecos dos rins normalmente mantêm o
+fluxo sanguíneo renal e a TFG relativamente constantes, mesmo diante de
+alterações significativas da pressão arterial.
+Esses mecanismos ainda funcionam em rins perfundidos com sangue
+que foram removidos do organismo, independentemente de influências
+sistêmicas. Essa relativa constância da TFG e do fluxo sanguíneo renal
+recebe o nome de autorregulação (ver Figura 27.9).
+A função primária da autorregulação do fluxo sanguíneo da maioria
+dos tecidos que não os rins é manter a oferta de oxigênio e nutrientes em
+nível normal e remover produtos de excreção do metabolismo,
+independentemente de alterações da pressão arterial. Nos rins, o fluxo
+sanguíneo normal é muito mais alto do que o necessário para essas funções.
+A maior função da autorregulação nos rins é manter uma TFG
+relativamente constante e controlar, de maneira precisa, a excreção renal de
+água e solutos.
+
+--- [Pág. 1052] ---
+Figura 27.9 Autorregulação do fluxo sanguíneo renal e taxa de filtração
+glomerular com ausência de autorregulação do fluxo urinário durante alterações
+na pressão arterial renal.
+A TFG normalmente se mantém relativamente constante, mesmo
+diante de flutuações consideráveis da pressão arterial que ocorrem durante
+as atividades diárias de uma pessoa. Por exemplo, quedas da pressão arterial
+até 70 a 75 mmHg ou aumentos até 160 a 180 mmHg normalmente
+modificam a TFG em menos de 10%. Em geral, o fluxo sanguíneo renal é
+autorregulado juntamente com a TFG, embora esta seja mais eficientemente
+controlada sob certas condições.
+Importância da autorregulação da taxa de ͅ ltração glomerular na
+prevenção de alterações extremas da excreção renal
+
+--- [Pág. 1053] ---
+Embora os mecanismos de autorregulação renais não sejam perfeitos, são
+capazes de prevenir mudanças potencialmente grandes na TFG e excreção
+renal de água e solutos que poderiam ocorrer com alterações da pressão
+arterial. Pode-se compreender a importância quantitativa da autorregulação
+considerando-se a relativa magnitude da filtração glomerular, reabsorção
+tubular e excreção renal, bem como as mudanças na excreção renal que
+ocorreriam sem os mecanismos de autorregulação.
+Normalmente, a TFG situa-se em torno de 180 ℓ/dia e a reabsorção
+tubular em 178,5 ℓ/dia, restando 1,5 ℓ/dia de líquido para ser excretado na
+urina. Sem autorregulação, mudança relativamente pequena na pressão
+arterial (de 100 a 125 mmHg) causaria aumento similar de 25% na TFG (de
+180 ℓ/dia para cerca de 225 ℓ/dia). Com a reabsorção tubular constante em
+178,5 ℓ/dia, o fluxo urinário aumentaria para 46,5 ℓ/dia (diferença entre
+TFG e reabsorção tubular) – um aumento total na urina superior a 30 vezes.
+Visto que o volume plasmático é de apenas cerca de 3 ℓ, essa alteração
+rapidamente resultaria em depleção de volume.
+Na realidade, mudanças na pressão arterial geralmente exercem efeito
+muito menor sobre o volume de urina por duas razões: (1) a autorregulação
+renal previne grandes alterações da TFG que poderiam ocorrer; e (2) há
+mecanismos adaptativos adicionais nos túbulos renais que os fariam
+aumentar sua taxa de reabsorção após um aumento da TFG, fenômeno
+denominado balanço glomerulotubular (discutido no Capítulo 28). Mesmo
+com esses mecanismos especiais de controle, as mudanças na pressão
+arterial ainda têm efeitos significativos sobre a excreção renal de água e
+sódio, que recebem o nome de diurese de pressão ou natriurese de pressão,
+cruciais na regulação dos volumes de líquidos corporais e da pressão
+arterial, conforme discutido nos Capítulos 19 e 30.
+
+--- [Pág. 1054] ---
+FEEDBACK TUBULOGLOMERULAR E
+AUTORREGULAÇÃO DA TAXA DE FILTRAÇÃO
+GLOMERULAR
+Os rins possuem um mecanismo especial de feedback que conecta
+mudanças na concentração de cloreto de sódio da mácula densa com o
+controle da resistência arteriolar renal e autorregulação da TFG. Esse
+feedback ajuda a garantir um aporte relativamente constante de cloreto de
+sódio para o túbulo distal e auxilia na prevenção contra flutuações deletérias
+da excreção renal que poderiam acontecer. Em muitas circunstâncias, o
+feedback autorregula paralelamente o fluxo sanguíneo renal e a TFG.
+Contudo, como esse mecanismo é especificamente direcionado à
+estabilização da entrega de cloreto de sódio ao túbulo distal, ocorrem alguns
+instantes de autorregulação da TFG à custa de mudanças no fluxo
+sanguíneo renal, que serão discutidas adiante. Em outros casos, o
+mecanismo pode, na realidade, causar mudanças na TFG em resposta às
+mudanças primárias na reabsorção tubular renal de cloreto de sódio.
+O 
+mecanismo 
+de 
+feedback 
+tubuloglomerular 
+apresenta 
+dois
+componentes que atuam em conjunto para controlar a TFG: (1) um
+mecanismo de feedback arteriolar aferente; e (2) um mecanismo de
+feedback arteriolar eferente. Esses mecanismos dependem de arranjos
+anatômicos especiais do aparelho justaglomerular (ver Figura 27.10).
+O aparelho justaglomerular consiste em células da mácula densa
+situadas na porção inicial do túbulo distal e células justaglomerulares
+presentes nas paredes das arteríolas aferentes e eferentes. A mácula densa é
+um grupo especializado de células epiteliais dos túbulos distais que fica em
+contato próximo com as arteríolas aferentes e eferentes. Suas células
+contêm o complexo de Golgi, organelas intracelulares secretórias
+direcionadas às arteríolas, o que sugere que essas células podem secretar
+uma substância destinada às arteríolas.
+
+--- [Pág. 1055] ---
+Figura 27.10 Estrutura do aparelho justaglomerular, demonstrando seu possível
+papel de feedback no controle da função do néfron.
+A diminuição do cloreto de sódio na mácula densa causa
+dilatação das arteríolas aferentes e aumento da liberação de
+renina. As células da mácula densa percebem alterações da concentração
+de cloreto de sódio no túbulo distal por meio de sinais ainda não
+completamente elucidados. Estudos experimentais sugeriram que a
+diminuição da TFG torne o fluxo da alça de Henle mais lento, causando
+aumento da reabsorção do percentual de sódio e cloreto que é entregue ao
+
+--- [Pág. 1056] ---
+ramo ascendente da alça, ou seja, reduzindo a concentração de cloreto de
+sódio que chega até as células da mácula densa. Isso deflagra um sinal da
+mácula densa que culmina em dois efeitos (ver Figura 27.11): (1)
+diminuição da resistência ao fluxo sanguíneo nas arteríolas aferentes, o que
+eleva a pressão hidrostática glomerular e auxilia no retorno da TFG ao
+normal; e (2) aumento da liberação de renina das células justaglomerulares
+das arteríolas aferentes e eferentes, que são os principais locais de
+armazenamento de renina. A renina liberada dessas células funcionará como
+uma enzima para aumentar a formação de angiotensina I, a qual é
+convertida em angiotensina II. Por fim, a angiotensina II produzirá
+constrição das arteríolas eferentes, aumentando a pressão hidrostática
+glomerular e auxiliando no retorno da TFG ao normal.
+Esses dois componentes do mecanismo de feedback tubuloglomerular,
+trabalhando juntos por intermédio da estrutura anatômica especial do
+aparelho justaglomerular, fornecem sinais de feedback para as arteríolas
+aferentes e eferentes para promover autorregularão eficiente da TFG
+durante alterações da pressão arterial. Quando ambos os mecanismos
+funcionam juntos, a TFG se altera pouco, mesmo durante flutuações
+grandes da pressão arterial dentro dos limites de 75 a 160 mmHg.
+
+--- [Pág. 1057] ---
+Figura 27.11 Mecanismo de feedback da mácula densa para a autorregulação da
+pressão hidrostática glomerular e taxa de filtração glomerular (TFG) durante
+queda da pressão arterial renal.
+O bloqueio da formação de angiotensina II reduz ainda mais a
+taxa de ͅ ltração glomerular durante a hipoperfusão renal. Como
+já discutido, a ação constritora preferencial da angiotensina II sobre as
+arteríolas eferentes auxilia na prevenção de reduções graves da pressão
+
+--- [Pág. 1058] ---
+hidrostática glomerular e TFG quando a pressão de perfusão renal cai
+abaixo do normal. A administração de fármacos que bloqueiam a
+formação de angiotensina II (inibidores da enzima conversora de
+angiotensina) ou sua ação (antagonistas de receptores de angiotensina II)
+pode causar maiores reduções na TFG do que o usual quando a pressão
+arterial renal cai abaixo do normal. Portanto, uma importante
+complicação do uso desses fármacos para tratar pacientes hipertensos em
+razão de estenose da artéria renal (bloqueio parcial da artéria renal) é a
+grave diminuição da TFG, a qual pode, em alguns casos, levar à
+insuͅ ciência renal aguda. Não obstante, fármacos que bloqueiam a
+angiotensina II são importantes agentes terapêuticos em muitos
+pacientes com hipertensão, insuͅ ciência cardíaca congestiva e outras
+condições, contanto que tais pacientes sejam monitorados, evitando-se
+diminuições graves na TFG.
+AUTORREGULAÇÃO MIOGÊNICA DO FLUXO
+SANGUÍNEO RENAL E TAXA DE FILTRAÇÃO
+GLOMERULAR
+Outro mecanismo que contribui com a manutenção de fluxo sanguíneo renal
+e TFG relativamente constantes é a capacidade individual dos vasos de
+resistirem ao estiramento durante o aumento da pressão arterial, conhecida
+como mecanismo miogênico. Estudos realizados em vasos individuais
+(especialmente arteríolas pequenas) em todo o organismo demonstraram
+que os vasos respondem ao aumento da tensão na parede ou seu estiramento
+contraindo o músculo liso vascular. O estiramento da parede vascular
+permite maior movimento de íons cálcio do líquido extracelular para dentro
+das células, causando sua contração por meio dos mecanismos descritos no
+Capítulo 8. Essa contração previne estiramento excessivo do vaso, ao
+
+--- [Pág. 1059] ---
+mesmo tempo que aumenta a resistência vascular, o que auxilia na
+prevenção de aumentos excessivos do fluxo sanguíneo renal e TFG durante
+momentos de pressão arterial elevada.
+Embora o mecanismo miogênico provavelmente funcione na maior
+parte das arteríolas do organismo, sua importância para a autorregulação do
+fluxo sanguíneo renal e TFG tem sido questionada por alguns fisiologistas,
+visto que esse mecanismo sensível à pressão não possui exatamente os
+meios necessários para detectar diretamente as alterações do fluxo
+sanguíneo renal ou TFG. Por outro lado, o mecanismo pode ser mais
+importante em proteger o rim de lesões induzidas pela hipertensão. Em
+resposta a aumentos abruptos da pressão arterial, a resposta constritora
+miogênica das arteríolas aferentes ocorre dentro de segundos, atenuando a
+transmissão do aumento da pressão arterial para os capilares glomerulares.
+A alta ingestão de proteínas e a hiperglicemia aumentam o ͆ uxo
+sanguíneo renal e a taxa de ͅ ltração glomerular. Embora o ͆ uxo
+sanguíneo renal e a TFG permaneçam relativamente estáveis sob a
+maioria das condições, em algumas circunstâncias essas variáveis se
+modiͅ cam signiͅ cativamente. Por exemplo, a alta ingestão de proteína é
+conhecida por aumentar o ͆ uxo sanguíneo renal e a TFG. Com uma dieta de
+alto teor proteico, como uma dieta contendo muita carne, a longo prazo, o
+aumento da TFG e do ͆ uxo sanguíneo renal será, em parte, resultado do
+crescimento dos rins. Contudo, a TFG e o ͆ uxo sanguíneo renal também
+aumentam 20 a 30% dentro de 1 a 2 horas após a ingestão de uma
+refeição rica em proteínas.
+Uma possível explicação para o aumento da TFG seria que a refeição
+com alto teor proteico libera no sangue aminoácidos, os quais são
+absorvidos nos túbulos proximais. Como os aminoácidos e o sódio são
+reabsorvidos juntos por cotransporte nos túbulos proximais, o aumento da
+
+--- [Pág. 1060] ---
+reabsorção de aminoácidos também estimula a reabsorção de sódio. Isso
+causa diminuição da entrega de sódio à mácula densa (ver Figura 27.12),
+o que inicia um feedback tubuloglomerular no sentido de diminuir a
+resistência das arteríolas aferentes, conforme discutido anteriormente.
+Essa diminuição da resistência arteriolar aferente causa uma elevação do͆
+uxo sanguíneo renal e da TFG, permitindo que a excreção de sódio seja
+mantida em nível próximo ao normal ao mesmo tempo que aumenta a
+excreção de produtos do metabolismo proteico, como a ureia.
+
+--- [Pág. 1061] ---
+Figura 27.12 Possível papel do feedback da mácula densa na mediação do
+aumento da taxa de filtração glomerular (TFG) após refeição com alto teor
+proteico.
+Um mecanismo similar pode também ser a explicação para o aumento
+signiͅ cativo do ͆ uxo sanguíneo renal e da TFG observado com o aumento
+marcante dos níveis de glicose sanguínea em indivíduos com diabetes melito
+descompensado. Como a glicose, assim como alguns aminoácidos,
+também sofre reabsorção juntamente com o sódio no túbulo proximal, o
+aumento da entrega de glicose aos túbulos faz com que ocorra reabsorção
+excessiva de sódio. Isso, por sua vez, diminui a concentração de cloreto de
+sódio da mácula densa, ativando o feedback tubuloglomerular de
+dilatação das arteríolas aferentes e, consequentemente, aumentando o͆
+uxo sanguíneo renal e a TFG.
+Esses exemplos demonstram que o ͆ uxo sanguíneo renal e a TFG por
+si mesmos não são as variáveis primárias controladas pelo mecanismo de
+feedback tubuloglomerular. O principal propósito desse mecanismo é
+garantir um aporte constante de cloreto de sódio ao túbulo distal, onde
+acontece o processamento ͅ nal da urina. Portanto, distúrbios que tendem
+a aumentar a reabsorção de cloreto de sódio em regiões tubulares antes
+da mácula densa tendem a estimular o aumento do ͆ uxo sanguíneo renal
+e TFG, o que auxilia no retorno da concentração distal de cloreto de sódio
+ao normal, de maneira que as quantidades de sódio e água excretadas se
+mantenham normais (ver Figura 27.12).
+Uma sequência de eventos contrária ocorre quando há redução da
+reabsorção tubular proximal. Por exemplo, quando túbulos proximais são
+lesionados (como por intoxicação por metais pesados, como mercúrio, ou
+doses altas de fármacos, como tetraciclinas), sua capacidade de reabsorver
+cloreto de sódio diminui. Como consequência, grandes quantidades de
+
+--- [Pág. 1062] ---
+cloreto de sódio chegam ao túbulo distal e, sem a compensação
+adequada, podem rapidamente causar excessiva depleção de volume.
+Uma das importantes respostas compensatórias parece ser a
+vasoconstrição renal mediada pelo feedback tubuloglomerular que ocorre
+em resposta ao aumento da entrega de cloreto de sódio à mácula densa
+nessas circunstâncias. Esses exemplos mais uma vez demonstram a
+importância desse mecanismo de feedback em garantir que os túbulos
+distais recebam, na taxa adequada, cloreto de sódio, outros solutos do
+líquido tubular e o volume de líquido tubular, para que quantidades
+apropriadas dessas substâncias sejam excretadas na urina.
+Outros fatores que in͆ uenciam o ͆ uxo sanguíneo renal e a taxa
+de ͅ ltração glomerular. A TFG e o ͆ uxo sanguíneo renal são baixos ao
+nascimento e se aproximam dos valores de um adulto após cerca de 2
+anos de vida. Na ausência de doença renal, essas variáveis serão mantidas
+relativamente constantes até a quarta década de vida. Após esse período,
+a TFG diminui aproximadamente 5 a 10% por década, embora haja
+considerável variabilidade entre indivíduos. Esse declínio da TFG coincide
+com deͅ ciência de óxido nítrico, maior estresse oxidativo e perda de
+néfrons funcionais, o que pode ser, em parte, resultado de pressão arterial
+aumentada, distúrbios metabólicos e outras condições que culminam com
+lesão glomerular com a idade.
+Homens apresentam maior ͆ uxo sanguíneo renal e TFG comparados
+às mulheres, mesmo quando se realiza correção para a massa corporal.
+Contudo, também demonstram queda mais rápida da TFG com o
+envelhecimento do que mulheres na pré-menopausa. Embora os
+mecanismos responsáveis por essas diferenças entre sexos não sejam
+completamente compreendidos, os efeitos benéͅ cos dos estrogênios e os
+efeitos deletérios dos androgênios sobre os rins têm sido sugeridos como
+
+--- [Pág. 1063] ---
+explicação parcial. A Tabela 27.5 resume alguns fatores adicionais que
+in͆ uenciam a regulação do ͆ uxo sanguíneo e da TFG, devendo ser
+considerados durante a avaliação da função renal.
+Tabela 27.5 Algumas condições que influenciam o fluxo sanguíneo renal (FSR) e
+a taxa de filtração glomerular (TFG).
+Condição
+FSR
+TFG
+Envelhecimento
+↓
+↓
+Dieta com alto teor proteico
+↑
+↑
+Hiperglicemiaa
+↑
+↑
+Obesidadea
+↑
+↑
+Alta ingestão de NaCla
+↑
+↑
+Glicocorticoides
+↑
+↑
+Febre, pirogênios
+↑
+↑
+aRefere-se a efeitos precoces, antes da lesão glomerular que pode ocorrer com hiperglicemia, obesidade e alta ingestão
+de sal crônicas.
+Bibliografia
+Anders HJ, Huber TB, Isermann B, Schiffer M: CKD in diabetes: diabetic kidney
+disease versus nondiabetic kidney disease. Nat Rev Nephrol 14:361, 2018.
+Baylis C: Sexual dimorphism: the aging kidney, involvement of nitric oxide
+deficiency, and angiotensin II overactivity. J Gerontol A Biol Sci Med Sci
+67:1365, 2012.
+Beierwaltes WH, Harrison-Bernard LM, Sullivan JC, Mattson DL: Assessment of
+renal function; clearance, the renal microcirculation, renal blood flow, and
+metabolic balance. Compr Physiol 3:165, 2013.
+
+--- [Pág. 1064] ---
+Bidani AK, Polichnowski AJ, Loutzenhiser R, Griffin KA: Renal microvascular
+dysfunction, hypertension and CKD progression. Curr Opin Nephrol Hypertens
+22:1, 2013.
+Carlström M, Wilcox CS, Arendshorst WJ: Renal autoregulation in health and
+disease. Physiol Rev 95:405, 2015.
+Cowley AW Jr, Abe M, Mori T, O’Connor PM, et. al: Reactive oxygen species as
+important determinants of medullary flow, sodium excretion, and hypertension.
+Am J Physiol Renal Physiol 308:F179, 2013.
+de Groat WC, Griffiths D, Yoshimura N: Neural control of the lower urinary tract.
+Compr Physiol 5:327, 2015.
+DiBona GF: Physiology in perspective: the wisdom of the body. Neural control of
+the kidney. Am J Physiol Regul Integr Comp Physiol 289:R633, 2005.
+Gomez RA, Sequeira-Lopez MLS: Renin cells in homeostasis, regeneration and
+immune defence mechanisms. Nat Rev Nephrol 14:231, 2018.
+Griffin KA: Hypertensive kidney injury and the progression of chronic kidney
+disease. Hypertension 70:687, 2017.
+Guan Z, VanBeusecum JP, Inscho EW: Endothelin and the renal microcirculation.
+Semin Nephrol 35:145, 2015.
+Hall 
+JE, 
+Brands 
+MW: 
+The 
+renin-angiotensin-aldosterone 
+system: 
+renal
+mechanisms and circulatory homeostasis. In: Seldin DW, Giebisch G (eds): The
+Kidney—Physiology and Pathophysiology, 3rd ed. New York: Raven Press,
+2000, pp 1009-1046.
+Hall JE, do Carmo JM, da Silva AA, Wang Z, Hall ME: Obesity, kidney dysfunction
+and hypertension: mechanistic links. Nature Reviews Nephrology 15: 367, 2019.
+Hall JE, do Carmo JM, da Silva AA, Wang Z, Hall ME: Obesity-induced
+hypertension: interaction of neurohumoral and renal mechanisms. Circ Res
+116:991, 2015.
+Navar LG, Kobori H, Prieto MC, Gonzalez-Villalobos RA: Intratubular renin-
+angiotensin system in hypertension. Hypertension 57:355, 2011.
+Schell C, Huber TB: The evolving complexity of the podocyte cytoskeleton. J Am
+Soc Nephrol 28:3166-, 2017.
+Schnermann J, Briggs JP: Tubular control of renin synthesis and secretion.
+Pflugers Arch 465:39, 2013.
+Speed JS, Pollock DM: Endothelin, kidney disease, and hypertension.
+Hypertension 61:1142, 2013.
+Thomson SC, Blantz RC: Biophysics of glomerular filtration. Compr Physiol
+2:1671.
+
+--- [Pág. 1065] ---
+Vivarelli M, Massella L, Ruggiero B, Emma F: Minimal change disease. Clin J Am
+Soc Nephrol 12:332, 2017.

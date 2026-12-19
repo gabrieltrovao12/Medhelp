@@ -1,0 +1,1595 @@
+--- [Pág. 1194] ---
+REGULAÇÃO DA CONCENTRAÇÃO E EXCREÇÃO DE
+POTÁSSIO NO LÍQUIDO EXTRACELULAR
+A concentração de potássio do líquido extracelular é normalmente regulada
+em torno de 4,2 mEq/ℓ. Esse controle preciso é necessário tendo em vista
+que muitas funções celulares são sensíveis a alterações nessa concentração.
+Por exemplo, um aumento de 3 a 4 mEq/ℓ na concentração plasmática de
+potássio pode causar arritmias cardíacas, e concentrações maiores podem
+provocar parada ou fibrilação cardíaca.
+Uma dificuldade especial da regulação da concentração de potássio é o
+fato de que mais de 98% do potássio total do organismo encontram-se dentro
+das células, com somente 2% no líquido extracelular (ver Figura 30.1). Para
+um adulto de 70 kg, cujo volume intracelular é de aproximadamente 28 litros
+(40% do peso corporal) e o volume extracelular é de 14 litros (20% do peso
+corporal), cerca de 3.920 mEq de potássio encontram-se dentro das células e
+somente 59 mEq encontram-se no líquido extracelular. Ademais, o potássio
+contido em uma única refeição pode chegar a 50 mEq, fazendo com que a
+ingestão diária gire em torno de 50 a 200 mEq/dia. Desse modo, a
+
+--- [Pág. 1195] ---
+incapacidade de depurar rapidamente o líquido extracelular do potássio
+ingerido poderia causar hiperpotassemia (aumento da concentração
+plasmática de potássio, chamada também de hipercalemia) potencialmente
+fatal. Da mesma forma, uma pequena perda de potássio do líquido
+extracelular 
+poderia 
+causar 
+grave hipopotassemia 
+(diminuição 
+da
+concentração plasmática de potássio, também conhecida por hipocalemia) na
+ausência de respostas compensatórias rápidas e adequadas.
+Figura 30.1 Ingestão normal de potássio, distribuição de potássio nos líquidos
+corporais e saída de potássio do organismo.
+A manutenção de um equilíbrio entre a ingestão e a eliminação de
+potássio depende primariamente da excreção renal, visto que a quantidade
+excretada pelas fezes corresponde a somente 5 a 10% da quantidade
+ingerida. Portanto, a manutenção do equilíbrio normal do potássio requer
+que os rins ajustem sua excreção de maneira rápida e precisa em resposta a
+amplas variações na ingestão, o que também vale para outros eletrólitos.
+O controle da distribuição do potássio entre os compartimentos extra e
+intracelular também tem um papel importante em sua homeostase. Como
+
+--- [Pág. 1196] ---
+mais de 98% do potássio total do organismo estão contidos dentro das
+células, elas podem servir como um sítio de escoamento do excesso de
+potássio extracelular durante a hiperpotassemia ou como uma fonte de
+potássio durante a hipopotassemia. A redistribuição do potássio entre os
+compartimentos intracelular e extracelular, desse modo, proporciona uma
+primeira linha de defesa contra alterações da concentração de potássio
+extracelular.
+REGULAÇÃO DA DISTRIBUIÇÃO CORPORAL DE
+POTÁSSIO
+Após a ingestão de uma refeição rica em potássio, sua concentração no
+líquido extracelular aumentaria até níveis perigosos se o potássio ingerido
+não se movesse rapidamente para dentro das células. Por exemplo, a
+absorção de 40 mEq de potássio (quantidade presente em uma refeição rica
+em vegetais e frutas) em um volume de líquido extracelular de 14 ℓ elevaria
+sua concentração em cerca de 2,9 mEq/ℓ se todo o potássio permanecesse no
+compartimento extracelular. Felizmente, a maior parte do potássio ingerido
+move-se rapidamente para as células até que os rins possam eliminar seu
+excesso. Entre as refeições, a concentração plasmática de potássio também
+permanece aproximadamente constante conforme as células o vão liberando
+para equilibrar sua excreção do líquido extracelular pelos rins. A Tabela
+30.1 resume alguns dos fatores que podem influenciar a distribuição do
+potássio entre os compartimentos intra e extracelular.
+Tabela 30.1 Fatores que podem alterar a distribuição de potássio entre os líquidos
+intracelular e extracelular.
+Fatores que deslocam K+ para dentro das
+células (diminuem a [K+] extracelular)
+Fatores que deslocam K+ para fora das
+células (aumentam a [K+] extracelular)
+Insulina
+Deͅ ciência de insulina (diabetes melito)
+
+--- [Pág. 1197] ---
+Aldosterona
+Deͅ ciência de aldosterona (doença de
+Addison)
+Estimulação beta-adrenérgica
+Bloqueio beta-adrenérgico
+Alcalose
+Acidose
+Lise celular
+Exercício extremo
+Aumento da osmolaridade do líquido
+extracelular
+A insulina estimula a captação de potássio pelas células. A
+insulina estimula a atividade da bomba adenosina trifosfatase (ATPase) de
+sódio e potássio em muitos tecidos, incluindo o músculo esquelético que, por
+sua vez, transporta potássio para as células. A insulina é importante por
+aumentar a captação de potássio pela célula após uma refeição. Em
+indivíduos com diabetes melito dependente de insulina, o aumento da
+concentração plasmática de potássio após as refeições é muito maior do que
+o normal. Injeções de insulina podem, entretanto, auxiliar na correção da
+hiperpotassemia.
+A aldosterona aumenta a captação de potássio pelas células. A
+ingestão aumentada de potássio também estimula a secreção de aldosterona,
+que aumenta a captação de potássio pelas células. A secreção excessiva de
+aldosterona (síndrome de Conn) é quase invariavelmente associada à
+hipopotassemia, em parte devido ao movimento do potássio extracelular para
+dentro das células. Da mesma forma, pacientes com deficiência na produção
+de aldosterona (doença de Addison), com frequência, apresentam
+hiperpotassemia clinicamente significativa em virtude do acúmulo de
+potássio no espaço extracelular, bem como retenção renal de potássio.
+A estimulação beta-adrenérgica aumenta a captação de potássio
+pelas células. O aumento da secreção de catecolaminas, especialmente a
+adrenalina, pode causar movimento de potássio do líquido extracelular para
+
+--- [Pág. 1198] ---
+o intracelular, principalmente pela ativação de receptores beta2-adrenérgicos.
+De modo oposto, o tratamento da hipertensão com bloqueadores beta-
+adrenérgicos, como o propranolol, faz com que o potássio se desloque para
+fora das células e crie uma tendência de hiperpotassemia.
+Anormalidades acidobásicas podem causar alterações na
+distribuição de potássio. A acidose metabólica aumenta a concentração
+extracelular de potássio, em parte por causar perda de potássio pelas células,
+ao passo que a alcalose metabólica reduz sua concentração extracelular.
+Embora os mecanismos responsáveis pelo efeito da concentração de
+hidrogênio sobre a distribuição interna de potássio não sejam completamente
+compreendidos, um efeito do aumento da concentração de hidrogênio é a
+diminuição da atividade da bomba Na+-K+ ATPase. Essa diminuição, por sua
+vez, reduz a captação de potássio pelas células e eleva sua concentração
+extracelular. A alcalose produz o efeito oposto, deslocando o potássio do
+líquido extracelular para as células, tendendo a causar hipopotassemia.
+A lise celular causa aumento da concentração extracelular de
+potássio. Conforme as células são destruídas, as grandes quantidades de
+potássio nelas contidas são liberadas no líquido extracelular. Essa liberação
+pode causar significativa hiperpotassemia no caso da destruição de uma
+grande quantidade de tecido, como ocorre na lesão muscular grave ou na
+hemólise.
+O exercício extremo pode causar hiperpotassemia por liberar
+potássio do músculo esquelético. Durante o exercício prolongado, o
+potássio é liberado do músculo esquelético para o líquido extracelular. Em
+geral, 
+ocorre 
+hiperpotassemia 
+discreta, 
+podendo 
+ser 
+clinicamente
+significativa no exercício extremo, especialmente em pacientes tratados com
+bloqueadores β-adrenérgicos ou indivíduos com deficiência de insulina. Em
+casos raros, a hiperpotassemia causada pelo exercício pode ser grave o
+suficiente ao ponto de causar toxicidade cardíaca.
+
+--- [Pág. 1199] ---
+O aumento da osmolaridade do líquido extracelular causa
+redistribuição 
+do 
+potássio 
+das 
+células 
+para 
+o 
+líquido
+extracelular. O aumento da osmolaridade do líquido extracelular causa
+fluxo osmótico de água para fora das células. A desidratação celular aumenta
+a concentração intracelular de potássio, promovendo sua difusão para fora
+das células e aumentando sua concentração extracelular. A redução da
+osmolaridade extracelular promove o efeito oposto.
+VISÃO GERAL DA EXCREÇÃO RENAL DE POTÁSSIO
+A excreção renal do potássio é determinada pela soma de três processos: (1)
+taxa de filtração de potássio (taxa de filtração glomerular [TFG] multiplicada
+pela concentração plasmática de potássio); (2) taxa de reabsorção de potássio
+pelos túbulos; e (3) taxa de secreção de potássio pelos túbulos. A taxa
+normal de filtração do potássio pelos capilares glomerulares é de
+aproximadamente 756 mEq/dia (TFG, 180 ℓ/dia, multiplicada pela
+concentração plasmática de potássio, 4,2 mEq/ℓ). Essa taxa de filtração é
+relativamente constante em indivíduos saudáveis em razão dos mecanismos
+de autorregulação da TFG discutidos previamente e da precisão com que é
+regulada a concentração plasmática de potássio. A diminuição acentuada da
+TFG que ocorre em algumas doenças renais, todavia, pode causar grave
+acúmulo e hiperpotassemia.
+A Figura 30.2 resume o clearance (depuração) tubular do potássio sob
+condições normais. Cerca de 65% do potássio filtrado são reabsorvidos no
+túbulo proximal. Outros 25 a 30% são reabsorvidos na alça de Henle,
+especialmente em seu segmento ascendente espesso, onde o potássio sofre
+cotransporte ativo juntamente com sódio e cloro. No túbulo proximal e na
+alça de Henle, ocorre reabsorção de uma fração relativamente constante da
+carga filtrada de potássio. Alterações na reabsorção de potássio nesses
+segmentos podem influenciar sua excreção, embora a maior parte da
+variação diária da excreção de potássio não se deva a alterações na
+
+--- [Pág. 1200] ---
+reabsorção do túbulo proximal ou alça de Henle. Os túbulos e ductos
+coletores reabsorvem potássio em taxas variáveis, dependendo da ingestão.
+Figura 30.2 Sítios tubulares renais de reabsorção e secreção de potássio. O
+potássio é reabsorvido no túbulo proximal e ramo ascendente da alça de Henle,
+de forma que somente 8% da carga filtrada chegam até o túbulo distal. A
+secreção de potássio pelas células principais do final dos túbulos distais e ductos
+coletores aumenta essa quantidade, embora ocorra alguma reabsorção adicional
+pelas células intercalares. Portanto, a excreção diária é de aproximadamente 12%
+do potássio filtrado pelos capilares glomerulares. As porcentagens indicam quanto
+da carga filtrada é reabsorvida ou secretada em diferentes segmentos tubulares.
+A secreção variável de potássio nos túbulos distais e coletores
+determina a maior parte das alterações diárias na sua excreção.
+
+--- [Pág. 1201] ---
+Os sítios mais importantes de regulação da excreção de potássio são as
+células principais da porção final dos túbulos distais e dos túbulos coletores
+corticais. Nesses segmentos tubulares, o potássio pode algumas vezes ser
+reabsorvido ou em outras vezes secretado, dependendo das necessidades do
+organismo. Com uma ingestão normal de 100 mEq/dia de potássio, os rins
+necessitam excretar cerca de 92 mEq/dia (os 8 mEq restantes são perdidos
+pelas fezes). Aproximadamente 60 mEq/dia de potássio são secretados para
+os túbulos distais e coletores, o que corresponde à maior parte do potássio
+excretado.
+Na dieta com alto teor de potássio, a excreção adicional necessária é
+conseguida quase completamente pelo aumento da secreção de potássio no
+final dos túbulos distais e nos túbulos coletores. De fato, em indivíduos que
+consomem dietas com teor extremamente alto de potássio, a taxa de
+excreção pode exceder sua quantidade no filtrado glomerular, indicando que
+existe um potente mecanismo de secreção.
+Já no caso de baixa ingestão de potássio, ocorre diminuição de sua
+secreção nos túbulos distais e túbulos coletores, o que resulta em diminuição
+de sua excreção urinária. Também ocorre aumento da reabsorção de potássio
+pelas células intercalares nos segmentos distais do néfron, podendo levar a
+excreção de potássio a menos que 1% de sua quantidade no filtrado
+glomerular (< 10 mEq/dia). Se a ingestão for menor que esse nível, pode
+ocorrer hipopotassemia grave.
+Portanto, a maior parte da regulação diária da excreção de potássio
+ocorre na porção distal do túbulo distal e nos túbulos coletores corticais,
+onde o potássio pode ser reabsorvido ou secretado, dependendo das
+necessidades do organismo. Na seção seguinte, serão considerados os
+mecanismos básicos de secreção de potássio e os fatores que regulam esse
+processo.
+
+--- [Pág. 1202] ---
+AS CÉLULAS PRINCIPAIS DA PORÇÃO FINAL DOS
+TÚBULOS DISTAIS E TÚBULOS COLETORES
+CORTICAIS SECRETAM POTÁSSIO
+As células que secretam potássio na porção final dos túbulos distais e nos
+túbulos coletores corticais denominam-se células principais e correspondem
+à maioria das células epiteliais dessa região. A Figura 30.3 demonstra os
+mecanismos celulares básicos de secreção de potássio pelas células
+principais.
+A secreção de potássio do sangue para o lúmen tubular é um processo
+de duas etapas, iniciando com a captação de potássio do interstício para a
+célula pela bomba Na+-K+ ATPase na membrana basolateral celular. Essa
+bomba move sódio para fora da célula até o interstício e, ao mesmo tempo,
+move potássio para dentro da célula.
+A segunda etapa do processo é a difusão passiva de potássio do interior
+da célula para o líquido tubular. A bomba Na+-K+ ATPase cria uma
+concentração intracelular alta de potássio, o que proporciona força de
+propulsão para a difusão passiva de potássio da célula para o lúmen tubular.
+A membrana luminal das células principais é altamente permeável ao
+potássio por possuir dois tipos especiais de canais que permitem que os íons
+potássio se difundam rapidamente através da membrana: (1) canais de
+potássio da medula renal externa (ROMK) e (2) canais “grandes” de
+potássio (BK) de alta condutância. Os dois tipos são necessários para uma
+excreção renal de potássio eficiente, e sua abundância na membrana luminal
+aumenta com a alta ingestão de potássio.
+
+--- [Pág. 1203] ---
+Figura 30.3 Mecanismos de secreção de potássio e reabsorção de sódio pelas
+células principais da porção final dos túbulos distais e túbulos coletores. ENaC:
+canal epitelial de sódio; BK: “grande” canal de potássio; ROMK: canal de potássio
+medular renal externo.
+Controle da secreção de potássio pelas células principais. Os
+fatores primários que controlam a secreção de potássio pelas células
+principais do final dos túbulos distais e túbulos coletores corticais são os
+seguintes: (1) atividade da bomba Na+-K+ ATPase; (2) gradiente
+eletroquímico para secreção de potássio do sangue para o lúmen tubular; e
+(3) permeabilidade da membrana luminal ao potássio. Esses três
+determinantes da secreção de potássio são regulados por diversos fatores, os
+quais serão discutidos mais adiante.
+As células intercalares podem reabsorver ou secretar potássio.
+Em circunstâncias associadas à depleção acentuada de potássio, ocorre
+interrupção de sua secreção, predominando sua reabsorção no final dos
+túbulos distais e túbulos coletores. Essa reabsorção ocorre por meio das
+células intercalares tipo A. Embora esse processo de reabsorção não seja
+
+--- [Pág. 1204] ---
+completamente compreendido, um mecanismo que se acredita contribuir
+com o processo é o transportador hidrogênio-potássio ATPase presente na
+membrana luminal (Capítulo 28, Figura 28.13). Esse transportador
+reabsorve potássio em troca de íons hidrogênio secretados no lúmen tubular,
+promovendo sua difusão através dos canais de potássio da membrana
+basolateral para o líquido intersticial. Essa abundância de transportadores
+hidrogênio-potássio ATPase das células intercalares é potencializada na
+depleção de potássio e hipopotassemia, cursando com aumento da secreção
+de hidrogênio e alcalose. Sob condições normais, todavia, a reabsorção de
+potássio pelas células intercalares exerce somente um pequeno papel no
+controle de sua excreção.
+Quando ocorre excesso de potássio nos líquidos corporais, as células
+intercalares tipo B do final dos túbulos distais e túbulos coletores secretam
+ativamente potássio para o lúmen tubular e apresentam função oposta à das
+células tipo A (Capítulo 28, Figura 28.13). O potássio é bombeado para
+dentro da célula intercalar tipo B por um transportador hidrogênio-potássio
+ATPase presente na membrana basolateral e, em seguida, difunde-se para o
+lúmen tubular através de canais de potássio.
+RESUMO DOS PRINCIPAIS FATORES QUE REGULAM
+A SECREÇÃO DE POTÁSSIO
+Como a regulação normal da excreção de potássio ocorre principalmente
+como resultado de alterações de sua secreção pelas células principais do
+final dos túbulos distais e túbulos coletores, neste capítulo serão discutidos
+os principais fatores que influenciam a secreção de potássio pelas células. Os
+fatores mais importantes que estimulam a secreção de potássio pelas células
+principais incluem: (1) aumento da concentração de potássio do líquido
+extracelular; (2) aumento da aldosterona; e (3) aumento do fluxo tubular.
+Um fator que diminui a secreção de potássio é o aumento da
+concentração de hidrogênio (acidose).
+
+--- [Pág. 1205] ---
+O aumento da concentração de potássio do líquido extracelular
+estimula sua secreção tubular. A taxa de secreção de potássio no final
+do túbulo distal e nos túbulos coletores corticais é diretamente estimulada
+pelo aumento da concentração de potássio do líquido extracelular, levando a
+um aumento em sua excreção, conforme demonstrado na Figura 30.4. Esse
+efeito é especialmente pronunciado quando a concentração extracelular de
+potássio aumenta acima de 4,1 mEq/ℓ, pouco menos que sua concentração
+normal. O aumento da concentração plasmática de potássio, portanto,
+funciona como um dos mais importantes mecanismos de aumento de sua
+secreção e regulação de sua concentração no líquido extracelular.
+Figura 30.4 Efeito da concentração plasmática de aldosterona (linha vermelha) e
+concentração de potássio extracelular (linha preta) sobre a taxa de excreção
+urinária de potássio. Esses fatores estimulam a secreção de potássio pelas
+células principais dos túbulos coletores corticais. (Dados de Young DB, Paulsen
+AW: Interrelated effects of aldosterone and plasma potassium on potassium
+excretion. Am J Physiol 244:F28, 1983.)
+
+--- [Pág. 1206] ---
+1.
+2.
+3.
+4.
+O aumento da ingestão diária de potássio e de sua concentração no
+líquido extracelular estimulam a secreção de potássio por meio de ao menos
+quatro mecanismos:
+O aumento da concentração de potássio do líquido extracelular estimula
+a bomba Na+-K+ ATPase, aumentando a captação de potássio através da
+membrana basolateral. Esse aumento na captação de potássio, por sua
+vez, eleva sua concentração no líquido extracelular, causando sua
+difusão através da membrana luminal para o túbulo.
+O aumento da concentração extracelular de potássio aumenta o
+gradiente de potássio do interstício renal para o interior da célula
+epitelial, o que reduz o retroescoamento de potássio através da
+membrana basolateral para fora das células.
+O aumento da ingestão de potássio estimula a síntese e a translocação
+de canais de potássio do citosol para a membrana luminal, o que por sua
+vez facilita a difusão de potássio através da membrana.
+O aumento da concentração de potássio estimula a secreção de
+aldosterona pelo córtex da adrenal, o que estimula maior secreção de
+potássio, conforme discutido adiante.
+A aldosterona estimula a secreção de potássio. A aldosterona
+estimula a reabsorção ativa de íons sódio pelas células principais do final do
+túbulo distal e do ducto coletor (Capítulo 28). Esse efeito é mediado por uma
+bomba Na+-K+ ATPase que transporta sódio para o interstício renal através
+da membrana basolateral da célula e íons potássio para dentro da célula.
+Desse modo, a aldosterona também produz um potente efeito sobre o
+controle da taxa com que as células principais secretam potássio e
+reabsorvem sódio.
+Um segundo efeito da aldosterona é o aumento do número de canais de
+potássio na membrana luminal e, consequentemente, da permeabilidade a
+esse íon, o que contribui com a eficácia da aldosterona em estimular sua
+
+--- [Pág. 1207] ---
+secreção. Portanto, a aldosterona também tem um potente efeito sobre a
+excreção de potássio, como demonstrado pela Figura 30.4.
+O aumento da concentração extracelular de potássio estimula a
+secreção de aldosterona. Em sistemas de controle por feedback
+negativo, o fator controlado geralmente produz um efeito de feedback sobre
+o controlador. No caso do sistema de controle aldosterona-potássio, a taxa de
+secreção da aldosterona pela glândula adrenal é fortemente controlada pela
+concentração do íon potássio no líquido extracelular. A Figura 30.5
+demonstra que um aumento na concentração plasmática de potássio de
+aproximadamente 3 mEq/ ℓ pode aumentar a concentração plasmática da
+aldosterona desde praticamente 0 até 60 ng/100 mℓ, quase 10 vezes acima do
+normal.
+Figura 30.5 Efeito da concentração de potássio do líquido extracelular sobre a
+concentração plasmática de aldosterona. Observe que pequenas alterações na
+concentração de potássio causam grandes mudanças na concentração da
+aldosterona.
+
+--- [Pág. 1208] ---
+O efeito da concentração de potássio em estimular a secreção de
+aldosterona é parte de um potente sistema de feedback que regula a excreção
+de potássio, conforme demonstrado pela Figura 30.6. Nesse sistema de
+feedback, um aumento na concentração plasmática de potássio estimula a
+secreção de aldosterona e, portanto, aumenta a concentração plasmática da
+mesma (bloco 1). O aumento da aldosterona causa um notável aumento na
+excreção de potássio pelos rins (bloco 2). Isso, por sua vez, reduz a
+concentração de potássio no líquido extracelular, trazendo-a de volta ao
+normal (círculo 3 a bloco 4). Portanto, esse mecanismo de feedback atua de
+forma sinérgica com efeito direto da alta concentração extracelular de
+potássio em elevar a excreção de potássio diante de um aumento da sua
+ingestão (ver Figura 30.7).
+Figura 30.6 Mecanismo básico de feedback para controle da concentração de
+potássio do líquido extracelular pela aldosterona (Ald).
+O bloqueio do sistema de feedback da aldosterona prejudica
+sobremaneira a regulação de potássio. Na ausência de secreção de
+aldosterona, como ocorre em pacientes portadores de doença de Addison, a
+
+--- [Pág. 1209] ---
+secreção renal de potássio é prejudicada, resultando em aumento de sua
+concentração extracelular até níveis perigosos. Da mesma forma, com
+excesso de secreção de aldosterona (aldosteronismo primário), a secreção de
+potássio torna-se muito aumentada, causado perda pelos rins e,
+consequentemente, hipopotassemia.
+Figura 30.7 Mecanismos primários de aumento da excreção de potássio diante da
+ingestão de potássio. Observe que o aumento da concentração plasmática de
+potássio eleva diretamente sua secreção pelos túbulos coletores corticais e
+aumenta indiretamente a secreção por meio da elevação da concentração
+plasmática de aldosterona.
+Juntamente com o efeito estimulante sobre a secreção renal de potássio,
+a aldosterona também aumenta sua captação pelas células. Isso contribui
+com o potente sistema de feedback aldosterona-potássio, como discutido
+anteriormente.
+A importância quantitativa especial do sistema de feedback da
+aldosterona no controle da concentração de potássio é demonstrada na
+
+--- [Pág. 1210] ---
+Figura 30.8. Nesse experimento, a ingestão de potássio foi aumentada em
+quase sete vezes em cães, sob duas condições: (1) condições normais; e (2)
+após bloqueio do sistema de feedback da aldosterona por meio da remoção
+das glândulas adrenais e administração de uma infusão contínua com taxa
+fixa de aldosterona, de forma a manter a concentração plasmática em um
+nível normal, porém incapaz de sofrer aumento ou diminuição com a
+alteração da ingestão de potássio.
+Figura 30.8 Efeito de grandes alterações da ingestão de potássio sobre sua
+concentração plasmática sob condições normais (linha vermelha) e após bloqueio
+do mecanismo de feedback da aldosterona (linha azul). Observe que, após o
+bloqueio do sistema da aldosterona, a regulação da concentração de potássio
+torna-se bastante comprometida (Cortesia do Dr. David B. Young).
+Observe que, nos animais normais, o aumento da ingestão de potássio
+em sete vezes causou somente um leve aumento na concentração plasmática
+de potássio, de 4,2 a 4,3 mEq/ℓ. Portanto, quando o sistema de feedback da
+
+--- [Pág. 1211] ---
+aldosterona funciona normalmente, a concentração de potássio é controlada
+de forma precisa, independentemente de grandes alterações na sua ingestão.
+Já no caso do bloqueio do sistema de feedback da aldosterona, os
+mesmos aumentos na ingestão de potássio causaram um aumento muito
+maior em sua concentração plasmática, de 3,8 até quase 4,7 mEq/ℓ. Ou seja,
+o controle da concentração de potássio é gravemente comprometido quando
+o sistema de feedback da aldosterona se encontra bloqueado. Algo similar
+ocorre em indivíduos com mau funcionamento desse sistema de feedback,
+como pacientes portadores de aldosteronismo primário (excesso de
+aldosterona) ou doença de Addison (falta de aldosterona).
+O aumento do fluxo tubular distal estimula a secreção de
+potássio. Um aumento no fluxo tubular distal, como ocorre na expansão
+volêmica, na alta ingestão de sódio ou no tratamento com emprego de
+diuréticos, estimula a secreção de potássio (ver Figura 30.9).
+
+--- [Pág. 1212] ---
+1.
+2.
+Figura 30.9 Relação entre o fluxo nos túbulos coletores corticais e secreção de
+potássio, e efeitos da mudança na ingestão de potássio. Observe que uma dieta
+com alto teor de potássio aumenta sobremaneira o efeito do fluxo tubular
+aumentado em elevar a secreção de potássio. A barra sombreada demonstra o
+fluxo tubular normal aproximado sob a maioria das condições fisiológicas. (Dados
+de Malic G, Berliner RW, Giebisch G: Flow dependence of K+ secretion in cortical
+distal tubes of the rat. Am J Physiol 256:F932, 1989.)
+Há dois efeitos principais de um fluxo de alto volume que provocam o
+aumento da secreção de potássio:
+Quando o potássio é secretado para o líquido tubular, sua concentração
+luminal aumenta, o que diminui a força de propulsão para a difusão de
+potássio através da membrana luminal. Já no caso de fluxo tubular
+aumentado, o potássio secretado escoa do túbulo continuamente,
+minimizando o aumento de sua concentração tubular e aumentando a
+secreção total de potássio.
+Um alto fluxo tubular também aumenta o número de canais BK de alta
+condutância da membrana luminal. Embora esses canais permaneçam
+normalmente quiescentes, tornam-se ativos em resposta ao aumento do
+fluxo, o que aumenta sobremaneira a condutância de potássio através da
+membrana luminal.
+O efeito do aumento do fluxo tubular é especialmente importante em
+auxiliar na preservação da excreção normal de potássio durante alterações na
+ingestão de sódio. Por exemplo, com a alta ingestão de sódio, ocorre
+diminuição da secreção de aldosterona, o que tenderia a reduzir a taxa de
+secreção de potássio e, portanto, sua excreção urinária. Todavia, o alto fluxo
+tubular distal que ocorre com a alta ingestão de sódio tende a aumentar a
+secreção de potássio (ver Figura 30.10). Dessa forma, os dois efeitos de
+uma alta ingestão de sódio – redução da secreção de aldosterona e alto fluxo
+tubular se compensam, ocorrendo pouca mudança na excreção de potássio.
+Similarmente, com a baixa ingestão de sódio, ocorre pouca alteração na
+
+--- [Pág. 1213] ---
+excreção de potássio em virtude dos efeitos equilibrados do aumento da
+secreção de aldosterona e redução do fluxo tubular sobre a taxa de secreção
+de potássio.
+Figura 30.10 Efeito da alta ingestão de sódio sobre a excreção renal de potássio.
+Observe que a dieta com alto teor de sódio diminui a aldosterona plasmática, o
+que tende a diminuir a secreção de potássio pelos túbulos coletores corticais.
+Todavia, a dieta com alto teor de sódio simultaneamente aumenta a chegada de
+líquido ao ducto coletor cortical, o que tende a diminuir a secreção de potássio. Os
+efeitos opostos dessa dieta se compensam, de forma a promover pouca alteração
+na excreção de potássio. TFG: taxa de filtração glomerular.
+A acidose aguda reduz a secreção de potássio. Aumentos agudos
+na concentração de íons hidrogênio do líquido extracelular (acidose)
+reduzem a secreção de potássio, ao passo que a redução da concentração de
+
+--- [Pág. 1214] ---
+hidrogênio (alcalose) aumenta a secreção de potássio. O mecanismo
+primário por meio do qual a concentração do íon hidrogênio inibe a secreção
+de potássio é a redução da atividade da bomba Na+-K+ ATPase. Essa
+redução, por sua vez, diminui a concentração intracelular de potássio e sua
+subsequente difusão passiva através da membrana luminal para o túbulo. A
+acidose pode também reduzir o número de canais de potássio da membrana
+luminal.
+Na acidose mais prolongada, que perdura por vários dias, ocorre
+aumento na excreção urinária de potássio. O mecanismo desse aumento
+deve-se, em parte, a um efeito da acidose crônica de inibir a reabsorção
+tubular proximal de cloreto de sódio e de água, o que aumenta a chegada de
+volume na porção distal, estimulando a secreção de potássio. Isso se
+sobrepõe ao efeito inibitório do hidrogênio sobre a bomba Na+-K+ ATPase.
+Portanto, a acidose crônica leva a uma perda de potássio, ao passo que a
+acidose aguda leva a uma redução da excreção de potássio.
+Efeitos benéͅ cos da dieta com alto teor de potássio e baixo teor
+de sódio
+Ao longo da maior parte da história da humanidade, a dieta típica
+apresentava baixo teor de sódio e alto teor de potássio, comparada à típica
+dieta moderna. Em populações isoladas que ainda não experimentaram a
+industrialização, como a tribo Yanomami da região amazônica do norte do
+Brasil, a ingestão de sódio pode ser tão baixa quanto 10 a 20 mmol/dia e a
+de potássio tão alta quanto 200 mmol/dia. Isso se deve ao consumo de
+uma dieta contendo grande quantidade de frutas e vegetais e nenhum
+alimento processado. Populações que consomem essa dieta em geral não
+demonstram aumento da pressão arterial nem doenças cardiovasculares
+relacionadas à idade.
+
+--- [Pág. 1215] ---
+Com a industrialização e o aumento do consumo de alimentos
+processados, que frequentemente apresentam alto teor de sódio e baixo
+teor de potássio, têm-se observado expressivos aumentos na ingestão de
+sódio e diminuições na ingestão de potássio. Na maioria dos países
+industrializados, o consumo de potássio médio aproxima-se de apenas 30 a
+70 mmol/dia e o de sódio gira em torno de 140 a 180 mmol/dia.
+Estudos experimentais e clínicos demonstraram que a dieta contendo
+uma combinação de alto teor de sódio com baixo teor de potássio aumenta
+o risco de hipertensão e doenças cardiovasculares e renais associadas. Uma
+dieta rica em potássio, entretanto, parece oferecer proteção contra os
+efeitos adversos da dieta com alto teor de sódio, reduzindo a pressão
+arterial e o risco de acidentes vasculares, doença coronariana e doença
+renal. Os efeitos benéͅ cos do aumento da ingestão de potássio são
+especialmente visíveis quando esse aumento é combinado com baixa
+ingestão de sódio.
+As diretrizes dietéticas publicadas por diversas organizações têm
+recomendado uma redução na ingestão de cloreto de sódio para cerca de
+65 a 100 mmol/dia (correspondendo a 1,5 a 2,3 g/dia de sódio ou 3,8 a 5,8
+g/dia de cloreto de sódio) e um aumento na ingestão de potássio para
+cerca de 120 mmol/dia (4,7 g/dia) em adultos saudáveis.
+REGULAÇÃO RENAL DA EXCREÇÃO E CONCENTRAÇÃO
+EXTRACELULAR DE CÁLCIO
+Os mecanismos que regulam a concentração do íon cálcio serão discutidos
+no Capítulo 80, juntamente com a endocrinologia dos hormônios reguladores
+do cálcio, paratormônio (PTH) e calcitonina. Sendo assim, a regulação do
+íon cálcio será discutida somente de forma breve neste capítulo.
+
+--- [Pág. 1216] ---
+A concentração de cálcio do líquido extracelular normalmente
+permanece controlada de forma estrita com pouca variação do seu normal,
+2,4 mEq/ ℓ. Quando essa concentração decai a níveis mais baixos
+(hipocalcemia), a excitabilidade das fibras nervosas e musculares aumenta
+notavelmente, podendo, em casos extremos, resultar em tetania
+hipocalcêmica. Essa condição se caracteriza por contrações espásticas da
+musculatura esquelética. A hipercalcemia (aumento da concentração de
+cálcio) deprime a excitabilidade neuromuscular e pode levar a arritmias
+cardíacas.
+Cerca de 50% do cálcio plasmático total (5 mEq/ℓ) encontram-se na
+forma ionizada, que é a forma com atividade biológica nas membranas
+celulares. O restante encontra-se ligado a proteínas plasmáticas (cerca de
+40%) ou em complexos de sua forma não ionizada com ânions como fosfato
+e citrato (cerca de 10%).
+Alterações na concentração plasmática de hidrogênio influenciam a
+ligação do cálcio às proteínas plasmáticas. Na acidose, menos cálcio
+permanece ligado às proteínas e, da mesma forma, na alcalose, uma maior
+quantidade de cálcio encontra-se ligada às proteínas plasmáticas. Portanto,
+pacientes com alcalose são mais suscetíveis à tetania hipocalcêmica.
+Assim como com outras substâncias do organismo, a ingestão de cálcio
+deve ser equilibrada com sua perda total a longo prazo. Diferentemente de
+íons como sódio e cloro, no entanto, grande parte da excreção de cálcio
+ocorre pelas fezes. A taxa usual de ingestão de cálcio na dieta aproxima-se
+de 1.000 mg/dia, com cerca de 900 mg/dia excretados nas fezes. Sob
+determinadas condições, a excreção fecal de cálcio pode exceder sua
+ingestão, pois o cálcio também pode ser secretado para o lúmen intestinal.
+Portanto, o trato gastrointestinal e os mecanismos reguladores que
+influenciam a absorção e secreção intestinal do cálcio exercem um grande
+papel em sua homeostasia, conforme discutido no Capítulo 80.
+Quase todo o cálcio do organismo (99%) encontra-se armazenado nos
+ossos, com somente cerca de 0,1% presente no líquido extracelular e 1,0%
+
+--- [Pág. 1217] ---
+no líquido intracelular e organelas celulares. O osso, dessa forma, atua como
+um grande reservatório de cálcio e uma fonte desse íon quando sua
+concentração extracelular tende a um decréscimo.
+Um dos mais importantes reguladores da captação e liberação de
+cálcio dos ossos é o PTH. Quando a concentração de cálcio do líquido
+extracelular cai abaixo do normal, a atividade de receptores sensíveis a
+cálcio (CSRs) da membrana celular da glândula paratireoide diminui,
+promovendo um aumento da secreção de PTH. Esse hormônio atua
+diretamente nos ossos para aumentar a reabsorção de sais de cálcio
+(liberação de sais dos ossos) e liberar uma grande quantidade de cálcio para
+o líquido extracelular, recuperando seus níveis normais. Quando a
+concentração de cálcio aumenta, ocorre estímulo da atividade dos CSRs da
+paratireoide, causando redução da secreção de PTH, de forma a praticamente
+cessar a reabsorção óssea. Em vez de reabsorção, ocorre depósito do cálcio
+excedente nos ossos. Portanto, a regulação diária da concentração de cálcio é
+mediada em grande parte pelos efeitos do PTH sobre a reabsorção óssea.
+Os ossos, entretanto, não possuem um suprimento interminável de
+cálcio. Ou seja, a longo prazo, a ingestão de cálcio necessita ser balanceada
+com sua excreção pelo trato gastrointestinal e rins. O mais importante
+regulador da reabsorção de cálcio nesses dois sítios é o PTH, que mantém a
+concentração plasmática de cálcio por três principais efeitos: (1) estímulo da
+reabsorção óssea; (2) estímulo da ativação da vitamina D, que aumenta a
+reabsorção intestinal de cálcio; e (3) aumento da reabsorção tubular renal
+de cálcio (ver Figura 30.11). O controle da reabsorção gastrointestinal de
+cálcio e da troca de cálcio nos ossos é discutido em outra seção. O restante
+desta seção se concentra nos mecanismos que controlam a excreção renal de
+cálcio.
+
+--- [Pág. 1218] ---
+Figura 30.11 Respostas compensatórias à diminuição da concentração
+plasmática de cálcio ionizado mediada pelo paratormônio (PTH) e pela vitamina
+D.
+CONTROLE DA EXCREÇÃO DE CÁLCIO PELOS RINS
+O cálcio é filtrado e reabsorvido nos rins, porém não é secretado. Portanto, a
+taxa de excreção renal de cálcio é calculada da seguinte forma:
+Excreção renal de cálcio = Cálcio filtrado – Cálcio reabsorvido
+Somente cerca de 60% do cálcio plasmático estão na forma ionizada,
+com 40% ligados a proteínas plasmáticas e 10% em complexos com ânions
+como fosfato. Desse modo, somente cerca de 60% do cálcio plasmático são
+filtrados pelo glomérulo. Normalmente, aproximadamente 99% do cálcio
+filtrado são reabsorvidos nos túbulos, sendo excretado somente cerca de 1%
+na urina. Aproximadamente 65% do cálcio filtrado serão reabsorvidos no
+túbulo proximal, 25 a 30% na alça de Henle e 4 a 9% nos túbulos distais e
+coletores. Esse padrão de reabsorção assemelha-se ao do sódio.
+Como no caso de outros íons, a excreção de cálcio é ajustada para se
+adequar às necessidades do organismo. Com um aumento na ingestão de
+cálcio, há também um aumento em sua excreção renal, embora grande parte
+
+--- [Pág. 1219] ---
+1.
+2.
+desse excesso ingerido será excretada nas fezes. Na depleção de cálcio, sua
+excreção pelos rins diminui em razão do aumento da reabsorção tubular.
+Reabsorção tubular proximal de cálcio. A maior parte da reabsorção
+de cálcio do túbulo proximal ocorre por meio do trajeto paracelular; o cálcio
+é dissolvido em água e carreado com o líquido reabsorvido ao longo de seu
+fluxo entre as células. Somente cerca de 20% da reabsorção tubular proximal
+de cálcio ocorrem por meio da via transcelular, a qual se dá por dois passos:
+O cálcio difunde-se do lúmen tubular para a célula ao longo de um
+gradiente eletroquímico devido à sua concentração muito mais alta no
+lúmen em comparação com o citoplasma da célula epitelial, além da
+carga negativa do interior da célula comparado ao lúmen tubular.
+O cálcio deixa a célula através da membrana basolateral devido a uma
+bomba ATPase de cálcio e contratransporte com sódio (ver Figura
+30.12).
+
+--- [Pág. 1220] ---
+Figura 30.12 Mecanismos de reabsorção de cálcio pelas vias paracelular e
+transcelular nas células tubulares proximais.
+Reabsorção de cálcio na alça de Henle e no túbulo distal. Na alça
+de Henle, a reabsorção do cálcio restringe-se a seu segmento ascendente
+espesso. Aproximadamente 50% da reabsorção de cálcio desse segmento
+ocorrem pelo trajeto paracelular por difusão passiva em razão de uma carga
+ligeiramente mais positiva do lúmen tubular em relação ao líquido
+intersticial. Os outros 50% ocorrem pelo trajeto transcelular em um processo
+mediado pelo PTH.
+No túbulo distal, a reabsorção de cálcio ocorre quase completamente
+por meio de transporte ativo através da membrana celular. O mecanismo
+desse transporte assemelha-se ao do túbulo proximal e do segmento
+ascendente espesso. Envolve a difusão através de canais de cálcio presentes
+na membrana luminal e saída através da membrana basolateral pela ação da
+bomba ATPase de cálcio e contratransporte com sódio. Nesse segmento,
+assim como na alça de Henle, o PTH estimula a reabsorção de cálcio. A
+1,25(OH)2vitamina D (calcitriol) e a calcitonina também estimulam
+reabsorção de cálcio no segmento ascendente espesso da alça de Henle e no
+túbulo distal, porém não de forma quantitativamente importante como o
+PTH para promover redução da excreção renal de cálcio.
+Regulação da reabsorção tubular de cálcio. Um dos controladores
+primários da reabsorção tubular renal de cálcio é o PTH. Níveis aumentados
+de PTH estimulam a reabsorção de cálcio no segmento ascendente espesso
+da alça de Henle e túbulos distais, o que reduz sua excreção urinária. Da
+mesma forma, a diminuição dos níveis de PTH promove excreção de cálcio
+por reduzir sua reabsorção na alça de Henle e túbulos distais.
+O aumento da concentração de cálcio do líquido extracelular também
+estimula diretamente os CSRs, os quais inibem a reabsorção de cálcio no
+segmento ascendente espesso da alça de Henle. Em contrapartida, a
+
+--- [Pág. 1221] ---
+diminuição da concentração de cálcio reduz a atividade dos CSRs e aumenta
+sua reabsorção nesse local.
+No túbulo proximal, a reabsorção de cálcio geralmente ocorre de forma
+paralela com a do sódio e da água, sem dependência do PTH. Ou seja, em
+casos de expansão do volume extracelular ou aumento da pressão arterial –
+ambas situações que diminuem a reabsorção proximal de sódio e água –
+ocorrem também redução na reabsorção de cálcio e, consequentemente,
+aumento de sua excreção na urina. Da mesma forma, na situação de redução
+do volume extracelular ou da pressão arterial, a excreção de cálcio diminui
+principalmente por causa do aumento da sua reabsorção tubular proximal.
+Outro fator que influencia a reabsorção de cálcio é a concentração
+plasmática de fosfato. O aumento do fosfato plasmático estimula o PTH, que
+aumenta a reabsorção de cálcio pelos túbulos renais, diminuindo sua
+excreção. O efeito oposto ocorre na diminuição da concentração plasmática
+de fosfato.
+A reabsorção de cálcio também pode ser estimulada pela alcalose
+metabólica e inibida pela acidose metabólica. Ou seja, a acidose tende a
+aumentar a excreção de cálcio e a alcalose tende a diminui-la. A maior parte
+do efeito da concentração de hidrogênio sobre a excreção de cálcio resulta de
+alterações em sua reabsorção pelo túbulo distal.
+A Tabela 30.2 apresenta um resumo dos fatores conhecidos que
+influenciam a excreção de cálcio.
+Tabela 30.2 Fatores que alteram a excreção renal de cálcio.
+↓ Excreção de cálcio
+↑ Excreção de cálcio
+↑ Paratormônio
+↓ Paratormônio
+↓ Volume de líquido extracelular
+↑ Volume de líquido extracelular
+↓ Pressão arterial
+↑ Pressão arterial
+↑ Concentração plasmática de fosfato
+↓ Concentração plasmática de fosfato
+
+--- [Pág. 1222] ---
+Alcalose metabólica
+Acidose metabólica
+1,25(OH)2Vitamina D3
+REGULAÇÃO DA EXCREÇÃO RENAL DE FOSFATO
+A excreção de fosfato pelos rins é controlada primariamente por um
+mecanismo de escoamento que pode ser explicado como segue. Os túbulos
+renais apresentam um transporte máximo normal para reabsorção de fosfato
+de aproximadamente 0,1 mmol/min. Quando a quantidade de fosfato
+presente no filtrado glomerular é menor do que essa, essencialmente todo o
+fosfato filtrado é reabsorvido. Quando é maior que essa quantidade, o
+excesso é excretado. Ou seja, o fosfato normalmente começa a aparecer na
+urina quando sua concentração no líquido extracelular aumenta acima do
+limiar de 0,8 mM/ℓ, o que significa uma carga tubular de fosfato de cerca de
+0,1 mmol/min, admitindo-se TFG de 125 m ℓ/min. Como a maioria das
+pessoas ingere grandes quantidades de fosfato nos laticínios e na carne, essa
+concentração normalmente é mantida acima de 1 mM/ ℓ. Nesse nível, há
+contínua excreção de fosfato na urina.
+O túbulo proximal normalmente reabsorve 75 a 80% do fosfato filtrado.
+O túbulo distal reabsorve cerca de 10% da carga filtrada e somente pequenas
+quantidades são reabsorvidas na alça de Henle, túbulos coletores e ductos
+coletores. Aproximadamente 10% do fosfato filtrado são excretados na
+urina.
+No túbulo proximal, a reabsorção do fosfato ocorre principalmente por
+meio do trajeto transcelular. O fosfato adentra a célula a partir do lúmen por
+cotransporte com sódio e deixa a célula através da membrana basolateral por
+um processo ainda não totalmente compreendido, mas que pode envolver um
+mecanismo de contratransporte com algum ânion.
+Alterações na capacidade de reabsorção tubular de fosfato também
+podem ocorrer em diferentes condições e podem influenciar sua excreção.
+
+--- [Pág. 1223] ---
+Por exemplo, uma dieta com baixo teor de fosfato pode, com o tempo,
+aumentar o transporte máximo de reabsorção de fosfato, diminuindo a
+tendência de seu escoamento para a urina.
+O PTH pode exercer um papel significativo na regulação da
+concentração de fosfato de duas maneiras: (1) o PTH promove reabsorção
+óssea, o que libera grandes quantidades de fosfato dos sais ósseos no líquido
+extracelular; e (2) o PTH reduz a abundância de cotransportadores de sódio e
+fosfato da membrana apical, o que consequentemente reduz a reabsorção de
+fosfato pelos túbulos renais. Portanto, sempre que ocorrer um aumento dos
+níveis de PTH, a reabsorção tubular de fosfato diminuirá e mais fosfato será
+excretado. Essas relações entre fosfato, PTH e cálcio serão discutidas com
+maiores detalhes no Capítulo 80.
+A Tabela 30.3 resume alguns dos fatores que influenciam a excreção
+renal de fosfato.
+Tabela 30.3 Fatores que alteram a excreção renal de fosfato.
+↓ Excreção de fosfato
+↑ Excreção de fosfato
+↓ Fosfato da dieta
+↑ Fosfato da dieta
+1,25(OH)2 Vitamina D3
+Paratormônio
+Alcalose metabólica
+Acidose metabólica
+Hormônios da tireoide
+Hipertensão
+REGULAÇÃO DA EXCREÇÃO RENAL E DA CONCENTRAÇÃO
+EXTRACELULAR DE MAGNÉSIO
+Mais da metade do magnésio do organismo encontra-se armazenada nos
+ossos. A maior parte do magnésio restante situa-se dentro das células, com
+menos de 1% localizado no líquido extracelular. Embora a concentração
+
+--- [Pág. 1224] ---
+plasmática total de magnésio seja cerca de 1,8 mEq/ℓ, mais da metade desta
+está ligada a proteínas plasmáticas. Portanto, a fração ionizada livre é de
+somente cerca de 0,8 mEq/ℓ.
+A ingestão diária normal de magnésio é de aproximadamente 250 a 300
+mg/dia, porém somente cerca de metade dessa ingestão é reabsorvida no
+trato gastrointestinal. A fim de manter um equilíbrio normal de magnésio, os
+rins precisam excretar o magnésio absorvido, correspondente à metade do
+magnésio ingerido, ou 125 a 125 mg/dia. Os rins normalmente excretam ao
+redor de 10 a 15% desse magnésio por meio da filtração glomerular.
+A excreção renal de magnésio pode aumentar sobremaneira diante de
+excessos no organismo, ou diminuir até quase zero no caso de depleção.
+Como o magnésio é envolvido em muitos processos bioquímicos do
+organismo, incluindo ativação de muitas enzimas, sua concentração deve ser
+regulada de forma precisa.
+A regulação da excreção de magnésio é conseguida principalmente pela
+modificação de sua reabsorção tubular. O túbulo proximal em geral
+reabsorve somente cerca de 25% do magnésio filtrado. O sítio primário de
+reabsorção é a alça de Henle, em que aproximadamente 65% da carga
+filtrada de magnésio serão reabsorvidos. Somente uma pequena quantidade
+(em geral < 5%) do magnésio filtrado será reabsorvida nos túbulos distais e
+coletores.
+Os mecanismos que regulam a reabsorção de magnésio não são
+completamente compreendidos. Todavia, a Tabela 30.4 resume alguns dos
+fatores que influenciam sua excreção renal. Observe que diversos fatores que
+alteram a excreção renal de cálcio têm efeitos similares sobre a excreção de
+magnésio.
+Tabela 30.4 Fatores que alteram a excreção renal de magnésio.
+↓ Excreção de magnésio
+↑ Excreção de magnésio
+↓ Concentração extracelular de Mg++
+↑ Concentração extracelular de Mg++
+
+--- [Pág. 1225] ---
+↓ Concentração extracelular de Ca++
+↑ Concentração extracelular de Ca++
+↑ Paratormônio
+↓ Paratormônio
+↓ Volume de líquido extracelular
+↑ Volume de líquido extracelular
+Alcalose metabólica
+Acidose metabólica
+INTEGRAÇÃO DE MECANISMOS RENAIS PARA O CONTROLE
+DO LÍQUIDO EXTRACELULAR
+O volume do líquido extracelular é determinado principalmente pelo
+equilíbrio entre entrada e saída de água e sal. Em muitos casos, a ingestão de
+sais e líquidos é determinada mais pelos hábitos do indivíduo do que por
+mecanismos de controle fisiológicos. Portanto, o fardo dessa regulação do
+volume extracelular acaba sendo, na maioria das vezes, depositado sobre os
+rins, que devem adaptar sua excreção de sal e água à ingestão individual sob
+condições estáveis.
+Quando se discute a regulação do volume do líquido extracelular,
+consideram-se os fatores que controlam a quantidade de cloreto de sódio do
+líquido extracelular, tendo em vista que mudanças nesse conteúdo
+geralmente causam alterações paralelas no volume extracelular, admitindo-se
+que os mecanismos do hormônio antidiurético (ADH) e da sede estejam
+funcionais. Quando os mecanismos ADH-sede funcionam normalmente, a
+mudança da quantidade de cloreto de sódio do líquido extracelular é
+equilibrada por uma mudança similar na quantidade de água, mantendo-se
+relativamente constantes a osmolaridade e concentração de sódio nesse
+compartimento.
+A INGESTÃO E A EXCREÇÃO DE SÓDIO SÃO
+EQUILIBRADAS SOB CONDIÇÕES ESTÁVEIS
+
+--- [Pág. 1226] ---
+Uma importante consideração no controle geral da excreção de sódio – ou,
+na verdade, da maioria dos eletrólitos – é que, sob condições estáveis, essa
+excreção pelos rins é determinada pela ingestão. A fim de manter a vida, um
+organismo necessita, a longo prazo, excretar quase precisamente a
+quantidade de sódio que foi ingerida. Portanto, mesmo no caso de distúrbios
+que causam grandes alterações na função renal, o equilíbrio entre a ingestão
+e eliminação de sódio geralmente é restaurado dentro de poucos dias.
+Nos distúrbios da função renal menos graves, o equilíbrio do sódio
+pode ser alcançado principalmente por ajustes intrarrenais, com mínimas
+alterações no volume de líquido extracelular ou outros ajustes sistêmicos.
+Todavia, quando o distúrbio renal é grave e as compensações intrarrenais são
+exauridas, são acionados muitas vezes ajustes sistêmicos, como alterações na
+pressão arterial, hormônios circulantes e atividade do sistema nervoso
+simpático.
+Esses ajustes podem custar caro em termos de homeostasia geral, visto
+que provocam outras alterações no organismo que podem, a longo prazo, ser
+nocivas. Por exemplo, o comprometimento da função renal pode levar a um
+aumento da pressão arterial que, por sua vez, auxilia na manutenção da
+excreção normal de sódio. Ao longo do tempo, a pressão alta pode lesionar
+vasos sanguíneos, coração e outros órgãos. Essas compensações, porém, são
+necessárias pois o desequilíbrio sustentado entre a ingestão e excreção de
+líquidos e eletrólitos rapidamente causaria acúmulo ou perda de eletrólitos
+ou líquidos, com graves consequências cardiovasculares dentro de poucos
+dias. Sendo assim, pode-se compreender os ajustes sistêmicos que ocorrem
+em resposta às anormalidades da função renal como compensações
+necessárias que devolvem a excreção de líquidos e eletrólitos de volta a seu
+equilíbrio com a ingestão.
+
+--- [Pág. 1227] ---
+A EXCREÇÃO DE SÓDIO É CONTROLADA POR
+MEIO DA ALTERAÇÃO DA TAXA DE FILTRAÇÃO
+GLOMERULAR OU DA REABSORÇÃO TUBULAR DE
+SÓDIO
+As duas variáveis que influenciam a excreção de sódio e água são as taxas de
+filtração glomerular e reabsorção tubular:
+Excreção = Filtração glomerular – Reabsorção tubular
+A TFG normalmente é de aproximadamente 180 ℓ/dia; a reabsorção
+tubular, de cerca de 178,5 ℓ/dia, e a excreção urinária, em torno de 1,5 ℓ/dia.
+Portanto, pequenas alterações na TFG ou reabsorção tubular podem
+potencialmente causar grandes mudanças na excreção renal. Por exemplo,
+um aumento de 5% na TFG (para 189 ℓ/dia) causaria produção de 9 ℓ/dia de
+volume de urina se não existissem compensações tubulares; esse aumento
+rapidamente causaria mudanças catastróficas nos volumes dos líquidos
+corporais. Da mesma forma, pequenas alterações na reabsorção tubular
+renal, sem ajustes compensatórios na TFG, também levariam a alterações
+expressivas no volume de urina e na excreção de sódio. A reabsorção tubular
+e a TFG são em geral reguladas de forma paralela e precisa, para que a
+excreção renal corresponda à ingestão de água e eletrólitos.
+Mesmo em distúrbios que alteram a TFG ou reabsorção tubular, as
+mudanças ocorridas na excreção urinária são minimizadas por diversos
+mecanismos compensatórios. Por exemplo, se os rins se tornarem muito
+vasodilatados e a TFG sofrer um aumento (como pode ocorrer com alguns
+fármacos ou na febre alta), essa condição elevará a oferta de cloreto de sódio
+aos túbulos, o que acaba provocando ao menos duas compensações
+intrarrenais: (1) aumento da reabsorção tubular da maior parte do cloreto de
+sódio extra que foi filtrado, denominado balanço glomerulotubular; e (2)
+feedback tubuloglomerular na mácula densa, no qual o aumento da oferta de
+cloreto de sódio ao túbulo distal causa constrição da arteríola aferente e
+
+--- [Pág. 1228] ---
+retorno da TFG ao normal. Paralelamente, anormalidades na reabsorção
+tubular no túbulo proximal ou alça de Henle são compensadas parcialmente
+pelos mesmos feedbacks intrarrenais, conforme discutido no Capítulo 27.
+Como nenhum desses dois mecanismos funciona perfeitamente para
+restaurar a oferta de cloreto de sódio totalmente ao normal, alterações na
+TFG ou na reabsorção tubular podem levar a significativas mudanças da
+excreção urinária de sódio e água. Quando isso ocorre, outros mecanismos
+de feedback podem ser acionados, como mudanças na pressão arterial e em
+diversos hormônios. Esses mecanismos recuperam a excreção de sódio
+equilibrada com sua ingestão. Nas próximas seções, revisaremos como esses
+mecanismos atuam em conjunto para controlar o equilíbrio de sódio e água e
+como, ao fazê-lo, também controlam o volume de líquido extracelular. Todos
+esses mecanismos controlam a excreção renal de sódio e água por meio da
+alteração da TFG ou reabsorção tubular.
+IMPORTÂNCIA DA NATRIURESE SOB PRESSÃO E DA
+DIURESE SOB PRESSÃO NA MANUTENÇÃO DO EQUILÍBRIO
+DE SÓDIO E LÍQUIDOS DO ORGANISMO
+Um dos mecanismos mais básicos e potentes para manutenção do equilíbrio
+entre sódio e líquidos, bem como para controle do volume do sangue e do
+líquido extracelular, é o efeito da pressão arterial sobre a excreção de sódio e
+água – a natriurese por pressão e a diurese por pressão, respectivamente.
+Conforme discutido no Capítulo 19, esse feedback exerce um papel
+dominante sobre a regulação da pressão arterial a longo prazo.
+A Figura 30.13 demonstra o efeito da pressão arterial sobre o débito
+urinário de sódio. Observe que o aumento agudo na pressão de 30 a 50
+mmHg causa aumento de duas a três vezes no débito urinário de sódio. Esse
+efeito é independente das mudanças da atividade do sistema nervoso
+simpático ou de vários hormônios, como a angiotensina II (Ang II), ADH,
+ou aldosterona, visto que a natriurese de pressão pode ser demonstrada em
+
+--- [Pág. 1229] ---
+rins isolados e isentos da influência desses fatores. Com o aumento crônico
+da pressão arterial, a eficácia da natriurese de pressão aumenta
+sobremaneira, pois o aumento da pressão arterial, após um pequeno intervalo
+de tempo, também suprime a liberação de renina e, consequentemente,
+diminui a formação de Ang II e aldosterona. Conforme discutido
+anteriormente, a redução nos níveis de Ang II e aldosterona inibe a
+reabsorção tubular de sódio, potencializando os efeitos diretos da alta
+pressão arterial em aumentar a excreção de sódio e água.
+Figura 30.13 Efeitos agudos e crônicos da pressão arterial sobre o débito de
+sódio dos rins (natriurese de pressão). Observe que o aumento crônico da
+pressão arterial causa um aumento muito maior na excreção de sódio do que o
+mensurado em situações agudas de aumento da pressão arterial.
+A NATRIURESE E A DIURESE SOB PRESSÃO:
+COMPONENTES-CHAVE DE UM FEEDBACK RINS-
+LÍQUIDOS CORPORAIS PARA A REGULAÇÃO DOS
+VOLUMES DOS LÍQUIDOS CORPORAIS E DA
+PRESSÃO ARTERIAL
+
+--- [Pág. 1230] ---
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+O efeito do aumento da pressão arterial em elevar o débito urinário é parte
+de um potente sistema de feedback que funciona para manter o equilíbrio
+entre a ingestão e a eliminação de líquidos, conforme demonstrado na
+Figura 30.14. Esse mecanismo é o mesmo discutido no Capítulo 19 para
+controle da pressão arterial. Volume de líquido extracelular, volemia, débito
+cardíaco, pressão arterial e débito urinário são todos controlados ao mesmo
+tempo como partes separadas desse mecanismo básico de feedback.
+Durante alterações na ingestão de sódio e líquidos, esse mecanismo de
+feedback auxilia na manutenção do equilíbrio hídrico e minimiza alterações
+na volemia, no volume do líquido extracelular e na pressão arterial, como
+segue:
+Um aumento na ingestão de líquidos (e admitindo-se que o sódio
+acompanhe essa ingestão de líquidos) acima do nível do débito urinário
+causa acúmulo temporário de líquidos no organismo.
+Enquanto durar a ingestão de líquidos maior que o débito urinário,
+ocorrerá acúmulo de líquidos no sangue e espaços intersticiais,
+causando aumento paralelo da volemia e do volume de líquido
+extracelular. Como discutido adiante, o aumento real dessas variáveis é
+geralmente pequeno em virtude da eficácia do feedback.
+O aumento na volemia eleva a pressão de enchimento circulatório
+média.
+O aumento na pressão de enchimento circulatório média eleva o
+gradiente de pressão do retorno venoso.
+O aumento do gradiente de pressão do retorno venoso eleva o débito
+cardíaco.
+O aumento do débito cardíaco eleva a pressão arterial.
+O aumento da pressão arterial eleva o débito urinário por meio da
+diurese de pressão. A inclinação da curva normal da natriurese de
+pressão indica que é necessário apenas um leve aumento na pressão
+arterial para que a excreção urinária se altere em muitas vezes.
+
+--- [Pág. 1231] ---
+8.
+O aumento da excreção de líquidos equilibra o aumento da ingestão,
+impedindo que continue ocorrendo acúmulo.
+Figura 30.14 Mecanismo de feedback rins-líquidos corporais básico para controle
+da volemia, volume de líquido extracelular e pressão arterial. Linhas sólidas
+indicam efeitos positivos e linhas tracejadas indicam efeitos negativos.
+Portanto, O mecanismo de feedback rins-líquidos corporais funciona
+para prevenir o acúmulo contínuo de sais e água no organismo durante o
+aumento na ingestão de ambos. Enquanto os rins e os diversos mecanismos
+neurais e hormonais estiverem funcionando corretamente, grandes alterações
+na ingestão de sais e água podem ser acomodadas com mínimas alterações
+na volemia, volume de líquido extracelular, débito cardíaco e pressão
+arterial.
+A sequência de eventos oposta ocorre quando a ingestão decai abaixo
+do normal. Nesse caso, há uma tendência de redução da volemia e do
+volume de líquido extracelular, bem como da pressão arterial. Mesmo uma
+
+--- [Pág. 1232] ---
+leve diminuição na pressão arterial causa grande redução do débito urinário,
+permitindo manutenção do equilíbrio de líquidos, com mínimas alterações na
+pressão arterial, volemia ou volume de líquido extracelular. A eficácia desse
+mecanismo em prevenir grandes mudanças na volemia encontra-se
+representada na Figura 30.15, que demonstra que alterações da volemia são
+quase imperceptíveis, mesmo diante de grandes variações na ingestão diária
+de água e eletrólitos, exceto quando a ingestão é baixa ao ponto de não ser
+suficiente para compensar as perdas de líquidos causadas pela evaporação ou
+outras vias de perdas inevitáveis.
+Conforme discutido mais adiante, existem sistemas neurais e hormonais
+além dos mecanismos intrarrenais, os quais podem aumentar a excreção de
+sódio para adequá-la à sua ingestão, mesmo sem aumentos mensuráveis no
+débito cardíaco ou na pressão arterial de muitos indivíduos. Outras pessoas
+com maior “sensibilidade ao sal” apresentam aumentos significativos da
+pressão arterial até com aumento moderado na ingestão de sódio. Com
+ingestão prolongada de alto teor de sódio, perdurando por anos, pode ocorrer
+hipertensão, mesmo em indivíduos que não eram inicialmente sensíveis a
+sal. Quando ocorre aumento da pressão arterial, a natriurese de pressão
+proporciona um meio crítico de manutenção do equilíbrio entre ingestão e
+excreção urinária de sódio.
+
+--- [Pág. 1233] ---
+Figura 30.15 Efeito aproximado das alterações na ingestão diária de líquidos
+sobre a volemia. Observe que a volemia permanece relativamente constante
+dentro da faixa normal de ingestão diária de líquidos.
+EFICÁCIA DA REGULAÇÃO DO VOLUME
+SANGUÍNEO E DO LÍQUIDO EXTRACELULAR
+Analisando-se a Figura 30.14, podem-se observar as principais razões por
+que a volemia permanece quase que exatamente constante, mesmo com
+mudanças extremas na ingestão diária de líquidos: (1) uma ligeira mudança
+na volemia causa uma significativa mudança no débito cardíaco; (2) uma
+ligeira mudança no débito cardíaco causa uma grande mudança na pressão
+arterial; e (3) uma ligeira mudança na pressão arterial causa uma grande
+mudança no débito urinário. Esses fatores atuam em conjunto para fornecer
+eficiente controle da volemia por feedback.
+Os mesmos mecanismos de controle funcionam sempre que ocorre
+perda sanguínea por hemorragia. Nesse caso, a queda da pressão arterial
+juntamente com fatores neurais e hormonais (discutidos mais adiante)
+causam retenção de líquidos pelos rins. Outros processos paralelos ocorrem
+
+--- [Pág. 1234] ---
+para reconstituir hemácias e proteínas plasmáticas no sangue. Se continuar
+havendo anormalidade do volume de hemácias, como na deficiência de
+eritropoetina ou outros fatores necessários para estimular a produção de
+hemácias, o volume plasmático normalmente compensará a diferença e a
+volemia geral retornará essencialmente a seu normal, mesmo com menor
+massa de hemácias.
+DISTRIBUIÇÃO DO LÍQUIDO EXTRACELULAR ENTRE O
+ESPAÇO INTERSTICIAL E O SISTEMA VASCULAR
+Na Figura 30.14 é possível observar que a volemia e o volume do líquido
+extracelular são normalmente controlados paralelamente entre si. O líquido
+ingerido normalmente adentra o sangue, mas é rapidamente distribuído entre
+o espaço intersticial e o plasma. Portanto, o controle da volemia e do volume
+de líquido extracelular é, em geral, realizado de maneira simultânea.
+Há circunstâncias, todavia, nas quais a distribuição do líquido
+extracelular entre o espaço intersticial e o sangue pode variar grandemente.
+Conforme discutido no Capítulo 25, os principais fatores que podem causar
+acúmulo de líquido no espaço intersticial incluem os seguintes: (1) aumento
+da pressão hidrostática capilar; (2) diminuição da pressão coloidosmótica
+do plasma; (3) aumento da permeabilidade dos capilares; e (4) obstrução
+dos vasos linfáticos. Em todas essas condições, uma proporção
+anormalmente grande do líquido extracelular é distribuída pelo espaço
+intersticial.
+A Figura 30.16 demonstra a distribuição normal de líquidos entre o
+espaço intersticial e o sistema vascular e a distribuição que ocorre nos casos
+de edema. Quando pequenas quantidades de líquido se acumulam no sangue
+como resultado de ingestão excessiva ou diminuição do débito urinário de
+líquidos, cerca de 20 a 30% desse líquido permanecem no sangue e
+aumentam a volemia. O restante é distribuído para os espaços intersticiais.
+Quando o volume do líquido extracelular aumenta mais de 30 a 50% acima
+
+--- [Pág. 1235] ---
+do normal, quase todo o líquido adicional penetra nos espaços intersticiais,
+restando pouco no sangue. A partir do momento em que a pressão do líquido
+intersticial aumenta de seu valor normalmente negativo para um valor
+positivo, os espaços intersticiais tornam-se complacentes, com grandes
+quantidades de líquido fluindo para os tecidos sem que a pressão se eleve
+muito. Em outras palavras, o fator de segurança contra edema, que seria a
+elevação da pressão do líquido intersticial equilibrando o acúmulo de líquido
+nos tecidos, é perdido quando esses tecidos se tornam muito complacentes.
+Figura 30.16 Relação aproximada entre o volume de líquido extracelular e o
+volume sanguíneo (volemia), demonstrando relação aproximadamente linear
+dentro da faixa normal, porém, ao mesmo tempo, uma incapacidade de se
+continuar aumentando a volemia quando o volume de líquido extracelular se torna
+excessivo. Nessa condição, o volume de líquido extracelular adicional reside nos
+espaços intersticiais, o que resulta em edema.
+Portanto, sob condições normais, os espaços intersticiais atuam como
+um reservatório de escoamento do excesso de líquido, por vezes aumentando
+seu volume 10 a 30 litros. Essa situação causa edema, conforme explicado
+no Capítulo 25, porém também atua como uma importante válvula de alívio
+
+--- [Pág. 1236] ---
+para o escoamento da circulação, protegendo o sistema cardiovascular de
+sobrecargas nocivas que poderiam levar a edema pulmonar e insuficiência
+cardíaca.
+Em suma, o volume do líquido extracelular e do sangue são controlados
+simultaneamente, embora as quantidades distribuídas de líquido entre o
+interstício e o sangue dependam de propriedades físicas da circulação e dos
+espaços intersticiais, bem como da dinâmica da troca de líquidos através das
+membranas dos capilares.
+FATORES NEURAIS E HORMONAIS AUMENTAM A EFICÁCIA
+DO CONTROLE POR FEEDBACK RINS-LÍQUIDOS CORPORAIS
+Nos Capítulos 27 e 28, discutimos os fatores neurais e hormonais que
+influenciam a TFG e a reabsorção tubular e, portanto, a excreção renal de sal
+e água. Esses mecanismos neurais e hormonais geralmente atuam em
+conjunto com a natriurese e a diurese de pressão, tornando-se mais eficientes
+em minimizar as alterações da volemia, do volume do líquido extracelular e
+da pressão arterial que ocorrem em resposta aos desafios diários. Em muitos
+casos, os mecanismos neurais e hormonais podem regular a excreção renal
+de sódio e água e manter um equilíbrio entre a ingestão e a eliminação sem
+que ocorram mudanças significativas na pressão arterial. Todavia,
+anormalidades na função renal ou nos vários fatores neurais e hormonais que
+influenciam os rins podem levar a graves mudanças na pressão arterial e nos
+volumes de líquidos corporais, conforme discutido mais adiante.
+CONTROLE DA EXCREÇÃO RENAL PELO SISTEMA
+NERVOSO SIMPÁTICO: REFLEXO BARORRECEPTOR
+ARTERIAL E DOS RECEPTORES DE ESTIRAMENTO
+DE BAIXA PRESSÃO
+
+--- [Pág. 1237] ---
+Como os rins recebem extensa inervação simpática, alterações na atividade
+simpática podem modificar a excreção renal de sódio e água, bem como a
+regulação do volume do líquido extracelular, sob algumas condições. Por
+exemplo, quando a volemia diminui devido a uma hemorragia, ocorre
+diminuição das pressões dos vasos pulmonares e outras regiões de baixa
+pressão do tórax, causando ativação reflexa do sistema nervoso simpático.
+Isso, por sua vez, aumenta a atividade simpática renal, que produz diversos
+efeitos para reduzir a excreção de sódio e água: (1) vasoconstrição das
+arteríolas renais, o que diminui a TFG nos casos de ativação simpática
+grave; (2) aumento da reabsorção tubular de sal e água; e (3) estimulação da
+liberação de renina e aumento da formação de Ang II e aldosterona, ambas
+responsáveis por aumentar ainda mais a reabsorção tubular. Se a diminuição
+da volemia for grave o suficiente para diminuir a pressão arterial sistêmica,
+ocorrerá maior ativação do sistema nervoso simpático devido à redução do
+estiramento de barorreceptores arteriais localizados no seio carotídeo e no
+arco aórtico. Todos esses reflexos, juntos, exercem um importante papel na
+restituição rápida da volemia que ocorre em situações agudas, como a
+hemorragia. Ademais, a inibição reflexa da atividade simpática dos rins pode
+contribuir com a rápida eliminação do excesso de líquido da circulação
+oriundo da ingestão de uma refeição contendo grandes quantidades de sal e
+água.
+Contudo, a ativação excessiva e inadequada do sistema nervoso
+simpático pode levar a uma cascata de efeitos, incluindo aumento da
+secreção de renina, formação de Ang II e reabsorção renal de sódio, ao ponto
+de elevar a pressão arterial. De fato, a ablação de nervos simpáticos dos rins
+frequentemente diminui a pressão arterial na hipertensão, especialmente na
+associada à obesidade.
+PAPEL DA ANGIOTENSINA II NO CONTROLE DA
+EXCREÇÃO RENAL
+
+--- [Pág. 1238] ---
+Um dos mais potentes controladores da excreção de sódio no organismo é a
+Ang II. Alterações na ingestão de sódio são associadas a mudanças
+recíprocas na formação de Ang II, o que por sua vez contribui sobremaneira
+com a manutenção do equilíbrio de sódio do organismo. Quando a ingestão
+de sódio aumenta acima do normal, ocorrem diminuição da secreção de
+renina e formação de Ang II. Como a Ang II produz importantes efeitos de
+aumento da reabsorção tubular de sódio, conforme explicado no Capítulo 28,
+seu nível diminuído reduz a reabsorção tubular de sódio e água, aumentando
+a excreção renal de ambos. O resultado final é a minimização do aumento do
+volume de líquido extracelular e da pressão arterial que poderiam ocorrer
+após o aumento da ingestão de sódio.
+Em contrapartida, quando a ingestão de sódio diminui abaixo do
+normal, níveis aumentados de Ang II causam retenção de sódio e água, o que
+se opõe à redução da pressão arterial que poderia advir dessa situação.
+Portanto, as alterações na atividade do sistema renina-angiotensina
+funcionam como um potente sistema regulador da excreção de sódio e
+potencializador do mecanismo da natriurese por pressão para promover
+manutenção da pressão arterial e do volume dos líquidos corporais.
+Importância das alterações na angiotensina II em regular o
+equilíbrio do sódio e modificar a natriurese de pressão. A
+importância da Ang II em regular o equilíbrio do sódio e tornar o mecanismo
+da natriurese por pressão mais eficiente está demonstrada na Figura 19.13 e
+Figura 30.17. Observe que, quando o controle da natriurese pela
+angiotensina está completamente funcional, a curva da natriurese por pressão
+é mais íngreme (curva normal), indicando que aumentos na excreção de
+sódio são conseguidos com o aumento de sua ingestão produzindo mínimas
+alterações na pressão arterial.
+
+--- [Pág. 1239] ---
+Figura 30.17 Efeitos da formação excessiva de angiotensina II ou bloqueio de sua
+formação sobre a curva de natriurese de pressão renal. Observe que os níveis
+altos de formação de Ang II diminuem a inclinação da natriurese de pressão,
+tornando a pressão arterial muito sensível a mudanças na ingestão de sódio. O
+bloqueio da formação de Ang II desvia a natriurese de pressão para pressões
+arteriais mais baixas.
+Em contrapartida, quando os níveis de Ang II não podem ser
+suprimidos em resposta ao aumento da ingestão de sódio (curva da Ang II
+alta), como ocorre em pacientes hipertensos com comprometimento da
+capacidade de reduzir a secreção de renina e a formação de Ang II, a curva
+da natriurese de pressão já não se apresenta tão íngreme. Ou seja, quando a
+ingestão de sódio aumenta, são necessários aumentos muito maiores na
+pressão arterial para promover maior excreção de sódio e manter seu
+equilíbrio. Por exemplo, na maioria dos indivíduos, um aumento na ingestão
+de sódio em 10 vezes causa aumento de apenas alguns mmHg na pressão
+arterial, ao passo que em indivíduos incapazes de suprimir a formação de
+Ang II adequadamente em resposta ao excesso de sódio, esse mesmo
+aumento na ingestão causa elevação da pressão arterial em até 50 mmHg.
+Portanto, a incapacidade de suprimir a formação de Ang II diante de um
+excesso de sódio reduz a inclinação da curva de natriurese de pressão e torna
+
+--- [Pág. 1240] ---
+a pressão arterial muito sensível ao sódio, conforme discutido no Capítulo
+19.
+O uso de fármacos que bloqueiam os efeitos da Ang II provou-se
+clinicamente importante para a melhoria da capacidade dos rins de excretar
+sais e água. Quando a formação da Ang II é bloqueada por um inibidor da
+enzima conversora de angiotensina (ECA) (ver Figuras 19.13 e 30.17) ou
+um antagonista de receptores de Ang II, a curva da natriurese sob pressão é
+desviada para valores de pressão mais baixos, o que indica melhor
+capacidade dos rins de excretar o sódio, visto que níveis normais de
+excreção de sódio podem agora ser mantidos com pressão arterial reduzida.
+Esse desvio da curva da natriurese por pressão proporciona a base dos
+efeitos crônicos de redução da pressão arterial produzidos por inibidores da
+ECA e antagonistas da Ang II em pacientes hipertensos.
+O excesso de Ang II, em geral, não causa grandes aumentos no
+volume de líquido extracelular porque o aumento da pressão
+arterial contrabalança a retenção de sódio mediada pela Ang II.
+Embora a Ang II seja um dos mais potentes hormônios capazes de reter
+sódio e água do organismo, nem a diminuição nem o aumento de seus
+níveis circulantes tem um grande efeito sobre o volume de líquido
+extracelular ou a volemia, contanto que não haja insuͅ ciência cardíaca ou
+renal. O motivo desse fenômeno é que, nos casos de grande aumento dos
+níveis de Ang II, como em tumores renais secretores de renina, os altos
+níveis inicialmente causam retenção de sódio e água pelos rins e um
+pequeno aumento do volume de líquido extracelular. Isso também inicia
+uma elevação da pressão arterial que rapidamente aumenta o débito
+urinário de sódio e água, superando os efeitos de retenção causados pela
+Ang II e restabelecendo um equilíbrio entre a ingestão e a eliminação de
+sódio com pressão arterial alta. Já no caso de bloqueio da formação de Ang
+
+--- [Pág. 1241] ---
+II com um inibidor da ECA ou no caso do uso de um antagonista de
+receptores de Ang II, ocorre perda inicial de sódio e água, mas a queda da
+pressão arterial rapidamente refreia esse efeito, restaurando a excreção de
+sódio normal novamente.
+Se o coração sofrer um enfraquecimento ou houver doença cardíaca
+subjacente, sua capacidade de bombeamento poderá não ser grande o
+suͅ ciente para elevar a pressão arterial e superar os efeitos de retenção de
+sódio dos altos níveis de Ang II. Nesses casos, a Ang II poderá causar
+retenção de quantidades muito grandes de sódio e água que poderão
+progredir para uma insuͅ ciência cardíaca congestiva. O bloqueio da
+formação de Ang II poderá, então, aliviar uma parte dessa retenção e
+atenuar a grave expansão de volume do líquido extracelular associada à
+insuͅ ciência cardíaca.
+PAPEL DA ALDOSTERONA NO CONTROLE DA
+EXCREÇÃO RENAL
+A aldosterona aumenta a reabsorção tubular de sódio, especialmente nos
+túbulos e ductos coletores. A maior reabsorção de sódio também é associada
+a maior reabsorção de água e secreção de potássio. Portanto, o efeito
+resultante da aldosterona é fazer com que os rins retenham sódio e água e
+aumentem a excreção urinária de potássio.
+A função da aldosterona na regulação do equilíbrio do sódio relaciona-
+se intimamente com a da Ang II. Ou seja, com ingestão diminuída de sódio,
+o aumento dos níveis de Ang II estimula a secreção de aldosterona, a qual
+contribui com a redução da excreção urinária de sódio e, portanto, com a
+manutenção de seu equilíbrio. Da mesma forma, com ingestão aumentada de
+sódio, a supressão da formação de aldosterona reduz a reabsorção tubular,
+permitindo que os rins excretem maiores quantidades de sódio. Sendo assim,
+
+--- [Pág. 1242] ---
+alterações na formação de aldosterona também auxiliam o mecanismo de
+natriurese de pressão para manter o equilíbrio do sódio diante de variações
+na ingestão de sal.
+Durante a secreção excessiva e crônica de aldosterona, os rins
+apresentam um mecanismo de “escape” na retenção de sódio à
+medida que a pressão arterial aumenta. Embora a aldosterona
+produza potentes efeitos sobre a reabsorção de sódio, quando há formação
+excessiva de aldosterona, como em pacientes com tumores da glândula
+adrenal (síndrome de Conn), o aumento da reabsorção de sódio e a
+diminuição de sua excreção pelos rins são transitórios. Após 1 a 3 dias de
+retenção de sódio e água, o volume do líquido extracelular aumenta em
+cerca de 10 a 15% e ocorre aumento simultâneo da pressão arterial.
+Quando esta se eleva o suͅ ciente, os rins apresentam um “escape” na
+retenção de sódio e água e passam a excretar quantidades de sódio
+equivalentes à ingestão diária, mesmo diante da presença contínua de
+níveis elevados de aldosterona. As razões primordiais desse fato são a
+natriurese e a diurese por pressão que advêm de aumentos da pressão
+arterial (ver Capítulo 78, Figura 78.3).
+Em pacientes com insuͅ ciência adrenal incapazes de secretar
+quantidades suͅ cientes de aldosterona (doença de Addison), ocorrem
+aumento da excreção de sódio e água, diminuição do volume do líquido
+extracelular e uma tendência de diminuição da pressão arterial. Na
+ausência completa de aldosterona, pode ocorrer grave depleção de volume
+se o paciente não for orientado a ingerir grandes quantidades de sal e água
+a ͅ m de equilibrar o aumento do débito urinário de ambos.
+
+--- [Pág. 1243] ---
+PAPEL DO HORMÔNIO ANTIDIURÉTICO NO
+CONTROLE DA EXCREÇÃO RENAL DE ÁGUA
+Conforme discutido no Capítulo 29, o ADH exerce um importante papel em
+permitir que os rins formem urina de baixo volume e alta concentração
+excretando quantidades normais de sais. Esse efeito é especialmente
+importante durante a privação de água, que provoca aumento significativo
+dos níveis plasmáticos de ADH, o qual por sua vez aumenta a reabsorção de
+água pelos rins e ajuda a minimizar a diminuição do volume de líquido
+extracelular e da pressão arterial que poderiam ocorrer. A privação de água
+de 24 a 48 horas normalmente causa somente uma discreta redução do
+volume de líquido extracelular e da pressão arterial. Todavia, se os efeitos do
+ADH forem bloqueados com um fármaco antagonista que impeça a
+reabsorção de água nos túbulos distais e túbulos coletores, o mesmo período
+de privação causará queda significativa do volume de líquido extracelular e
+da pressão arterial. Da mesma forma, quando há excesso de volume
+extracelular, níveis diminuídos de ADH diminuem a reabsorção de água
+pelos rins, auxiliando o organismo a eliminar o excesso de volume.
+A secreção excessiva de hormônio antidiurético geralmente causa
+somente um pequeno aumento no volume, porém uma grande
+diminuição na concentração de sódio do líquido extracelular.
+Embora o ADH seja importante na regulação do volume de líquido
+extracelular, níveis excessivos de ADH raramente causarão grandes
+aumentos na pressão arterial ou nesse volume. A infusão de grandes
+quantidades de ADH em animais causa inicialmente retenção renal de água
+e aumento de 10 a 15% no volume do líquido extracelular. À medida que a
+pressão arterial aumenta em resposta a esse maior volume, grande parte
+do excesso de volume é excretada devido ao mecanismo de diurese de
+pressão. Ademais, o aumento da pressão arterial causa natriurese de
+
+--- [Pág. 1244] ---
+pressão e perda de sódio do líquido extracelular. Após muitos dias de
+infusão de ADH, a volemia e o volume do líquido extracelular elevam-se
+apenas 5 a 10% e a pressão arterial aumenta em menos que 10 mmHg. O
+mesmo vale para pacientes com síndrome da secreção inapropriada de ADH
+(SIADH), nos quais os níveis de ADH podem aumentar em várias vezes.
+Portanto, níveis altos de ADH não causam grande aumento no volume
+do líquido extracelular ou na pressão arterial, embora níveis altos de ADH
+possam causar grave diminuição na concentração de sódio extracelular. O
+motivo é que o aumento da reabsorção de água pelos rins dilui o sódio
+extracelular e, ao mesmo tempo, o pequeno aumento ocorrido na pressão
+arterial causa perda de sódio do líquido extracelular para a urina por meio
+da natriurese de pressão.
+Em pacientes cuja capacidade de secretar ADH foi perdida em razão de
+destruição dos núcleos supraópticos, o volume de urina pode aumentar 5 a
+10 vezes. Esse aumento quase sempre é compensado pela ingestão de
+água o suͅ ciente para manter o equilíbrio hídrico. Se o acesso livre à água
+for impedido, a incapacidade de secretar ADH poderá causar grave redução
+da volemia e da pressão arterial.
+PAPEL DO PEPTÍDEO ATRIAL NATRIURÉTICO NO
+CONTROLE DA EXCREÇÃO RENAL
+Até agora, foi discutido principalmente o papel de hormônios que causam
+retenção de sódio e água no controle do volume de líquido extracelular.
+Entretanto, diversos hormônios natriuréticos podem também contribuir com
+a regulação desse volume. Um dos mais importantes desses hormônios é um
+peptídeo denominado peptídeo atrial natriurético (PAN) ou hormônio atrial
+natriurético (HAN) liberado pelas fibras musculares atriais cardíacas. Um
+grande estímulo para a liberação desse peptídeo é o aumento do estiramento
+
+--- [Pág. 1245] ---
+dos átrios, o que pode resultar de volume excessivo de sangue. Uma vez
+liberado pelos átrios cardíacos, o PAN adentra a circulação e atua sobre os
+rins para causar pequenos aumentos na TFG, diminuição da secreção de
+renina e formação de Ang II e redução da reabsorção de sódio pelos ductos
+coletores. Essas ações, em conjunto, levam a aumento da excreção de sal e
+água, o que auxilia na compensação do excesso de volume de sangue.
+Alterações nos níveis de PAN ajudam a minimizar alterações da
+volemia em diversos distúrbios, como ingestão aumentada de sal e água.
+Todavia, a produção excessiva de PAN ou uma falta completa de PAN não
+causam grandes mudanças na volemia porque seus efeitos podem ser
+superados por pequenas alterações da pressão arterial que atuarão por meio
+da natriurese de pressão. Por exemplo, a infusão de grandes quantidades de
+PAN inicialmente causa aumento do débito urinário de sal e água e pequena
+redução da volemia. Em menos de 24 horas, esse efeito é superado por uma
+discreta queda da pressão arterial que restabelece o débito urinário normal,
+mesmo com excesso persistente de PAN.
+RESPOSTAS INTEGRADAS A ALTERAÇÕES DA INGESTÃO DE
+SÓDIO
+A integração de diferentes sistemas de controle que regulam o sódio e a
+excreção de líquidos sob condições normais pode ser resumida por meio da
+análise das respostas homeostáticas ao aumento gradativo da ingestão
+dietética de sódio. Conforme denotado previamente, os rins têm uma incrível
+capacidade de adequar sua excreção de sal e água à ingestão de ambos, o que
+pode variar desde um décimo do normal até 10 vezes o normal.
+O aumento da ingestão de sódio inibe sistemas antinatriuréticos
+e ativa sistemas natriuréticos. À medida que a ingestão de sódio
+aumenta, inicialmente ocorre discreto atraso da eliminação de sódio em
+relação a seu ganho. O atraso resulta de um leve aumento no equilíbrio
+cumulativo de sódio, que causa um discreto aumento no volume de líquido
+
+--- [Pág. 1246] ---
+1.
+2.
+3.
+4.
+extracelular. É principalmente esse aumento de volume que deflagra diversos
+mecanismos do organismo que aumentam a excreção de sódio. Os
+mecanismos incluem:
+Ativação de reflexos de receptores de baixa pressão que se originam
+dos receptores de estiramento do átrio direito e vasos pulmonares.
+Sinais dos receptores de estiramento chegam ao tronco encefálico e
+inibem a atividade simpática dos rins para reduzir a reabsorção tubular
+de sódio. Esse mecanismo é mais importante nas primeiras horas – ou
+talvez no primeiro dia – após um grande aumento na ingestão de sal e
+água.
+Supressão da formação de Ang II e aldosterona, causada pelo aumento
+da pressão arterial e expansão do volume de líquido extracelular, que
+diminui a reabsorção tubular de sódio por eliminar o efeito normal da
+Ang II e da aldosterona de aumentar essa reabsorção.
+Estimulação de sistemas natriuréticos, especialmente do PAN, que
+contribui ainda mais com o aumento da excreção de sódio. Portanto, a
+ativação conjunta de sistemas natriuréticos e a inibição de sistemas de
+retenção de sódio e água leva a um aumento da excreção de sódio
+quando sua ingestão está aumentada. As alterações opostas ocorrem
+frente à ingestão de sódio abaixo dos níveis normais.
+Pequenos aumentos na pressão arterial, causados pela expansão
+volêmica, podem ocorrer com a ingestão aumentada de sódio,
+especialmente em indivíduos sensíveis a sal. Esse mecanismo eleva a
+excreção de sódio por meio da natriurese de pressão. Conforme
+discutido anteriormente, se os mecanismos neurais, hormonais e
+intrarrenais funcionarem corretamente, pode não ocorrer aumento
+mensurável da pressão arterial, mesmo diante de grande aumento da
+ingestão de sódio ao longo de muitos dias. Todavia, se a alta ingestão de
+sódio for sustentada por meses ou anos, os rins poderão ser lesionados e
+se tornar menos eficientes na excreção de sódio, necessitando de
+
+--- [Pág. 1247] ---
+aumento da pressão arterial a fim de manter o equilíbrio do sódio por
+meio do mecanismo da natriurese de pressão.
+CONDIÇÕES QUE CAUSAM GRANDE AUMENTO DA
+VOLEMIA E DO VOLUME DE LÍQUIDO EXTRACELULAR
+Mesmo com potentes mecanismos de regulação que mantêm a volemia e o
+volume de líquido extracelular razoavelmente constantes, existem condições
+anormais que podem causar grandes aumentos em ambas as variáveis. Quase
+todas essas condições resultam de anormalidades circulatórias.
+AUMENTO DA VOLEMIA E DO VOLUME DE
+LÍQUIDO EXTRACELULAR CAUSADO POR
+DOENÇAS CARDÍACAS
+Em indivíduos com insuficiência cardíaca congestiva, a volemia pode
+aumentar em 15 a 20% e o volume do líquido extracelular por vezes
+aumenta 200% ou mais. O motivo desses aumentos pode ser compreendido
+reavaliando-se a Figura 30.14. Inicialmente, a insuficiência cardíaca reduz o
+débito cardíaco e, consequentemente, a pressão arterial. Esse efeito ativa
+múltiplos sistemas de retenção de sódio, especialmente o sistema renina-
+angiotensina-aldosterona (SRAA) e o sistema nervoso simpático. Ademais, a
+pressão arterial baixa por si mesma faz com que os rins retenham sal e água.
+Sendo assim, os rins retêm volume na tentativa de restabelecer a pressão
+arterial e o débito cardíaco normais.
+Se a insuficiência cardíaca não for muito grave, o aumento da volemia
+poderá muitas vezes recuperar o débito cardíaco e a pressão arterial
+praticamente normais e a excreção de sódio aumentará até seu normal,
+embora o aumento dos volumes extracelular e do sangue possa permanecer
+para manter o coração enfraquecido bombeando corretamente. Contudo, se o
+coração estiver muito enfraquecido, a pressão arterial poderá não se elevar o
+
+--- [Pág. 1248] ---
+suficiente para restaurar o débito urinário normal. Quando isso ocorre, os
+rins continuam a reter volume até que se desenvolva uma congestão
+circulatória grave, podendo o indivíduo morrer por edema pulmonar se não
+forem tomadas medidas corretivas.
+Nas condições cardíacas como insuficiência do miocárdio, doença
+valvar e anormalidades congênitas, o aumento da volemia funciona como
+uma importante compensação circulatória que auxilia no restabelecimento
+do débito cardíaco e da pressão arterial próximos do normal. Essa
+compensação permite que até um coração enfraquecido mantenha um nível
+de débito cardíaco suficiente para sustentar a vida.
+AUMENTO DA VOLEMIA CAUSADO POR
+AUMENTO DA CAPACIDADE VASCULAR
+Qualquer condição que aumente a capacidade vascular também causa
+aumento da volemia para preencher essa capacidade extra. Um aumento na
+capacidade vascular inicialmente reduz a pressão média de enchimento
+circulatório (ver Figura 30.14), o que leva a uma redução do débito cardíaco
+e da pressão arterial. Essa queda da pressão arterial causa retenção de sal e
+água nos rins até que ocorra aumento da volemia em grau suficiente para
+preencher a capacidade extra.
+Durante a gestação, o aumento da capacidade vascular do útero,
+placenta e outros órgãos aumentados do organismo da mulher geralmente
+elevam a volemia em 15 a 25%. Da mesma forma, pacientes com grandes
+varizes nas pernas, as quais podem em casos raros aprisionar até 1 litro extra
+de sangue, apresentam aumento da volemia para preencher a capacidade
+vascular extra. Nesses casos, sal e água são retidos pelos rins até que o leito
+vascular seja totalmente preenchido para que a pressão arterial atinja o nível
+necessário para equilibrar o débito urinário com a ingestão diária de líquidos.
+
+--- [Pág. 1249] ---
+CONDIÇÕES QUE CAUSAM GRANDE AUMENTO DO VOLUME
+DE LÍQUIDO EXTRACELULAR COM VOLEMIA NORMAL OU
+DIMINUÍDA
+Em muitas condições, o volume do líquido extracelular torna-se
+significativamente aumentado, porém com volemia normal ou até mesmo
+ligeiramente diminuída. Tratam-se de condições geralmente iniciadas pelo
+extravasamento de líquido e proteínas para o interstício, o que tende a
+diminuir a volemia. A resposta dos rins a essas condições assemelha-se à
+resposta à hemorragia – ou seja, os rins retêm sal e água na tentativa de
+restaurar a volemia normal. Grande parte do líquido extra, contudo,
+extravasa para o interstício, provocando mais edema.
+SÍNDROME NEFRÓTICA: PERDA DE PROTEÍNAS
+PLASMÁTICAS NA URINA E RETENÇÃO DE SÓDIO
+PELOS RINS
+Os mecanismos gerais que levam ao edema extracelular foram revisados no
+Capítulo 25. Uma importante causa clínica do edema é a síndrome nefrótica.
+Nessa síndrome, os capilares glomerulares deixam extravasar grandes
+quantidades de proteínas para o filtrado e para a urina devido ao aumento
+patológico de sua permeabilidade. Por dia, pode ocorrer perda de 30 a 50
+gramas de proteínas na urina, por vezes causando queda da concentração
+plasmática de proteínas até menos que um terço de seu normal e diminuindo
+sobremaneira a pressão coloidosmótica do plasma. Esse efeito faz com que
+os capilares de todo o organismo filtrem grandes quantidades de líquido para
+os diversos tecidos, o que causa edema e reduz o volume plasmático.
+A retenção renal de sódio da síndrome nefrótica ocorre por meio de
+múltiplos mecanismos ativados pelo extravasamento de proteína e líquido do
+plasma para o interstício, incluindo a estimulação de diversos sistemas de
+retenção de sódio, como o SRAA e o sistema nervoso simpático. Os rins
+
+--- [Pág. 1250] ---
+continuam retendo sódio e água até que o volume plasmático seja restaurado
+para próximo do normal. Todavia, em virtude da grande quantidade de sódio
+e água retidos, a concentração plasmática de proteínas se dilui ainda mais,
+causando mais extravasamento de líquido para os tecidos do organismo. O
+resultado final é uma retenção massiva de líquidos pelos rins até culminar
+em edema extracelular muito grave se não for instituído um tratamento para
+restabelecer as proteínas plasmáticas.
+CIRROSE HEPÁTICA: DIMINUIÇÃO DA SÍNTESE DE
+PROTEÍNAS PLASMÁTICAS PELO FÍGADO E
+RETENÇÃO DE SÓDIO PELOS RINS
+Na cirrose hepática, a diminuição da concentração plasmática de proteínas
+resulta da destruição dos hepatócitos, diminuindo a capacidade do fígado de
+sintetizar proteínas plasmáticas em quantidade suficiente. A cirrose também
+é associada à presença de grandes quantidades de tecido fibroso na estrutura
+hepática, o que impede sobremaneira o fluxo sanguíneo portal através do
+fígado. Essa resistência, por sua vez, aumenta a pressão capilar no leito
+vascular portal, o que também contribui com o extravasamento de líquido e
+proteínas para a cavidade peritoneal, condição que recebe o nome de ascite.
+Ocorrendo perda de líquido e proteínas da circulação, as respostas
+renais assemelham-se às observadas em outras condições que cursam com
+redução de volume plasmático. Ou seja, os rins continuam retendo sal e água
+até que se restabeleçam o volume plasmático e a pressão arterial normais.
+Em alguns casos, o volume plasmático pode até aumentar acima do normal
+devido à elevação da capacidade vascular que ocorre na cirrose. As altas
+pressões na circulação portal podem distender exageradamente as veias e
+causar aumento da capacidade vascular.
+Bibliografia
+
+--- [Pág. 1251] ---
+Alexander RT, Cordat E, Chambrey R, Dimke H, Eladari D: Acidosis and urinary
+calcium. J Am Soc Nephrol 27:3511, 2016.
+Aronson PS, Giebisch G: Effects of pH on potassium: new explanations for old
+observations. J Am Soc Nephrol 22:1981, 2011.
+Biber J, Murer H, Mohebbi N, Wagner CA: Renal handling of phosphate and sulfate
+Compr Physiol 4:771, 2014.
+Bie P: Natriuretic peptides and normal body fluid regulation. Compr Physiol 8:1211,
+2018.
+Blaine J, Chonchol M, Levi M: Renal control of calcium, phosphate, and magnesium
+homeostasis. Clin J Am Soc Nephrol 10:1257, 2015.
+Cowley AW Jr: Long-term control of arterial pressure. Physiol Rev 72:231, 1992.
+Curry JN, Yu ASL: Magnesium handling in the kidney. Adv Chronic Kidney Dis
+25:236, 2018.
+de Baaij JH, Hoenderop JG, Bindels RJ. Magnesium in man: implications for health
+and disease. Physiol Rev 95:1, 2015.
+DuBose TD Jr: Regulation of potassium homeostasis in CKD. Adv Chronic Kidney
+Dis 24:305, 2017.
+Ellison DH, Felker GM: Diuretic treatment in heart failure. N Engl J Med 377:1964,
+2017.
+Ferrè S, Hoenderop JG, Bindels RJ: Sensing mechanisms involved in Ca2+ and
+Mg2+ homeostasis. Kidney Int 82:1157, 2012.
+Guyton AC: Blood pressure control—special role of the kidneys and body fluids.
+Science 252:1813, 1991.
+Hall JE: The kidney, hypertension, and obesity. Hypertension 41:625, 2003.
+Hall JE, do Carmo JM, da Silva AA, Wang Z, Hall ME: Obesity, kidney dysfunction
+and hypertension: mechanistic links. Nature Reviews Nephrology 15: 367, 2019.
+Hall JE, Granger JP, do Carmo JM, et al: Hypertension: physiology and
+pathophysiology. Compr Physiol 2:2393, 2012.
+Hebert SC, Desir G, Giebisch G, Wang W: Molecular diversity and regulation of
+renal potassium channels. Physiol Rev 85:319, 2005.
+Kamel KS, Schreiber M, Halperin ML: Renal potassium physiology: integration of
+the renal response to dietary potassium depletion. Kidney Int 93:41, 2018.
+McDonough AA, Youn JH: Potassium homeostasis: the knowns, the unknowns, and
+the health benefits. Physiology (Bethesda) 32:100, 2017.
+Moe SM: Calcium homeostasis in health and in kidney disease. Compr Physiol
+6:1781, 2016.
+
+--- [Pág. 1252] ---
+Mullens W, Verbrugge FH, Nijst P, Tang WHW: Renal sodium avidity in heart failure:
+from pathophysiology to treatment strategies. Eur Heart J 38:1872, 2017.
+Palmer BF: Regulation of potassium homeostasis. Clin J Am Soc Nephrol 10:1050,
+2015.
+Rossier BC, Baker ME, Studer RA: Epithelial sodium transport and its control by
+aldosterone: the story of our internal environment revisited. Physiol Rev 95:297,
+2015
+Staruschenko A: Beneficial effects of high potassium: contribution of renal
+basolateral K+ channels. Hypertension 71:1015, 2018.
+Whelton PK, Appel LJ, Sacco RL, et al: Sodium, blood pressure, and
+cardiovascular disease: further evidence supporting the American Heart
+Association sodium reduction recommendations. Circulation 126:2880, 2012.
+Young DB: Quantitative analysis of aldosterone’s role in potassium regulation. Am J
+Physiol 255:F811, 1988.

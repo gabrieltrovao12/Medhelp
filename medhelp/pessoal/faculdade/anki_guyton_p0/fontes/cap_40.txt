@@ -1,0 +1,851 @@
+--- [Pág. 1584] ---
+Após os alvéolos serem ventilados com ar fresco, o próximo passo da
+respiração é a difusão do oxigênio (O2) dos alvéolos para o sangue
+pulmonar e do dióxido de carbono (CO2), na direção oposta, isto é, do
+sangue para os alvéolos. O processo de difusão é simplesmente o
+movimento aleatório de moléculas em todas as direções através da
+membrana respiratória e dos líquidos adjacentes. Todavia, a fisiologia
+respiratória preocupa-se não somente com o mecanismo pelo qual ocorre a
+difusão, mas também com a taxa em que ela ocorre, que é um assunto muito
+mais complexo e requer compreensão aprofundada da física da difusão e da
+troca gasosa.
+Física da difusão dos gases e suas pressões parciais
+Base molecular da difusão dos gases
+Todos os gases de interesse da ͅ siologia respiratória são moléculas livres
+para se mover entre si por meio da difusão. Isso também é verdadeiro para
+os gases dissolvidos nos líquidos e nos tecidos do organismo.
+
+--- [Pág. 1585] ---
+Para que ocorra difusão, deve existir uma fonte de energia, que é
+fornecida pelo movimento cinético das moléculas, exceto na temperatura
+de zero absoluto, em que todas as moléculas de todas as matérias se
+encontram em movimento constante. Para as moléculas livres que não
+estão ligadas ͅ sicamente a outras, isso implica movimento linear de alta
+velocidade até que ocorra seu choque com outras moléculas. Ocorrendo o
+choque, as moléculas ricocheteiam em uma nova direção e seguem se
+movendo até se chocarem novamente com outras moléculas. Ou seja, as
+moléculas se movem rápida e aleatoriamente entre si.
+Difusão resultante de um gás em uma direção | efeito do
+gradiente de concentração
+Se uma câmara de gás ou uma solução contiver concentração alta de um
+gás em particular em uma de suas extremidades e concentração baixa, na
+outra extremidade, conforme demonstrado na Figura 40.1, ocorrerá a
+difusão resultante desse gás da área de alta concentração para a área de
+baixa concentração. O motivo é evidente. Há muito mais moléculas na
+extremidade A da câmara para se difundirem até a extremidade B,
+comparadas ao número de moléculas que podem se difundir na direção
+oposta. Portanto, as taxas de difusão em cada direção são
+proporcionalmente diferentes, como demonstrado pelo comprimento das
+setas na ͅ gura anterior.
+Pressões dos gases em uma mistura de gases | pressões parciais
+de gases individuais
+A pressão é causada pelos múltiplos impactos das moléculas em
+movimento contra uma superfície. Por isso, a pressão exercida por um gás
+nas superfícies das passagens respiratórias e dos alvéolos será
+proporcional à soma da força de impacto de todas as moléculas desse gás
+
+--- [Pág. 1586] ---
+que se chocam contra a superfície em um dado instante. Isso signiͅ ca que
+a pressão é diretamente proporcional à concentração das moléculas de gás.
+Na ͅ siologia respiratória, lida-se com misturas de gases, como,
+principalmente, oxigênio, nitrogênio e dióxido de carbono. A taxa de
+difusão de cada gás é diretamente proporcional à pressão causada por
+esse gás isolado, que recebe o nome de pressão parcial do gás. O conceito
+de pressão parcial pode ser explicado como se segue.
+Considere o ar, composto de aproximadamente 79% de nitrogênio e
+21% de oxigênio. A pressão total dessa mistura, ao nível do mar, situa-se
+em torno de 760 mmHg. Torna-se claro, por meio dessa descrição sobre a
+base molecular das pressões, que cada gás contribui com a pressão total
+da mistura em proporção igual à sua concentração. Desse modo, 79% do
+total de 760 mmHg são produzidos pelo nitrogênio (600 mmHg) e 21%,
+pelo oxigênio (160 mmHg). Assim, a pressão parcial de nitrogênio na
+mistura equivale a 600 mmHg e a pressão parcial de oxigênio, a 160
+mmHg, sendo a pressão total de 760 mmHg ou a soma das pressões
+parciais individuais. As pressões parciais de gases individuais em uma
+mistura são designadas pelos símbolos PO2, PCO2, PN2, PHe etc.
+Figura 40.1 Difusão do oxigênio de uma extremidade de uma câmara até a
+outra. A diferença nos comprimentos das setas representa a difusão resultante.
+
+--- [Pág. 1587] ---
+Pressões dos gases dissolvidos na água e nos tecidos
+Gases dissolvidos em água ou nos tecidos corporais também exercem
+pressão, visto que as moléculas do gás dissolvido estão se movendo
+aleatoriamente e possuem energia cinética. Ademais, quando o gás
+dissolvido no líquido encontra uma superfície, como a membrana celular,
+sua pressão parcial é exercida sobre a membrana da mesma forma que
+ocorre na fase gasosa. As pressões parciais separadas dos gases dissolvidos
+são designadas de forma igual às pressões parciais em estado gasoso, ou
+seja, PO2, PCO2, PN2, PHe etc.
+Fatores que determinam a pressão parcial de um gás dissolvido
+em um líquido. A pressão parcial de um gás em uma solução é
+determinada não somente por sua concentração, mas também pelo
+coeͅ ciente de solubilidade desse gás. Em outras palavras, alguns tipos de
+moléculas, especialmente as de dióxido de carbono, atraem física ou
+quimicamente outras moléculas, ao passo que outros tipos de moléculas
+sofrem repulsão. Quando as moléculas se atraem, uma quantidade muito
+maior delas pode ser dissolvida sem que haja acúmulo de pressão parcial
+excessiva na solução. Em contraste, no caso de moléculas que se repelem,
+desenvolver-se-á uma alta pressão parcial com menos moléculas
+dissolvidas. Essas relações são expressas pela seguinte fórmula, conhecida
+como a lei de Henry:
+Quando a pressão parcial estiver expressa em atmosferas (1 atmosfera ou
+1 atm equivale a 760 mmHg) e a concentração estiver expressa em
+volume do gás, dissolvido por volume de água, os coeͅ cientes de
+
+--- [Pág. 1588] ---
+solubilidade de importantes gases respiratórios em temperatura corporal
+serão:
+Oxigênio
+0,024
+Dióxido de carbono
+0,57
+Monóxido de carbono
+0,018
+Nitrogênio
+0,012
+Hélio
+0,008
+A partir dessa lista, pode-se observar que o CO2 é mais solúvel que o
+O2 em proporção maior que 20 vezes. Logo, a pressão parcial de CO2 para
+uma determinada concentração será sempre menor que um vigésimo
+(5%) da pressão exercida pelo O2.
+Difusão de gases entre os alvéolos e o sangue pulmonar. A pressão
+parcial de cada gás que compõe a mistura de gases alveolares
+respiratórios tende a forçar moléculas desse gás a se dissolver no sangue
+dos capilares alveolares. Da mesma forma, as moléculas do gás que já
+estão dissolvidas no sangue ͅ cam se chocando umas com as outras no
+líquido do sangue, de forma que algumas acabem por escapar de volta
+para os alvéolos. A taxa com que elas escapam é diretamente proporcional
+à sua pressão parcial no sangue.
+No entanto, em que direção ocorrerá a difusão resultante do gás? A
+resposta é que ela é determinada pela diferença entre as duas pressões
+parciais. Se a pressão parcial for maior na fase gasosa dentro do alvéolo,
+como ocorre normalmente com o oxigênio, mais moléculas se difundirão
+pelo sangue do que pelo alvéolo. Em contrapartida, se a pressão parcial do
+
+--- [Pág. 1589] ---
+gás for maior no estado dissolvido no sangue, o que normalmente ocorre
+com o CO2, então a difusão ocorrerá em direção à fase gasosa alveolar.
+Pressão de vapor d’água
+Quando o ar não umidiͅ cado é inspirado para as vias respiratórias, a água
+imediatamente evapora da superfície dessas vias e umidiͅ ca esse ar. Isso
+resulta do fato de que as moléculas de água, como diferentes moléculas
+de um gás dissolvido, estão constantemente escapando da superfície da
+água para a fase gasosa. A pressão parcial exercida pelas moléculas de
+água que escapam da superfície é denomina pressão de vapor d’água. Em
+temperatura corporal normal de 37°C, essa pressão de vapor equivale a 47
+mmHg. Por isso, após a umidiͅ cação total da mistura de gases, ou seja,
+uma vez atingido um equilíbrio com a água, a pressão parcial de vapor de
+água na mistura será de 47 mmHg. Assim como outras pressões, essa
+pressão é designada como PH2O.
+A pressão de vapor d’água depende completamente de sua
+temperatura, isto é, quanto maior a temperatura, maior a atividade
+cinética das moléculas e, portanto, maior a probabilidade de moléculas de
+água escaparem da superfície para a fase gasosa. Por exemplo, a pressão
+de vapor da água a 0°C corresponde a 5 mmHg, ao passo que a 100°C
+corresponde a 760 mmHg. O valor mais importante para se memorizar é o
+valor em temperatura corporal, 47 mmHg. Esse valor aparecerá em muitas
+de nossas discussões futuras.
+A diferença de pressão causa difusão resultante de gases por
+meio de líquidos
+A partir da discussão realizada anteriormente, torna-se claro que, quando
+a pressão parcial de um gás é maior em uma área do que em outra, haverá
+difusão resultante da área de maior pressão para a área de menor pressão.
+
+--- [Pág. 1590] ---
+Por exemplo, retomando a Figura 40.1, é possível perceber que as
+moléculas da área de maior pressão, devido ao seu maior número, têm
+maiores chances de se mover aleatoriamente até a área de menor pressão
+do que as moléculas que tentam se mover em sentido contrário. Todavia,
+algumas se moverão aleatoriamente da área de menor para a de maior
+pressão. Por essa razão, a difusão resultante de um gás desde a área de
+maior pressão até a área de menor pressão é igual ao número de
+moléculas que se movem nessa direção menos o número de moléculas se
+movendo em direção oposta, que é proporcional à diferença entre as
+pressões parciais de cada área. Isso lhe confere o nome de diferença de
+pressão para promover difusão.
+Quantiͅ cação da taxa de difusão resultante em líquidos.
+Juntamente com a diferença de pressão, diversos outros fatores afetam a
+taxa de difusão de um gás em um líquido: (1) a solubilidade do gás no
+líquido; (2) a área de seção transversa do líquido; (3) a distância pela qual
+o gás se difundirá; (4) o peso molecular do gás; e (5) a temperatura do
+líquido. No organismo, a temperatura permanece razoavelmente
+constante, sendo, em geral, desconsiderada.
+Quanto maior a solubilidade do gás, maior o número de moléculas
+disponíveis para se difundir com qualquer diferença de pressão parcial.
+Quanto maior a área de seção transversa do trajeto de difusão, maior o
+número total de moléculas que se difundirão. Todavia, quanto maior a
+distância a ser percorrida pelas moléculas, maior o tempo necessário para
+que elas se difundam nessa distância. Finalmente, quanto maior a
+velocidade de movimento cinético das moléculas, que é inversamente
+proporcional à raiz quadrada do peso molecular, maior a taxa de difusão
+do gás. Todos esses fatores podem ser expressos por uma fórmula:
+
+--- [Pág. 1591] ---
+Nela, D é a taxa de difusão, ΔP é a diferença de pressão parcial entre as
+duas extremidades do trajeto de difusão, A é a área de seção transversa do
+trajeto, S é a solubilidade do gás, d é a distância de difusão e PM é o peso
+molecular do gás.
+Essa fórmula demonstra que as características do gás determinam
+dois fatores nela contidos: a solubilidade e o peso molecular. Juntos, esses
+fatores determinam o coeͅ ciente de difusão do gás, que é proporcional a 
+, ou seja, as taxas relativas com que se difundem os gases com
+mesmo nível de pressão parcial são proporcionais aos seus coeͅ cientes de
+difusão.
+Admitindo-se o coeͅ ciente de difusão de O2 igual a 1, os coeͅ cientes
+de difusão relativos para diferentes gases de importância respiratória nos
+líquidos corporais são:
+Oxigênio
+1,0
+Dióxido de carbono
+20,3
+Monóxido de carbono
+0,81
+Nitrogênio
+0,53
+Hélio
+0,95
+Difusão de gases através dos tecidos
+Os gases que têm importância na respiração são todos altamente solúveis
+em lipídios e, consequentemente, nas membranas celulares. Por isso, a
+maior limitação ao movimento de gases nos tecidos é a taxa com que
+esses gases podem se difundir pela água presente nos tecidos – mais do
+
+--- [Pág. 1592] ---
+que a membrana celular. Assim, a difusão de gases através dos tecidos,
+incluindo a membrana respiratória, é quase igual à difusão de gases na
+água, conforme a lista fornecida anteriormente.
+AS COMPOSIÇÕES DO AR ALVEOLAR E DO AR
+ATMOSFÉRICO SÃO DIFERENTES
+O ar alveolar não apresenta as mesmas concentrações de gases do ar
+atmosférico (Tabela 40.1). Existem diversas razões para essas diferenças,
+divididas em quatro passos. No primeiro, o ar alveolar é só parcialmente
+substituído pelo ar atmosférico a cada respiração. No segundo, o O2 está
+constantemente sendo absorvido para o sangue pulmonar a partir do ar
+alveolar. No terceiro, o CO2 está constantemente se difundindo do sangue
+pulmonar para os alvéolos. E quarto, o ar atmosférico seco que adentra as
+vias respiratórias é umidificado antes mesmo de chegar aos alvéolos.
+Tabela 40.1 Pressões parciais (em mmHg) e composição (em porcentagem) dos
+gases respiratórios à medida que entram e saem dos pulmões.a
+Ar atmosférico
+Ar umidiͅ cado
+Ar alveolar
+Ar expirado
+N2
+597 (78,62)
+563,4 (74,09)
+569 (74,9)
+566 (74,5)
+O2
+159 (20,84)
+149,3 (19,67)
+104 (13,6)
+120 (15,7)
+CO2
+0,3 (0,04)
+0,3 (0,04)
+40 (5,3)
+27 (3,6)
+H2O
+3,7 (0,50)
+47 (6,20)
+47 (6,2)
+47 (6,2)
+Total
+760 (100)
+760 (100)
+760 (100)
+760 (100)
+aAo nível do mar.
+
+--- [Pág. 1593] ---
+O ar é umidiͅ cado nas vias respiratórias
+A Tabela 40.1 demonstra que o ar atmosférico é composto quase
+completamente por nitrogênio e por O2, contendo praticamente nenhum
+CO2 e pouco vapor d’água. Todavia, assim que esse ar adentra as vias
+respiratórias, ele é exposto aos líquidos que recobrem as superfícies
+respiratórias e, antes mesmo de atingir os alvéolos, o ar se torna quase
+totalmente umidificado.
+A pressão parcial de vapor d’água em temperatura corporal normal, de
+37°C, é igual a 47 mmHg, sendo, portanto, essa a pressão parcial de vapor
+de água do ar alveolar. Como a pressão total dos alvéolos não pode superar
+a pressão do ar atmosférico (760 mmHg ao nível do mar), esse vapor de
+água simplesmente dilui todos os demais gases do ar inspirado. A Tabela
+40.1 também demonstra que a umidificação do ar dilui a pressão parcial de
+oxigênio ao nível do mar, de uma média de 159 mmHg no ar atmosférico
+para 149 mmHg no ar umidificado, bem como a pressão parcial de
+nitrogênio, de 597 para 563 mmHg.
+O ar alveolar é lentamente renovado pelo ar atmosférico
+No Capítulo 38, foi apontado que a capacidade residual funcional média
+dos pulmões – volume de ar que permanece nos pulmões ao final de uma
+respiração normal – é de aproximadamente 2.300 m ℓ em homens.
+Entretanto, somente 350 m ℓ de ar novo chegam aos alvéolos com cada
+inspiração normal e esse mesmo volume de ar alveolar velho é expirado.
+Desse modo, o volume de ar alveolar substituído por novo ar atmosférico a
+cada respiração equivale somente a um sétimo do total, ou seja, múltiplas
+respirações são necessárias para promover a troca da maior parte do ar
+alveolar. A Figura 40.2 demonstra essa lenta taxa de renovação do ar
+alveolar. No primeiro alvéolo da figura, há gás em excesso. No entanto,
+note que, mesmo ao final de 16 respirações, o excesso do gás ainda não foi
+completamente removido dos alvéolos.
+
+--- [Pág. 1594] ---
+Figura 40.2 Expiração de um gás de um alvéolo ao longo de sucessivas
+respirações.
+A Figura 40.3 representa graficamente a taxa com que o excesso de
+gás dos alvéolos é normalmente removido, demonstrando que, com a
+ventilação alveolar normal, cerca de metade do gás é removida em 17
+segundos. Quando a frequência de ventilação do indivíduo equivale a
+somente metade do normal, metade desse gás será removida em 34
+segundos. Quando a frequência de ventilação equivale ao dobro do normal,
+a metade será removida em cerca de 8 segundos.
+A substituição lenta do ar alveolar auxilia a estabilização do
+controle respiratório. A substituição lenta do ar alveolar é de particular
+importância na prevenção de mudanças súbitas nas concentrações de gases
+do sangue. Isso torna o mecanismo de controle da respiração muito mais
+estável e auxilia a prevenção de aumentos e diminuições excessivos na
+oxigenação, bem como na concentração de CO2 e pH dos tecidos quando
+ocorre uma interrupção temporária na respiração.
+Concentração e pressão parcial de oxigênio nos alvéolos
+
+--- [Pág. 1595] ---
+O oxigênio é constantemente absorvido dos alvéolos para o sangue
+pulmonar e o novo oxigênio, inspirado para os alvéolos a partir da
+atmosfera. Quanto mais rapidamente ocorre a absorção de O2, menor sua
+concentração alveolar; em contrapartida, quanto mais rapidamente chega
+novo O2 aos alvéolos a partir da atmosfera, maior se torna sua concentração.
+Portanto, assim como sua pressão parcial, a concentração alveolar de
+oxigênio é controlada pelos seguintes fatores: (1) taxa de absorção de O2
+para o sangue; e (2) taxa de entrada de novo O2 nos pulmões por meio do
+processo de ventilação.
+Figura 40.3 Taxa de remoção do excesso de gás dos alvéolos.
+A Figura 40.4 demonstra o efeito da ventilação alveolar e da taxa de
+absorção de oxigênio para o sangue sobre a PO2 alveolar. Uma curva
+representa a absorção de O2 em uma taxa de 250 mℓ/min e a outra curva
+representa absorção de O2 em uma taxa de 1.000 m ℓ/min. Com taxa de
+ventilação normal de 4,2 ℓ/min e consumo de O2 de 250 mℓ/min, o ponto de
+funcionamento normal da Figura 40.4 é o ponto A. A figura também
+demonstra que, quando ocorre absorção de 1.000 m ℓ de O2 por minuto,
+
+--- [Pág. 1596] ---
+como durante um exercício moderado, a ventilação alveolar necessita ser
+aumentada em quatro vezes a fim de manter a PO2 alveolar em seu valor
+normal, de 104 mmHg.
+Outro efeito demonstrado na Figura 40.4 é que mesmo um aumento
+extremo na ventilação alveolar nunca poderá aumentar a PO2 alveolar acima
+de 149 mmHg, contanto que o indivíduo esteja respirando ar atmosférico
+normal ao nível do mar, pois 149 mmHg é a PO2 máxima do ar umidificado
+nessa pressão. Se o indivíduo respirar gases que contenham pressões
+parciais de O2 maiores que 149 mmHg, a PO2 alveolar poderá se aproximar
+dessas pressões altas quando a ventilação estiver aumentada.
+Concentração e pressão parcial de CO2 nos alvéolos
+O dióxido de carbono é constantemente formado no organismo e carreado
+pelo sangue até os alvéolos, sendo constantemente removido dos alvéolos
+por meio da ventilação. A Figura 40.5 demonstra os efeitos da pressão
+parcial alveolar de CO2 da ventilação alveolar e de duas taxas de excreção
+de CO2, de 200 e 800 mℓ/min. Uma curva representa uma taxa normal de
+excreção de CO2 de 200 mℓ/min. Com ventilação alveolar normal de 4,2
+ℓ/min, o ponto funcional para a PCO2 alveolar é o ponto A da Figura 40.5,
+ou seja, 40 mmHg.
+
+--- [Pág. 1597] ---
+Figura 40.4 Efeito da ventilação alveolar sobre a pressão parcial de oxigênio
+(PO2) sob duas taxas de absorção de oxigênio dos alvéolos – 250 m ℓ/min e
+1.000 mℓ/min. O ponto A é o ponto de funcionamento normal.
+Figura 40.5 Efeito da ventilação alveolar sobre a pressão parcial de dióxido de
+carbono (PCO2) sob duas taxas de excreção de dióxido de carbono dos alvéolos,
+de 800 mℓ/min e 200 mℓ/min. O ponto A é o ponto de funcionamento normal.
+
+--- [Pág. 1598] ---
+Dois outros fatores também são evidentes na Figura 40.5. O primeiro
+é que a PCO2 alveolar aumenta de forma diretamente proporcional à taxa
+de excreção de CO2, conforme representado pela elevação da curva em
+quatro vezes, quando são excretados por minuto 800 mℓ de CO2. O segundo
+é que a PCO2 diminui de forma inversamente proporcional à ventilação
+alveolar. Logo, as concentrações e pressões parciais tanto de O2 quanto de
+CO2 nos alvéolos são determinadas pelas taxas de absorção ou de excreção
+dos dois gases, assim como pela intensidade da ventilação alveolar.
+O ar expirado é uma combinação entre o ar do espaço morto e o ar
+alveolar
+A composição geral do ar expirado é determinada pelos seguintes fatores:
+(1) a quantidade de ar expirado que consiste em ar de espaço morto; e (2)
+a quantidade que consiste em ar alveolar. A Figura 40.6 demonstra a
+mudança progressiva das pressões parciais de O2 e de CO2 no ar expirado
+durante o curso da expiração. A primeira porção desse ar, do espaço morto
+das vias respiratórias, consiste normalmente em ar umidiͅ cado, conforme
+demonstrado na Tabela 40.1. Posteriormente, cada vez mais, o ar
+alveolar se torna misturado gradativamente com o ar de espaço morto,
+até que todo o ar de espaço morto tenha sido eliminado e não reste nada
+além de ar alveolar sendo expirado ao ͅ nal da expiração. Portanto, o
+método de se colher ar alveolar para estudo envolve simplesmente coletar
+uma amostra da última porção do ar expirado, após remoção de todo o ar
+do espaço morto, por meio de expiração forçada.
+O ar expirado normal, contendo tanto ar do espaço morto quanto ar
+alveolar, possui concentrações e pressões parciais de gases aproximadas,
+isto é, concentrações situadas entre as do ar alveolar e as do ar
+atmosférico umidiͅ cado. Elas estão demonstradas na Tabela 40.1.
+
+--- [Pág. 1599] ---
+Figura 40.6 Pressões parciais de oxigênio e dióxido de carbono (PO2 e PCO2)
+nas diversas porções do ar expirado normal.
+DIFUSÃO DE GASES PELA MEMBRANA RESPIRATÓRIA
+Unidade respiratória. A Figura 40.7 demonstra a unidade respiratória,
+também denominada lóbulo respiratório, composta por um bronquíolo
+respiratório, ductos alveolares e alvéolos. Existem cerca de 300 milhões de
+alvéolos nos dois pulmões, cada qual com um diâmetro médio de
+aproximadamente 0,2 milímetro. As paredes dos alvéolos são extremamente
+delgadas e, entre os alvéolos, existe uma rede praticamente sólida de
+capilares interconectados, demonstrados na Figura 40.8. Devido à extensão
+do plexo capilar, o fluxo sanguíneo através da parede alveolar foi descrito
+como sendo uma cascata de sangue. Ou seja, fica evidente que os gases
+alveolares estão em íntima proximidade com o sangue dos capilares
+pulmonares. Ademais, a troca gasosa entre o ar alveolar e o sangue
+pulmonar ocorre por meio das membranas de todas as porções terminais dos
+pulmões, não apenas dos alvéolos. Todas essas membranas são
+
+--- [Pág. 1600] ---
+coletivamente 
+conhecidas 
+como 
+membrana 
+respiratória, 
+também
+denominada membrana pulmonar.
+Figura 40.7 Unidade respiratória.
+
+--- [Pág. 1602] ---
+1.
+Figura 40.8 A. Vista da superfície dos capilares na parede alveolar. B. Seção
+transversa das paredes alveolares e seu suprimento vascular (A. De Maloney J.
+E; Castle B. L. Pressure-diameter relations of capillaries and small blood vessels
+in frog lung. Respir Physiol 7; 150:1969.)
+Membrana respiratória. A Figura 40.9 demonstra a ultraestrutura da
+membrana respiratória desenhada em seção transversa à esquerda e uma
+hemácia, à direita. A figura também demonstra a difusão de O2 do alvéolo
+para a hemácia e a de CO2, na direção oposta. Observe as seguintes
+diferentes camadas da membrana respiratória:
+Uma camada de líquido contendo surfactante, que reveste o alvéolo e
+diminui a tensão superficial do líquido alveolar
+
+--- [Pág. 1603] ---
+2.
+3.
+Figura 40.9 Ultraestrutura da membrana respiratória alveolar, demonstrada em
+seção transversa.
+Epitélio alveolar, composto por uma fina camada de células epiteliais
+Uma membrana basal epitelial
+
+--- [Pág. 1604] ---
+4.
+5.
+6.
+Um espaço intersticial delgado situado entre o epitélio alveolar e a
+membrana capilar
+Uma membrana basal do capilar que, em muitos pontos, funde-se com
+a membrana basal epitelial
+Membrana endotelial do capilar.
+Apesar do grande número de camadas, a espessura total da membrana
+respiratória em alguns pontos não chega a 0,2 micrômetro, sendo a média
+de 0,6 micrômetro, exceto onde estão os núcleos das células. A partir de
+estudos histológicos, foi estimado que a área de superfície total da
+membrana respiratória possua cerca de 70 metros quadrados em homens
+saudáveis, o que corresponde a uma sala de 10 × 7 metros. A quantidade
+total de sangue dos capilares pulmonares em um dado instante é igual a 60 a
+140 m ℓ. Agora, imagine essa pequena quantidade de sangue distribuída
+sobre toda a superfície do chão dessa sala de 10 × 7 metros e será mais fácil
+compreender a velocidade com que ocorre a troca gasosa de O2 e CO2.
+O diâmetro médio dos capilares pulmonares tem cerca de 5
+micrômetros apenas, o que significa que as hemácias precisam passar
+apertadas pelos capilares. A membrana da hemácia, em geral, toca a parede
+do capilar de forma que o O2 e o CO2 não necessitam atravessar quantidades
+significativas de plasma no curso de sua difusão do alvéolo até a hemácia, o
+que também aumenta a velocidade de difusão.
+Fatores que afetam a taxa de difusão de gases pela membrana
+respiratória
+Com referência à discussão prévia sobre a difusão de gases em água, os
+mesmos princípios podem ser aplicados à difusão de gases pela membrana
+respiratória. Desse modo, os fatores que determinam quão rapidamente um
+gás passará pela membrana são: (1) a espessura da membrana; (2) a área de
+superfície da membrana; (3) o coeficiente de difusão do gás na substância
+
+--- [Pág. 1605] ---
+da membrana; e (4) a diferença de pressão parcial do gás entre os dois
+lados da membrana.
+A espessura da membrana respiratória aumenta em algumas ocasiões
+– por exemplo, com a presença de líquido de edema no espaço intersticial
+da membrana e nos alvéolos – fazendo com que os gases respiratórios
+necessitem se difundir, não apenas através da membrana, como também por
+meio desse líquido. Ademais, algumas doenças pulmonares causam fibrose
+pulmonar, o que pode aumentar a espessura de algumas partes da membrana
+respiratória. Como a taxa de difusão pela da membrana é inversamente
+proporcional à sua espessura, qualquer fator que aumente essa espessura em
+mais do que duas a três vezes pode interferir significativamente na troca
+gasosa normal.
+A área de superfície da membrana respiratória pode diminuir bastante
+em muitas condições. Por exemplo, a remoção de um pulmão inteiro
+diminui a área de superfície total pela metade. Também no enfisema, muitos
+alvéolos coalescem, ocorrendo dissolução de muitas paredes alveolares.
+Portanto, as novas câmaras alveolares são muito maiores do que os alvéolos
+originais, embora a superfície total da membrana respiratória esteja
+reduzida em até cinco vezes devido à perda das paredes alveolares. Quando
+a área de superfície total diminui até cerca de um terço a um quarto de seu
+normal, a troca gasosa pela membrana sofre um significativo impedimento,
+mesmo sob condições de repouso. Durante esportes competitivos e outros
+exercícios extenuantes, mesmo uma pequena redução na área de superfície
+pulmonar pode ser um déficit grave para a troca gasosa respiratória.
+O coeficiente de difusão para a transferência de cada gás através da
+membrana respiratória depende da solubilidade desse gás na membrana e,
+inversamente, da raiz quadrada do peso molecular do gás. A taxa de
+difusão na membrana respiratória é quase exatamente a mesma taxa de
+difusão na água, pelos motivos já explicados anteriormente. Portanto, para
+uma determinada diferença de pressão, o CO2 se difunde cerca de 20 vezes
+
+--- [Pág. 1606] ---
+mais rápido do que o O2. Já o oxigênio se difunde em torno de duas vezes
+mais rápido do que o nitrogênio.
+A diferença de pressão pela membrana respiratória corresponde à
+diferença de pressão entre os alvéolos e o gás presente no sangue dos
+capilares pulmonares. Ou seja, a diferença entre essas duas pressões
+determina o sentido resultante do movimento das moléculas de gás pela
+membrana.
+Quando a pressão parcial de um gás nos alvéolos é maior do que a
+pressão desse gás no sangue, como ocorre com o O2, a difusão resultante
+será dos alvéolos para o sangue. Já no caso de a pressão parcial do gás estar
+maior no sangue do que nos alvéolos, como ocorre com o CO2, a difusão
+resultante será do sangue para os alvéolos.
+Capacidade de difusão da membrana respiratória
+A capacidade da membrana respiratória de trocar gases entre os alvéolos e o
+sangue pulmonar é expressa em termos quantitativos pela capacidade de
+difusão da membrana respiratória, definida como volume de gás que se
+difundirá pela membrana, a cada minuto, para uma diferença de pressão
+parcial de 1 mmHg. Todos os fatores discutidos anteriormente que afetam a
+difusão pela membrana respiratória podem afetar essa capacidade de
+difusão.
+Capacidade de difusão para o oxigênio. Em um homem jovem
+médio, a capacidade de difusão para o O2 sob condição de repouso gira em
+torno da média de 21 mℓ/min por mmHg. Em termos funcionais, o que isso
+significa? A diferença de pressão média de O2 pela membrana respiratória
+durante a respiração normal tranquila é de aproximadamente 11 mmHg.
+Multiplicando-se essa pressão pela capacidade de difusão (11 × 21), tem-se
+um total de 230 mℓ de oxigênio se difundindo pela membrana por minuto, o
+que é igual à taxa com que o organismo em repouso utiliza O2.
+
+--- [Pág. 1607] ---
+Aumento da capacidade de difusão de oxigênio durante o
+exercício. Durante o exercício extenuante ou outras condições que
+aumentem significativamente o fluxo sanguíneo pulmonar e a ventilação
+alveolar, a capacidade de difusão para o O2 aumenta em até cerca de três
+vezes, comparada à capacidade em repouso. Esse aumento é causado por
+diversos fatores, incluindo os seguintes: (1) abertura de capilares
+pulmonares que estavam inativos ou dilatação extra dos capilares já abertos,
+aumento da área de superfície do sangue para o qual o O2 poderá se
+difundir; e (2) melhor equilíbrio entre a ventilação dos alvéolos e a perfusão
+dos capilares alveolares com sangue, denominado relação ventilação-
+perfusão, que será explicada mais adiante neste capítulo. Portanto, durante
+o exercício, a oxigenação do sangue aumenta não somente por meio do
+aumento da ventilação alveolar, mas também pela maior capacidade de
+difusão da membrana respiratória para transportar O2 para o sangue.
+Capacidade de difusão para o dióxido de carbono. A capacidade
+de difusão para o CO2 nunca foi mensurada, visto que o CO2 se difunde pela
+membrana respiratória de maneira tão rápida que a PCO2 média no sangue
+pulmonar não chega a diferir tanto da PCO2 alveolar – sendo a diferença
+média menor do que 1 mmHg. Com as técnicas disponíveis atualmente,
+essa diferença é muito pequena para ser mensurada.
+
+--- [Pág. 1608] ---
+Figura 40.10 Capacidades de difusão para monóxido de carbono, oxigênio e
+dióxido de carbono em pulmões normais durante condição de repouso e de
+exercício.
+De qualquer forma, a mensuração da difusão de outros gases
+demonstrou que a capacidade de difusão varia diretamente conforme o
+coeficiente de difusão do gás. Como o coeficiente de difusão do CO2 é
+ligeiramente maior do que 20 vezes o coeficiente do O2, esperar-se-ia uma
+capacidade de difusão para CO2 sob condição normal de repouso em torno
+de 400 a 450 m ℓ/min por mmHg e, durante exercício, cerca de 1.200 a
+1.300 m ℓ/min por mmHg. A Figura 40.10 compara as capacidades de
+difusão mensuradas ou calculadas para o monóxido de carbono, O2 e CO2
+
+--- [Pág. 1609] ---
+no repouso e no exercício, demonstrando a extrema capacidade de difusão
+do CO2 e o efeito do exercício sobre a capacidade de difusão de cada um
+desses gases.
+Mensuração da capacidade de difusão: método do monóxido de
+carbono
+A capacidade de difusão do O2 pode ser calculada a partir da mensuração
+das seguintes variáveis: (1) PO2 alveolar; (2) PO2 do sangue capilar
+pulmonar; e (3) taxa de extração de O2 pelo sangue. Todavia, a
+mensuração da PO2 do sangue dos capilares pulmonares é tão diͅ cultosa e
+imprecisa que deixa de ser prático mensurar a capacidade de difusão do
+oxigênio por meio de um procedimento tão direto, exceto com ͅ nalidade
+experimental.
+A ͅ m de amenizar as diͅ culdades encontradas na mensuração direta
+da capacidade de difusão do oxigênio, ͅ
+siologistas, geralmente,
+mensuram a capacidade de difusão do monóxido de carbono (CO) e, a
+partir dela, calculam a do O2. O princípio do método de CO acontece da
+seguinte maneira. Uma pequena quantidade de CO é inspirada para os
+alvéolos e sua pressão parcial alveolar é mensurada em amostras
+adequadas de ar alveolar. A pressão do CO no sangue é essencialmente
+zero, pois a hemoglobina se combina com esse gás tão rapidamente que
+sua pressão não tem tempo de aumentar. Portanto, a diferença de pressão
+do CO pela membrana respiratória é igual à sua pressão parcial na amostra
+de ar alveolar. Em seguida, mensurando-se o volume de CO absorvido em
+um curto período de tempo e dividindo-se esse volume pela pressão
+parcial alveolar de CO, pode-se determinar precisamente sua capacidade
+de difusão.
+
+--- [Pág. 1610] ---
+A conversão da capacidade de difusão do CO para a do O2 se faz por
+meio da multiplicação do valor por um fator de 1,23, visto que o
+coeͅ ciente de difusão do O2 equivale a 1,23 vez o do CO. Portanto, se a
+capacidade de difusão média do CO em homens jovens saudáveis em
+repouso é de 17 mℓ/min por mmHg, a do O2 equivale a 1,23 vez esse valor
+ou 21 mℓ/min por mmHg.
+Efeito da relação ventilação-perfusão sobre a concentração de
+gás alveolar
+Aprendemos anteriormente, neste capítulo, que dois fatores determinam
+a PO2 e a PCO2 nos alvéolos: (1) a frequência da ventilação alveolar; e (2) a
+taxa de transferência de O2 e CO2 pela membrana respiratória. Essa
+discussão admite que todos os alvéolos sejam ventilados de forma igual e
+que o sangue que ͆ ui através dos capilares alveolares seja o mesmo para
+cada alvéolo. Todavia, mesmo em condições normais, até certo grau, mas
+especialmente em muitas doenças pulmonares, algumas áreas do pulmão
+são bem ventiladas, ainda que recebam quase nenhum ͆ uxo sanguíneo –
+ao passo que outras podem ter excelente aporte sanguíneo com pouca ou
+nenhuma ventilação. Em qualquer uma dessas condições, a troca gasosa
+pela membrana respiratória se torna gravemente comprometida e o
+indivíduo pode sofrer grave angústia respiratória, mesmo com ventilação
+total e ͆ uxo sanguíneo pulmonar total normais em diferentes partes dos
+pulmões. Desse modo, um conceito altamente quantitativo foi
+desenvolvido a ͅ m de auxiliar a compreensão acerca da troca respiratória
+quando ocorre desequilíbrio entre a ventilação alveolar e o ͆ uxo
+sanguíneo alveolar. Esse conceito recebe o nome de relação ventilação-
+perfusão.
+
+--- [Pág. 1611] ---
+Em termos quantitativos, a relação ventilação-perfusão é expressa
+como 
+. Quando a  (ventilação alveolar) em um determinado alvéolo
+e o  (͆ uxo sanguíneo) nesse alvéolo estiverem normais, a relação
+ventilação-perfusão (
+) também estará normal. Quando a ventilação (
+) for próxima de zero, mas ainda houver perfusão ( ) do alvéolo, a 
+será zero. Ou, no outro extremo, quando a ventilação ( ) estiver
+adequada, mas não houver perfusão ( ), a relação 
+ será inͅ nita. Seja
+na relação igual a zero ou inͅ nito, não ocorrerá troca gasosa pela
+membrana respiratória do alvéolo acometido. Portanto, explicaremos as
+consequências respiratórias desses dois extremos.
+Pressões parciais alveolares de oxigênio e dióxido de carbono
+quando a 
+ é igual a zero (efeito shunt). Quando a 
+ é igual a
+zero, ou seja, na ausência de qualquer ventilação alveolar, o ar presente no
+alvéolo atinge o equilíbrio com o O2 e o CO2 do sangue porque esses gases
+se difundem entre o sangue e o ar alveolar. Como o sangue que perfunde
+os capilares é um sangue venoso que retornou aos pulmões a partir da
+circulação sistêmica, será com esse sangue que os gases alveolares
+atingirão o equilíbrio. No Capítulo 41, descreve-se que o sangue venoso
+normal ( ) possui PO2 de 40 mmHg e PCO2 de 45 mmHg. Desse modo,
+serão também essas as pressões parciais normais dos alvéolos que
+recebem ͆ uxo sanguíneo, porém nenhuma ventilação.
+Pressões parciais alveolares de oxigênio e dióxido de carbono
+quando a 
+ é igual a inͅ nito (efeito espaço morto). O efeito da 
+ igual a inͅ nito sobre as pressões parciais dos gases alveolares é
+completamente diferente do efeito de quando a relação é igual a zero,
+pois, agora, não há sangue capilar ͆ uindo para carrear O2 ou trazer CO2 aos
+alvéolos. Por isso, em vez de os gases alveolares atingirem o equilíbrio
+com o sangue venoso, o ar alveolar se torna igual ao ar inspirado
+
+--- [Pág. 1612] ---
+umidiͅ cado, isto é, o ar inspirado não perde O2 para o sangue e não recebe
+nenhum CO2 do sangue. Ainda, visto que o ar inspirado normal possui PO2
+igual a 149 mmHg e PCO2 igual a 0 mmHg, essas serão as pressões parciais
+dos dois gases nos alvéolos.
+Pressões parciais alveolares de oxigênio e dióxido de carbono
+quando a 
+ é normal. Quando há tanto ventilação alveolar normal
+quanto ͆ uxo sanguíneo normal nos capilares alveolares (perfusão alveolar
+normal), a troca de O2 e CO2 pela membrana respiratória se aproxima do
+nível ideal, resultando em PO2 alveolar de aproximadamente 104 mmHg, a
+qual se situa entre a do ar inspirado (149 mmHg) e a do sangue venoso
+(40 mmHg). Similarmente, a PCO2 alveolar se situa entre dois extremos,
+normalmente com valor de 40 mmHg, em contraste com 45 mmHg no
+sangue venoso e 0 mmHg no ar inspirado. Assim, sob condições normais, a
+PO2 do ar alveolar gira em torno da média de 104 mmHg e a PCO2, cerca de
+40 mmHg.
+Diagrama PO2-PCO2, 
+Os conceitos apresentados nas seções anteriores estão demonstrados na
+forma de um gráͅ co na Figura 40.11, denominado diagrama PO2-PCO2, 
+. A curva do diagrama representa todas as possíveis combinações de
+PO2 e PCO2 entre os limites de 
+ próximos a zero e a inͅ nito, quando as
+pressões de gases no sangue venoso estão normais e o indivíduo está
+respirando ar em pressão atmosférica ao nível do mar. Portanto, o
+primeiro ponto de 
+ na curva é a relação entre PO2 e PCO2 quando a 
+ tende a zero. Nesse ponto, a PO2 equivale a 40 mmHg e a PCO2, a 45
+mmHg, ou seja, são valores normais do sangue venoso.
+
+--- [Pág. 1613] ---
+Figura 40.11 Diagrama PO2-PCO2,
+ normal, mostrando o comportamento das
+pressões alveolares de O2 e de CO2 em diferentes valores da relação
+ventilação/perfusão.
+Na outra extremidade da curva, quando a 
+ tende a inͅ nito, o
+ponto I representa o ar inspirado, demonstrando PO2 de 149 mmHg e PCO2
+igual a zero. A curva também demonstra o ponto que representa o ar
+alveolar normal com 
+ normal. Nesse ponto, a PO2 é igual a 104 mmHg
+e a PCO2, a 40 mmHg.
+Conceito de shunt ͅ siológico (quando a 
+ está abaixo do
+normal)
+Sempre que a 
+ estiver menor que o normal, a ventilação será
+inadequada para fornecer O2 o suͅ ciente para oxigenar completamente o
+sangue que ͆ ui através dos capilares alveolares. Desse modo, uma certa
+fração do sangue venoso que passa através desses capilares não se torna
+oxigenada. Essa fração recebe o nome de sangue de shunt (desvio) ou
+desviado. Além de uma parte de sangue adicional ͆ uir através de vasos
+
+--- [Pág. 1614] ---
+bronquiais em vez dos capilares alveolares – normalmente cerca de 2% do
+débito cardíaco –, esse sangue também é não oxigenado ou desviado.
+A quantidade total de sangue desviado por minuto se denomina
+shunt ͅ siológico, o qual é mensurado em laboratórios clínicos que avaliam
+a função pulmonar por meio da análise da concentração de O2 tanto em
+sangue venoso misto quanto em sangue arterial, juntamente com a
+mensuração simultânea do débito cardíaco. A partir desses valores, o
+shunt ͅ siológico pode ser calculado pela seguinte equação:
+Nela, 
+SF corresponde ao ͆ uxo de sangue de shunt ͅ siológico por minuto, 
+T corresponde ao débito cardíaco por minuto, [O2]i é a concentração de
+oxigênio no sangue arterial quando há uma relação ventilação-perfusão
+“ideal”, [O2] é a concentração de oxigênio mensurada no sangue arterial e 
+ é a concentração de oxigênio mensurada no sangue venoso misto.
+Quanto maior for o shunt ͅ siológico, maior será a quantidade de
+sangue que deixa de ser oxigenado à medida que passa pelos pulmões.
+Conceito de espaço morto ͅ siológico quando a relação 
+ é
+maior que o normal
+Quando a ventilação de alguns alvéolos está adequada, porém o ͆ uxo
+sanguíneo está baixo, há muito mais oxigênio disponível nos alvéolos do
+que a quantidade possível de ser transportada pelo sangue que passa
+pelos alvéolos. Por isso, assim como a ventilação das áreas de espaço
+morto anatômico das vias respiratórias, a ventilação desses alvéolos é
+considerada desperdiçada. A soma desses dois tipos de ventilação
+desperdiçada recebe o nome de espaço morto ͅ siológico, que é mensurado
+
+--- [Pág. 1615] ---
+em laboratórios clínicos de função pulmonar por meio de mensurações
+adequadas do sangue e do gás expirado, bem como utilizando a seguinte
+equação, chamada equação de Bohr:
+Nela, 
+ é o espaço morto ͅ siológico, , o volume corrente, PaCO2, a
+pressão parcial de CO2 no sangue arterial e PēCO2, a pressão parcial média
+de CO2 em todo o ar expirado.
+Quando o espaço morto ͅ siológico é grande, a maior parte do
+trabalho da ventilação representa um esforço desperdiçado, visto que
+grande parte do ar que está ventilando nunca chega até o sangue.
+Anormalidades da relação ventilação-perfusão
+Relação 
+ anormal nas regiões superior e inferior do pulmão
+normal. Em um indivíduo saudável em posição ortostática, tanto o ͆ uxo
+sanguíneo dos capilares pulmonares quanto a ventilação alveolar são
+consideravelmente menores na porção superior do pulmão do que na
+porção inferior. Todavia, a diminuição do ͆
+uxo sanguíneo é
+consideravelmente maior do que a diminuição da ventilação. Portanto, na
+parte superior do pulmão, a 
+ chega a ser 2,5 vezes maior do que o
+valor ideal, o que causa um grau moderado de espaço morto ͅ siológico
+nessa área do pulmão.
+No outro extremo, na parte inferior do pulmão, há pouca ventilação
+em relação ao ͆ uxo sanguíneo, com 
+ equivalente a 60% do valor
+ideal. Nessa área, uma pequena fração do sangue deixa de ser oxigenada,
+o que representa um shunt ͅ siológico.
+
+--- [Pág. 1616] ---
+Em ambos os extremos, as desigualdades da ventilação e da perfusão
+diminuem discretamente a eͅ ciência dos pulmões para a troca de O2 e
+CO2. Contudo, durante o exercício, o ͆ uxo sanguíneo na porção superior do
+pulmão aumenta signiͅ cativamente, de forma que ocorre muito menos
+espaço morto ͅ siológico e a eͅ ciência da troca gasosa passa a se
+aproximar do ideal.
+Relação 
+ anormal na doença pulmonar obstrutiva crônica. A
+maioria dos indivíduos que fumam por muitos anos desenvolve diversos
+graus de obstrução brônquica. Em muitos desses indivíduos, essa condição
+eventualmente se torna tão grave que ocorre sério aprisionamento de ar,
+resultando em enͅ sema. O enͅ sema, por sua vez, faz com que muitas
+paredes alveolares sejam destruídas. Portanto, duas anormalidades
+ocorrem em fumantes para causar 
+ anormal. Na primeira, como
+muitos dos bronquíolos menores estão obstruídos, os alvéolos situados
+além das obstruções não são ventilados, gerando 
+ próxima de zero.
+Na segunda, nas áreas pulmonares onde as paredes alveolares foram
+destruídas, mas que ainda recebem ventilação alveolar, grande parte
+dessa ventilação é desperdiçada, visto que o ͆ uxo sanguíneo para
+transportar os gases no sangue está inadequado.
+Desse modo, na doença pulmonar obstrutiva crônica, algumas áreas
+do pulmão apresentam um grave shunt ͅ siológico, ao passo que outras
+áreas apresentam um grave espaço morto ͅ siológico. Ambas as condições
+diminuem gravemente a eͅ ciência dos pulmões como órgãos de troca
+gasosa, por vezes, reduzindo essa eͅ ciência até um décimo do normal. De
+fato, essa condição é a causa mais prevalente de insuͅ ciência respiratória
+da atualidade.
+
+--- [Pág. 1617] ---
+Bibliografia
+Clark A, Tawhai M: Pulmonary vascular dynamics. Compr Physiol 9:1081, 2019.
+Del Buono MG, Arena R, Borlaug BA, Carbone S, et al: Exercise intolerance in
+patients with heart failure: JACC state-of-the-art review. J Am Coll Cardiol
+73:2209, 2019.
+Dempsey TM, Scanlon PD: Pulmonary function tests for the generalist: a brief
+review. Mayo Clin Proc 93:763, 2018.
+Glenny RW, Robertson HT: Spatial distribution of ventilation and perfusion:
+mechanisms and regulation. Compr Physiol 1:375, 2011.
+Hsia CC, Hyde DM, Weibel ER: Lung structure and the intrinsic challenges of gas
+exchange. Compr Physiol 6:827, 2016.
+Molgat-Seon 
+Y, 
+Schaeffer 
+MR, 
+Ryerson 
+CJ, 
+Guenette 
+JA: 
+Exercise
+pathophysiology in interstitial lung disease. Clin Chest Med 40:405, 2019.
+Naeije R, Chesler N: Pulmonary circulation at exercise. Compr Physiol 2:711,
+2012.
+Neder JA, Berton DC, Muller PT, O’Donnell DE: Incorporating lung diffusing
+capacity for carbon monoxide in clinical decision making in chest medicine. Clin
+Chest Med 40:285, 2019.
+O’Donnell DE, James MD, Milne KM, Neder JA: the pathophysiology of dyspnea
+and exercise intolerance in chronic obstructive pulmonary disease. Clin Chest
+Med 40:343, 2019.
+Rahn H, Farhi EE: Ventilation, perfusion, and gas exchange—the Va/Q concept.
+In: Fenn WO, Rahn H (eds): Handbook of Physiology. Sec 3, Vol 1. Baltimore:
+Williams & Wilkins, 1964, p 125.
+Robertson HT: Dead space: the physiology of wasted ventilation. Eur Respir J
+45:1704, 2015.
+Skloot GS: The Effects of aging on lung structure and function. Clin Geriatr Med
+33:447, 2017.
+Stickland MK, Lindinger MI, Olfert IM, Heigenhauser GJ, Hopkins SR: Pulmonary
+gas exchange and acid-base balance during exercise. Compr Physiol 3:693,
+2013.
+Wagner PD: The physiological basis of pulmonary gas exchange: implications for
+clinical interpretation of arterial blood gases. Eur Respir J 45:227, 2015
+Weibel ER: Lung morphometry: the link between structure and function. Cell
+Tissue Res 367:413, 2017.
+
+--- [Pág. 1618] ---
+West JB: Role of the fragility of the pulmonary blood-gas barrier in the evolution of
+the pulmonary circulation. Am J Physiol Regul Integr Comp Physiol 304:R171,
+2013.

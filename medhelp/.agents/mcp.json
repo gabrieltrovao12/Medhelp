@@ -11,7 +11,16 @@
         "ghcr.io/github/github-mcp-server"
       ],
       "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_TOKEN"
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "gdrive": {
+      "command": "node",
+      "args": [
+        "./node_modules/@modelcontextprotocol/server-gdrive/dist/index.js"
+      ],
+      "env": {
+        "GDRIVE_OAUTH_PATH": "./config/gcp-oauth.keys.json"
       }
     },
     "pubmed": {
@@ -32,20 +41,14 @@
         "consensus"
       ]
     },
-
-    "google-drive": {
-      "command": "node",
-      "args": [
-        "./scripts/mcp_servers/google-drive-mcp/dist/index.js"
-      ]
-    },
     "brave-search": {
-      "command": "node",
+      "command": "npx",
       "args": [
-        "./scripts/mcp_servers/brave-search-mcp-server/dist/index.js"
+        "-y",
+        "@modelcontextprotocol/server-brave-search"
       ],
       "env": {
-        "BRAVE_API_KEY": "COLE_SUA_CHAVE_AQUI_DEPOIS"
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
       }
     }
   }

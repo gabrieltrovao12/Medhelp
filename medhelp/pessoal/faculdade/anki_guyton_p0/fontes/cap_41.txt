@@ -1,0 +1,770 @@
+--- [Pág. 1619] ---
+Uma vez que o oxigênio (O2) tenha se difundido dos alvéolos para o sangue
+pulmonar, ele será transportado aos capilares dos tecidos quase
+completamente em combinação com a hemoglobina. A presença da
+hemoglobina nas hemácias permite que o sangue transporte de 30 a 100
+vezes mais O2 do que poderia transportar na forma de O2 dissolvido na água
+do plasma.
+Nas células dos tecidos, o O2 reage com diversos nutrientes para
+formar grandes quantidades de dióxido de carbono (CO2), que adentra os
+capilares dos tecidos e é transportado de volta aos pulmões. O dióxido de
+carbono, assim como o O2, também se combina com substâncias químicas
+do sangue que aumentam seu transporte em 15 a 20 vezes.
+Este capítulo apresenta os princípios físicos e químicos do transporte
+de O2 e de CO2 no sangue e de líquidos teciduais de forma quantitativa e
+qualitativa.
+TRANSPORTE DE OXIGÊNIO DOS PULMÕES ATÉ OS
+TECIDOS DO ORGANISMO
+
+--- [Pág. 1620] ---
+No Capítulo 40, foi apontado que os gases podem se mover de um ponto a
+outro por meio de difusão, sendo a causa desse movimento sempre uma
+diferença de pressão parcial entre os pontos. Portanto, o O2 se difunde dos
+alvéolos para o sangue dos capilares pulmonares porque a pressão parcial
+de oxigênio (PO2) dos alvéolos é maior que a PO2 do sangue dos capilares
+pulmonares. Em outros tecidos do organismo, a PO2 mais alta no capilar em
+comparação aos tecidos causa difusão de O2 para as células circunjacentes.
+Em contrapartida, após a metabolização do O2 nas células para formar
+CO2, a pressão parcial intracelular de CO2 (PCO2) aumenta, causando sua
+difusão para os capilares teciduais. Quando o sangue flui para os pulmões, o
+CO2 difunde-se para os alvéolos porque a PCO2 do sangue dos capilares
+pulmonares supera a dos alvéolos. Portanto, o transporte de O2 e CO2 pelo
+sangue depende tanto da difusão quanto do fluxo sanguíneo. Agora,
+consideraremos quantitativamente os fatores responsáveis por esses efeitos.
+DIFUSÃO DE OXIGÊNIO DOS ALVÉOLOS PARA O
+SANGUE DOS CAPILARES PULMONARES
+A parte superior da Figura 41.1 representa um alvéolo pulmonar adjacente
+a um capilar pulmonar, demonstrando a difusão de O2 entre o ar alveolar e o
+sangue pulmonar. A PO2 do gás presente no alvéolo gira em torno de 104
+mmHg, ao passo que a PO2 do sangue venoso que adentra o capilar
+pulmonar em sua extremidade arterial gira em torno de apenas 40 mmHg,
+visto que uma grande quantidade de O2 foi removida desse sangue pelos
+tecidos periféricos. Portanto, a diferença de pressão inicial capaz de causar
+difusão de O2 para o capilar pulmonar é igual a 104 – 40 mmHg ou 64
+mmHg. No gráfico, na parte inferior da figura, a curva demonstra o rápido
+aumento na PO2 do sangue à medida que o sangue flui através do capilar. A
+PO2 do sangue se aproxima da PO2 do ar alveolar quando o sangue já
+percorreu um terço da distância pelo capilar, chegando a quase 104 mmHg.
+
+--- [Pág. 1621] ---
+Captação de oxigênio pelo sangue pulmonar durante o
+exercício. Durante o exercício extenuante, o organismo de um indivíduo
+pode demandar quase 20 vezes mais oxigênio do que o normal. Ademais,
+devido ao aumento do débito cardíaco durante o exercício, o tempo durante
+o qual o sangue permanece no capilar pulmonar pode ser diminuído em até
+menos do que a metade de seu normal. Ainda assim, graças ao significativo
+fator de segurança para difusão de O2 pela membrana pulmonar, o sangue
+ainda se torna praticamente saturado com O2 no momento em que deixa os
+capilares pulmonares. Isso pode ser explicado da seguinte maneira, em duas
+partes.
+Figura 41.1 Captação de oxigênio pelo sangue do capilar pulmonar. (Dados de
+Milhorn HT Jr, Pulley PE Jr: A theoretical study of pulmonary capillary gas
+exchange and venous admixture. Biophys J 8:337, 1968.)
+
+--- [Pág. 1622] ---
+Na primeira, no Capítulo 40, foi apontado que a capacidade de difusão
+para o O2 aumenta em quase três vezes durante o exercício, o que resulta
+principalmente do aumento da área de superfície dos capilares que
+participam da difusão, além de uma relação ventilação-perfusão próxima do
+ideal na parte superior dos pulmões.
+Na segunda, na curva da Figura 41.1, note que, na condição sem
+exercício, o sangue se torna quase saturado com O2 no momento em que
+passou por um terço do capilar pulmonar e com entrada de pouco O2
+adicional durante os próximos dois terços de seu curso. Ou seja, o sangue
+normalmente permanece nos pulmões por um tempo três vezes mais longo
+do que o necessário para a oxigenação completa. Desse modo, durante o
+exercício, mesmo com menor tempo de exposição nos capilares, o sangue
+ainda pode se tornar quase completamente oxigenado.
+TRANSPORTE DE OXIGÊNIO NO SANGUE
+ARTERIAL
+Cerca de 98% do sangue que adentra o átrio esquerdo a partir dos pulmões
+acabaram de passar através dos capilares alveolares e foi oxigenado até uma
+PO2 próxima de 104 mmHg. Os outros 2% do sangue passaram da aorta
+para a circulação brônquica, que irriga principalmente os tecidos profundos
+dos pulmões e não é exposta ao ar pulmonar. Esse fluxo sanguíneo recebe o
+nome de fluxo desviado, que significa que o sangue se desviou das áreas de
+troca gasosa. Ao deixar os pulmões, a PO2 do sangue desviado é
+aproximadamente igual à do sangue venoso sistêmico normal, cerca de 40
+mmHg. Quando esse sangue se combina com o sangue oxigenado dos
+capilares alveolares nas veias pulmonares, essa mistura de sangue venoso
+reduz para 95 mmHg a PO2 do sangue que adentra átrio esquerdo para ser
+bombeado à aorta. Essas alterações na PO2 do sangue em diferentes pontos
+do sistema circulatório estão demonstradas na Figura 41.2.
+
+--- [Pág. 1623] ---
+Figura 41.2 Alterações na PO2 do sangue dos capilares pulmonares, sangue
+arterial sistêmico e sangue dos capilares sistêmicos demonstrando o efeito da
+mistura venosa.
+DIFUSÃO DO OXIGÊNIO DOS CAPILARES
+PERIFÉRICOS PARA O LÍQUIDO INTERSTICIAL DOS
+TECIDOS
+Quando o sangue arterial chega aos tecidos periféricos, a PO2 dos capilares
+ainda é igual a 95 mmHg. No entanto, conforme demonstrado na Figura
+41.3, a PO2 do líquido intersticial que circunda as células teciduais gira em
+torno de apenas 40 mmHg. Portanto, existe uma grande diferença de
+pressão inicial, que causa rápida difusão de O2 do sangue capilar para os
+tecidos, tão rápida que a PO2 do capilar decai para até quase o mesmo valor
+da pressão intersticial de 40 mmHg. Desse modo, a PO2 do sangue que deixa
+os capilares teciduais e ganha a circulação venosa sistêmica é de
+aproximadamente 40 mmHg.
+
+--- [Pág. 1624] ---
+O aumento do fluxo sanguíneo eleva a PO2 do líquido
+intersticial. Se o fluxo sanguíneo através de um dado tecido for
+aumentado, quantidades maiores de O2 serão transportadas até o tecido e a
+PO2 do tecido se tornará proporcionalmente mais alta. Esse efeito está
+demonstrado na Figura 41.4. Note que um aumento do fluxo equivalente a
+400% em relação ao normal eleva a PO2 de 40 mmHg (ponto A da figura)
+para 66 mmHg (ponto B da figura). Todavia, o limite superior até o qual a
+PO2 poderá ser elevada é de 95 mmHg, mesmo com fluxo máximo, pois
+essa é a pressão de O2 do sangue arterial. Da mesma forma, se o fluxo
+sanguíneo de um tecido diminuir, a PO2 também diminuirá, conforme
+demonstrado pelo ponto C da figura.
+Figura 41.3 Difusão do oxigênio do capilar periférico para as células teciduais
+(PO2 do líquido intersticial = 40 mmHg; PCO2 das células teciduais = 23 mmHg).
+
+--- [Pág. 1625] ---
+Figura 41.4 Efeito do fluxo sanguíneo e taxa de consumo de oxigênio sobre a
+PO2 tecidual.
+O aumento do metabolismo tecidual reduz a PO2 do líquido
+intersticial. Se as células utilizarem mais O2 do que o normal para o
+metabolismo, a PO2 do líquido intersticial será reduzida. A Figura 41.4
+também demonstra esse efeito, com diminuição da PO2 do líquido
+intersticial quando o consumo de oxigênio celular aumenta, bem como o
+aumento da PO2 quando o consumo diminui.
+Em suma, a PO2 dos tecidos é determinada por um equilíbrio entre (1)
+a taxa de transporte de O2 até os tecidos pelo sangue; e (2) a taxa com que o
+O2 é utilizado pelos tecidos.
+DIFUSÃO DO OXIGÊNIO DOS CAPILARES
+PERIFÉRICOS PARA AS CÉLULAS TECIDUAIS
+O oxigênio está sempre sendo utilizado pelas células. Portanto, a PO2
+intracelular dos tecidos periféricos permanece mais baixa que a PO2 dos
+
+--- [Pág. 1626] ---
+1.
+capilares periféricos. Ademais, em muitos casos, existe uma considerável
+distância física entre capilares e células. Por isso, a PO2 intracelular normal
+varia de 5 a 40 mmHg, com média – obtida por meio de mensuração direta
+em experimentos com animais – de 23 mmHg. Como são normalmente
+necessários apenas de 1 a 3 mmHg de pressão de O2 para sustentar os
+processos químicos envolvendo oxigênio na célula, mesmo uma PO2
+intracelular tão baixa quanto a de 23 mmHg é mais do que o necessário para
+proporcionar um amplo fator de segurança.
+DIFUSÃO DO CO2 DAS CÉLULAS TECIDUAIS
+PERIFÉRICAS PARA OS CAPILARES, E DOS
+CAPILARES PULMONARES PARA OS ALVÉOLOS
+Quando o O2 é utilizado pelas células, ocorre conversão de praticamente
+todo esse O2 em CO2, o que aumenta a PCO2 intracelular. Devido a esse
+aumento da PCO2 tecidual, ocorre difusão de CO2 das células para os
+capilares para que ele seja transportado pelo sangue até os pulmões. Nos
+pulmões, o CO2 se difunde dos capilares para os alvéolos e é eliminado na
+expiração.
+Portanto, a cada ponto da corrente de transporte de gases, o CO2 se
+difunde na direção exatamente oposta à difusão do O2. Contudo, existe uma
+grande diferença entre a difusão de CO2 e a de O2: o CO2 pode se difundir
+cerca de 20 vezes mais rapidamente do que o O2. Assim, a diferença de
+pressão necessária para causar a difusão de CO2 é, para cada caso, muito
+menor do que a necessária para a difusão de O2. As pressões de CO2 são
+aproximadamente as seguintes:
+PCO2 intracelular = 46 mmHg; PCO2 intersticial = 45 mmHg. Ou seja,
+há uma diferença de apenas 1 mmHg, conforme demonstrado na
+Figura 41.5.
+
+--- [Pág. 1627] ---
+2.
+3.
+PCO2 do sangue arterial que adentra os tecidos = 40 mmHg; PCO2 do
+sangue venoso que deixa os tecidos = 45 mmHg. Ou seja, conforme
+demonstrado na Figura 41.5, o sangue dos capilares dos tecidos torna-
+se quase exatamente equilibrado com a PCO2 intersticial de 45 mmHg.
+Figura 41.5 Captação de dióxido de carbono pelo sangue nos capilares teciduais
+(PCO2 dos tecidos = 46 mmHg; PCO2 do líquido intersticial = 45 mmHg).
+PCO2 do sangue que adentra os capilares pulmonares na extremidade
+arterial = 45 mmHg; PCO2 do ar alveolar = 40 mmHg. Ou seja, uma
+diferença de pressão de apenas 5 mmHg causa toda a difusão
+necessária de CO2 para fora dos capilares pulmonares e para dentro
+dos alvéolos. Ademais, conforme demonstrado na Figura 41.6, a PCO2
+do sangue dos capilares pulmonares cai para quase exatamente o valor
+alveolar de 40 mmHg antes de passar por mais de um terço da
+distância que será percorrida dentro dos capilares. Esse efeito é o
+mesmo observado anteriormente para a difusão de O2, exceto por
+ocorrer na direção oposta.
+Efeito do metabolismo e do fluxo sanguíneo dos tecidos sobre
+a PCO2 intersticial. O fluxo sanguíneo dos capilares teciduais e o
+metabolismo dos tecidos afetam a PCO2 de forma exatamente oposta ao seu
+efeito sobre a PO2 tecidual. A Figura 41.7 demonstra exatamente esses
+efeitos, como segue:
+
+--- [Pág. 1628] ---
+1.
+Uma diminuição do fluxo sanguíneo de seu normal (ponto A) até um
+quarto do normal (ponto B) aumenta a PCO2 tecidual do normal de 45
+mmHg até um nível alto de 60 mmHg. Em contrapartida, o aumento do
+fluxo sanguíneo em 6 vezes (ponto C) reduz a PCO2 intersticial do
+normal de 45 para 41 mmHg, quase o mesmo valor da PCO2 do sangue
+arterial (40 mmHg) que adentra os capilares teciduais.
+Figura 41.6 Difusão do dióxido de carbono do sangue pulmonar para o alvéolo.
+(Dados de Milhorn HT Jr, Pulley PE Jr: A theoretical study of pulmonary capillary
+gas exchange and venous admixture. Biophys J 8:337, 1968.)
+
+--- [Pág. 1629] ---
+2.
+Figura 41.7 Efeito do fluxo sanguíneo e da taxa metabólica sobre a PCO2 dos
+tecidos periféricos.
+Note também que um aumento da taxa metabólica tecidual em 10
+vezes eleva significativamente a PCO2 intersticial para todos os valores
+de fluxo sanguíneo, ao passo que a redução do metabolismo em até um
+quarto do normal causa queda da PCO2 intersticial para cerca de 41
+mmHg, aproximando-se da PCO2 do sangue arterial, que é igual a 40
+mmHg.
+PAPEL DA HEMOGLOBINA NO TRANSPORTE DE
+OXIGÊNIO
+Normalmente, cerca de 97% do oxigênio que é transportado dos pulmões
+para os tecidos são carreados em ligação química com a hemoglobina
+presente nas hemácias. Os demais 3% são transportados dissolvidos na água
+
+--- [Pág. 1630] ---
+do plasma e nas hemácias. Desse modo, em condições normais, o oxigênio
+é carreado até os tecidos quase completamente pela hemoglobina.
+A ligação reversível do O2 com a hemoglobina
+A química da hemoglobina está apresentada no Capítulo 33, no qual foi
+apontado que a molécula de O2 se combina de forma reversível com a
+porção heme da hemoglobina. Quando a PO2 está alta, como nos capilares
+pulmonares, o O2 se liga à hemoglobina. Do contrário, com PO2 baixa, como
+nos tecidos capilares, o O2 é liberado da hemoglobina. Essa é a base para
+praticamente todo o transporte de O2 dos pulmões até os tecidos.
+Curva de dissociação oxigênio-hemoglobina. A Figura 41.8
+demonstra a curva de dissociação O2-hemoglobina (curva de dissociação da
+oxi-hemoglobina) que demonstra um aumento progressivo na porcentagem
+de hemoglobina ligada ao O2 à medida que a PO2 aumenta, o que recebe o
+nome de porcentagem de saturação da hemoglobina. Como o sangue que
+deixa os pulmões e chega às artérias sistêmicas geralmente apresenta PO2 de
+95 mmHg, na curva de dissociação, pode ser observado que a saturação
+usual de O2 do sangue arterial sistêmico gira em torno de 97%. Em
+contrapartida, no sangue venoso normal que retorna dos tecidos periféricos,
+a PO2 é de aproximadamente 40 mmHg, com saturação de hemoglobina em
+torno de 75%.
+
+--- [Pág. 1631] ---
+Figura 41.8 Curva de dissociação oxigênio-hemoglobina.
+Quantidade máxima de oxigênio que pode se ligar à
+hemoglobina do sangue. O sangue de um indivíduo normal contém
+cerca de 15 gramas de hemoglobina para cada 100 mℓ de sangue, sendo que
+cada grama de hemoglobina pode se ligar a um máximo de 1,34 mℓ de O2
+(1,39 mℓ quando a hemoglobina está quimicamente pura, pois impurezas
+como metemoglobina podem reduzir esse valor). Portanto, 15 vezes 1,34 é
+igual a 20,1, o que significa que, em média, os 15 gramas de hemoglobina
+por 100 mℓ de sangue podem se ligar a um total de 20 mℓ de O2 quando a
+saturação da hemoglobina é igual a 100%. Isso é geralmente apresentado
+como 20 volumes por cento. A curva de dissociação O2-hemoglobina para
+uma pessoa normal pode também ser expressa em termos de volumes por
+cento de O2 em vez de porcentagem de saturação de hemoglobina,
+conforme demonstrado do lado direito da escala na Figura 41.8.
+Quantidade de oxigênio liberado da hemoglobina quando o
+sangue arterial flui através dos tecidos. A quantidade total de O2
+ligado à hemoglobina do sangue arterial sistêmico normal, cuja saturação é
+
+--- [Pág. 1632] ---
+de 97%, é de aproximadamente 19,4 m ℓ/100 m ℓ de sangue, conforme
+demonstrado na Figura 41.9. Ao passar pelos capilares teciduais, essa
+quantidade diminui, em média, até 14,4 m ℓ (PO2 de 40 mmHg com
+saturação de hemoglobina igual a 75%). Portanto, em condições normais,
+cerca de 5 mℓ de O2 são transportados dos pulmões para os tecidos por
+cada 100 mℓ de sangue.
+O transporte de oxigênio aumenta significativamente durante o
+exercício intenso. Durante o exercício intenso, as células musculares
+utilizam O2 com taxa rápida, que, em casos extremos, pode causar redução
+da PO2 intersticial dos músculos do normal de 40 para 15 mmHg. Com essa
+pressão baixa, somente 4,4 mℓ de O2 permanecem ligados à hemoglobina
+para cada 100 m ℓ de sangue, conforme demonstrado na Figura 41.9.
+Portanto, 19,4 – 4,4 mℓ, ou 15 mℓ, é a quantidade de O2 realmente fornecida
+aos tecidos por 100 mℓ de sangue, o que significa uma quantidade de O2
+três vezes maior sendo fornecida por volume de sangue que passa pelos
+tecidos. É preciso ter em mente que o débito cardíaco pode aumentar de 6 a
+7 vezes em relação ao normal em maratonistas bem treinados. Ou seja,
+multiplicando-se o aumento do débito cardíaco (de 6 a 7 vezes) pelo
+aumento do transporte de O2 por volume de sangue (3 vezes), obtém-se um
+aumento de 20 vezes no transporte de O2 aos tecidos. Mais adiante no
+capítulo, veremos que muitos outros fatores facilitam a oferta de O2 aos
+músculos durante o exercício, fazendo com que a PO2 tecidual muscular
+caia, em geral, pouco abaixo do normal, mesmo durante exercício
+extenuante.
+
+--- [Pág. 1633] ---
+Figura 41.9 Efeito da PO2 do sangue sobre a quantidade de oxigênio que se liga
+à hemoglobina para cada 100 mℓ de sangue.
+Coeficiente de utilização. A porcentagem de sangue que perde O2 para
+os tecidos à medida que flui através dos capilares recebe o nome de
+coeficiente de utilização. O valor normal desse coeficiente é de
+aproximadamente 25%, evidenciado pela discussão prévia, ou seja, 25% da
+hemoglobina oxigenada perdem seu O2 para os tecidos. Durante o exercício
+extenuante, o coeficiente de utilização de todo o organismo pode aumentar
+em até 75 a 85%. Em áreas locais de tecidos onde o fluxo sanguíneo é
+extremamente lento ou a taxa metabólica é muito alta, coeficientes
+próximos de 100% já foram registrados, isto é, essencialmente todo o O2
+está sendo fornecido aos tecidos.
+A hemoglobina “tampona” o O2 dos tecidos
+Embora a hemoglobina seja necessária para o transporte de O2 até os
+tecidos, ela também exerce outra função essencial à vida. Trata-se de sua
+função como sistema tampão de oxigênio dos tecidos, ou seja, a
+
+--- [Pág. 1634] ---
+hemoglobina do sangue é o principal responsável por estabilizar a PO2 dos
+tecidos, o que pode ser explicado como se segue.
+A hemoglobina auxilia na manutenção de PO2 praticamente
+constante nos tecidos. Sob condições basais, os tecidos necessitam de
+aproximadamente 5 mℓ de O2 para cada 100 mℓ de sangue que passa pelos
+capilares teciduais. Retomando a curva de dissociação O2-Hb da Figura
+41.9, note que, para que sejam liberados os 5 mℓ de O2 por 100 mℓ de
+sangue normais, a PO2 necessita reduzir em até cerca de 40 mmHg. Logo, a
+PO2 dos tecidos, em geral, não pode aumentar para mais que esse nível de
+40 mmHg, pois se isso acontecer, não seria liberada da hemoglobina a
+quantidade de O2 demandada pelos tecidos. Desse modo, a hemoglobina
+normalmente estabelece um limite superior da PO2 tecidual de
+aproximadamente 40 mmHg.
+Em contrapartida, quantidades adicionais de O2 (até 20 vezes o
+normal) necessitam ser fornecidas aos tecidos pela hemoglobina durante o
+exercício intenso. Todavia, essa oferta de O2 extra pode ser realizada com
+pouca redução da PO2 dos tecidos, devido (1) à forte inclinação da curva de
+dissociação e (2) ao aumento do fluxo sanguíneo do tecido causado pela
+diminuição da PO2. Em outras palavras, uma queda muito pequena na PO2 já
+causa a liberação de grandes quantidades de O2 extra da hemoglobina.
+Portanto, a hemoglobina do sangue fornece O2 aos tecidos automaticamente
+sob pressão mantida praticamente constante entre 15 e 40 mmHg.
+Quando a concentração atmosférica de oxigênio se altera
+significativamente, o efeito do tamponamento da hemoglobina
+ainda mantém a PO2 praticamente constante. A PO2 normal dos
+alvéolos é de aproximadamente 104 mmHg. Contudo, à medida que uma
+pessoa sobe uma montanha ou permanece dentro de um avião em ascensão,
+a PO2 pode facilmente cair para menos da metade desse valor.
+Alternativamente, ao adentrar áreas de ar comprimido, como câmaras
+
+--- [Pág. 1635] ---
+pressurizadas ou no fundo do mar, a PO2 pode se elevar 10 vezes acima
+desse nível e, ainda assim, ocorrerá pouca mudança na PO2 dos tecidos.
+Pode ser observado, na curva de dissociação oxigênio-hemoglobina da
+Figura 41.8, que, quando ocorre redução da PO2 alveolar em até menos de
+60 mmHg, a hemoglobina arterial continua saturada com O2 na faixa de
+89%, somente 8% abaixo da saturação normal de 97%. Ademais, os tecidos
+continuam removendo cerca de 5 mℓ de O2 por 100 mℓ de sangue. Para que
+isso aconteça, a PO2 do sangue venoso cai para 35 mmHg, somente 5 mmHg
+abaixo do normal de 40 mmHg. Assim, a PO2 se altera pouco, mesmo com
+queda significativa da PO2 alveolar de 104 para 60 mmHg.
+Em contrapartida, quando a PO2 alveolar se eleva em até 500 mmHg, a
+saturação máxima de O2 da hemoglobina continua sendo 100%, somente
+3% acima do nível normal de 97%. Apenas uma pequena quantidade
+adicional de O2 irá se dissolver no líquido do sangue, conforme será
+discutido mais adiante. Nesse caso, à medida que o sangue passa pelos
+capilares teciduais e perde vários mililitros de O2 para os tecidos, a PO2
+capilar diminui para um valor de poucos mililitros acima de 40 mmHg.
+Como consequência, o nível de O2 alveolar pode variar significativamente
+e, ainda assim, a PO2 dos tecidos periféricos varia poucos mililitros fora de
+seu normal, demonstrando, de forma interessante, a função de “tampão de
+oxigênio” exercida pela hemoglobina do sangue.
+Fatores que desviam a curva de dissociação oxigênio-hemoglobina e
+sua importância para o transporte de oxigênio
+A curva de dissociação O2-hemoglobina das Figuras 41.8 e 41.9
+corresponde ao sangue normal. Entretanto, diversos fatores podem deslocar
+a curva para uma ou outra direção, conforme demonstrado na Figura 41.10.
+Essa figura demonstra um desvio da curva de dissociação O2-hemoglobina
+de aproximadamente 15% causado pela ligeira acidificação do sangue, cujo
+
+--- [Pág. 1636] ---
+pH se alterou de 7,4 para 7,2. Da mesma forma, um aumento no pH de 7,4
+para 7,6 causa um desvio similar para a esquerda.
+Além das alterações do pH, diversos outros fatores sabidamente
+desviam a curva. Três desses fatores capazes de desviá-la para a direita
+incluem: (1) aumento da concentração de CO2; (2) aumento da temperatura
+do sangue; e (3) aumento do 2,3-difosfoglicerato (2,3-DPG), um importante
+composto metabólico de fosfato presente no sangue em diferentes
+concentrações nas diversas condições metabólicas.
+Aumento da oferta de oxigênio aos tecidos quando o CO2 e o H+
+desviam a curva de dissociação oxigênio-hemoglobina: efeito Bohr
+Um desvio da curva de dissociação oxigênio-hemoglobina para a direita em
+resposta ao aumento dos níveis de CO2 e H+ do sangue exerce efeito
+significativo de aumento da liberação de O2 para os tecidos e da oxigenação
+do sangue pelos pulmões. Isso recebe o nome de efeito Bohr e pode ser
+explicado do seguinte modo. À medida que o sangue passa pelos tecidos, o
+CO2 se difunde das células para o sangue. Essa difusão aumenta a PCO2 do
+sangue, que, por sua vez, eleva os níveis de H2CO3 (ácido carbônico) e a
+concentração de H+. Esses efeitos desviam a curva de dissociação O2-
+hemoglobina para a direita e para baixo, conforme demonstrado na Figura
+41.10, forçando o O2 a se separar da hemoglobina, o que resulta em maior
+quantidade de O2 ofertada aos tecidos.
+
+--- [Pág. 1637] ---
+Figura 41.10 Desvio da curva de dissociação oxigênio-hemoglobina para a
+direita causado por um aumento na concentração de H+ (redução do pH). 2,3-
+DPG: 2,3-difosfoglicerato.
+O efeito exatamente oposto ocorre nos pulmões, em que o CO2 se
+difunde do sangue para os alvéolos. Essa difusão reduz a PCO2 e a
+concentração de H+ do sangue, desviando a curva de dissociação O2-
+hemoglobina para a esquerda e para cima. Desse modo, a quantidade de O2
+que se liga à hemoglobina para qualquer PO2 aumenta consideravelmente,
+permitindo o aumento de seu transporte até os tecidos.
+Efeito do 2,3-DPG em causar desvio para a direita na curva de
+dissociação oxigênio-hemoglobina
+O 2,3-DPG normal do sangue mantém a curva de dissociação O2-
+hemoglobina desviada ligeiramente para a direita. Em condições de hipóxia
+que perdurem por mais que algumas horas, a quantidade de 2,3-DPG
+sanguíneo aumenta consideravelmente, desviando a curva ainda mais para a
+
+--- [Pág. 1638] ---
+direita. Isso causa liberação de O2 para os tecidos com PO2 tecidual mais
+alta em até 10 mmHg do que ocorreria se não houvesse o aumento do 2,3-
+DPG. Portanto, em algumas condições, o mecanismo do 2,3-DPG pode ser
+importante para a adaptação à hipóxia, especialmente quando causada por
+baixo fluxo sanguíneo tecidual.
+Desvio para a direita da curva de dissociação oxigênio-hemoglobina
+durante o exercício
+Durante o exercício, muitos fatores desviam a curva de dissociação
+consideravelmente para a direita, oferecendo quantidades extra de O2 para
+as fibras musculares ativas em exercício. Os músculos ativos, por sua vez,
+liberam grandes quantidades de CO2 que, juntamente com outros ácidos
+liberados, aumentam a concentração de H+ do sangue capilar muscular.
+Além disso, a temperatura do músculo geralmente aumenta 2 a 3°C, o que
+pode elevar ainda mais a oferta de O2 às fibras musculares. Todos esses
+fatores atuam em conjunto para desviar a curva de dissociação oxigênio-
+hemoglobina do sangue capilar muscular consideravelmente para a direita.
+Esse desvio força a liberação de O2 da hemoglobina para o músculo com
+níveis de PO2 tecidual de 40 mmHg, mesmo quando 70% do O2 já foram
+removidos da hemoglobina. Posteriormente, ocorre o desvio na direção
+oposta nos pulmões, permitindo que quantidades extras de O2 sejam
+captadas dos alvéolos.
+CONSUMO METABÓLICO DO OXIGÊNIO PELAS
+CÉLULAS
+Efeito da PO2 intracelular sobre a taxa de consumo do oxigênio.
+É necessário apenas um nível mínimo de pressão de O2 intracelular para que
+as reações químicas da célula ocorram normalmente. O motivo desse
+fenômeno é que os sistemas enzimáticos respiratórios das células,
+
+--- [Pág. 1639] ---
+discutidos no Capítulo 68, foram estabelecidos de tal forma que quando a
+PO2 é maior do que 1 mmHg, a disponibilidade de O2 deixa de ser um fator
+limitante na velocidade das reações químicas. O principal fator limitante
+acaba sendo a concentração de difosfato de adenosina (ADP) das células.
+Esse efeito está representado na Figura 41.11, que demonstra a relação
+entre a PO2 intracelular e a taxa de consumo do O2 para diferentes
+concentrações de ADP. Note que, sempre que a PO2 intracelular é maior do
+que 1 mmHg, o consumo de O2 se torna constante para qualquer
+concentração de ADP dentro da célula. Em contrapartida, quando ocorre a
+mudança na concentração de ADP, a taxa de consumo do O2 se altera
+proporcionalmente à mudança da concentração de ADP.
+Conforme explicado no Capítulo 3, quando o trifosfato de adenosina
+(ATP) é utilizado nas células como fonte de energia, ocorre sua conversão
+em ADP. O aumento da concentração de ADP eleva o consumo metabólico
+de O2 à medida que ele se combina com diversos nutrientes da célula,
+liberando energia que converte ADP novamente em ATP. Em condições
+normais de funcionamento, a taxa de consumo de O2 pelas células é
+controlada principalmente pela taxa de gasto de energia dentro das células,
+ou seja, pela taxa com que o ADP é formado a partir do ATP.
+Efeito da distância de difusão do capilar até a célula sobre o consumo
+de oxigênio. As células teciduais raramente se situam a mais que 50
+micrômetros de um capilar, de forma que o O2 pode rapidamente se difundir
+do capilar para a célula a fim de fornecer todas as quantidades de O2
+necessárias ao metabolismo celular. Todavia, em algumas ocasiões, as
+células ficam mais distantes dos capilares, o que torna a taxa de difusão de
+O2 até essas células tão baixa que a PO2 intracelular cai para abaixo do valor
+crítico necessário para manter o metabolismo intracelular máximo. Nessas
+condições, o consumo de O2 pelas células é limitado pela difusão e deixa de
+ser determinado pela quantidade de ADP formado nas células. Contudo,
+essa situação raramente ocorre, exceto em quadros patológicos.
+
+--- [Pág. 1640] ---
+Efeito do fluxo sanguíneo sobre o consumo metabólico de
+oxigênio. A quantidade total de O2 disponível a cada minuto para a
+utilização por um dado tecido é determinada (1) pela quantidade de O2 que
+pode ser transportado até o tecido por 100 mℓ de sangue e (2) pelo fluxo
+sanguíneo. Se o fluxo sanguíneo sofrer uma queda até zero, a quantidade
+disponível de O2 também cairá para zero. Portanto, há vezes em que o fluxo
+sanguíneo através de um tecido pode se tornar tão baixo que a PO2 desse
+tecido fica abaixo do nível crítico de 1 mmHg, necessário ao metabolismo
+celular. Nessas condições, a taxa de consumo do O2 se torna limitada pelo
+fluxo sanguíneo. Nenhum dos estados limitados, seja pela difusão, seja pelo
+fluxo sanguíneo, pode ser sustentado por muito tempo, pois as células
+recebem menos O2 do que o necessário para manter sua vida.
+Figura 41.11 Efeito do difosfato de adenosina (ADP) e PO2 sobre a taxa de
+consumo de oxigênio pelas células. Note que, contanto que a PO2 intracelular
+
+--- [Pág. 1641] ---
+seja maior que 1 mmHg, o fator de controle da taxa de consumo de oxigênio será
+a concentração intracelular de ADP.
+Transporte de oxigênio em estado dissolvido
+Na PO2 arterial normal de 95 mmHg, cerca de 0,29 mℓ de O2 se encontra
+dissolvido a cada 100 m ℓ de água do plasma sanguíneo, restando
+somente 0,12 mℓ de O2, enquanto a PO2 decai abaixo de seu normal de 40
+mmHg nos capilares dos tecidos. Em outras palavras, normalmente ocorre
+o transporte de 0,17 mℓ de O2 em estado dissolvido até os tecidos para
+cada 100 mℓ de ͆ uxo sanguíneo arterial. Esse valor contrapõe os quase 5
+m ℓ de O2 transportados pela hemoglobina das hemácias. Assim, a
+quantidade de O2 transportada aos tecidos em estado dissolvido é baixa,
+correspondendo, em geral, a 3% do total, comparada aos 97%
+transportados pela hemoglobina.
+Durante o exercício intenso, quando a liberação de O2 aos tecidos pela
+hemoglobina aumenta em 3 vezes, a quantidade relativa de O2
+transportada em estado dissolvido cai para 1,5%. Todavia, quando o
+indivíduo respira O2 com níveis alveolares de PO2 altos, a quantidade
+transportada em estado dissolvido pode se tornar muito maior, por vezes,
+levando a um grave excesso de O2 nos tecidos e resultando na chamada
+intoxicação por O2. Essa condição, muitas vezes, leva a convulsões e mesmo
+morte, conforme discutido no Capítulo 45 em relação à alta pressão de O2
+respirada por mergulhadores de alta profundidade.
+Ligação da hemoglobina ao monóxido de carbono | deslocamento
+do O2
+
+--- [Pág. 1642] ---
+O monóxido de carbono (CO) se combina com a hemoglobina pelo mesmo
+sítio de ligação do O2, podendo deslocar O2 da hemoglobina, diminuindo
+sua capacidade de transporte. Ademais, a ligação do CO à hemoglobina é
+aproximadamente 250 vezes mais estável que a do O2, demonstrada pela
+curva de dissociação CO-hemoglobina na Figura 41.12. Essa curva é
+quase idêntica à curva de dissociação O2-hemoglobina, exceto pelas
+pressões parciais de CO, demonstradas no eixo das abscissas, cujo nível
+equivale a 1/250 vezes o da curva de dissociação O2-hemoglobina da
+Figura 41.8. Assim, uma pressão parcial alveolar de CO de apenas 0,4
+mmHg, 1/250 vezes a pressão alveolar normal do O2 (100 mmHg), já
+permite a competição equiparável entre CO e O2 pela ligação com a
+hemoglobina, causando a combinação de 50% da hemoglobina do
+sangue com CO em vez de O2. Ou seja, uma pressão de CO igual a 0,6
+mmHg (concentração de volume menor que 1:1.000 no ar) já pode ser
+letal.
+
+--- [Pág. 1643] ---
+Figura 41.12 Curva de dissociação monóxido de carbono-hemoglobina. Note as
+pressões de monóxido de carbono extremamente baixas necessárias à sua
+ligação com a hemoglobina.
+Embora o conteúdo de O2 do sangue seja signiͅ cativamente reduzido
+durante a intoxicação por CO, a PO2 sanguínea pode se apresentar normal.
+Essa situação torna a exposição ao CO especialmente perigosa porque o
+sangue permanece com tom vermelho vivo, sem sinais evidentes de
+hipoxemia, como coloração azulada das extremidades dos dedos ou lábios
+(cianose). Ademais, sem diminuição da PO2, o mecanismo de feedback,
+que geralmente estimula aumento da frequência respiratória em resposta
+à ausência de O2 (normalmente evidenciado pela PO2 baixa), estará
+ausente. Como o encéfalo é um dos primeiros órgãos afetados pela falta
+de oxigênio, o indivíduo pode se tornar desorientado e inconsciente antes
+que perceba o perigo.
+Um paciente gravemente intoxicado por CO pode ser tratado por
+meio da administração de O2 puro, pois a alta pressão alveolar de O2 pode
+deslocar o CO rapidamente da hemoglobina. O paciente também se
+beneͅ cia da administração simultânea de CO2 a 5%, pois isso causa forte
+estímulo do centro respiratório, que responde com aumento da ventilação
+alveolar e diminuição do CO alveolar. Com essa intensa terapia com O2 e
+CO2, o CO pode ser removido do sangue 10 vezes mais rapidamente do que
+ocorreria naturalmente.
+TRANSPORTE DE CO2 PELO SANGUE
+O transporte do CO2 pelo sangue não é tão problemático quanto o de O2,
+pois, mesmo nas condições mais anormais, o CO2 pode ser facilmente
+
+--- [Pág. 1644] ---
+transportado em quantidades muito maiores que as de O2. Contudo, a
+quantidade de CO2 sanguínea tem muita relação com o equilíbrio
+acidobásico dos líquidos corporais, discutido no Capítulo 31. Em condições
+normais de repouso, em média, 4 mℓ de CO2 são transportados dos tecidos
+aos pulmões por 100 mℓ de sangue.
+FORMAS QUÍMICAS DE TRANSPORTE DE CO2
+Para que se inicie o transporte do CO2, primeiramente ocorre sua difusão
+para fora das células teciduais na forma molecular dissolvida. Ao adentrar
+os capilares dos tecidos, o CO2 inicia uma série de reações físicas e
+químicas quase instantâneas, demonstradas na Figura 41.13, as quais são
+essenciais para seu transporte.
+Transporte de CO2 no estado dissolvido
+Uma pequena porção do CO2 é transportada em estado dissolvido até os
+pulmões. Vale lembrar que a PCO2 do sangue venoso equivale a 45 mmHg e
+a do sangue arterial a 40 mmHg. A quantidade de CO2 dissolvida no líquido
+do sangue a 45 mmHg é de aproximadamente 2,7 mℓ/dℓ (2,7 volumes por
+cento). Já a quantidade dissolvida a 40 mmHg é de aproximadamente 2,4
+mℓ, com uma diferença de 0,3 mℓ. Portanto, somente cerca de 0,3 mℓ de
+CO2 se encontra na forma dissolvida a cada 100 m ℓ de sangue, o que
+equivale a aproximadamente 7% de todo o CO2 transportado normalmente.
+Transporte de CO2 na forma de íon bicarbonato
+A anidrase carbônica catalisa a reação entre CO2 e água dentro
+das hemácias. O CO2 dissolvido no sangue reage com a água para
+formar o ácido carbônico. Essa reação ocorreria muito mais lentamente
+para ter alguma importância, não fosse pela enzima chamada anidrase
+carbônica presente dentro das hemácias, capaz de catalisar a reação entre
+
+--- [Pág. 1645] ---
+CO2 e água, bem como acelerar esse processo em até 5.000 vezes. Portanto,
+em vez de levar muitos segundos a minutos para ocorrer, como é o caso no
+plasma, a reação nas hemácias ocorre tão rapidamente que chega ao
+equilíbrio quase completo dentro de uma fração de segundo. Esse fenômeno
+permite que quantidades extraordinárias de CO2 reajam com a água das
+hemácias, mesmo antes que o sangue tenha tempo de deixar os capilares
+teciduais.
+Dissociação do ácido carbônico nos íons bicarbonato e
+hidrogênio. Em outra fração de segundo, o ácido carbônico formado nas
+hemácias (H2CO3) se dissocia nos íons hidrogênio e bicarbonato (H+ e
+HCO3
+–). A maior parte dos íons H+ se liga à hemoglobina da hemácia, que
+atua como um importante tampão ácido-base. Os íons HCO3
+–, por sua, vez,
+difundem-se das hemácias para o plasma contra a entrada de íons cloreto
+para dentro das hemácias. Essa difusão é possibilitada pela presença de uma
+proteína especial (proteína carreadora bicarbonato-cloreto) da membrana
+da hemácia, que lança esses íons em direções opostas em alta velocidade.
+Ou seja, o conteúdo de cloreto das hemácias do sangue venoso é maior do
+que do sangue arterial, fenômeno denominado desvio de cloreto.
+
+--- [Pág. 1646] ---
+Figura 41.13 Transporte do dióxido de carbono no sangue. Hb: hemoglobina.
+A ligação reversível do CO2 com água dentro das hemácias sob
+influência da anidrase carbônica corresponde a cerca de 70% do CO2 que é
+transportado dos tecidos até os pulmões. Ou seja, trata-se do mais
+importante meio transporte do CO2. De fato, quando se administra um
+inibidor da anidrase carbônica (p. ex., acetazolamida) a um animal para
+bloquear a ação dessa enzima nas hemácias, o transporte de CO2 dos tecidos
+se torna tão reduzido que a PCO2 tecidual pode atingir 80 mmHg,
+comparados a seus 45 mmHg normais.
+Transporte 
+de 
+CO2 
+ligado 
+à 
+hemoglobina 
+e 
+proteínas
+plasmáticas: a carbamino-hemoglobina. Além de reagir com a água,
+o CO2 reage diretamente com radicais amina da molécula de hemoglobina,
+formando o composto carbamino-hemoglobina (CO2-Hb). Essa combinação
+é uma reação reversível que ocorre por meio de uma ligação fraca,
+permitindo a fácil liberação do CO2 nos alvéolos, nos quais a PCO2 é menor
+do que a dos capilares pulmonares.
+
+--- [Pág. 1647] ---
+Uma pequena quantidade de CO2 também reage do mesmo modo com
+as proteínas plasmáticas nos capilares dos tecidos. Essa reação é muito
+menos significativa para seu transporte, pois a quantidade dessas proteínas
+no sangue equivale a apenas um quarto da quantidade de hemoglobina.
+A quantidade de CO2 que pode ser carreada dos tecidos periféricos aos
+pulmões, em combinação com a hemoglobina e as proteínas plasmáticas,
+corresponde a cerca de 30% da quantidade total transportada, ou seja,
+aproximadamente 1,5 mℓ de CO2 para cada 100 mℓ de sangue. Todavia,
+visto que essa reação ocorre de forma muito mais lenta do que a reação
+entre CO2 e água que ocorre dentro das hemácias, o transporte por meio do
+mecanismo carbamino em condições normais dificilmente será maior que
+20% do CO2 total.
+CURVA DE DISSOCIAÇÃO DO DIÓXIDO DE
+CARBONO
+A curva demonstrada na Figura 41.14, chamada curva de dissociação de
+CO2, representa a dependência do CO2 total do sangue em todas as suas
+formas sobre a PCO2. Note que a PCO2 normal do sangue se encontra dentro
+da estreita faixa de 40 mmHg no sangue arterial e de 45 mmHg, no sangue
+venoso. Note também que a concentração normal de CO2 do sangue, em
+todas as suas diferentes formas, equivale a cerca de 50 volumes por cento,
+com apenas 4 volumes por cento dos 50 sendo trocados durante o transporte
+normal de CO2 dos tecidos aos pulmões. Ou seja, a concentração se eleva
+em até cerca de 52 volumes por cento à medida que o sangue passa através
+dos tecidos e depois cai para 48 volumes por cento à medida que o sangue
+passa pelos pulmões.
+
+--- [Pág. 1648] ---
+Figura 41.14 Curva de dissociação do dióxido de carbono.
+Quando o oxigênio se liga à hemoglobina, ocorre liberação de CO2
+(efeito Haldane) para aumentar o transporte de CO2
+Anteriormente no capítulo, notou-se que um aumento do CO2 sanguíneo
+causa deslocamento do O2 da hemoglobina (efeito Bohr), que é um
+importante fator de aumento do transporte de O2. O inverso também é
+verdadeiro, em que a ligação do O2 com a hemoglobina tende a deslocar o
+CO2 do sangue. Esse efeito, que recebe o nome de efeito Haldane, é
+quantitativamente mais importante em promover o transporte de CO2 do
+que o efeito Bohr o é para o transporte de O2.
+O efeito Haldane resulta do simples fato de que a ligação de O2 com
+hemoglobina nos pulmões torna a hemoglobina um ácido mais forte. Isso
+desloca o CO2 do sangue para os alvéolos de duas formas. Na primeira, a
+hemoglobina mais ácida tem menor tendência de se ligar ao CO2 para
+formar a carbamino-hemoglobina, o que desloca boa parte do CO2 presente
+na forma carbamino para fora do sangue. Na segunda, o aumento da acidez
+da hemoglobina também faz com que ela libere um excesso de H+, que se
+
+--- [Pág. 1649] ---
+ligará ao HCO3
+– para formar o ácido carbônico. Por sua vez, ele se dissocia
+em água e em CO2, bem como é liberado do sangue para o alvéolo para ser
+expirado no ar.
+A Figura 41.15 demonstra quantitativamente a significância do efeito
+Haldane sobre o transporte de CO2 dos tecidos para os pulmões. Essa figura
+demonstra pequenas porções das duas curvas de dissociação do CO2: (1)
+quando a PO2 é igual a 100 mmHg, que é o caso dos capilares sanguíneos
+pulmonares; e (2) quando a PO2 é igual a 40 mmHg, que é o caso nos
+capilares dos tecidos. O ponto A demonstra que a PCO2 normal de 45 mmHg
+dos tecidos causa combinação de 52 volumes por cento de CO2 com o
+sangue. Ao adentrar os pulmões, a PCO2 cai para 40 mmHg e a PO2 aumenta
+para 100 mmHg. Se a curva de dissociação do CO2 não sofresse um desvio
+pelo efeito Haldane, o conteúdo de CO2 do sangue cairia apenas para 50
+volumes por cento. Todavia, o aumento da PO2 nos pulmões abaixa a curva
+até a curva mais inferior da figura, cujo conteúdo de CO2 é igual a 48
+volumes por cento (ponto B), o que representa uma perda adicional de 2
+volumes por cento de CO2. Portanto, o efeito Haldane aproximadamente
+dobra a quantidade de CO2 liberada do sangue nos pulmões e dobra a
+quantidade de CO2 captada dos tecidos.
+
+--- [Pág. 1650] ---
+Figura 41.15 Porções da curva de dissociação do dióxido de carbono quando a
+PO2 equivale a 100 ou 40 mmHg. A seta representa o efeito Haldane sobre o
+transporte do dióxido de carbono.
+Alteração da acidez do sangue durante o transporte de CO2
+O ácido carbônico formado quando o CO2 adentra o sangue nos tecidos
+periféricos diminui o pH sanguíneo. Entretanto, a reação desse ácido com
+os tampões ácido-base presentes no sangue impede que a concentração
+de H+ aumente signiͅ cativamente ou que o pH caia signiͅ cativamente. De
+maneira geral, o sangue arterial tem pH igual a 7,41, que cai para 7,37 à
+medida que o sangue adquire CO2 dos tecidos nos capilares; em outras
+palavras, ocorre a mudança de 0,04 unidade no pH. O inverso ocorre
+quando o CO2 é liberado do sangue nos pulmões, aumentando o pH de
+volta ao valor arterial de 7,41. Durante o exercício intenso ou outras
+condições de alta atividade metabólica, ou quando o ͆ uxo sanguíneo dos
+tecidos se torna mais lento, a redução do pH do sangue tecidual – e dos
+
+--- [Pág. 1651] ---
+próprios tecidos – pode ser igual a 0,5, cerca de 12 vezes mais do que o
+normal, causando signiͅ cativa acidose tecidual.
+QUOCIENTE DE RESPIRATÓRIO
+O estudante atento terá notado que o transporte normal de O2 dos pulmões
+aos tecidos por 100 mℓ de sangue é de aproximadamente 5 mℓ, enquanto o
+transporte normal de CO2 dos tecidos aos pulmões é de aproximadamente 4
+mℓ. Isto é, em condições normais de repouso, os pulmões eliminam CO2 em
+proporção correspondente a 82% da quantidade captada de oxigênio. A
+razão entre a eliminação do CO2 e a captação de O2 recebe o nome de
+quociente de troca respiratória ou quociente respiratório (QR). Desse
+modo:
+O valor de QR se altera sob diferentes condições metabólicas. Quando
+um indivíduo utiliza exclusivamente carboidratos para o metabolismo
+corporal, ocorre o aumento de QR em até 1,00. Em contrapartida, quando
+um indivíduo utiliza exclusivamente gordura para obter energia metabólica,
+o valor de R cai para 0,7. O motivo é que, quando o O2 é metabolizado com
+carboidratos, uma molécula de CO2 é formada para cada molécula de O2
+consumida; já quando o O2 reage com gorduras, uma grande parte desse O2
+se combina com átomos de hidrogênio das gorduras para formar água em
+vez de CO2. Em outras palavras, o metabolismo de gorduras resulta em
+quociente respiratório da reação química dos tecidos de cerca de 0,70 em
+vez de 1,00 (o quociente respiratório dos tecidos é discutido no Capítulo
+72). Para um indivíduo com dieta normal consumindo quantidades médias
+de carboidratos, gorduras e proteínas, o valor médio de QR é considerado
+como 0,825.
+
+--- [Pág. 1652] ---
+Bibliografia
+Clanton TL, Hogan MC, Gladden LB: Regulation of cellular gas exchange, oxygen
+sensing, and metabolic control. Compr Physiol 3:1135, 2013.
+Geers C, Gros G: Carbon dioxide transport and carbonic anhydrase in blood and
+muscle. Physiol Rev 80:681, 2000.
+Jensen FB: Red blood cell pH, the Bohr effect, and other oxygenation-linked
+phenomena in blood O2 and CO2 transport. Acta Physiol Scand 182:215, 2004.
+Jensen FB: The dual roles of red blood cells in tissue oxygen delivery: oxygen
+carriers and regulators of local blood flow. J Exp Biol 212:3387, 2009.
+Joyner MJ, Casey DP: Regulation of increased blood flow (hyperemia) to muscles
+during exercise: a hierarchy of competing physiological needs. Physiol Rev
+95:549, 2015.
+Maina JN, West JB: Thin and strong! The bioengineering dilemma in the structural
+and functional design of the blood-gas barrier. Physiol Rev 85:811, 2005.
+Mairbäurl H, Weber RE: Oxygen transport by hemoglobin. Compr Physiol 2:1463,
+2012.
+Moore LG: Measuring high-altitude adaptation. J Appl Physiol 123:1371, 2017.
+Poole DC, Jones AM: Oxygen uptake kinetics. Compr Physiol 2:933, 2012.
+Richardson RS: Oxygen transport and utilization: an integration of the muscle
+systems. Adv Physiol Educ 27:183, 2003.
+Rossiter HB: Exercise: Kinetic considerations for gas exchange. Compr Physiol.
+1:203, 2011.
+Tsai AG, Johnson PC, Intaglietta M: Oxygen gradients in the microcirculation.
+Physiol Rev 83:933, 2003.

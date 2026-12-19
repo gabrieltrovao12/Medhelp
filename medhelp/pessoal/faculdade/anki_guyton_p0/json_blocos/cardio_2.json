@@ -1,0 +1,457 @@
+{
+  "bloco": "cardio_2",
+  "area": "Cardiovascular",
+  "deck": "Fisiologia::Cardiovascular",
+  "capitulos": [
+    {
+      "numero": 18,
+      "titulo": "Regulação Neural da Circulação e Controle Rápido da Pressão Arterial",
+      "cards": [
+        {
+          "id": "G14-C18-01",
+          "tipo": "cloze",
+          "subtopico": "Centro vasomotor bulbar",
+          "frente": "O <b>centro vasomotor bulbar</b> organiza-se em 3 áreas principais: área {{c1::vasoconstritora}} (bulbo anterolateral superior), área {{c1::vasodilatadora}} (bulbo anterolateral inferior) e área {{c2::sensorial / núcleo do trato solitário (NTS)}} (bulbo posterolateral).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> O NTS recebe aferências sensitivas pelos nervos glossofaríngeo (NC IX) e vago (NC X) e modula tanto a área vasoconstritora quanto a vasodilatadora.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-02",
+          "tipo": "basico",
+          "subtopico": "Centro vasomotor bulbar",
+          "frente": "Por qual mecanismo neural a <b>área vasodilatadora</b> do centro vasomotor bulbar promove vasodilatação sistêmica?",
+          "verso": "Suas fibras projetam-se superiormente e <b>inibem a área vasoconstritora</b>, reduzindo a descarga simpática basal (vasodilatação por retirada do tônus vasoconstritor).",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> A área vasodilatadora não envia fibras vasodilatadoras diretas aos vasos; ela atua reduzindo o tônus simpático noradrenérgico contínuo.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-03",
+          "tipo": "cloze",
+          "subtopico": "Tônus vasoconstritor simpático",
+          "frente": "Em condições basais, a área vasoconstritora dispara continuamente a {{c1::0,5 a 2 impulsos/s}}, mantendo o <b>tônus vasomotor</b>; a abolição aguda desse tônus (ex.: anestesia espinhal total) reduz a PA média de ~100 mmHg para {{c2::≈ 50 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Esse tônus simpático basal explica o choque neurogênico após lesão medular alta ou raquianestesia extensa, revertido por vasoconstritores α₁ (como noradrenalina ou fenilefrina).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-04",
+          "tipo": "cloze",
+          "subtopico": "Reflexo barorreceptor",
+          "frente": "As aferências dos barorreceptores do <b>seio carotídeo</b> seguem pelo {{c1::nervo de Hering → nervo glossofaríngeo (NC IX)}}, enquanto as do <b>arco aórtico</b> seguem pelo {{c2::nervo vago (NC X)}}, ambas chegando ao núcleo do trato solitário (NTS).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Os barorreceptores são terminações nervosas tipo spray sensíveis ao estiramento da parede arterial, localizadas sobretudo na bifurcação carotídea e no arco aórtico.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-05",
+          "tipo": "cloze",
+          "subtopico": "Reflexo barorreceptor",
+          "frente": "Os barorreceptores arteriais operam na faixa geral de {{c1::50 a 200 mmHg}} (seio carotídeo: 60–180 mmHg; arco aórtico ~30 mmHg acima), exibindo sensibilidade máxima em torno da PA média normal de {{c2::≈ 100 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Os barorreceptores respondem muito mais vigorosamente a variações rápidas da pressão (taxa de mudança) do que a uma pressão estacionária.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-06",
+          "tipo": "basico",
+          "subtopico": "Reflexo barorreceptor",
+          "frente": "Qual é a resposta autonômica imediata do <b>reflexo barorreceptor</b> quando um indivíduo se levanta bruscamente (ortostatismo) e a PA na cabeça tende a cair?",
+          "verso": "↓ estiramento arterial → ↓ disparos ao NTS → <b>desinibição do centro vasoconstritor (↑ simpático)</b> e <b>↓ tônus vagal</b> → vasoconstrição arteriolar/venosa + ↑ FC e contratilidade → restauração rápida da PA.",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Sem o amortecimento barorreceptor (ex.: disautonomia diabética ou bloqueio autonômico), a mudança postural provoca hipotensão ortostática severa e síncope.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-07",
+          "tipo": "basico",
+          "subtopico": "Adaptação barorreceptora",
+          "frente": "Por que o reflexo barorreceptor atua como excelente <b>sistema tampão (<i>buffer</i>)</b> a curto prazo, mas não corrige isoladamente a hipertensão arterial crônica?",
+          "verso": "Porque os barorreceptores sofrem <b>adaptação (<i>resetting</i>) em 1 a 2 dias</b>, passando a disparar na taxa basal mesmo diante do novo nível elevado de PA.",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> O reflexo barorreceptor reduz pela metade a dois terços as flutuações agudas da PA, mas o controle definitivo a longo prazo depende do sistema rim-líquidos corporais.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-08",
+          "tipo": "cloze",
+          "subtopico": "Quimiorreceptores periféricos",
+          "frente": "Os <b>quimiorreceptores carotídeos e aórticos</b> são estimulados por {{c1::↓ O₂, ↑ CO₂ e ↑ H⁺}} e só passam a contribuir significativamente para elevar a PA quando a PAM cai abaixo de {{c2::80 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Quando a PAM cai abaixo de 80 mmHg, a hipoperfusão dos corpúsculos quimiorreceptores reduz O₂ e acumula CO₂/H⁺, excitando o centro vasomotor para evitar queda adicional da PA.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-09",
+          "tipo": "basico",
+          "subtopico": "Reflexos de baixa pressão",
+          "frente": "Quais são os dois principais mecanismos neuro-humorais renais desencadeados pelos <b>receptores de baixa pressão (atriais e pulmonares)</b> frente à sobrecarga aguda de volume?",
+          "verso": "<ul><li><b>Dilatação reflexa das arteríolas aferentes renais</b> (↑ TFG e excreção de líquido).</li><li><b>Inibição da secreção de ADH</b> pelo hipotálamo (↓ reabsorção tubular de água).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Associados à liberação de peptídeo natriurético atrial (ANP), esses reflexos de volume amortecem elevações da PA muito mais eficazmente que os barorreceptores arteriais isolados.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-10",
+          "tipo": "cloze",
+          "subtopico": "Reflexo de Bainbridge",
+          "frente": "No <b>reflexo de Bainbridge</b>, o estiramento dos átrios pelo aumento de volume envia sinais aferentes pelo {{c1::nervo vago (NC X)}} ao bulbo, gerando resposta eferente simpática/vagal que promove {{c2::↑ frequência cardíaca (40–60%) e ↑ contratilidade}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Sua função fisiológica é impedir o represamento de sangue nas veias, nos átrios e na circulação pulmonar durante aumentos súbitos do retorno venoso.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-11",
+          "tipo": "basico",
+          "subtopico": "Bainbridge vs. Barorreceptor",
+          "frente": "Qual é o efeito oposto sobre a <b>frequência cardíaca (FC)</b> entre o aumento de estiramento nos átrios (reflexo de Bainbridge) e o aumento de estiramento nas artérias (reflexo barorreceptor)?",
+          "verso": "<b>Estiramento atrial (Bainbridge):</b> ↑ FC.<br><b>Estiramento arterial (Barorreceptor):</b> ↓ FC.",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Além do reflexo neural de Bainbridge (responsável por ~40–60% do ↑ FC), o próprio estiramento mecânico do nó sinoatrial eleva diretamente a FC em até ~15%.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-12",
+          "tipo": "cloze",
+          "subtopico": "Resposta isquêmica do SNC",
+          "frente": "A <b>resposta isquêmica do SNC</b> (mecanismo de \"último recurso\" mais potente do controle simpático) é ativada quando a PAM cai abaixo de {{c1::60 mmHg}}, atingindo intensidade máxima em {{c2::15 a 20 mmHg}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> A isquemia direta do centro vasomotor acumula CO₂ e ácido láctico localmente, disparando descarga simpática extrema capaz de elevar a PAM até ~250 mmHg e quase anular o débito urinário.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-13",
+          "tipo": "cloze",
+          "subtopico": "Reação de Cushing",
+          "frente": "A <b>reação de Cushing</b> é um tipo especial de resposta isquêmica do SNC desencadeada por {{c1::aumento da pressão intracraniana (PIC)}} que comprime as artérias cerebrais, provocando {{c2::↑ extremo da PA + bradicardia}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> Ao elevar a PA acima da PIC, a reação de Cushing protege o encéfalo contra isquemia letal; clinicamente integra a tríade de Cushing (hipertensão, bradicardia e respiração irregular).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        },
+        {
+          "id": "G14-C18-14",
+          "tipo": "basico",
+          "subtopico": "Reação de Cushing",
+          "frente": "Por que ocorre <b>bradicardia</b> na reação de Cushing apesar da descarga vasoconstritora simpática maciça?",
+          "verso": "Porque a hipertensão arterial grave ativa intensamente os <b>barorreceptores arteriais</b>, gerando forte descarga parassimpática vagal sobre o nó sinoatrial que sobrepuja o estímulo simpático cardíaco.",
+          "extra": "<b>Guyton 14ª ed., Cap. 18:</b> A combinação de hipertensão acentuada com bradicardia progressiva em paciente com traumatismo craniano ou AVC é sinal de alarme para hipertensão intracraniana grave e herniação iminente.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap18"]
+        }
+      ]
+    },
+    {
+      "numero": 19,
+      "titulo": "Papel dos Rins no Controle a Longo Prazo da Pressão Arterial e na Hipertensão",
+      "cards": [
+        {
+          "id": "G14-C19-01",
+          "tipo": "cloze",
+          "subtopico": "Diurese e natriurese por pressão",
+          "frente": "No rim isolado, o aumento da pressão arterial eleva a excreção de água ({{c1::diurese por pressão}}) e de sódio ({{c1::natriurese por pressão}}); subir a PA de 100 para 200 mmHg aumenta o débito urinário em cerca de {{c2::6 a 8 vezes}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> A curva aguda do rim isolado demonstra a propriedade intrínseca renal de eliminar volume sempre que a PA sobe acima do normal, constituindo a base do controle crônico da PA.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-02",
+          "tipo": "basico",
+          "subtopico": "Curva de função renal crônica vs. aguda",
+          "frente": "Por que a <b>curva de função renal crônica (<i>in vivo</i>)</b> é muito mais íngreme (quase vertical) do que a curva aguda de um rim isolado?",
+          "verso": "Porque, <i>in vivo</i>, elevações crônicas da PA somam ao efeito hemodinâmico renal direto a <b>supressão do SRAA (↓ Ang II e ↓ aldosterona)</b> e do simpático renal, amplificando enormemente a natriurese para pequenas variações de PA.",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Em indivíduos com rins saudáveis e SRAA intacto, grandes variações na ingestão diária de sal alteram a PA média em apenas poucos mmHg.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-03",
+          "tipo": "cloze",
+          "subtopico": "Princípio do ganho infinito",
+          "frente": "O sistema rim-líquidos corporais opera com <b>ganho de feedback {{c1::praticamente infinito}}</b> a longo prazo, obrigando a PA a retornar exatamente ao {{c2::ponto de equilíbrio}} onde a excreção renal de sal/água iguala a ingestão.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Enquanto a PA estiver acima do ponto de equilíbrio, a excreção supera a ingestão e o volume extracelular cai continuamente até a PA voltar ao ponto exato de equilíbrio.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-04",
+          "tipo": "cloze",
+          "subtopico": "Determinantes crônicos da PA",
+          "frente": "Pelo modelo de Guyton, os <b>2 únicos determinantes</b> capazes de alterar a PA média a longo prazo são: (1) {{c1::deslocamento da curva de função renal}} (nível de pressão para débito renal) e (2) {{c2::alteração do nível de ingestão de água e sal}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Qualquer doença hipertensiva crônica necessariamente desloca a curva de função renal para pressões mais altas (para a direita), reduz sua inclinação ou aumenta a sobrecarga de sal/água.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-05",
+          "tipo": "basico",
+          "subtopico": "RPT vs. controle crônico da PA",
+          "frente": "Por que o aumento crônico isolado da <b>resistência periférica total (RPT)</b> — sem elevar a resistência vascular renal — NÃO provoca hipertensão arterial sustentada?",
+          "verso": "Porque a elevação inicial da PA desencadeia <b>diurese e natriurese por pressão</b> nos rins intactos, reduzindo o volume extracelular e o DC até a PA retornar exatamente ao ponto de equilíbrio normal.",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Na coarctação da aorta acima das artérias renais, há hipertensão porque a pressão renal cai; já na amputação de membros (↑ RPT sem alterar rins), a PA a longo prazo permanece normal.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-06",
+          "tipo": "basico",
+          "subtopico": "Hipertensão por sobrecarga de volume",
+          "frente": "Como evoluem o <b>débito cardíaco (DC)</b> e a <b>resistência periférica total (RPT)</b> da fase aguda para a fase crônica na hipertensão por sobrecarga de volume?",
+          "verso": "<ul><li><b>Fase aguda (dias):</b> ↑ volume sanguíneo → ↑ retorno venoso → <b>↑ DC</b> → ↑ PA (RPT normal ou até ↓ inicialmente).</li><li><b>Fase crônica (semanas):</b> <b>autorregulação local de longo prazo</b> causa vasoconstrição tecidual → <b>↑↑ RPT</b> e <b>normalização do DC</b> (PA permanece alta).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Esse mecanismo explica por que a hipertensão crônica por sobrecarga de volume (como na DRC ou hiperaldosteronismo) apresenta DC quase normal e RPT elevada, e não DC alto.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-07",
+          "tipo": "cloze",
+          "subtopico": "Sensibilidade ao sal",
+          "frente": "Em indivíduos <b>sensíveis ao sal</b> (ex.: redução de massa renal, envelhecimento ou excesso de Ang II/aldosterona), a curva de função renal crônica torna-se {{c1::menos íngreme (mais inclinada para a direita)}}, exigindo {{c2::maior aumento da PA}} para excretar uma carga elevada de Na⁺.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> O sal eleva a PA muito mais que a ingestão isolada de água porque aumenta a osmolaridade plasmática, estimulando simultaneamente a sede e a secreção de ADH, expandindo o volume extracelular.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-08",
+          "tipo": "cloze",
+          "subtopico": "Secreção de renina",
+          "frente": "A <b>renina</b> é sintetizada e secretada pelas {{c1::células justaglomerulares (JG)}} na parede das arteríolas aferentes em resposta a 3 estímulos principais: {{c2::↓ PA/perfusão renal, ↓ oferta de NaCl na mácula densa e ↑ simpático (β₁)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> As células JG armazenam a enzima na forma inativa de pró-renina; betabloqueadores reduzem a PA em parte por inibirem a secreção de renina mediada por receptores β₁.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-09",
+          "tipo": "cloze",
+          "subtopico": "Cascata do SRAA",
+          "frente": "Na cascata do SRAA, a <b>renina</b> cliva o {{c1::angiotensinogênio}} (produzido no fígado) em <b>angiotensina I</b>, que é convertida em <b>angiotensina II</b> principalmente pela {{c2::ECA no endotélio dos vasos pulmonares}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> A angiotensina II (octapeptídeo) tem meia-vida plasmática de apenas 1 a 2 minutos, sendo rapidamente inativada por angiotensinases teciduais e sanguíneas.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-10",
+          "tipo": "basico",
+          "subtopico": "Ações da Angiotensina II",
+          "frente": "Quais são as <b>4 principais ações fisiológicas</b> da angiotensina II (via receptor AT₁) que elevam a pressão arterial?",
+          "verso": "<ul><li><b>Vasoconstrição arteriolar</b> intensa (↑ RPT) e venoconstrição leve.</li><li><b>Retenção renal direta</b> de Na⁺ e água.</li><li><b>Estímulo à secreção de aldosterona</b> pelo córtex adrenal.</li><li><b>Estímulo à sede, secreção de ADH</b> e atividade simpática.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Embora a vasoconstrição atue em segundos/minutos, os efeitos renais (diretos e via aldosterona) são ainda mais potentes na sustentação da PA a longo prazo.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-11",
+          "tipo": "basico",
+          "subtopico": "Retenção renal direta pela Ang II",
+          "frente": "Por quais dois mecanismos a <b>angiotensina II</b> promove diretamente retenção renal de Na⁺ e água, independentemente da aldosterona?",
+          "verso": "<ul><li><b>Hemodinâmico:</b> constrição arteriolar renal (sobretudo eferente) → ↓ fluxo e ↓ pressão hidrostática nos capilares peritubulares (com ↑ pressão coloidosmótica) → ↑ reabsorção.</li><li><b>Tubular direto:</b> estimula a bomba Na⁺/K⁺-ATPase e o trocador Na⁺/H⁺ no túbulo proximal (além de alça, TCD e ducto coletor).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> O efeito direto da Ang II na reabsorção tubular de Na⁺ é quantitativamente ainda maior que o efeito mediado pela aldosterona.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-12",
+          "tipo": "cloze",
+          "subtopico": "SRAA e curva de função renal",
+          "frente": "O aumento crônico de <b>angiotensina II</b> ou de <b>aldosterona</b> desloca a curva de função renal para a {{c1::direita}}, exigindo {{c2::PA mais elevada}} para excretar a mesma quantidade diária de sal e água.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Por outro lado, o bloqueio farmacológico do SRAA (IECA/BRA) desloca a curva de função renal para a esquerda, reduzindo o ponto de equilíbrio da PA a longo prazo.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-13",
+          "tipo": "cloze",
+          "subtopico": "Farmacologia do SRAA",
+          "frente": "Os <b>IECA</b> (ex.: enalapril) bloqueiam a conversão de Ang I em Ang II e também reduzem a degradação de {{c1::bradicinina}} (efeito vasodilatador e causa de tosse seca), enquanto os <b>BRA</b> (ex.: losartana) bloqueiam seletivamente os receptores {{c2::AT₁ da Ang II}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Ambas as classes dilatam preferencialmente a arteríola eferente renal, reduzindo a pressão intraglomerular (nefroproteção), mas podem causar IRA em estenose bilateral da artéria renal.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-14",
+          "tipo": "cloze",
+          "subtopico": "Farmacologia do SRAA",
+          "frente": "O <b>alisquireno</b> atua como {{c1::inibidor direto da renina}} (bloqueando a formação de Ang I), enquanto a <b>espironolactona</b> e a <b>eplerenona</b> atuam como {{c2::antagonistas do receptor mineralocorticoide}} (bloqueando a aldosterona).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Os antagonistas mineralocorticoides inibem a reabsorção de Na⁺ e a secreção de K⁺ no túbulo distal/ducto coletor, sendo úteis na hipertensão resistente e no hiperaldosteronismo primário (risco de hipercalemia).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-15",
+          "tipo": "basico",
+          "subtopico": "Hipertensão de Goldblatt",
+          "frente": "Na <b>hipertensão de Goldblatt \"1 rim, 1 clipe\"</b>, qual mecanismo eleva a PA na fase aguda e qual a mantém na fase crônica?",
+          "verso": "<b>Fase aguda:</b> ↑ renina e ↑ Ang II (vasoconstrição por hipoperfusão do rim pinçado).<br><b>Fase crônica:</b> <b>sobrecarga de volume</b> (retenção de sal/água eleva a PA sistêmica até normalizar a pressão distal ao clipe, fazendo a renina voltar ao normal).",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Esse modelo equivale clinicamente à estenose bilateral das artérias renais ou à estenose em rim único: na fase crônica, a hipertensão é volume-dependente (com renina normal).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-16",
+          "tipo": "basico",
+          "subtopico": "Hipertensão de Goldblatt",
+          "frente": "Na <b>hipertensão de Goldblatt \"2 rins, 1 clipe\"</b>, por que o rim contralateral normal não impede a hipertensão crônica e por que a renina permanece alta?",
+          "verso": "O rim pinçado isquêmico secreta <b>renina continuamente</b> → ↑ Ang II circulante, que promove retenção de sal e água também no <b>rim contralateral intacto</b> (deslocando sua curva renal para a direita); simultaneamente, a natriurese parcial do rim saudável impede que o volume suba o suficiente para normalizar a perfusão do rim pinçado.",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Esse modelo corresponde à estenose unilateral da artéria renal, na qual a hipertensão crônica é classicamente renina-dependente e responde bem ao bloqueio do SRAA.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        },
+        {
+          "id": "G14-C19-17",
+          "tipo": "basico",
+          "subtopico": "Papel do SRAA na ingestão de sal",
+          "frente": "Como o <b>SRAA</b> mantém a PA quase constante mesmo quando a ingestão diária de sódio varia de 1/10 até 10 vezes o normal?",
+          "verso": "<b>Ingestão alta de Na⁺:</b> suprime renina/Ang II/aldosterona → ↑ rápida da natriurese.<br><b>Ingestão baixa de Na⁺:</b> ativa renina/Ang II/aldosterona → intensa retenção de Na⁺, evitando queda da PA.",
+          "extra": "<b>Guyton 14ª ed., Cap. 19:</b> Quando o SRAA é bloqueado (por fármacos ou disfunção), a PA torna-se muito mais dependente da ingestão dietética de sódio.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap19"]
+        }
+      ]
+    },
+    {
+      "numero": 20,
+      "titulo": "Débito Cardíaco, Retorno Venoso e sua Regulação",
+      "cards": [
+        {
+          "id": "G14-C20-01",
+          "tipo": "cloze",
+          "subtopico": "Valores normais",
+          "frente": "Em adultos jovens em repouso, o <b>débito cardíaco (DC)</b> médio é de {{c1::≈ 5 L/min}} (~5,6 L/min em homens; ~4,9 L/min em mulheres) e o <b>índice cardíaco</b> (DC / área de superfície corporal) é de {{c2::≈ 3 L/min/m²}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> O índice cardíaco corrige o DC para o tamanho corporal (ASC média ≈ 1,7 m²) e declina progressivamente com a idade (de >4 L/min/m² aos 10 anos para ~2,4 L/min/m² aos 80 anos), acompanhando a queda da atividade metabólica.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-02",
+          "tipo": "basico",
+          "subtopico": "Regulação periférica do DC",
+          "frente": "Por que, no coração normal em repouso, o <b>retorno venoso</b> (controlado pelos tecidos periféricos) — e não o coração isoladamente — é o determinante primário do débito cardíaco?",
+          "verso": "Pelo mecanismo de <b>Frank-Starling</b>, o coração normal bombeia automaticamente todo o sangue que recebe (até ~13–15 L/min sem estímulo extra); assim, o DC acompanha a soma dos fluxos teciduais locais regulados pela <b>demanda metabólica</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> O coração só passa a ser o fator limitante do DC quando a demanda periférica excede sua capacidade máxima ou quando o miocárdio está lesionado (insuficiência cardíaca).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-03",
+          "tipo": "cloze",
+          "subtopico": "Curva de débito cardíaco",
+          "frente": "Na curva de débito cardíaco, um coração <b>hiperefetivo</b> (ex.: {{c1::estimulação simpática ou hipertrofia atlética}}) desloca a curva para cima e para a esquerda, enquanto um coração <b>hipoefetivo</b> (ex.: {{c2::IC, IAM ou valvopatias}}) desloca a curva para baixo e para a direita.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A estimulação simpática combinada à hipertrofia do atleta pode elevar o platô de bombeamento de ~13 L/min para até 30–40 L/min.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-04",
+          "tipo": "basico",
+          "subtopico": "Curva de débito cardíaco",
+          "frente": "Como o <b>tamponamento cardíaco</b> (aumento da pressão intrapericárdica) altera a curva de débito cardíaco?",
+          "verso": "Desloca a curva <b>para a direita</b> (exigindo maior PAD para gerar a mesma pressão transmural de enchimento) e, quando grave, também <b>reduz o platô máximo</b> de DC.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Fatores externos ao coração (pressão intrapleural ou pericárdica) deslocam horizontalmente a curva de DC; já a inspiração profunda (pressão intrapleural mais negativa) desloca-a para a esquerda.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-05",
+          "tipo": "cloze",
+          "subtopico": "Curva de retorno venoso",
+          "frente": "Na curva de retorno venoso, quando a pressão atrial direita (PAD) torna-se negativa (abaixo de −2 mmHg), o retorno venoso atinge um <b>platô</b> devido ao {{c1::colapso das grandes veias sistêmicas ao entrarem no tórax}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A pressão atmosférica/tecidular externa comprime as veias colapsáveis antes do tórax, impedindo que pressões atriais mais negativas \"succionem\" fluxo adicional.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-06",
+          "tipo": "cloze",
+          "subtopico": "Pressão média de enchimento sistêmico",
+          "frente": "A <b>pressão média de enchimento sistêmico (Pms)</b> vale normalmente {{c1::≈ 7 mmHg}} e corresponde graficamente à {{c2::interseção da curva de retorno venoso com o eixo X}} (ponto em que RV = 0 e PAD = Pms).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A Pms é a pressão equilibrada em toda a circulação sistêmica se o coração parar instantaneamente; representa a força motriz que impulsiona o sangue da periferia para o átrio direito.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-07",
+          "tipo": "cloze",
+          "subtopico": "Determinantes da Pms",
+          "frente": "Os dois principais fatores que elevam a <b>Pms</b> (deslocando a curva de retorno venoso para a direita e para cima) são o aumento do {{c1::volume sanguíneo}} e o aumento do {{c2::tônus venoso simpático (venoconstrição)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A estimulação simpática máxima pode elevar a Pms de 7 para ~17 mmHg; já a inibição simpática total (ou venodilatadores como nitratos) reduz a Pms para ~4 mmHg.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-08",
+          "tipo": "cloze",
+          "subtopico": "Resistência ao retorno venoso",
+          "frente": "O retorno venoso obedece à equação {{c1::RV = (Pms − PAD) / RRV}}; reduzir a <b>resistência ao retorno venoso (RRV)</b> sem mudar a Pms gira a curva de RV {{c2::no sentido horário (mais íngreme / para cima)}} em torno do mesmo ponto Pms no eixo X.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A RRV normal é de ~1,4 mmHg/L/min; aumentar a RRV reduz a inclinação da curva de RV (gira para baixo), mantendo fixa a interseção em Pms.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-09",
+          "tipo": "basico",
+          "subtopico": "Resistência ao retorno venoso",
+          "frente": "Por que o aumento da <b>resistência venosa</b> reduz o retorno venoso muito mais intensamente do que um aumento equivalente na <b>resistência arteriolar</b>?",
+          "verso": "Porque <b>~2/3 da RRV é determinada pelas veias</b> (vs. 1/3 pelas arteríolas): como as veias têm altíssima capacitância (~20–30× a das artérias), o sangue represado nelas gera mínimo aumento de pressão para vencer a obstrução, reduzindo acentuadamente o RV.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Quando a resistência arteriolar sobe, o sangue acumula-se nas artérias pouco complacentes, elevando rapidamente a pressão arterial e superando grande parte da resistência.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-10",
+          "tipo": "cloze",
+          "subtopico": "Curvas acopladas de Guyton",
+          "frente": "No gráfico das <b>curvas acopladas de Guyton</b> (curva de DC × curva de RV), o ponto de equilíbrio normal em repouso ocorre em <b>DC = RV ≈ {{c1::5 L/min}}</b> e <b>PAD ≈ {{c2::0 mmHg}}</b>.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Em estado estacionário, o coração precisa bombear exatamente o mesmo volume que retorna a ele (DC = RV); a interseção das duas curvas define instantaneamente ambos os valores e a PAD.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-11",
+          "tipo": "basico",
+          "subtopico": "Curvas de Guyton — Sobrecarga de volume",
+          "frente": "Como uma <b>infusão rápida de volume (transfusão)</b> altera as curvas acopladas de Guyton e os valores imediatos de DC e PAD?",
+          "verso": "<b>↑ Pms</b> (e ↓ RRV por distensão vascular) desloca a curva de RV para a direita e para cima → novo ponto de equilíbrio com <b>↑ DC</b> e <b>↑ PAD</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Em 10 a 40 minutos, o DC tende a normalizar-se parcialmente por estresse-relaxamento venoso, filtração capilar de líquido para o interstício e autorregulação arteriolar (↑ RRV).",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-12",
+          "tipo": "basico",
+          "subtopico": "Curvas de Guyton — Hemorragia",
+          "frente": "Como a <b>hemorragia aguda</b> (antes da compensação simpática plena) altera Pms, a curva de retorno venoso, o DC e a PAD no gráfico de Guyton?",
+          "verso": "↓ volume sanguíneo → <b>↓ Pms</b> → curva de RV desloca-se para a esquerda e para baixo → <b>↓ DC</b> e <b>↓ PAD</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A resposta simpática reflexa subsequente eleva a Pms (venoconstrição) e a curva de DC (inotropismo/cronotropismo), restaurando parcialmente o DC.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-13",
+          "tipo": "basico",
+          "subtopico": "Curvas de Guyton — Estimulação simpática",
+          "frente": "Como a <b>estimulação simpática</b> modifica simultaneamente as duas curvas de Guyton e qual é o resultado final sobre DC e PAD?",
+          "verso": "<ul><li><b>Curva de DC:</b> desloca para cima/esquerda (coração hiperefetivo).</li><li><b>Curva de RV:</b> desloca para direita/cima (venoconstrição → ↑ Pms).</li><li><b>Resultado:</b> <b>↑↑ DC</b> com <b>PAD quase inalterada</b> (próxima de 0 mmHg).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Se o simpático atuasse apenas no coração (sem aumentar a Pms), o DC subiria muito pouco porque a PAD rapidamente cairia abaixo de 0 mmHg e atingiria o platô de colapso venoso.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-14",
+          "tipo": "cloze",
+          "subtopico": "Curvas de Guyton — Fístula AV",
+          "frente": "A abertura aguda de uma <b>fístula arteriovenosa (FAV)</b> reduz drasticamente a {{c1::resistência ao retorno venoso (RRV)}} (curva de RV mais íngreme, mantendo Pms inicial), gerando um novo equilíbrio com {{c2::↑↑ DC e ↑ PAD}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Na fase crônica de uma grande FAV, a ativação simpática e a retenção renal de volume elevam também a Pms e a contratilidade, podendo evoluir para insuficiência cardíaca de alto débito.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-15",
+          "tipo": "cloze",
+          "subtopico": "Curvas de Guyton — Exercício",
+          "frente": "No <b>exercício físico intenso</b>, o DC pode quadruplicar com PAD quase estável devido à soma de 3 fatores: {{c1::↓↓ RRV}} (vasodilatação muscular metabólica), {{c1::↑↑ Pms}} (venoconstrição + bomba muscular) e {{c2::coração hiperefetivo}} (estímulo simpático).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> A contração dos músculos esqueléticos e abdominais comprime os vasos venosos periféricos, podendo elevar a Pms de 7 para até ~30 mmHg durante o exercício vigoroso.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-16",
+          "tipo": "basico",
+          "subtopico": "Insuficiência cardíaca compensada",
+          "frente": "Nas curvas acopladas de Guyton, como o organismo alcança o estado de <b>insuficiência cardíaca (IC) compensada</b> após uma lesão miocárdica moderada?",
+          "verso": "A curva de DC cai (coração hipoefetivo), mas a <b>ativação simpática</b> (melhora parcial do coração + ↑ Pms) e a <b>retenção renal de sal/água</b> (↑↑ Pms) deslocam a curva de RV para a direita, restaurando o <b>DC próximo ao normal (~5 L/min)</b> à custa de uma <b>PAD cronicamente elevada</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Na IC compensada, o paciente mantém DC adequado em repouso, mas apresenta reserva cardíaca reduzida (intolerância ao exercício) e sinais de congestão venosa pela PAD elevada.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        },
+        {
+          "id": "G14-C20-17",
+          "tipo": "basico",
+          "subtopico": "IC compensada vs. descompensada",
+          "frente": "Qual é a diferença hemodinâmica crucial nas curvas de Guyton entre a <b>insuficiência cardíaca compensada</b> e a <b>descompensada</b>?",
+          "verso": "<b>Compensada:</b> o platô da curva de DC ainda alcança o nível necessário para perfusão renal adequada → retenção hídrica estabiliza-se com DC ~normal e PAD moderadamente ↑.<br><b>Descompensada:</b> o platô da curva de DC é baixo demais para permitir débito urinário suficiente → retenção hídrica contínua → <b>↑↑↑ Pms e PAD</b>, congestão/edema grave e <b>↓ DC refratário</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 20:</b> Na IC descompensada, a hiperdistensão cardíaca pode até empurrar o coração para o ramo descendente da curva de DC; diuréticos (↓ Pms) e inotrópicos (↑ curva de DC) quebram esse ciclo vicioso.",
+          "tags": ["fisiologia", "guyton", "P0", "cardiovascular", "guyton::cap20"]
+        }
+      ]
+    }
+  ]
+}

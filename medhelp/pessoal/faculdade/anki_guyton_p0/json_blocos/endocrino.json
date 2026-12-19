@@ -1,0 +1,484 @@
+{
+  "bloco": "endocrino",
+  "area": "Endócrino",
+  "deck": "Fisiologia::Endócrino",
+  "capitulos": [
+    {
+      "numero": 76,
+      "titulo": "Hormônios Hipofisários e seu Controle pelo Hipotálamo",
+      "cards": [
+        {
+          "id": "G14-C76-01",
+          "tipo": "cloze",
+          "subtopico": "Adeno-hipófise vs. Neuro-hipófise",
+          "frente": "A <b>adeno-hipófise</b> é regulada pelo hipotálamo por via vascular através do {{c1::sistema porta hipotálamo-hipofisário}}, enquanto a <b>neuro-hipófise</b> constitui uma extensão neural direta dos núcleos hipotalâmicos {{c2::supraóptico e paraventricular}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A adeno-hipófise (bolsa de Rathke, epitelial) sintetiza seus próprios hormônios sob comando de fatores liberadores/inibidores; a neuro-hipófise apenas armazena e secreta hormônios produzidos no hipotálamo.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-02",
+          "tipo": "cloze",
+          "subtopico": "Transporte Axonal Neuro-hipofisário",
+          "frente": "O ADH (predominantemente do núcleo <b>supraóptico</b>) e a ocitocina (predominantemente do núcleo <b>paraventricular</b>) são transportados pelos axônios até a neuro-hipófise ligados às proteínas carreadoras chamadas {{c1::neurofisinas}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A síntese ocorre nos corpos celulares dos neurônios magnocelulares hipotalâmicos; potenciais de ação despolarizam os terminais axônicos na neuro-hipófise, promovendo exocitose dependente de Ca²⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-03",
+          "tipo": "cloze",
+          "subtopico": "Células e Hormônios Adeno-hipofisários",
+          "frente": "Os 5 tipos celulares da adeno-hipófise produzem 6 hormônios: <b>somatotrofos</b> (GH), <b>corticotrofos</b> (ACTH), <b>tireotrofos</b> (TSH), <b>lactotrofos</b> (prolactina) e {{c1::gonadotrofos (LH e FSH)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Os somatotrofos são as células mais abundantes da adeno-hipófise (~30–40%), seguidos pelos corticotrofos (~20%); os demais correspondem a ~3–5% cada.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-04",
+          "tipo": "cloze",
+          "subtopico": "Hormônios Hipotalâmicos Reguladores",
+          "frente": "No controle vascular hipotalâmico da adeno-hipófise: <b>TRH</b> estimula TSH, <b>CRH</b> estimula ACTH, e o {{c1::GnRH}} (liberado de forma {{c2::pulsátil}}) estimula LH e FSH.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A pulsatilidade do GnRH é indispensável; a exposição contínua a análogos de GnRH dessensibiliza (downregulation) seus receptores hipofisários, suprimindo LH/FSH (uso em puberdade precoce e câncer de próstata).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-05",
+          "tipo": "basico",
+          "subtopico": "Alças de Feedback Negativo",
+          "frente": "Diferencie as alças de <b>feedback negativo longo, curto e ultracurto</b> no eixo hipotálamo-hipófise-órgão-alvo.",
+          "verso": "<ul><li><b>Longo:</b> hormônio da glândula periférica inibe hipófise e/ou hipotálamo.</li><li><b>Curto:</b> hormônio hipofisário inibe o hipotálamo.</li><li><b>Ultracurto:</b> hormônio hipotalâmico inibe a própria secreção hipotalâmica.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> O feedback negativo longo é o principal determinante da estabilidade hormonal sérica (ex.: cortisol inibindo ACTH e CRH; T₃/T₄ inibindo TSH e TRH).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-06",
+          "tipo": "basico",
+          "subtopico": "Feedback Clínico: Hipotireoidismo Primário vs. Secundário",
+          "frente": "Como diferenciar laboratorialmente o <b>hipotireoidismo primário</b> do <b>hipotireoidismo secundário (central)</b> pela lógica do feedback negativo?",
+          "verso": "<b>Primário (lesão tireoidiana):</b> ↓ T₄ livre → perda do feedback negativo → <b>↑ TSH</b>.<br><b>Secundário (lesão hipofisária):</b> <b>↓ TSH</b> (ou inapropriadamente normal) → ↓ T₄ livre.",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Na insuficiência tireoidiana primária, o TRH também se eleva, podendo estimular discretamente os lactotrofos e gerar hiperprolactinemia secundária.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-07",
+          "tipo": "cloze",
+          "subtopico": "Regulação Hipotalâmica do GH",
+          "frente": "A secreção de hormônio do crescimento (GH) pelos somatotrofos sofre controle hipotalâmico dual: é estimulada pelo {{c1::GHRH}} e inibida pela {{c2::somatostatina (GHIH)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> O IGF-1 hepático exerce feedback negativo tanto inibindo diretamente os somatotrofos quanto estimulando a liberação hipotalâmica de somatostatina; análogos de somatostatina (octreotida) tratam acromegalia.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-08",
+          "tipo": "basico",
+          "subtopico": "GH: Ações Diretas vs. Mediadas por IGF-1",
+          "frente": "Diferencie as <b>ações diretas</b> do GH das ações <b>indiretas mediadas pelo IGF-1 (somatomedina C)</b>.",
+          "verso": "<b>Ações diretas (anti-insulínicas/diabetogênicas):</b> ↑ lipólise, ↓ captação periférica de glicose e ↑ produção hepática de glicose.<br><b>Ações via IGF-1 hepático:</b> anabolismo proteico e crescimento linear/esquelético (condrogênese e osteogênese).",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> O GH poupa glicose e proteínas ao priorizar ácidos graxos como combustível; seu excesso crônico (acromegalia) causa resistência à insulina e hiperglicemia.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-09",
+          "tipo": "basico",
+          "subtopico": "Estímulos de Secreção do GH",
+          "frente": "Quais são os principais <b>estímulos fisiológicos</b> que elevam a secreção de GH?",
+          "verso": "<ul><li><b>Hipoglicemia</b> e <b>jejum/inanição</b> (especialmente depleção proteica)</li><li><b>Sono profundo</b> (estágios iniciais de ondas lentas)</li><li><b>Exercício físico</b> e estresse/trauma</li><li>Aminoácidos (arginina) e grelina</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A hiperglicemia e o excesso de ácidos graxos livres inibem o GH — base do teste de tolerância oral à glicose (TOTG) para diagnosticar acromegalia (ausência de supressão do GH).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-10",
+          "tipo": "cloze",
+          "subtopico": "Regulação Tônica da Prolactina",
+          "frente": "Diferentemente dos demais hormônios adeno-hipofisários, a prolactina está sob controle hipotalâmico predominantemente <b>inibitório tônico</b> exercido pela {{c1::dopamina (PIH)}} via receptores {{c2::D₂}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Agonistas dopaminérgicos D₂ (cabergolina, bromocriptina) constituem o tratamento de primeira linha dos prolactinomas por restaurar a inibição dos lactotrofos.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-11",
+          "tipo": "basico",
+          "subtopico": "Hiperprolactinemia e Eixo Gonadal",
+          "frente": "O que acontece com a <b>prolactina</b> e com o <b>eixo gonadal</b> na secção da haste hipofisária ou no uso de antipsicóticos bloqueadores D₂?",
+          "verso": "Perda da inibição dopaminérgica → <b>↑ prolactina</b> (galactorreia), que inibe a secreção pulsátil hipotalâmica de <b>GnRH</b> → ↓ LH/FSH → <b>hipogonadismo/amenorreia</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Na secção da haste hipofisária, todos os demais hormônios adeno-hipofisários diminuem, sendo a prolactina o único que aumenta (efeito haste).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-12",
+          "tipo": "cloze",
+          "subtopico": "Regulação da Secreção de ADH",
+          "frente": "O estímulo mais <b>sensível</b> para secreção de ADH é o {{c1::aumento da osmolaridade plasmática}} (via osmorreceptores hipotalâmicos), enquanto quedas >10% da volemia/PA via {{c2::barorreceptores}} geram o estímulo mais <b>potente</b>.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Variações de apenas 1–2% na osmolaridade já modulam o ADH; porém, em hipovolemia grave (queda de 15–25% do volume sanguíneo), o estímulo barorreceptor sobrepuja a hiposmolaridade e eleva o ADH em até 50×.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-13",
+          "tipo": "cloze",
+          "subtopico": "Receptores V1 vs. V2 do ADH",
+          "frente": "O ADH (vasopressina) promove vasoconstrição arteriolar via receptores {{c1::V₁}} (acoplados à proteína Gq/IP₃-Ca²⁺) e reabsorção renal de água livre via receptores {{c2::V₂}} (proteína Gs/AMPc) no ducto coletor.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A vasopressina exógena é usada como vasopressor no choque séptico refratário (ação V₁), enquanto a desmopressina (DDAVP) é seletiva para V₂ (tratamento do diabetes insipidus central).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-14",
+          "tipo": "basico",
+          "subtopico": "Mecanismo Renal do ADH (AQP2)",
+          "frente": "Qual a cascata intracelular pela qual o <b>ADH</b> aumenta a permeabilidade à água no ducto coletor?",
+          "verso": "Ligação ao receptor basolateral <b>V₂ (Gs)</b> → ↑ <b>AMPc</b> → ativação da <b>PKA</b> → fosforilação e inserção de vesículas com canais de <b>aquaporina-2 (AQP2)</b> na membrana apical → reabsorção osmótica de água.",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> A água sai da célula principal para o interstício medular hipertônico pelos canais constitutivos AQP3 e AQP4 na membrana basolateral.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-15",
+          "tipo": "basico",
+          "subtopico": "Diabetes Insipidus Central vs. Nefrogênico",
+          "frente": "Como diferenciar o <b>diabetes insipidus central</b> do <b>nefrogênico</b> quanto ao defeito fisiopatológico e à resposta à desmopressina (DDAVP)?",
+          "verso": "<b>Central:</b> deficiência de síntese/secreção de ADH → <b>responde</b> à desmopressina (↑ osmolaridade urinária).<br><b>Nefrogênico:</b> resistência renal ao ADH em V₂/AQP2 (ex.: lítio, hipercalcemia) → <b>não responde</b> à desmopressina.",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Ambos cursam com poliúria hipotônica (urina diluída), polidipsia e risco de hipernatremia se o acesso à água estiver comprometido.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-16",
+          "tipo": "basico",
+          "subtopico": "Fisiopatologia da SIADH",
+          "frente": "Quais alterações laboratoriais caracterizam a <b>SIADH</b> (síndrome da secreção inapropriada de ADH)?",
+          "verso": "Retenção de água livre levando a <b>hiponatremia dilucional</b> e <b>↓ osmolaridade plasmática</b>, acompanhadas de <b>urina inapropriadamente concentrada</b> (↑ osmolaridade urinária e Na⁺ urinário elevado) em paciente clinicamente euvolêmico.",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Causas clássicas incluem carcinoma pulmonar de pequenas células (produção ectópica de ADH), lesões do SNC e fármacos; a correção muito rápida do Na⁺ arrisca mielinólise pontina.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        },
+        {
+          "id": "G14-C76-17",
+          "tipo": "cloze",
+          "subtopico": "Ações Fisiológicas da Ocitocina",
+          "frente": "A <b>ocitocina</b> estimula a contração do {{c1::miométrio}} no trabalho de parto (feedback positivo por estiramento cervical) e a contração das {{c2::células mioepiteliais}} dos alvéolos mamários no reflexo de ejeção do leite.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 76:</b> Na lactação, a prolactina promove a <i>produção</i> do leite, enquanto a ocitocina (disparada pela sucção do mamilo) promove a <i>ejeção</i> do leite.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap76"]
+        }
+      ]
+    },
+    {
+      "numero": 79,
+      "titulo": "Insulina, Glucagon e Diabetes Mellitus",
+      "cards": [
+        {
+          "id": "G14-C79-01",
+          "tipo": "cloze",
+          "subtopico": "Síntese e Processamento da Insulina",
+          "frente": "Nas células β pancreáticas, a {{c1::pré-pró-insulina}} é processada em pró-insulina e posteriormente clivada nos grânulos secretores em {{c2::insulina e peptídeo C}} em proporção equimolar (1:1).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A insulina madura possui cadeias A e B unidas por pontes dissulfeto; como o peptídeo C escapa à extração hepática de primeira passagem, é marcador fiel da secreção pancreática endógena.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-02",
+          "tipo": "basico",
+          "subtopico": "Utilidade Clínica do Peptídeo C",
+          "frente": "Como o <b>peptídeo C</b> diferencia hipoglicemia por <b>insulina endógena</b> (ex.: insulinoma) daquela por <b>insulina exógena</b>?",
+          "verso": "<b>Produção endógena:</b> ↑ insulina + <b>↑ peptídeo C</b> (co-secretados em razão 1:1).<br><b>Administração exógena:</b> ↑ insulina + <b>↓ peptídeo C</b> (a insulina farmacêutica não contém peptídeo C e suprime a célula β).",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> O peptídeo C também avalia a reserva residual de células β no paciente diabético (tipicamente muito baixo ou indetectável no DM1 estabelecido).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-03",
+          "tipo": "cloze",
+          "subtopico": "Sensor de Glicose na Célula Beta",
+          "frente": "Na célula β pancreática, a glicose entra de forma independente de insulina via {{c1::GLUT2}}, é fosforilada pela enzima {{c2::glicocinase}} (etapa limitante/sensor de glicose) e metabolizada gerando ↑ ATP.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A glicocinase possui alto Km (baixa afinidade), garantindo que a taxa de fosforilação e produção de ATP varie proporcionalmente à glicemia fisiológica; mutações causam MODY2.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-04",
+          "tipo": "cloze",
+          "subtopico": "Exocitose de Insulina e Sulfonilureias",
+          "frente": "Na célula β, o aumento da razão ATP/ADP promove o {{c1::fechamento dos canais de K⁺ sensíveis ao ATP}}, causando despolarização, abertura de canais de {{c2::Ca²⁺ voltagem-dependentes}} e exocitose de insulina.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> As sulfonilureias (ex.: glibenclamida, gliclazida) fecham diretamente o canal K⁺-ATP independentemente da glicemia — por isso podem causar hipoglicemia grave.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-05",
+          "tipo": "cloze",
+          "subtopico": "Efeito Incretina",
+          "frente": "A ingestão <b>oral</b> de glicose promove maior secreção de insulina do que a mesma carga <b>intravenosa</b> (efeito incretina), mediada pelos hormônios intestinais {{c1::GLP-1}} e {{c2::GIP}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> O GLP-1 (células L) e o GIP (células K) potencializam a secreção de insulina de modo dependente de glicose; agonistas de GLP-1 e inibidores da DPP-4 exploram essa via no DM2 com baixo risco de hipoglicemia.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-06",
+          "tipo": "cloze",
+          "subtopico": "Receptor de Insulina",
+          "frente": "O receptor de insulina é um complexo heterotetramérico {{c1::α₂β₂}} dotado de atividade intrínseca de {{c2::tirosina quinase}} nas subunidades β transmembrana.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A ligação da insulina às subunidades α induz autofosforilação das subunidades β e fosforilação de substratos IRS, ativando cascatas metabólicas (PI3K/Akt → GLUT4) e mitogênicas (MAPK).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-07",
+          "tipo": "basico",
+          "subtopico": "GLUT4 vs. Tecidos Independentes de Insulina",
+          "frente": "Quais tecidos dependem de insulina (translocação de <b>GLUT4</b>) para captar glicose e quais captam glicose de modo <b>independente de insulina</b>?",
+          "verso": "<b>Dependentes (GLUT4):</b> músculo esquelético, músculo cardíaco e tecido adiposo.<br><b>Independentes:</b> encéfalo (GLUT1/GLUT3), hemácias, fígado (GLUT2) e células β (GLUT2).",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A contração muscular no exercício também transloca GLUT4 para a membrana de forma independente de insulina, melhorando o controle glicêmico mesmo em diabéticos.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-08",
+          "tipo": "cloze",
+          "subtopico": "Efeitos Anabólicos da Insulina (Glicose e Lipídios)",
+          "frente": "Como hormônio anabólico, a insulina estimula {{c1::glicogênese, glicólise e lipogênese}}, enquanto inibe a gliconeogênese hepática e a {{c2::lipase hormônio-sensível}} nos adipócitos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> Ao inibir a lipase hormônio-sensível, a insulina freia a liberação de ácidos graxos livres (lipólise) e previne a cetogênese; ativa ainda a lipase lipoproteica (LPL) endotelial para estocar triglicerídeos.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-09",
+          "tipo": "basico",
+          "subtopico": "Insulina sobre Proteínas e Potássio",
+          "frente": "Quais são os efeitos da <b>insulina</b> sobre o metabolismo <b>proteico</b> e sobre a concentração plasmática de <b>K⁺</b>?",
+          "verso": "<b>Proteínas:</b> ↑ transporte de aminoácidos, ↑ síntese proteica e ↓ proteólise.<br><b>Potássio:</b> estimula a <b>Na⁺/K⁺-ATPase</b> → promove influxo celular de K⁺ (<b>↓ K⁺ sérico</b>).",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A solução polarizante (insulina + glicose) é terapia de emergência na hipercalemia grave; inversamente, ao tratar cetoacidose diabética com insulina, deve-se monitorar e repor K⁺ para evitar hipocalemia fatal.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-10",
+          "tipo": "cloze",
+          "subtopico": "Glucagon: Origem, Receptor e Ações Hepáticas",
+          "frente": "O <b>glucagon</b>, secretado pelas células {{c1::α}} pancreáticas, atua via receptores acoplados à proteína {{c2::Gs (↑ AMPc)}} nos hepatócitos, promovendo glicogenólise, gliconeogênese e cetogênese.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> O principal órgão-alvo fisiológico do glucagon é o fígado (que expressa glicose-6-fosfatase para exportar glicose ao sangue); o músculo esquelético não possui receptores relevantes de glucagon.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-11",
+          "tipo": "basico",
+          "subtopico": "Estímulos de Secreção do Glucagon",
+          "frente": "Quais são os principais <b>estímulos fisiológicos</b> que aumentam a secreção de glucagon?",
+          "verso": "<ul><li><b>Hipoglicemia</b> (principal estímulo)</li><li><b>↑ Aminoácidos plasmáticos</b> (ex.: arginina, alanina)</li><li><b>Exercício físico exaustivo</b></li><li>Estimulação simpática (adrenalina/noradrenalina)</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> Após refeição rica em proteínas e pobre em carboidratos, os aminoácidos estimulam tanto insulina quanto glucagon — o glucagon evita hipoglicemia ao estimular a gliconeogênese hepática.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-12",
+          "tipo": "cloze",
+          "subtopico": "Somatostatina Pancreática",
+          "frente": "Secretada pelas células {{c1::δ}} das ilhotas pancreáticas, a <b>somatostatina</b> exerce inibição parácrina sobre {{c2::insulina e glucagon}}, além de reduzir a motilidade e as secreções gastrointestinais.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> Ao desacelerar a absorção intestinal e modular os hormônios das ilhotas, a somatostatina estende o período durante o qual os nutrientes são assimilados no sangue sem picos abruptos.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-13",
+          "tipo": "basico",
+          "subtopico": "Balanço Insulina/Glucagon (Alimentado vs. Jejum)",
+          "frente": "Como a <b>razão insulina/glucagon</b> redireciona o metabolismo hepático no estado alimentado em comparação ao jejum?",
+          "verso": "<b>Alimentado (↑ insulina/glucagon):</b> armazenamento anabólico (↑ glicogênese, glicólise e lipogênese; ↓ gliconeogênese).<br><b>Jejum (↓ insulina/glucagon):</b> mobilização catabólica (↑ glicogenólise, gliconeogênese, lipólise e cetogênese).",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> Essa alternância preserva a glicemia dentro de faixa estreita (~70–100 mg/dL em jejum) para suprir o sistema nervoso central, dependente de glicose (e corpos cetônicos no jejum prolongado).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-14",
+          "tipo": "basico",
+          "subtopico": "Fisiopatologia DM1 vs. DM2",
+          "frente": "Qual a diferença fisiopatológica fundamental entre o <b>Diabetes Mellitus tipo 1</b> e o <b>tipo 2</b>?",
+          "verso": "<b>DM1:</b> destruição (geralmente autoimune) das células β → <b>deficiência absoluta de insulina</b> (alta propensão à cetoacidose).<br><b>DM2:</b> <b>resistência periférica à insulina</b> associada à falência progressiva/deficiência relativa da célula β.",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> No DM2 inicial há hiperinsulinemia compensatória; a insulina residual geralmente basta para bloquear a cetogênese maciça, predominando o risco de estado hiperosmolar hiperglicêmico.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-15",
+          "tipo": "basico",
+          "subtopico": "Diurese Osmótica e Desidratação no DM",
+          "frente": "Por qual mecanismo a hiperglicemia acentuada no diabetes descompensado causa <b>poliúria, desidratação e perda de eletrólitos</b>?",
+          "verso": "Quando a glicemia ultrapassa o limiar renal (~180 mg/dL), satura-se o transporte máximo (T<sub>m</sub>) tubular de glicose → <b>glicosúria</b> → arrasto osmótico de água, Na⁺ e K⁺ (<b>diurese osmótica</b>) → desidratação intra e extracelular.",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A hiperosmolaridade extracelular desloca água do intracelular para o extracelular, gerando sede intensa (polidipsia) e hiponatremia dilucional transitória (pseudo-hiponatremia osmótica).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-16",
+          "tipo": "cloze",
+          "subtopico": "Gatilho Bioquímico da Cetogênese (CPT-1)",
+          "frente": "Na deficiência absoluta de insulina com ↑ glucagon, a queda de {{c1::malonil-CoA}} no hepatócito desinibe a {{c2::carnitina palmitoiltransferase-1 (CPT-1)}}, acelerando o transporte mitocondrial de ácidos graxos e a β-oxidação.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> Paralelamente, a lipólise maciça (desinibição da lipase hormônio-sensível) inunda o fígado com ácidos graxos livres, sobrecarregando o ciclo de Krebs e desviando acetil-CoA para cetogênese.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        },
+        {
+          "id": "G14-C79-17",
+          "tipo": "cloze",
+          "subtopico": "Cetoacidose Diabética (Corpos Cetônicos e Acidose)",
+          "frente": "O excesso hepático de acetil-CoA gera os corpos cetônicos {{c1::ácido acetoacético, ácido β-hidroxibutírico e acetona}}, precipitando {{c2::acidose metabólica com ânion gap elevado}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 79:</b> A acidose estimula quimiorreceptores desencadeando hiperventilação compensatória profunda (respiração de Kussmaul), enquanto a eliminação pulmonar de acetona produz o clássico hálito cetônico.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap79"]
+        }
+      ]
+    },
+    {
+      "numero": 80,
+      "titulo": "PTH, Calcitonina, Metabolismo de Ca²⁺ e Fosfato, Vitamina D e Ossos",
+      "cards": [
+        {
+          "id": "G14-C80-01",
+          "tipo": "cloze",
+          "subtopico": "Distribuição do Cálcio Plasmático",
+          "frente": "Da calcemia total normal (~9,4 mg/dL), aproximadamente {{c1::50%}} circula na forma <b>ionizada (Ca²⁺)</b> fisiologicamente ativa, {{c2::41%}} ligado a proteínas (albumina) e ~9% complexado a ânions (citrato/fosfato).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Na hipoalbuminemia, a calcemia total cai sem reduzir necessariamente o Ca²⁺ ionizado (que é a fração regulada pelo PTH e responsável pelos efeitos neuromusculares).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-02",
+          "tipo": "basico",
+          "subtopico": "Efeito do pH sobre o Ca²⁺ Ionizado",
+          "frente": "Como a <b>alcalose</b> altera o Ca²⁺ ionizado plasmático e qual sua consequência clínica neuromuscular?",
+          "verso": "↓ H⁺ competindo pelos sítios negativos da albumina → ↑ ligação de Ca²⁺ à albumina → <b>↓ Ca²⁺ ionizado</b> (com cálcio total inalterado) → ↑ permeabilidade ao Na⁺ neuronal → <b>hiperexcitabilidade/tetania</b> (sinais de Chvostek e Trousseau).",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Exemplo clássico: hiperventilação aguda (alcalose respiratória) causando parestesias periorais e espasmo carpopedal. A acidose faz o inverso (desloca Ca²⁺ da albumina → ↑ Ca²⁺ ionizado).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-03",
+          "tipo": "cloze",
+          "subtopico": "Regulação do PTH pelo CaSR",
+          "frente": "As {{c1::células principais}} da paratireoide monitoram o Ca²⁺ ionizado por meio do {{c2::receptor sensor de cálcio (CaSR)}}: a hipocalcemia reduz a ativação do CaSR e estimula prontamente a secreção de PTH.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> O cinacalcete (calcimimético) ativa alostericamente o CaSR, simulando hipercalcemia para suprimir a secreção de PTH no hiperparatireoidismo secundário.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-04",
+          "tipo": "basico",
+          "subtopico": "Papel Permissivo do Mg²⁺ no PTH",
+          "frente": "Qual é o efeito da <b>hipomagnesemia grave</b> sobre a secreção de PTH e a calcemia?",
+          "verso": "Como o Mg²⁺ exerce papel permissivo na liberação e ação do PTH, a hipomagnesemia grave <b>bloqueia a secreção de PTH</b> e gera resistência periférica ao hormônio → <b>hipocalcemia refratária</b> até correção do Mg²⁺.",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Quadro clássico em alcoolismo crônico, diarreia severa ou uso prolongado de inibidores da bomba de prótons; repor apenas cálcio sem magnésio falha em normalizar a calcemia.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-05",
+          "tipo": "cloze",
+          "subtopico": "Ação Rápida do PTH no Osso",
+          "frente": "Na <b>fase rápida</b> (em minutos), o PTH eleva a calcemia por {{c1::osteólise osteocítica}}, ativando bombas de Ca²⁺ na membrana de {{c2::osteócitos e osteoblastos}} que bombeiam cálcio do fluido ósseo sem reabsorver matriz.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> O sistema de membrana osteocítica forma uma barreira contínua entre o fluido ósseo rico em sais lábeis de fosfato de cálcio e o líquido extracelular, permitindo ajuste rápido da calcemia.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-06",
+          "tipo": "basico",
+          "subtopico": "Ação Lenta do PTH no Osso (RANKL/OPG)",
+          "frente": "Como o <b>PTH</b> ativa os <b>osteoclastos</b> na fase lenta (dias) da reabsorção óssea, se osteoclastos não expressam receptores para PTH?",
+          "verso": "O PTH atua nos <b>osteoblastos</b>, aumentando a expressão de <b>RANKL</b> e reduzindo a <b>osteoprotegerina (OPG)</b>; o RANKL liga-se ao receptor RANK nos precursores osteoclásticos, promovendo sua diferenciação e ativação indireta.",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> O denosumabe é um anticorpo monoclonal anti-RANKL que mimetiza a OPG, bloqueando a ativação osteoclástica no tratamento da osteoporose.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-07",
+          "tipo": "cloze",
+          "subtopico": "Ações Renais do PTH",
+          "frente": "Nos rins, o PTH {{c1::aumenta a reabsorção de Ca²⁺}} no túbulo contorcido distal e ramo ascendente espesso da alça de Henle, e {{c2::inibe a reabsorção de fosfato}} no túbulo proximal (fosfatúria).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Além disso, o PTH ativa a 1α-hidroxilase no túbulo proximal renal, elevando a síntese de calcitriol para ampliar indiretamente a absorção intestinal de Ca²⁺.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-08",
+          "tipo": "basico",
+          "subtopico": "Significado Fisiológico da Fosfatúria pelo PTH",
+          "frente": "Por que o efeito <b>fosfatúrico</b> do PTH no túbulo proximal é fisiologicamente indispensável durante a reabsorção óssea?",
+          "verso": "A reabsorção óssea libera tanto Ca²⁺ quanto PO₄³⁻; ao excretar o fosfato excedente na urina, o PTH impede a elevação do produto Ca²⁺ × PO₄³⁻, evitando <b>precipitação tecidual ectópica</b> e quelação do Ca²⁺ ionizado.",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Na doença renal crônica, a perda da excreção de fosfato rompe essa proteção, favorecendo calcificação vascular e queda adicional do Ca²⁺ ionizado.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-09",
+          "tipo": "cloze",
+          "subtopico": "Síntese Cutânea e Hepática da Vitamina D",
+          "frente": "Na pele, a radiação UVB converte o {{c1::7-desidrocolesterol}} em colecalciferol (vitamina D₃), que sofre 25-hidroxilação no fígado formando o {{c2::25-hidroxicolecalciferol (calcidiol)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> A 25-hidroxilação hepática é pouco regulada (com leve retroalimentação negativa); por ter meia-vida longa (~semanas), a 25(OH)D sérica é o melhor exame para avaliar estoques corporais de vitamina D.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-10",
+          "tipo": "cloze",
+          "subtopico": "Ativação Renal da Vitamina D",
+          "frente": "No túbulo proximal renal, a enzima {{c1::1α-hidroxilase}} (estimulada por <b>PTH</b> e <b>hipofosfatemia</b>) converte 25-hidroxicolecalciferol na forma ativa {{c2::1,25-di-hidroxicolecalciferol (calcitriol)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> A 1α-hidroxilação é a etapa rigidamente regulada da síntese de vitamina D; hipercalcemia, hiperfosfatemia, FGF-23 e o próprio calcitriol inibem essa enzima.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-11",
+          "tipo": "cloze",
+          "subtopico": "Ação Intestinal do Calcitriol",
+          "frente": "No epitélio intestinal, o calcitriol atua via receptor nuclear induzindo a expressão de {{c1::calbindina}} (proteína ligadora de cálcio), aumentando a absorção de {{c2::Ca²⁺ e PO₄³⁻}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> O calcitriol também estimula canais apicais de cálcio (TRPV6) e a Ca²⁺-ATPase basolateral no enterócito, funcionando como o principal regulador da absorção intestinal de cálcio.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-12",
+          "tipo": "cloze",
+          "subtopico": "Calcitonina",
+          "frente": "A <b>calcitonina</b> é secretada pelas {{c1::células C (parafoliculares)}} da tireoide em resposta à hipercalcemia e reduz a calcemia por {{c2::inibir a atividade dos osteoclastos}}, tendo papel fisiológico fraco em adultos humanos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> O baixo impacto crônico em adultos explica por que a tireoidectomia total (com preservação das paratireoides) não provoca hipercalcemia; a calcitonina é marcador tumoral do carcinoma medular de tireoide.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-13",
+          "tipo": "basico",
+          "subtopico": "Hiperparatireoidismo Primário",
+          "frente": "Qual o padrão laboratorial clássico do <b>hiperparatireoidismo primário</b> (ex.: adenoma de paratireoide)?",
+          "verso": "<ul><li><b>PTH:</b> ↑</li><li><b>Ca²⁺ sérico:</b> ↑ (hipercalcemia)</li><li><b>PO₄³⁻ sérico:</b> ↓ (hipofosfatemia por fosfatúria)</li><li><b>Calcitriol:</b> ↑</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Apesar de o PTH aumentar a reabsorção tubular de Ca²⁺, a hipercalcemia eleva a carga filtrada além da capacidade tubular, causando hipercalciúria e nefrolitíase (cálculos renais).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-14",
+          "tipo": "basico",
+          "subtopico": "Hiperparatireoidismo Secundário na DRC",
+          "frente": "Qual a cascata fisiopatológica e o padrão laboratorial do <b>hiperparatireoidismo secundário</b> na doença renal crônica (DRC)?",
+          "verso": "Perda de parênquima renal → <b>↓ calcitriol</b> (↓ 1α-hidroxilase → ↓ absorção intestinal de Ca²⁺) + <b>↑ PO₄³⁻</b> (retenção renal) → <b>↓ Ca²⁺</b> → estímulo crônico e hiperplasia paratireoidiana → <b>↑↑ PTH</b>.",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Esse excesso crônico de PTH leva à osteodistrofia renal (osteíte fibrosa cística); o tratamento envolve quelantes de fosfato e reposição direta de calcitriol (ativo).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-15",
+          "tipo": "basico",
+          "subtopico": "Hipoparatireoidismo",
+          "frente": "Qual o perfil laboratorial clássico do <b>hipoparatireoidismo</b> e sua principal complicação aguda?",
+          "verso": "<b>Laboratório:</b> ↓ PTH, <b>↓ Ca²⁺ sérico</b>, <b>↑ PO₄³⁻ sérico</b> (perda do efeito fosfatúrico) e ↓ calcitriol.<br><b>Clínica aguda:</b> tetania neuromuscular (espasmos carpopedais e laringoespasmo potencialmente fatal).",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> A causa mais comum é lesão ou remoção inadvertida das paratireoides durante tireoidectomia; no ECG, a hipocalcemia prolonga o intervalo QT.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-16",
+          "tipo": "cloze",
+          "subtopico": "Raquitismo vs. Osteomalacia",
+          "frente": "A deficiência de vitamina D (ou falência de sua ativação) prejudica a mineralização da matriz osteoide, manifestando-se como {{c1::raquitismo}} em crianças (epífises abertas) e {{c2::osteomalacia}} em adultos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Diferentemente da osteoporose (redução proporcional de matriz orgânica e mineral, com cálcio/PTH normais), no raquitismo/osteomalacia a matriz orgânica está preservada mas hipomineralizada (↓ Ca²⁺, ↓ PO₄³⁻, ↑ PTH compensatório).",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        },
+        {
+          "id": "G14-C80-17",
+          "tipo": "basico",
+          "subtopico": "PTH vs. Calcitriol sobre o Fosfato",
+          "frente": "Compare o efeito líquido do <b>PTH</b> versus o do <b>calcitriol</b> sobre a concentração plasmática de <b>fosfato (PO₄³⁻)</b>.",
+          "verso": "<b>PTH:</b> <b>↓ PO₄³⁻ plasmático</b> (seu potente efeito fosfatúrico no túbulo proximal supera a liberação óssea de fosfato).<br><b>Calcitriol:</b> <b>↑ PO₄³⁻ plasmático</b> (aumenta a absorção intestinal e a reabsorção renal de fosfato).",
+          "extra": "<b>Guyton 14ª ed., Cap. 80:</b> Ambos elevam o Ca²⁺ plasmático, mas têm efeitos opostos sobre a fosfatemia — distinção-chave na interpretação diagnóstica de distúrbios osteometabólicos.",
+          "tags": ["fisiologia", "guyton", "P0", "endocrino", "guyton::cap80"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+--- [Pág. 363] ---
+O coração, mostrado na Figura 9.1, na verdade é composto por duas bombas
+separadas: o coração direito, que bombeia sangue através dos pulmões, e o
+coração esquerdo, que bombeia sangue através da circulação sistêmica,
+fornecendo fluxo sanguíneo para outros órgãos e tecidos do corpo. Cada um
+deles é uma bomba pulsátil de duas câmaras, composta por um átrio e um
+ventrículo. Cada átrio é uma bomba fraca que serve de câmara de entrada
+para o ventrículo, ajudando a mover o sangue para ele. Os ventrículos
+fornecem, então, a principal força de bombeamento que impulsiona o sangue
+(1) através da circulação pulmonar pelo ventrículo direito ou (2) através da
+circulação sistêmica pelo ventrículo esquerdo. O coração é cercado por um
+envoltório fechado, formado por duas camadas e chamado de pericárdio, que
+protege o coração e o mantém no lugar.
+
+--- [Pág. 364] ---
+Figura 9.1 Estrutura do coração e percurso do fluxo sanguíneo através das
+câmaras e valvas cardíacas. O coração consiste em várias camadas, incluindo
+endocárdio interno, miocárdio e camadas mais externas do epicárdio e do
+pericárdio.
+Mecanismos especiais no coração provocam uma sucessão contínua de
+contrações chamada ritmo cardíaco, transmitindo potenciais de ação por
+
+--- [Pág. 365] ---
+todo o músculo cardíaco para produzir o batimento rítmico do coração. Esse
+sistema de controle rítmico é discutido no Capítulo 10. Neste capítulo,
+explicamos como o coração funciona enquanto bomba, começando com as
+características especiais do músculo cardíaco (ver Vídeo 9.1).
+FISIOLOGIA DO MÚSCULO CARDÍACO
+O coração é composto de três tipos principais de músculo cardíaco –
+músculo atrial, músculo ventricular e fibras musculares excitatórias e
+condutoras especializadas. Os tipos de músculo atrial e ventricular
+contraem-se da mesma maneira que o músculo esquelético, exceto que a
+duração da contração é muito mais longa. As fibras excitatórias e condutoras
+especializadas do coração, entretanto, contraem-se fracamente porque
+contêm poucas fibrilas contráteis; em vez disso, geram descarga elétrica
+rítmica automática na forma de potenciais de ação e conduzem esses
+potenciais de ação ao longo do coração, formando um sistema
+excitocondutor que gera e conduz o batimento rítmico do coração.
+ANATOMIA DO MÚSCULO CARDÍACO
+A Figura 9.2 mostra a histologia do músculo cardíaco, demonstrando suas
+fibras dispostas em forma de treliça, dividindo-se, recombinando e depois se
+espalhando novamente. Observe que o músculo cardíaco é estriado da
+mesma maneira que o músculo esquelético. Além disso, o músculo cardíaco
+tem miofibrilas típicas que contêm filamentos de actina e miosina quase
+idênticos aos encontrados no músculo esquelético; esses filamentos ficam
+lado a lado e deslizam durante a contração da mesma maneira que ocorre no
+músculo esquelético (ver Capítulo 6). Em outros aspectos, entretanto, o
+músculo cardíaco é bem diferente do músculo esquelético, como veremos.
+
+--- [Pág. 366] ---
+Figura 9.2 Natureza de interconexão sincicial das fibras musculares cardíacas.
+A torção do ventrículo esquerdo ajuda na sua ejeção e no seu
+relaxamento. O ventrículo esquerdo é organizado em complexas camadas
+de fibras musculares que correm em diferentes direções e permitem que o
+coração se contraia em um movimento de torção durante a sístole. A camada
+subepicárdica (externa) gira na direção esquerda, e a camada subendocárdica
+(interna) gira na direção oposta (direita), causando rotação no sentido
+horário do ápice do coração e rotação anti-horária da base do ventrículo
+esquerdo (ver Figura 9.3). Isso causa um movimento de torção do ventrículo
+esquerdo, puxando a base para baixo em direção ao ápice durante a sístole
+(contração). No final da sístole, o ventrículo esquerdo fica parecido com
+uma mola comprimida que, em seguida, retoma sua forma e se destorce
+durante a diástole (relaxamento) para permitir que o sangue entre
+rapidamente nas câmaras de bombeamento.
+
+--- [Pág. 367] ---
+Figura 9.3 A. As fibras subendocárdicas internas do ventrículo esquerdo (em
+rosa) seguem obliquamente em relação às fibras subepicárdicas externas (em
+vermelho). B. As fibras musculares subepicárdicas são enroladas como uma
+hélice girada para a esquerda, e as fibras subendocárdicas, como uma hélice
+rodada para a direita.
+O músculo cardíaco é um sincício. As áreas escuras que cruzam as
+fibras do músculo cardíaco na Figura 9.2 são chamadas discos intercalares;
+na verdade, são membranas celulares que separam as células individuais do
+músculo cardíaco umas das outras. Ou seja, as fibras do músculo cardíaco
+são compostas de muitas células individuais conectadas em série e em
+paralelo umas com as outras.
+Em cada disco intercalado, as membranas celulares se fundem para
+formar junções de comunicação permeáveis (gap junctions, ou junções
+comunicantes) que permitem a difusão rápida de íons. Portanto, do ponto de
+vista funcional, os íons se movem com facilidade no líquido intracelular ao
+longo dos eixos longitudinais das fibras do músculo cardíaco, de modo que
+os potenciais de ação viajam facilmente de uma célula do músculo cardíaco
+para a próxima, passando pelos discos intercalados. Assim, o músculo
+cardíaco é um sincício formado por muitas células musculares cardíacas, no
+
+--- [Pág. 368] ---
+qual as células cardíacas estão tão interconectadas que, quando uma célula
+fica excitada, o potencial de ação se espalha rapidamente para todas elas.
+O coração, na verdade, é composto por dois sincícios; o sincício atrial,
+que constitui as paredes dos dois átrios; e o sincício ventricular, que
+constitui as paredes dos dois ventrículos. Os átrios são separados dos
+ventrículos por tecido fibroso que circunda as aberturas valvares
+atrioventriculares (AV) entre os átrios e os ventrículos. Normalmente, os
+potenciais não são conduzidos do sincício atrial para o sincício ventricular
+diretamente por meio desse tecido fibroso. Em vez disso, eles são
+conduzidos apenas por meio de um sistema condutor especializado chamado
+feixe AV, um feixe de fibras condutivas com vários milímetros de diâmetro
+que será discutido no Capítulo 10.
+Essa divisão do músculo cardíaco em dois sincícios funcionais permite
+que os átrios se contraiam um pouco antes da contração ventricular, o que é
+importante para a eficácia do bombeamento cardíaco.
+POTENCIAIS DE AÇÃO NO MÚSCULO CARDÍACO
+O potencial de ação registrado em uma fibra muscular ventricular, mostrado
+na Figura 9.4, tem média de cerca de 105 milivolts, o que significa que o
+potencial intracelular aumenta de um valor muito negativo entre os
+batimentos, cerca de –85 milivolts, para um valor ligeiramente positivo,
+cerca de +20 milivolts, a cada batida. Após o pico inicial, a membrana
+permanece despolarizada por cerca de 0,2 segundo, exibindo um platô,
+seguido por uma repolarização abrupta. A presença desse platô no potencial
+de ação faz com que a contração ventricular dure até 15 vezes mais no
+músculo cardíaco do que no músculo esquelético, por isso o coração não
+entra em tetania.
+O que causa o potencial de ação longo e o platô no músculo
+cardíaco? Pelo menos duas diferenças principais entre as
+propriedades da membrana do músculo cardíaco e do músculo
+
+--- [Pág. 369] ---
+esquelético 
+são 
+responsáveis 
+pelo 
+potencial 
+de 
+ação
+prolongado e pelo platô no músculo cardíaco. Em primeiro lugar, o
+potencial de ação do músculo esquelético é causado quase inteiramente pela
+abertura repentina de um grande número de canais rápidos de sódio que
+permitem que uma enorme quantidade de íons sódio entre na fibra do
+músculo esquelético a partir do líquido extracelular. Esses canais são
+chamados canais rápidos porque permanecem abertos por apenas alguns
+milésimos de segundo e, em seguida, se fecham abruptamente. No final
+desse fechamento, ocorre a repolarização e o potencial de ação termina em
+cerca de outro milésimo de segundo.
+Figura 9.4 Potenciais de ação rítmica (em milivolts) de uma fibra de Purkinje e de
+uma fibra muscular ventricular, registrados por microeletrodos.
+No músculo cardíaco, o potencial de ação é causado pela abertura de
+dois tipos de canais: (1) os mesmos canais rápidos de sódio ativados por
+
+--- [Pág. 370] ---
+voltagem que existem no músculo esquelético; e (2) outra população
+completamente diferente de canais de cálcio do tipo L (canais lentos de
+cálcio), que também são chamados de canais de cálcio-sódio. Essa segunda
+população de canais difere dos canais rápidos de sódio porque se abrem mais
+lentamente e, o que é mais importante, permanecem abertos por vários
+décimos de segundo. Durante esse tempo, grande quantidade de íons cálcio e
+sódio flui por esses canais para o interior da fibra muscular cardíaca, e essa
+atividade mantém um período prolongado de despolarização, causando um
+platô no potencial de ação. Além disso, os íons cálcio extracelulares que
+entram durante a fase de platô ativam o processo contrátil do músculo,
+enquanto os íons cálcio que causam a contração do músculo esquelético são
+derivados do retículo sarcoplasmático intracelular.
+A segunda principal diferença funcional entre o músculo cardíaco e o
+músculo esquelético, que ajuda a explicar tanto o potencial de ação
+prolongado quanto seu platô, é que, imediatamente após o início do
+potencial de ação, a permeabilidade da membrana do músculo cardíaco para
+íons potássio diminui cerca de cinco vezes, um efeito que não ocorre no
+músculo esquelético. Essa redução na permeabilidade ao potássio pode, de
+alguma maneira, resultar do influxo excessivo de cálcio através dos canais
+de cálcio que acabamos de observar. Independentemente da causa, a redução
+da permeabilidade ao potássio diminui muito o efluxo de íons potássio
+carregados positivamente durante o platô do potencial de ação e, assim, evita
+o retorno precoce da voltagem da membrana ao seu nível de repouso.
+Quando os canais lentos de cálcio-sódio se fecham ao final de 0,2 a 0,3
+segundo e o influxo de íons cálcio e sódio cessa, a permeabilidade da
+membrana para os íons potássio também aumenta rapidamente. Essa rápida
+perda de potássio da fibra retorna imediatamente o potencial de membrana
+ao seu nível de repouso, encerrando, assim, o potencial de ação.
+Fases do potencial de ação do músculo cardíaco. A Figura 9.5
+resume as fases do potencial de ação no músculo cardíaco e os fluxos de íons
+que ocorrem durante cada fase.
+
+--- [Pág. 371] ---
+Fase 0 (despolarização): abertura dos canais rápidos de sódio.
+Quando a célula cardíaca é estimulada e despolarizada, o potencial de
+membrana torna-se mais positivo. Os canais de sódio dependentes de
+voltagem (canais rápidos de sódio) se abrem e permitem que o sódio flua
+rapidamente para o interior da célula e a despolarize. O potencial de
+membrana atinge cerca de +20 milivolts antes do fechamento dos canais de
+sódio.
+Fase 1 (repolarização inicial): fechamento rápido dos canais de
+sódio. Os canais de sódio se fecham, a célula começa a se repolarizar e os
+íons potássio deixam a célula através dos canais abertos de potássio.
+
+--- [Pág. 372] ---
+Figura 9.5 Fases do potencial de ação da célula do músculo ventricular cardíaco
+e correntes iônicas associadas para sódio (iNa+), cálcio (iCa2+) e potássio (iK+).
+Fase 2 (platô): abertura dos canais de cálcio e fechamento dos
+canais rápidos de potássio. Ocorre uma breve repolarização inicial e o
+potencial de ação se estabiliza como resultado do aumento da
+permeabilidade do íon cálcio e diminuição da permeabilidade do íon
+potássio. Os canais de cálcio dependentes de voltagem se abrem lentamente
+
+--- [Pág. 373] ---
+durante as fases 0 e 1, e o cálcio entra na célula. Os canais de potássio então
+se fecham, e a combinação de diminuição do efluxo de íons potássio e
+aumento do influxo de íons cálcio faz com que o potencial de ação se
+estabilize, formando o platô.
+Fase 3 (repolarização rápida): fechamento dos canais de cálcio e
+abertura dos canais lentos de potássio. O fechamento dos canais de íon
+cálcio e o aumento da permeabilidade do íon potássio, que permite que os
+íons potássio saiam da célula rapidamente, encerra o platô e retorna o
+potencial da membrana celular ao seu nível de repouso.
+Fase 4 (potencial de membrana em repouso): a média é de cerca de
+−80 a −90 milivolts.
+Velocidade de condução do sinal no músculo cardíaco. A
+velocidade de condução do sinal do potencial de ação excitatório ao longo
+das fibras musculares atriais e ventriculares é de cerca de 0,3 a 0,5 m/s, ou
+cerca de 1/250 da velocidade nas fibras nervosas muito grandes e cerca de
+1/10 da velocidade nas fibras musculares esqueléticas. A velocidade de
+condução no sistema condutivo especializado do coração − nas fibras de
+Purkinje − é tão alta quanto 4 m/s na maioria das partes do sistema,
+permitindo a condução rápida do sinal excitatório para as diferentes partes
+do coração, conforme explicado no Capítulo 10.
+Período refratário do músculo cardíaco. O músculo cardíaco, como
+todo tecido excitável, é refratário à reestimulação durante o potencial de
+ação. Portanto, o período refratário do coração é o intervalo de tempo
+durante o qual um impulso cardíaco normal não pode reexcitar uma área já
+excitada do músculo cardíaco, conforme mostrado na Figura 9.6. O período
+refratário normal do ventrículo (período refratário absoluto) é de 0,25 a 0,30
+segundo, que é aproximadamente a duração do potencial de ação de platô
+prolongado. Há um período refratário relativo adicional de cerca de 0,05
+segundo durante o qual o músculo é mais difícil de excitar do que o normal,
+mas pode ser excitado por um sinal excitatório muito forte, como
+demonstrado pela contração prematura precoce no segundo exemplo da
+
+--- [Pág. 374] ---
+Figura 9.6. O período refratário do músculo atrial é muito mais curto do que
+o dos ventrículos (cerca de 0,15 segundo para os átrios em comparação com
+0,25 a 0,30 segundo para os ventrículos).
+Figura 9.6 Força de contração do músculo cardíaco ventricular, mostrando
+também a duração do período refratário absoluto e o período refratário relativo,
+além do efeito da contração prematura. Observe que as contrações prematuras
+não causam a soma das ondas, como ocorre no músculo esquelético.
+ACOPLAMENTO EXCITAÇÃO-CONTRAÇÃO:
+FUNÇÃO DOS ÍONS CÁLCIO E DOS TÚBULOS
+TRANSVERSOS
+O termo acoplamento excitação-contração refere-se ao mecanismo pelo qual
+o potencial de ação faz com que as miofibrilas do músculo se contraiam.
+Esse mecanismo foi discutido para o músculo esquelético no Capítulo 7.
+Novamente, existem diferenças nesse mecanismo no músculo cardíaco que
+têm efeitos importantes sobre as características da contração muscular
+cardíaca.
+
+--- [Pág. 375] ---
+Como acontece com o músculo esquelético, quando um potencial de
+ação passa pela membrana do músculo cardíaco, o potencial de ação se
+espalha para o interior da fibra muscular cardíaca ao longo das membranas
+dos túbulos transversais (T). Os potenciais de ação do túbulo T atuam,
+então, sobre as membranas dos túbulos sarcoplasmáticos longitudinais para
+causar a liberação de íons cálcio no sarcoplasma muscular a partir do
+retículo sarcoplasmático. Em alguns milésimos de segundo, esses íons cálcio
+se difundem nas miofibrilas e catalisam as reações químicas que promovem
+o deslizamento dos filamentos de actina e miosina uns sobre os outros, o que
+produz a contração muscular.
+Até agora, esse mecanismo de acoplamento excitação-contração é o
+mesmo do músculo esquelético, mas há um segundo efeito que é bastante
+diferente. Além dos íons cálcio que são liberados no sarcoplasma pelas
+cisternas do retículo sarcoplasmático, há também íons cálcio que se
+difundem para o sarcoplasma a partir dos túbulos T no momento do
+potencial de ação, o que abre canais de cálcio voltagem-dependentes na
+membrana dos túbulos T (ver Figura 9.7). O cálcio que entra na célula ativa
+os canais de liberação de cálcio, também chamados canais receptores de
+rianodina, na membrana do retículo sarcoplasmático, desencadeando a
+liberação de cálcio no sarcoplasma. Os íons cálcio no sarcoplasma, então,
+interagem com a troponina para iniciar a formação das pontes cruzadas e a
+contração pelo mesmo mecanismo básico descrito para o músculo
+esquelético no Capítulo 6.
+Sem o cálcio dos túbulos T, a força da contração do músculo cardíaco
+seria reduzida consideravelmente porque o retículo sarcoplasmático do
+músculo cardíaco é menos desenvolvido do que o do músculo esquelético e
+não armazena cálcio suficiente para fornecer a contração completa. Os
+túbulos T do músculo cardíaco, entretanto, têm um diâmetro cinco vezes
+maior do que o dos túbulos do músculo esquelético, o que significa um
+volume 25 vezes maior. Além disso, dentro dos túbulos T existe uma grande
+quantidade de mucopolissacarídeos carregados eletronegativamente e que se
+ligam a um estoque abundante de íons cálcio, mantendo-os disponíveis para
+
+--- [Pág. 376] ---
+difusão no interior da fibra muscular cardíaca quando surge um potencial de
+ação do túbulo T.
+Figura 9.7 Mecanismos de acoplamento excitação-contração e relaxamento no
+músculo cardíaco. ATP, trifosfato de adenosina. RyR, canal receptor de rianodina
+liberador de Ca2+; SERCA2, bomba de Ca2+-ATPase.
+A força de contração do músculo cardíaco depende, em grande parte, da
+concentração de íons cálcio nos líquidos extracelulares. Na verdade, um
+coração colocado em uma solução sem cálcio para de bater rapidamente. A
+razão para essa resposta é que as aberturas dos túbulos T passam diretamente
+através da membrana da célula do músculo cardíaco para os espaços
+extracelulares ao redor das células, permitindo que o mesmo líquido
+extracelular que está no interstício do músculo cardíaco percorra os túbulos
+
+--- [Pág. 377] ---
+T. Consequentemente, a quantidade de íons cálcio no sistema de túbulo T (i.
+e., a disponibilidade de íons cálcio para causar a contração do músculo
+cardíaco) depende, em grande medida, da concentração de íon cálcio no
+líquido extracelular.
+Por outro lado, a força da contração do músculo esquelético
+dificilmente é afetada por mudanças moderadas na concentração de cálcio no
+líquido extracelular. Isso ocorre porque a contração do músculo esquelético é
+causada quase inteiramente por íons cálcio liberados do retículo
+sarcoplasmático dentro da fibra muscular esquelética.
+No final do platô do potencial de ação cardíaco, o influxo de íons cálcio
+para o interior da fibra muscular é repentinamente interrompido e os íons
+cálcio no sarcoplasma são rapidamente bombeados de volta para fora das
+fibras musculares no retículo sarcoplasmático e nos túbulos T − espaço do
+líquido extracelular. O transporte de cálcio de volta para o retículo
+sarcoplasmático é conseguido com a ajuda de uma bomba de cálcio-
+adenosina trifosfatase (ATPase). Essa bomba de cálcio-ATPase é conhecida
+como SERCA2 (sarcoplasmic endoplasmic reticulum calcium ATPase); ver
+Figura 9.7. Os íons cálcio também são removidos da célula por um trocador
+de sódio-cálcio. O sódio que entra na célula durante essa troca é então
+transportado para fora da célula pela bomba de sódio-potássio-ATPase.
+Como resultado, a contração cessa até que apareça um novo potencial de
+ação.
+Duração da contração. O músculo cardíaco começa a se contrair alguns
+milissegundos após o início do potencial de ação e continua a se contrair até
+alguns milissegundos após o término do potencial de ação. Portanto, a
+duração da contração do músculo cardíaco é principalmente uma função da
+duração do potencial de ação, incluindo o platô − cerca de 0,2 segundo no
+músculo atrial e 0,3 segundo no músculo ventricular.
+CICLO CARDÍACO
+
+--- [Pág. 378] ---
+Os eventos cardíacos que ocorrem desde o início de um batimento cardíaco
+até o início do próximo são chamados ciclo cardíaco. Cada ciclo é iniciado
+pela geração espontânea de um potencial de ação no nó sinusal, conforme
+explicado no Capítulo 10. Esse nó está localizado na parede lateral superior
+do átrio direito próximo à abertura da veia cava superior, e o potencial de
+ação viaja dali, rapidamente, através de ambos os átrios e, em seguida,
+através do feixe AV para os ventrículos. Em razão desse arranjo especial do
+sistema de condução dos átrios para os ventrículos, há um atraso de mais de
+0,1 segundo durante a passagem do impulso cardíaco dos átrios para os
+ventrículos. Esse atraso permite que os átrios se contraiam antes da
+contração ventricular, bombeando sangue para os ventrículos antes que a
+forte contração ventricular comece. Assim, os átrios atuam como bombas
+preparatórias para os ventrículos, e os ventrículos, por sua vez, fornecem a
+principal fonte de energia para mover o sangue através do sistema vascular
+do corpo.
+Diástole e sístole
+A duração total do ciclo cardíaco, incluindo sístole e diástole, é a recíproca
+da frequência cardíaca. Por exemplo, se a frequência cardíaca for de 72
+batimentos/min, a duração do ciclo cardíaco será 1/72 min/batimento (bpm)
+− cerca de 0,0139 min/batimento ou 0,833 s/batimento.
+A Figura 9.8 mostra os diferentes eventos durante o ciclo cardíaco para
+o lado esquerdo do coração. As três curvas superiores mostram as mudanças
+de pressão em aorta, ventrículo esquerdo e átrio esquerdo, respectivamente.
+A quarta curva mostra as mudanças no volume do ventrículo esquerdo, a
+quinta mostra o eletrocardiograma e a sexta mostra um fonocardiograma,
+que é uma gravação dos sons produzidos pelo coração − principalmente
+pelas valvas cardíacas − conforme ele bombeia. É especialmente importante
+que o leitor estude esta figura em detalhes e entenda as causas de todos os
+eventos mostrados.
+
+--- [Pág. 379] ---
+Figura 9.8 Eventos do ciclo cardíaco para a função ventricular esquerda,
+mostrando alterações na pressão atrial esquerda, pressão ventricular esquerda,
+pressão aórtica, volume ventricular, eletrocardiograma e fonocardiograma. AV,
+atrioventricular.
+O aumento da frequência cardíaca diminui a duração do ciclo
+cardíaco. Quando a frequência cardíaca aumenta, a duração de cada ciclo
+cardíaco diminui, incluindo as fases de contração e relaxamento. A duração
+do potencial de ação e da sístole também diminuem, mas não em
+porcentagem tão grande quanto a diástole. A uma frequência cardíaca
+normal de 72 bpm, a sístole compreende cerca de 0,4 de todo o ciclo
+cardíaco. Com três vezes a frequência cardíaca normal, a sístole representa
+cerca de 0,65 de todo o ciclo cardíaco. Isso significa que o coração batendo
+muito rapidamente não permanece relaxado por tempo suficiente para
+
+--- [Pág. 380] ---
+permitir o enchimento completo das câmaras cardíacas antes da contração
+seguinte.
+Relação do eletrocardiograma com o ciclo cardíaco
+O eletrocardiograma na Figura 9.8 mostra as ondas P, Q, R, S e T, discutidas
+nos Capítulos 11 e 12. Elas representam as tensões elétricas geradas pelo
+coração e registradas pelo eletrocardiograma a partir da superfície corporal.
+A onda P é causada pela propagação da despolarização através dos
+átrios e é seguida pela contração atrial, que causa um leve aumento na curva
+de pressão atrial imediatamente após a onda P eletrocardiográfica.
+Cerca de 0,16 segundo após o início da onda P, as ondas QRS
+(complexo QRS) aparecem como resultado da despolarização elétrica dos
+ventrículos, que inicia a contração dos ventrículos e faz com que a pressão
+ventricular comece a aumentar. Portanto, o complexo QRS começa um
+pouco antes do início da sístole ventricular.
+Finalmente, a onda T ventricular representa o estágio de repolarização
+dos ventrículos quando as fibras musculares ventriculares começam a
+relaxar. Portanto, a onda T ocorre um pouco antes do final da contração
+ventricular.
+Os átrios funcionam como bombas precursoras para os ventrículos
+O sangue normalmente flui continuamente das grandes veias para os átrios;
+cerca de 80% do sangue flui diretamente através dos átrios para os
+ventrículos, mesmo antes de os átrios se contraírem. Então, a contração atrial
+geralmente causa um enchimento adicional de 20% dos ventrículos.
+Portanto, os átrios funcionam como bombas primárias que aumentam a
+eficácia do bombeamento ventricular em até 20%. No entanto, o coração
+pode continuar a funcionar na maioria das condições, mesmo sem esses 20%
+adicionais de eficácia, porque normalmente tem a capacidade de bombear
+300 a 400% mais sangue do que o necessário para o corpo em repouso.
+
+--- [Pág. 381] ---
+Portanto, quando os átrios deixam de funcionar, é improvável que a
+diferença seja notada, a menos que a pessoa se exercite; nesse caso,
+ocasionalmente se desenvolvem sintomas de insuficiência cardíaca,
+especialmente falta de ar.
+Mudanças de pressão nos átrios − ondas a, c e v. Na curva de pressão
+atrial da Figura 9.8, são mostradas três pequenas elevações de pressão,
+chamadas ondas de pressão atrial a, c e v.
+A onda a é causada pela contração atrial. Normalmente, a pressão do
+átrio direito aumenta 4 a 6 mmHg durante a contração atrial, e a pressão do
+átrio esquerdo aumenta cerca de 7 a 8 mmHg.
+A onda c ocorre quando os ventrículos começam a se contrair; é
+causada, em parte, por um leve re͆ uxo do sangue para os átrios no início
+da contração ventricular, mas principalmente pelo abaulamento das valvas
+AV em direção aos átrios em virtude do aumento da pressão nos
+ventrículos.
+A onda v ocorre perto do ͅ nal da contração ventricular; ela resulta do͆
+uxo lento de sangue das veias para os átrios, enquanto as valvas AV são
+fechadas durante a contração ventricular. Então, quando a contração
+ventricular termina, as valvas AV se abrem, permitindo que o sangue atrial
+armazenado ͆
+ua rapidamente para os ventrículos, causando o
+desaparecimento da onda v.
+FUNÇÃO DOS VENTRÍCULOS COMO BOMBAS
+Os ventrículos enchem-se de sangue durante a diástole. Durante
+a sístole ventricular, grandes quantidades de sangue se acumulam nos átrios
+direito e esquerdo por causa das valvas AV fechadas. Portanto, assim que a
+sístole termina e as pressões ventriculares caem novamente para seus valores
+
+--- [Pág. 382] ---
+diastólicos baixos, as pressões moderadamente aumentadas que se
+desenvolveram nos átrios durante a sístole ventricular imediatamente forçam
+a abertura das valvas AV e permitem que o sangue flua rapidamente para os
+ventrículos, como mostrado pelo aumento da curva de volume do ventrículo
+esquerdo na Figura 9.8. Esse período é denominado período de enchimento
+rápido dos ventrículos.
+Em um coração saudável, o período de enchimento rápido dura cerca do
+primeiro terço da diástole. Normalmente, durante o terço médio da diástole,
+apenas uma pequena quantidade de sangue flui para os ventrículos. Esse é o
+sangue que continua a fluir das veias para os átrios e passa através destes
+diretamente para os ventrículos. Durante o último terço da diástole, os átrios
+se contraem (sístole atrial) e dão um impulso adicional para o influxo de
+sangue para os ventrículos. Esse mecanismo é responsável por cerca de 20%
+do enchimento dos ventrículos durante cada ciclo cardíaco.
+Os ventrículos enrijecem com o envelhecimento ou com doenças que
+causam fibrose cardíaca, como hipertensão ou diabetes melito. Isso faz com
+que menos sangue preencha os ventrículos na porção inicial da diástole e
+requer mais volume (pré-carga; discutido posteriormente) ou mais
+enchimento a partir da contração atrial posterior para manter o débito
+cardíaco adequado.
+Fluxo de sangue dos ventrículos durante a sístole
+Período de contração isovolumétrica (isométrica). Imediatamente
+após o início da contração ventricular, a pressão ventricular aumenta
+abruptamente, conforme mostrado na Figura 9.8, fazendo com que as valvas
+AV se fechem. Então, é necessário um adicional de 0,02 a 0,03 segundo para
+que o ventrículo crie pressão suficiente para abrir as valvas semilunares
+(aórtica e pulmonar), vencendo as pressões na aorta e na artéria pulmonar.
+Portanto, durante esse período, ocorre contração nos ventrículos, mas não
+ocorre esvaziamento (já que todas as valvas estão fechadas) e o volume
+sanguíneo fica constante. Esse período é chamado de período de contração
+
+--- [Pág. 383] ---
+isovolumétrica ou isométrica, o que significa que a tensão do músculo
+cardíaco está aumentando, mas ocorre pouco ou nenhum encurtamento das
+fibras musculares. De fato, nas fases isométricas do ciclo cardíaco, todas as
+valvas se encontram fechadas.
+Período de ejeção. Quando a pressão do ventrículo esquerdo sobe
+ligeiramente acima de 80 mmHg (e a pressão do ventrículo direito sobe
+ligeiramente acima de 8 mmHg), as pressões ventriculares forçam a abertura
+das valvas semilunares. Imediatamente, o sangue é ejetado dos ventrículos
+para a aorta e o tronco pulmonar (que vai originar as artérias pulmonares
+direita e esquerda). Aproximadamente 60% do sangue dos ventrículos no
+final da diástole são ejetados durante a sístole; cerca de 70% dessa porção
+fluem durante o primeiro terço do período de ejeção, com os 30% restantes
+esvaziando durante os próximos dois terços. Portanto, o primeiro terço é
+chamado de período de ejeção rápida e os dois últimos terços são chamados
+de período de ejeção lenta.
+Período de relaxamento isovolumétrico (isométrico). No final da
+sístole, o relaxamento ventricular começa repentinamente, permitindo que as
+pressões intraventriculares direita e esquerda diminuam rapidamente. As
+pressões elevadas nas grandes artérias distendidas que acabaram de ser
+preenchidas 
+com 
+sangue 
+dos 
+ventrículos 
+contraídos 
+empurram
+imediatamente o sangue de volta para os ventrículos, o que fecha as valvas
+aórtica e pulmonar. Por mais 0,03 a 0,06 segundo, o músculo ventricular
+continua relaxando, mesmo que o volume ventricular não seja alterado (já
+que todas as valvas estão fechadas), dando origem ao período de
+relaxamento isovolumétrico ou isométrico. Durante esse período, as pressões
+intraventriculares diminuem rapidamente de volta aos seus níveis diastólicos
+baixos. Então, as valvas AV se abrem para iniciar um novo ciclo de
+bombeamento ventricular.
+Volume diastólico final, volume sistólico final e débito sistólico.
+Durante a diástole, o enchimento normal dos ventrículos aumenta o volume
+de cada ventrículo para cerca de 110 a 120 mℓ. Esse volume é denominado
+
+--- [Pág. 384] ---
+volume diastólico final. Então, conforme os ventrículos se esvaziam durante
+a sístole, o volume diminui em cerca de 70 mℓ (que é o volume ejetado na
+sístole), o que é chamado de débito sistólico. O volume restante em cada
+ventrículo, de cerca de 40 a 50 mℓ, é chamado volume sistólico final. A
+fração do volume diastólico final que é ejetado é chamada fração de ejeção,
+geralmente igual a cerca de 0,6 (ou 60%). A porcentagem da fração de
+ejeção é frequentemente usada clinicamente para avaliar a capacidade
+sistólica cardíaca (bombeamento).
+Quando o coração se contrai fortemente, o volume sistólico final pode
+diminuir para tão pouco quanto 10 a 20 mℓ. Por outro lado, quando grandes
+quantidades de sangue fluem nos ventrículos durante a diástole, os volumes
+diastólicos finais do ventrículo podem chegar a 150 a 180 mℓ no coração
+saudável. Tanto aumentando o volume diastólico final quanto diminuindo o
+volume sistólico final, a saída do volume sistólico pode ser aumentada para
+mais do que o dobro do normal.
+AS VALVAS CARDÍACAS IMPEDEM FLUXO DE
+SANGUE DURANTE A SÍSTOLE
+Valvas atrioventriculares. As valvas AV (ou seja, a valva tricúspide e as
+valvas mitrais) evitam o refluxo do sangue dos ventrículos para os átrios
+durante a sístole, e as valvas semilunares (i. e., as valvas aórtica e pulmonar)
+impedem o refluxo da aorta e do tronco pulmonar para os ventrículos
+durante a diástole. Essas valvas, mostradas na Figura 9.9 para o ventrículo
+esquerdo, se fecham e se abrem passivamente. Ou seja, elas se fecham
+quando um gradiente de pressão retrógrado empurra o sangue para trás e se
+abrem quando um gradiente de pressão anterógrado força o sangue adiante.
+Por motivos anatômicos, as finas valvas AV quase não produzem qualquer
+refluxo quando se fecham, enquanto as valvas semilunares, mais pesadas,
+produzem um pequeno refluxo bastante rápido, que dura alguns
+milissegundos.
+
+--- [Pág. 385] ---
+Figura 9.9 Valvas mitral e aórtica (valvas ventriculares esquerdas).
+Função dos músculos papilares. A Figura 9.9 também mostra os
+músculos papilares que se ligam às cúspides das valvas AV pelas cordas
+tendíneas. Os músculos papilares se contraem quando as paredes
+ventriculares se contraem, mas, ao contrário do que se poderia esperar, não
+ajudam no fechamento das valvas. Em vez disso, eles puxam as cúspides das
+valvas para dentro em direção aos ventrículos, para evitar que se projetem
+muito para trás em direção aos átrios durante a contração ventricular. Se uma
+corda tendínea se rompe, ou se um dos músculos papilares fica paralisado
+devido ao baixo fluxo sanguíneo de um infarto do miocárdio, a valva se
+projeta para trás durante a contração ventricular, às vezes tanto que vaza
+acentuadamente e resulta em insuficiência cardíaca grave ou mesmo letal.
+
+--- [Pág. 386] ---
+Valvas semilunares (aórtica e pulmonar). As valvas semilunares da
+artéria aórtica e do tronco pulmonar funcionam de maneira bem diferente
+das valvas AV. Primeiro, as altas pressões nas artérias no final da sístole
+fazem com que as valvas semilunares se fechem, em contraste com o
+fechamento muito mais suave das valvas AV. Em segundo lugar, em virtude
+das aberturas menores, a velocidade de ejeção do sangue pelas valvas aórtica
+e pulmonar é muito maior do que pelas valvas AV, que são muito maiores.
+Além disso, por causa do fechamento rápido e da ejeção rápida, as bordas
+das valvas aórtica e pulmonar estão sujeitas a abrasão mecânica muito maior
+do que as valvas AV. Finalmente, as valvas AV são sustentadas pelas cordas
+tendíneas, o que não acontece com as valvas semilunares. A partir da
+anatomia das valvas aórtica e pulmonar (como mostrado para a valva aórtica
+na parte inferior da Figura 9.9), fica óbvio que elas devem ser constituídas
+por um tecido fibroso especialmente forte, mas muito flexível para suportar
+o estresse físico a que estão submetidas.
+CURVA DE PRESSÃO AÓRTICA
+Quando o ventrículo esquerdo se contrai, a pressão ventricular aumenta
+rapidamente até que a valva aórtica se abra. Então, depois que a valva se
+abre, a pressão no ventrículo aumenta muito menos rapidamente, como
+mostrado na Figura 9.7, porque o sangue flui imediatamente do ventrículo
+para a aorta e então para as artérias de distribuição sistêmica.
+A entrada de sangue nas artérias durante a sístole faz com que as
+paredes dessas artérias se estiquem e a pressão aumente para cerca de 120
+mmHg. Em seguida, no final da sístole, após o ventrículo esquerdo parar de
+ejetar sangue e a valva aórtica se fechar, as paredes elásticas das artérias
+mantêm uma pressão elevada nas artérias, mesmo durante a diástole.
+Ocorre uma incisura na curva de pressão aórtica quando a valva aórtica
+se fecha. Isso é causado por um curto período de refluxo de sangue
+imediatamente antes do fechamento da valva, seguido pela interrupção
+repentina do refluxo.
+
+--- [Pág. 387] ---
+Depois que a valva aórtica se fecha, a pressão na aorta diminui
+lentamente ao longo da diástole porque o sangue armazenado nas artérias
+elásticas distendidas flui continuamente através dos vasos periféricos de
+volta às veias. Antes que o ventrículo se contraia novamente, a pressão
+aórtica geralmente cai para cerca de 80 mmHg (pressão diastólica), que é
+dois terços da pressão máxima de 120 mmHg (pressão sistólica) que ocorre
+na aorta durante a contração ventricular.
+As curvas de pressão no ventrículo direito e na artéria pulmonar são
+semelhantes às da aorta, exceto que as pressões são de apenas cerca de um
+sexto, conforme discutido no Capítulo 14.
+Relação dos sons do coração com o batimento cardíaco
+Ao ouvir o coração com um estetoscópio, não se ouve a abertura das valvas,
+pois este é um processo relativamente lento que normalmente não é
+ruidoso. No entanto, quando as valvas se fecham, os folhetos das valvas e
+os líquidos circundantes vibram sob a in͆ uência de mudanças repentinas
+de pressão, emitindo um som que viaja em todas as direções através do
+tórax.
+Quando os ventrículos se contraem, ouve-se primeiro um som
+causado pelo fechamento das valvas AV. O tom de vibração é baixo e
+relativamente durador e é conhecido como a primeira bulha cardíaca (B1).
+Quando as valvas aórtica e pulmonar se fecham no ͅ nal da sístole, ouve-se
+um estalo rápido porque essas valvas se fecham rapidamente e os
+arredores vibram por um curto período. Esse som é denominado segunda
+bulha cardíaca (B2). As causas precisas dos sons cardíacos são discutidas
+mais detalhadamente no Capítulo 23, em relação à escuta dos sons com o
+estetoscópio.
+Trabalho sistólico do coração
+
+--- [Pág. 388] ---
+O trabalho sistólico do coração é a quantidade de energia que o coração
+converte para trabalhar durante cada batimento cardíaco enquanto
+bombeia sangue para as artérias. O trabalho sistólico do coração tem duas
+formas. Primeiro, a maior proporção é usada para mover o sangue das veias
+de baixa pressão para as artérias de alta pressão. Isso é chamado de
+trabalho de pressão de volume ou trabalho externo. Em segundo lugar, uma
+pequena proporção da energia é usada para acelerar o sangue até sua
+velocidade de ejeção através das valvas aórtica e pulmonar, que é a energia
+cinética do componente do ͆ uxo sanguíneo na produção de trabalho.
+O trabalho externo do ventrículo direito é normalmente cerca de um
+sexto do trabalho do ventrículo esquerdo por causa da diferença de seis
+vezes nas pressões sistólicas bombeadas pelos dois ventrículos. O trabalho
+adicional de cada ventrículo necessário para criar a energia cinética do͆
+uxo sanguíneo é proporcional à massa de sangue ejetada vezes o
+quadrado da velocidade de ejeção.
+Normalmente, a produção de trabalho do ventrículo esquerdo
+necessária para criar a energia cinética do ͆ uxo sanguíneo é apenas cerca
+de 1% da produção de trabalho total do ventrículo e, portanto, é ignorada
+no cálculo de trabalho total. Em certas condições anormais, no entanto,
+como estenose aórtica, em que o sangue ͆ ui com grande velocidade
+através da valva estenosada, mais de 50% da produção total de trabalho
+pode ser necessária para criar a energia cinética do ͆ uxo sanguíneo.
+ANÁLISE GRÁFICA DO BOMBEAMENTO
+VENTRICULAR
+A Figura 9.10 mostra um diagrama que é especialmente útil para explicar a
+mecânica de bombeamento do ventrículo esquerdo. Os componentes mais
+importantes do diagrama são as duas curvas denominadas “pressão
+
+--- [Pág. 389] ---
+diastólica” e “pressão sistólica”. Elas representam as curvas de volume-
+pressão.
+A curva da pressão diastólica é determinada pelo enchimento do
+coração com volumes progressivamente maiores de sangue e medindo a
+pressão diastólica imediatamente antes de ocorrer a contração ventricular,
+que é a pressão diastólica final do ventrículo.
+A curva de pressão sistólica é determinada pelo registro da pressão
+sistólica alcançada durante a contração ventricular a cada volume de
+preenchimento.
+Até que o volume do ventrículo que não se contrai ultrapasse cerca de
+150 mℓ, a pressão diastólica não aumenta muito. Portanto, até esse volume, o
+sangue pode fluir facilmente para o ventrículo a partir do átrio. Acima de
+150 m ℓ, a pressão diastólica ventricular aumenta rapidamente, em parte
+devido ao tecido fibroso no coração que não se estica mais e em parte porque
+o pericárdio que circunda o coração fica cheio quase até seu limite.
+
+--- [Pág. 390] ---
+Figura 9.10 Relação entre o volume do ventrículo esquerdo e a pressão
+intraventricular durante a diástole e a sístole. Também é mostrado pelas setas
+vermelhas o “diagrama de volume-pressão”, demonstrando as mudanças no
+volume e na pressão intraventricular durante o ciclo cardíaco normal. TE, trabalho
+externo líquido; EP, energia potencial.
+Durante a contração ventricular, a pressão sistólica aumenta, mesmo
+com baixos volumes ventriculares, e atinge o máximo com um volume
+ventricular de 150 a 170 mℓ. Então, conforme o volume aumenta ainda mais,
+a pressão sistólica na verdade diminui sob algumas condições, como
+demonstrado pela curva de pressão sistólica decrescente na Figura 9.10. Isso
+ocorre porque, nesses grandes volumes, os filamentos de actina e miosina
+das fibras do músculo cardíaco estão separados o suficiente para que a força
+de cada contração da fibra cardíaca se torne menor do que ideal.
+Observe especialmente na figura que a pressão sistólica máxima para o
+ventrículo esquerdo normal está entre 250 e 300 mmHg, mas isso varia
+amplamente com a força do coração de cada pessoa e o grau de estimulação
+do coração pelos nervos cardíacos. Para o ventrículo direito normal, a
+pressão sistólica máxima está entre 60 e 80 mmHg.
+Diagrama de volume-pressão durante o ciclo cardíaco; trabalho
+sistólico do coração. As linhas vermelhas na Figura 9.10 formam uma
+alça denominada diagrama de volume-pressão do ciclo cardíaco para a
+função normal do ventrículo esquerdo. Uma versão mais detalhada dessa
+alça é mostrada na Figura 9.11. É dividida em quatro fases.
+Fase I: período de preenchimento. A fase I no diagrama de volume-
+pressão começa com um volume ventricular de cerca de 50 m ℓ e uma
+pressão diastólica de 2 a 3 mmHg. A quantidade de sangue que permanece
+no ventrículo após o batimento cardíaco anterior, 50 mℓ, é chamada volume
+sistólico final. Conforme o sangue venoso flui para o ventrículo a partir do
+átrio esquerdo, o volume ventricular normalmente aumenta para cerca de
+120 mℓ, chamado volume diastólico final, um aumento de 70 mℓ. Portanto, o
+diagrama de volume-pressão durante a fase I se estende ao longo da linha na
+
+--- [Pág. 391] ---
+Figura 9.10 rotulada como “I” e do ponto A ao ponto B na Figura 9.11,
+com o volume aumentando para 120 mℓ e a pressão diastólica aumentando
+para cerca de 5 a 7 mmHg.
+Figura 9.11 Diagrama de volume-pressão demonstrando mudanças no volume e
+na pressão intraventricular durante um único ciclo cardíaco (setas vermelhas). A
+área sombreada representa a saída do trabalho externo líquido (TE) pelo
+ventrículo esquerdo durante o ciclo cardíaco.
+Fase II: período de contração isovolumétrica. Durante a contração
+isovolumétrica, o volume do ventrículo não se altera porque todas as valvas
+estão fechadas. No entanto, a pressão dentro do ventrículo aumenta para
+
+--- [Pág. 392] ---
+igualar a pressão na aorta, para um valor de pressão de cerca de 80 mmHg,
+conforme representado pelo ponto C (ver Figura 9.11).
+Fase III: período de ejeção. Durante a ejeção, a pressão sistólica
+aumenta ainda mais em virtude da contração ainda maior do ventrículo. Ao
+mesmo tempo, o volume do ventrículo diminui porque a valva aórtica agora
+está aberta e o sangue flui do ventrículo para a aorta. Portanto, na Figura
+9.10, a curva denominada “III” ou “período de ejeção” traça as mudanças no
+volume e na pressão sistólica durante este período de ejeção.
+Fase IV: período de relaxamento isovolumétrico. No final do período
+de ejeção (ponto D, Figura 9.11), a valva aórtica se fecha e a pressão
+ventricular volta ao nível de pressão diastólica. A linha identificada como
+“IV” (ver Figura 9.10) traça essa diminuição na pressão intraventricular sem
+qualquer alteração no volume. Assim, o ventrículo retorna ao seu ponto
+inicial, com cerca de 50 mℓ de sangue deixados no ventrículo a uma pressão
+atrial de 2 a 3 mmHg.
+A área subtendida por esse diagrama de volume-pressão funcional (a
+área sombreada, denominada “TE”) representa o trabalho sistólico externo
+do ventrículo durante seu ciclo de contração. Em estudos experimentais de
+contração cardíaca, esse diagrama é usado para calcular o trabalho sistólico
+cardíaco.
+Quando o coração bombeia grandes quantidades de sangue, a área do
+diagrama torna-se muito maior. Ou seja, estende-se muito para a direita
+porque o ventrículo se enche de mais sangue durante a diástole, sobe muito
+mais porque o ventrículo se contrai com maior pressão e geralmente se
+estende mais para a esquerda porque o ventrículo se contrai para um volume
+menor, especialmente se for estimulado a aumentar a atividade pelo sistema
+nervoso simpático.
+Conceitos de pré-carga e pós-carga. Ao avaliar as propriedades
+contráteis do músculo, é importante especificar o grau de tensão muscular
+quando ele começa a se contrair, chamada pré-carga, e especificar a carga
+contra a qual o músculo exerce sua força contrátil, chamada pós-carga.
+
+--- [Pág. 393] ---
+Para a contração cardíaca, a pré-carga é geralmente considerada a
+pressão diastólica final quando o ventrículo está cheio. A pós-carga do
+ventrículo é a pressão na aorta que sai do ventrículo. Na Figura 9.10, isso
+corresponde à pressão sistólica descrita pela curva de fase III do diagrama de
+volume-pressão. (Às vezes, a pós-carga é vagamente considerada como a
+resistência na circulação, em vez de pressão.)
+A importância dos conceitos de pré-carga e pós-carga é que, em muitos
+estados funcionais anormais do coração ou da circulação, a pressão durante o
+enchimento do ventrículo (a pré-carga) e a pressão arterial contra a qual o
+ventrículo deve se contrair (a pós-carga), ou ambas, são alteradas de normal
+para um grau grave.
+Energia química necessária para a contração cardíaca: utilização
+do oxigênio pelo coração
+O músculo cardíaco, assim como o músculo esquelético, usa energia
+química para fornecer o trabalho de contração. Aproximadamente 70 a
+90% dessa energia são normalmente derivados do metabolismo oxidativo
+dos ácidos graxos, com cerca de 10 a 30% vindos de outros nutrientes,
+principalmente glicose e lactato. Portanto, a taxa de consumo de oxigênio
+pelo coração é uma excelente medida da energia química liberada
+enquanto o coração realiza seu trabalho. As diferentes reações químicas
+que liberam essa energia são discutidas nos Capítulos 68 e 69.
+Estudos experimentais mostraram que o consumo de oxigênio pelo
+coração e a energia química gasta durante a contração estão diretamente
+relacionados à área sombreada total na Figura 9.10. Essa porção
+sombreada consiste no trabalho externo (TE), conforme explicado
+anteriormente, e uma porção adicional chamada de energia potencial,
+denominada “EP”. A energia potencial representa o trabalho adicional que
+poderia ser realizado pela contração do ventrículo se o ventrículo pudesse
+
+--- [Pág. 394] ---
+esvaziar completamente todo o sangue em sua câmara com cada
+contração.
+O consumo de oxigênio também mostrou ser quase proporcional à
+tensão que ocorre no músculo cardíaco durante a contração multiplicada
+pela duração do tempo em que a contração persiste; isso é chamado de
+índice de tensão-tempo. De acordo com a lei de Laplace, a tensão da parede
+ventricular (T) está relacionada à pressão ventricular esquerda (P) e ao raio
+(r): T = P × r.
+Como a tensão é alta quando a pressão sistólica (e, portanto, a pressão
+ventricular esquerda) é alta, consequentemente, mais oxigênio é usado.
+Quando a pressão sistólica está cronicamente elevada, o estresse sobre a
+parede e a carga de trabalho cardíaca também aumentam, induzindo ao
+espessamento das paredes do ventrículo esquerdo, o que pode reduzir o
+raio da câmara ventricular (hipertroͅ a concêntrica) e, pelo menos
+parcialmente, aliviar o aumento da tensão da parede. Além disso, é gasta
+uma quantidade muito maior de energia química, mesmo em pressões
+sistólicas normais, quando o ventrículo está anormalmente dilatado
+(hipertroͅ a excêntrica), porque a tensão do músculo cardíaco durante a
+contração é proporcional à pressão vezes o raio do ventrículo. Isso se torna
+especialmente importante nos casos de insuͅ ciência cardíaca, quando o
+ventrículo cardíaco está dilatado e, paradoxalmente, a quantidade de
+energia química necessária para uma determinada quantidade de trabalho
+é maior do que o normal, embora o coração já esteja falhando.
+Eͅ ciência cardíaca. Durante a contração do músculo cardíaco, a maior
+parte da energia química gasta é convertida em calor e uma parte muito
+menor é convertida em produção de trabalho. A eͅ ciência cardíaca é a
+relação entre a produção de trabalho e a energia química total usada para
+realizar o trabalho. A eͅ ciência máxima de um coração normal está entre
+
+--- [Pág. 395] ---
+20 e 25%. Em pessoas com insuͅ ciência cardíaca, essa eͅ ciência pode
+diminuir para 5%.
+REGULAÇÃO DO BOMBEAMENTO CARDÍACO
+Quando uma pessoa está em repouso, o coração bombeia apenas 4 a 6 ℓ de
+sangue por minuto. Durante exercícios extenuantes, o coração pode bombear
+quatro a sete vezes essa quantidade. Os mecanismos básicos para regular o
+bombeamento cardíaco são os seguintes: (1) regulação intrínseca do
+bombeamento cardíaco em resposta a mudanças no volume de sangue que
+flui para o coração; e (2) controle da frequência cardíaca e da força de
+contração cardíaca pelo sistema nervoso autônomo.
+REGULAÇÃO INTRÍNSECA DO BOMBEAMENTO
+CARDÍACO – O MECANISMO DE FRANK-STARLING
+No Capítulo 20, aprenderemos que, na maioria das condições, a quantidade
+de sangue bombeada pelo coração a cada minuto é normalmente
+determinada quase inteiramente pela taxa de fluxo sanguíneo das veias para
+o coração, que é chamada retorno venoso. Ou seja, cada tecido periférico do
+corpo controla seu próprio fluxo sanguíneo local, e todos os fluxos locais de
+tecido se combinam e retornam pelas veias ao átrio direito. O coração, por
+sua vez, bombeia automaticamente esse sangue que entra nas artérias para
+que ele possa fluir pelo circuito novamente.
+Essa capacidade intrínseca do coração de se adaptar a volumes
+crescentes de fluxo de sangue é chamada mecanismo de Frank-Starling,
+batizado em homenagem a Otto Frank e Ernest Starling, dois grandes
+fisiologistas. Basicamente, o mecanismo de Frank-Starling significa que,
+quanto mais o músculo cardíaco for alongado durante o enchimento, maior
+será a força de contração e maior será a quantidade de sangue bombeado
+
+--- [Pág. 396] ---
+para a aorta. Ou, dito de outra forma – dentro dos limites fisiológicos, o
+coração bombeia todo o sangue que retorna a ele por meio das veias.
+Qual é a explicação do mecanismo de Frank-Starling? Quando
+uma quantidade extra de sangue flui para os ventrículos, o
+músculo cardíaco é alongado para um comprimento maior. Esse
+alongamento faz com que o músculo se contraia com uma força maior
+porque os filamentos de actina e miosina são levados a um grau de
+sobreposição mais próximo do ideal para a geração de força. Portanto, o
+ventrículo, por causa de seu bombeamento aumentado, bombeia
+automaticamente o sangue extra para as artérias. Essa capacidade do
+músculo alongado, até um comprimento ideal, de se contrair com o aumento
+da produção de trabalho é característica de todos os músculos estriados,
+conforme explicado no Capítulo 6, e não é simplesmente uma característica
+do músculo cardíaco.
+Além do importante efeito de alongamento do músculo cardíaco, um
+outro fator aumenta o bombeamento do coração quando seu volume é
+aumentado. O estiramento da parede atrial direita aumenta diretamente a
+frequência cardíaca em 10 a 20%, o que também ajuda a aumentar a
+quantidade de sangue bombeado a cada minuto, embora sua contribuição
+seja muito menor do que a do mecanismo de Frank-Starling. Conforme
+discutido no Capítulo 18, o estiramento do átrio também ativa os receptores
+de alongamento e um reflexo nervoso, o reflexo de Bainbridge, que é
+transmitido pelo nervo vago e pode aumentar a frequência cardíaca em mais
+40 a 60%.
+Curvas de função ventricular
+Uma das melhores formas de expressar a capacidade funcional dos
+ventrículos em bombear sangue são as curvas da função ventricular. A
+Figura 9.12 mostra um tipo de curva de função ventricular chamada curva
+de trabalho sistólico. Observe que, à medida que a pressão atrial para cada
+
+--- [Pág. 397] ---
+lado do coração aumenta, o trabalho sistólico para esse lado aumenta até
+atingir o limite da capacidade de bombeamento do ventrículo.
+A Figura 9.13 mostra outro tipo de curva de função ventricular
+chamada curva de saída de volume ventricular. As duas curvas desta figura
+representam a função dos dois ventrículos do coração humano com base em
+dados extrapolados de estudos experimentais em animais. À medida que as
+pressões dos átrios direito e esquerdo aumentam, as respectivas saídas de
+volume ventricular por minuto também aumentam.
+Assim, as curvas da função ventricular são outra forma de expressar o
+mecanismo de Frank-Starling do coração. Ou seja, à medida que os
+ventrículos se enchem em resposta a pressões atriais mais altas, cada volume
+ventricular e a força da contração do músculo cardíaco aumentam, fazendo
+com que o coração bombeie maiores quantidades de sangue para as artérias.
+Figura 9.12 Curvas da função ventricular esquerda e direita registradas em cães,
+mostrando o trabalho sistólico ventricular como uma função das pressões atriais
+médias esquerda e direita. (Dados de Sarnoff SJ: Myocardial contractility as
+described by ventricular function curves. Physiol Rev 35:107, 1955.)
+
+--- [Pág. 398] ---
+Figura 9.13 Curvas aproximadas do volume ventricular direito e esquerdo normais
+para o coração humano em repouso, extrapoladas a partir de dados obtidos em
+cães e dados de pacientes humanos.
+Controle do coração pelos nervos simpático e parassimpático
+A efetividade do bombeamento cardíaco também é controlada por nervos
+simpático e parassimpático (vago), que suprem abundantemente o coração,
+conforme mostrado na Figura 9.14. Para determinados níveis de pressão
+atrial, a quantidade de sangue bombeado a cada minuto (débito cardíaco)
+geralmente pode ser aumentada em mais de 100% por estimulação
+simpática. Em contraste, o débito pode ser reduzido a quase zero por
+estimulação vagal (parassimpática).
+Mecanismos de excitação do coração pelos nervos simpáticos.
+A estimulação simpática forte pode aumentar a frequência cardíaca em
+humanos adultos jovens da frequência normal de 70 bpm para até 180 a 200
+bpm e, raramente, até 250 bpm. Além disso, a estimulação simpática pode
+dobrar a força da contração do coração, aumentando o volume de sangue
+bombeado e a pressão de ejeção. Assim, a estimulação simpática muitas
+vezes pode aumentar o débito cardíaco máximo de duas a três vezes, além do
+aumento do débito causado pelo mecanismo de Frank-Starling discutido
+anteriormente.
+
+--- [Pág. 399] ---
+Por outro lado, a inibição dos nervos simpáticos para o coração pode
+diminuir o bombeamento cardíaco em grau moderado. Em condições
+normais, as fibras nervosas simpáticas para o coração descarregam
+continuamente a uma taxa lenta que mantém o bombeamento cerca de 30%
+acima disso, sem estimulação simpática. Portanto, quando a atividade do
+sistema nervoso simpático está deprimida abaixo do normal, tanto a
+frequência cardíaca quanto a força da contração do músculo ventricular
+diminuem, reduzindo também o nível de bombeamento cardíaco em até 30%
+abaixo do normal.
+Figura 9.14 Nervos cardíacos simpáticos e parassimpáticos. (Os nervos vagos
+para o coração são nervos parassimpáticos.) AV, atrioventricular; SA, sinoatrial.
+A estimulação parassimpática (vagal) reduz a frequência
+cardíaca e a força da contração. A forte estimulação das fibras
+
+--- [Pág. 400] ---
+nervosas parassimpáticas no nervo vago para o coração pode parar o
+batimento cardíaco por alguns segundos, mas o coração geralmente “escapa”
+e bate a uma taxa de 20 a 40 bpm, enquanto a estimulação parassimpática
+continuar. Além disso, uma forte estimulação vagal pode diminuir a força da
+contração do músculo cardíaco em 20 a 30%.
+As fibras vagais são distribuídas principalmente para os átrios e não
+muito para os ventrículos, onde ocorre a contração de força do coração. Essa
+distribuição explica por que o efeito da estimulação vagal é principalmente
+diminuir a frequência cardíaca, em vez de diminuir muito a força da
+contração cardíaca. No entanto, a grande diminuição da frequência cardíaca,
+combinada com uma ligeira redução da força de contração do coração, pode
+diminuir o bombeamento ventricular em 50% ou mais.
+Efeito da estimulação simpática ou parassimpática sobre a
+curva de função cardíaca. A Figura 9.15 mostra quatro curvas de
+função cardíaca. Essas curvas são semelhantes às curvas da função
+ventricular da Figura 9.13. No entanto, representam a função de todo o
+coração, e não de um único ventrículo. Elas mostram a relação entre a
+pressão do átrio direito na entrada do coração direito e o débito cardíaco do
+ventrículo esquerdo para a aorta.
+As curvas da Figura 9.15 demonstram que a qualquer pressão atrial
+direita dada, o débito cardíaco aumenta durante o aumento da estimulação
+simpática e diminui durante o aumento da estimulação parassimpática. Essas
+alterações no débito causadas pela estimulação do sistema nervoso
+autônomo resultam de mudanças na frequência cardíaca e na força contrátil
+do coração.
+
+--- [Pág. 401] ---
+Figura 9.15 Efeito sobre a curva de débito cardíaco de diferentes graus de
+estimulação simpática ou parassimpática.
+EFEITO DOS ÍONS POTÁSSIO E CÁLCIO SOBRE A
+FUNÇÃO CARDÍACA
+Em nossa discussão sobre os potenciais de membrana no Capítulo 5,
+especificamos que os íons potássio têm um efeito importante sobre os
+potenciais de membrana e, no Capítulo 6, observamos que os íons cálcio
+desempenham um papel especialmente importante na ativação do processo
+contrátil do músculo. Portanto, não é surpreendente que as concentrações de
+cada um desses dois íons nos líquidos extracelulares tenham efeitos
+importantes sobre o bombeamento cardíaco.
+
+--- [Pág. 402] ---
+Efeito dos íons potássio. O excesso de potássio nos líquidos
+extracelulares faz com que o coração fique dilatado e flácido e também
+diminui a frequência cardíaca. Grandes quantidades de potássio também
+podem bloquear a condução do impulso cardíaco dos átrios para os
+ventrículos através do feixe AV. A elevação da concentração de potássio para
+apenas 8 a 12 mEq/ ℓ – duas a três vezes o valor normal – pode causar
+fraqueza grave do coração, ritmo anormal e morte.
+Esses efeitos resultam parcialmente do fato de que uma alta
+concentração de potássio nos líquidos extracelulares diminui o potencial de
+membrana em repouso nas fibras musculares cardíacas, conforme explicado
+no Capítulo 5. Ou seja, uma alta concentração de potássio no líquido
+extracelular despolariza parcialmente a membrana celular, fazendo com que
+o potencial de membrana fique menos negativo. À medida que o potencial
+de membrana diminui, a intensidade do potencial de ação também diminui, o
+que torna a contração cardíaca cada vez mais fraca.
+Efeito dos íons cálcio. O excesso de íons cálcio causa efeitos quase
+exatamente opostos aos dos íons potássio, fazendo com que o coração se
+mova em direção à contração espástica. Isso é causado por um efeito direto
+dos íons cálcio para iniciar o processo de contração cardíaca, conforme
+explicado anteriormente neste capítulo.
+Por outro lado, a deficiência de íons cálcio causa fraqueza cardíaca,
+semelhante ao efeito de potássio alto. Felizmente, os níveis de íons cálcio no
+sangue normalmente são regulados dentro de uma faixa muito estreita.
+Portanto, os efeitos cardíacos de concentrações anormais de cálcio raramente
+são motivo de preocupação clínica.
+EFEITO DA TEMPERATURA SOBRE O
+FUNCIONAMENTO DO CORAÇÃO
+A elevação da temperatura corporal, como ocorre durante a febre, aumenta
+muito a frequência cardíaca, às vezes até o dobro da frequência normal. A
+
+--- [Pág. 403] ---
+redução da temperatura diminui muito a frequência cardíaca, que pode cair
+para algumas batidas por minuto quando uma pessoa está perto da morte por
+hipotermia na faixa de temperatura corporal de 15,5°C a 21°C.
+Provavelmente esses efeitos resultam do fato de que o calor aumenta a
+permeabilidade da membrana do músculo cardíaco a íons que controlam a
+frequência cardíaca, resultando na aceleração do processo de autoexcitação.
+A 
+força 
+de 
+contração 
+cardíaca 
+geralmente 
+é 
+aumentada
+temporariamente por uma elevação moderada da temperatura, como ocorre
+durante a atividade física, mas a elevação prolongada da temperatura esgota
+os sistemas metabólicos do coração e acaba causando fraqueza. Portanto, a
+função cardíaca ideal depende muito do controle adequado da temperatura
+corporal pelos mecanismos de controle explicados no Capítulo 74.
+AUMENTAR A CARGA DE PRESSÃO ARTERIAL (ATÉ
+UM LIMITE) NÃO DIMINUI O DÉBITO CARDÍACO
+Observe na Figura 9.16 que o aumento da pressão arterial na aorta não
+diminui o débito cardíaco até que a pressão arterial média fique acima de
+160 mmHg. Em outras palavras, durante a função cardíaca normal em
+pressões arteriais sistólicas normais (80 a 140 mmHg), o débito cardíaco é
+determinado quase inteiramente pela facilidade do sangue de fluir através
+dos tecidos orgânicos, que, por sua vez, controla o retorno venoso do sangue
+ao coração. Esse mecanismo é o assunto principal do Capítulo 20.
+
+--- [Pág. 404] ---
+Figura 9.16 Constância do débito cardíaco até um nível de pressão de 160
+mmHg. Somente quando a pressão arterial fica acima desse limite normal, o
+aumento da carga de pressão causa uma queda significativa do débito cardíaco.
+Bibliografia
+Bell V, Mitchell GF: Influence of vascular function and pulsatile hemodynamics on
+cardiac function. Curr Hypertens Rep 17: 580, 2015.
+Bertero E, Maack C: Calcium signaling and reactive oxygen species in
+mitochondria. Circ Res 122: 1460, 2018
+Cingolani HE, Pérez NG, Cingolani OH, Ennis IL: The Anrep effect: 100 years later.
+Am J Physiol Heart Circ Physiol 304:H175, 2013.
+Dewenter M, von der Lieth A, Katus HA, Backs J: Calcium signaling and
+transcriptional regulation in cardiomyocytes. Circ Res 121:1000, 2017.
+Doenst T, Nguyen TD, Abel ED: Cardiac metabolism in heart failure: implications
+beyond ATP production. Circ Res 113:709, 2013.
+Eisner DA, Caldwell JL, Kistamás K, Trafford AW: Calcium and excitation-
+contraction coupling in the heart. Circ Res 121:181, 2017.
+Finkel T, Menazza S, Holmström KM, et al: The ins and outs of mitochondrial
+calcium. Circ Res 116:1810, 2015.
+Guyton AC, Jones CE, Coleman TG: Circulatory Physiology: Cardiac Output and Its
+Regulation, 2nd ed. Philadelphia: WB Saunders, 1973.
+Kho C, Lee A, Hajjar RJ: Altered sarcoplasmic reticulum calcium cycling—targets
+for heart failure therapy. Nat Rev Cardiol 9:717, 2012.
+
+--- [Pág. 405] ---
+Lewis GA, Schelbert EB, Williams SG, et al: Biological phenotypes of heart failure
+with preserved ejection fraction. J Am Coll Cardiol 70:2186, 2017.
+Luo M, Anderson ME: Mechanisms of altered Ca2+ handling in heart failure. Circ
+Res 113:690, 2013.
+Mangoni ME, Nargeot J: Genesis and regulation of the heart automaticity. Physiol
+Rev 88:919, 2008.
+Marks AR: Calcium cycling proteins and heart failure: mechanisms and
+therapeutics. J Clin Invest 123:46, 2013.
+Mayourian J, Ceholski DK, Gonzalez DM, et al: Physiologic, pathologic, and
+therapeutic paracrine modulation of cardiac excitation-contraction coupling. Circ
+Res 122:167, 2018.
+Omar AM, Vallabhajosyula S, Sengupta PP: Left ventricular twist and torsion:
+research observations and clinical applications. Circ Cardiovasc Imaging 8:74,
+2015.
+Puglisi JL, Negroni JA, Chen-Izu Y, Bers DM: The force-frequency relationship:
+insights from mathematical modeling. Adv Physiol Educ 37:28, 2013.
+Sarnoff SJ: Myocardial contractility as described by ventricular function curves.
+Physiol Rev 35:107, 1955.
+Starling EH: The Linacre Lecture on the Law of the Heart. London: Longmans
+Green, 1918.
+ter Keurs HE: The interaction of Ca2+ with sarcomeric proteins: role in function and
+dysfunction of the heart. Am J Physiol Heart Circ Physiol 302:H38, 2012.
+Triposkiadis F, Pieske B, Butler J, et al: Global left atrial failure in heart failure. Eur J
+Heart Fail 18:1307, 2016.
+Vega RB, Kelly DP: Cardiac nuclear receptors: architects of mitochondrial structure
+and function. J Clin Invest 127:1155, 2017.
