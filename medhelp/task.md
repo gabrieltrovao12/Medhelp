@@ -1,6 +1,58 @@
 # Tarefas do Projeto - Medhelp
 
-## FASE ATUAL: Redesign Visual dos PDFs Premium (Editorial Contemporâneo) & Refactoring Defensivo — Concluído & Validado
+## FASE ATUAL: Leitor Nativo de Flashcards no Portal + Script Publicador (Item 26) — Concluído & Publicado
+- [x] Brainstorming estruturado (`/medhelp-brainstorming`) com Understanding Lock e Decision Log validados.
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 26 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Criar script compilador/publicador [`scripts/python/publicar_flashcards_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_flashcards_site.py) (`.md` Obsidian `?`, `Q:/R:` e `::` → `flashcards-data.json` + `flashcards-data.js`).
+- [x] Construir e refinar leitor web oficial minimalista iPad-first (`flashcards.html`, `flashcards.css`, `flashcards.js`): entrada direta nos cartões (sem aba intermediária de grupos), filtro de `Assuntos` em destaque, remoção do botão Reiniciar e remoção total de ruído visual/textos de IA.
+- [x] Gerar pacote de teste real com 3 grupos (`Modular`, `TFC`, `LHM` — 219 flashcards) e validar em laboratório (`node --check`, testes unitários Python e renderizador Markdown/XSS).
+- [x] Registrar evolução e ajustes de UX em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+- [x] Atualizar links do bloco Flashcards em [`index.html`](file:///home/vvgfilhos/index.html) e publicar via `git push` no GitHub Pages.
+
+## FASE ANTERIOR: Auditoria & Refatoração Cirúrgica dos Notebooks Colab (`scripts/colab/`) — Concluído & Validado
+- [x] Auditoria arquitetural (`workspace-analyst`) e forense (`refactor`) dos 3 notebooks concluída.
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 25 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Refatorar [`Transcribe.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Transcribe.ipynb):
+  - [x] Alinhar Guardião de Versão (`timeout=5`, bump `VERSAO_LOCAL`, sem `json` morto).
+  - [x] Adicionar `ROUTER` Bi-Turma (`UNDB`/`CEUMA`), normalizar caminhos para NFC e remover `apt-get` duplicado da Célula 3.
+  - [x] Atualizar contrato de Webhook (`status in ('agendado', 'sucesso')`, suporte opcional a `WEBHOOK_SECRET`, `timeout=30`, tratamento de HTML/JSON, evitar disparo duplo com Célula 5).
+  - [x] Corrigir OCR página a página com `pypdf` (fim do risco de OOM e `extract_text()` duplicado), cache inteligente de `_modelo_whisper`, fallback CUDA amplo, escrita FUSE com retry/`fsync` e remoção de código morto (`DIR_TEMP`, outputs antigos).
+- [x] Refatorar [`colab_gerador_pdf_premium.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/colab_gerador_pdf_premium.ipynb):
+  - [x] Corrigir `NOME_ARQUIVO` no Guardião de Versão (`colab_gerador_pdf_premium.ipynb`), `timeout=5` e bump `VERSAO_LOCAL`.
+  - [x] Adicionar `apt-get update -qq` na Célula 2 e simplificar `ROUTER` na Célula 3 (remover `else` morto).
+  - [x] Implementar `corrigir_tabelas_soltas`, proteção de blocos ` ``` `, correção de `normalizar_indentacao_listas` (1 espaço → 4) e parser seguro de fluxos (`->`/`→`) sem quebrar tags HTML.
+  - [x] Implementar escrita atômica via `/tmp` + verificação `> 1024 bytes` + retry FUSE, compilar CSS/FontConfiguration fora do loop e adicionar polimento editorial (`thead`, `hr`, `code`, `pre`, `orphans`/`widows`).
+- [x] Refatorar [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb):
+  - [x] Alinhar Guardião de Versão (`timeout=5`, bump `VERSAO_LOCAL`) e tornar `YOUTUBE_API_KEY` opcional na Célula 1.
+  - [x] Corrigir `call_gemini` (ordem `gemini-3.5-flash` primeiro, não engolir `asyncio.CancelledError`, abortar em `403`/`API_KEY_INVALID`, timeout no `genai.Client` em `adicionar_videos`).
+  - [x] Refatorar `buscar_youtube` (pool `httpx` com `timeout`, detecção de cota `403`, `html.unescape`, filtro de idioma ampliado) e migrar prompts da Célula 5 para OCANES sem personas nem `dQw4w9WgXcQ`.
+  - [x] Corrigir motor de offsets e cortes: preservar `paginas_originais` para idempotência em `recalibrar_config_offsets`, testar `_tentar_roteamento_partes` antes de inversão de sinal, corrigir bug matemático em `consolidar_cortes_contiguos`, importar `unicodedata` na Célula 5 e cachear `PdfReader`/contagem de páginas.
+  - [x] Corrigir geração de PDF e validação: iterar todas as páginas da capa, remover parâmetros mortos (`cortes`, `pasta_livros`, `_agrupar_cortes_para_capa`), sanitizar nome do PDF, proteger `formatar_paginas([])`, case-insensitive `.pdf`, sugestão com nome real e guard clause na Célula 6.
+- [x] Mover [`generate_hybrid_notebook.py`](file:///home/vvgfilhos/medhelp/scripts/_legado/python/generate_hybrid_notebook.py) para `scripts/_legado/python/` e atualizar [`README.md`](file:///home/vvgfilhos/medhelp/README.md).
+- [x] Validação de laboratório (JSON + AST + suíte de testes unitários cobrindo todos os motores e casos de borda) e registro em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Refatoração & Correção de Bugs nos Pipelines Apps Script (`automacao-transcricoes` + `medhelp-flashcards`) — Concluído & Validado
+- [x] Auditoria arquitetural (`workspace-analyst`) e forense (`refactor` + `medhelp-developer-core`) concluídas.
+- [x] Especificação e ciclo V.L.A.E.G. documentados na Seção 24 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Refatorar `scripts/apps-script/automacao-transcricoes`:
+  - [x] `GeminiClient.js`: reescrever fallback de recursivo para iterativo, compartilhar `tempoInicio`, retry em `429/500/502/503/504`, `try/catch` em `UrlFetchApp.fetch`, adicionar `safetySettings: BLOCK_NONE`, retornar `{ resultado, modeloUtilizado }`.
+  - [x] `YouTubeCurator.js`: retornar `null` em falhas (nunca poluir `.md` do aluno), backoff na YouTube API, higienizar prompt OCANES (sem persona + com `[E]`), validar se `video_escolhido_id` pertence aos candidatos.
+  - [x] `DriveManager.js`: restringir `obterArquivosTextoPendentes` a arquivos `.txt`, cachear pastas e evitar duplicata em `salvarResumo`.
+  - [x] `Main.js`: adicionar `LockService`, Daisy-Chain trigger aos 4.5 min, `doPost` assíncrono com suporte a `WEBHOOK_SECRET`, usar `turmaDetectada` real, corrigir duração por arquivo, corrigir regex de `limparNomeArquivo` (`\b`, `[aa]`), e-mail HTML V.L.A.E.G.
+  - [x] `Prompt.js` & `SheetsLogger.js` & `TurmaRouter.js`: higienizar placeholders e typo `"racicionio"`, adicionar `[E]` ao OSCE, registrar modelo real e cachear `Sheet` no `SheetsLogger`.
+- [x] Refatorar `scripts/apps-script/medhelp-flashcards`:
+  - [x] `Config.js` & `NamingUtils.js`: alinhar `gemini-3.8-flash`, corrigir `'endocrino'`, eliminar colisões (`ortopedia`/`pedia`, `onco`/`bronco`, `lacuna`/`lacunar`) com `\b`, blindar contagem de objetivos contra datas (`DD/MM`), separar prompts em `systemInstruction` + `userPrompt`.
+  - [x] `GeminiAPI.js`: suportar `system_instruction`, `try/catch` em `UrlFetchApp.fetch`, aceitar `tempoInicio` do lote e retornar `{ texto, modeloUtilizado }`.
+  - [x] `DriveUtils.js`: corrigir `saveMarkdownToFolder` + criar `resolveDestinoFolder` unificado, otimizar `getArquivosRecentes` com `searchFiles`, remover código morto (`saveMarkdown`).
+  - [x] `Trigger_Resumos.js`: `try/catch` isolado por arquivo, `LockService`, Daisy-Chain trigger, deduplicação na subpasta correta (com fallback na raiz legada), usar `turmaDetectada`, duração por arquivo, contador de falhas e sleep condicional.
+  - [x] `Trigger_Tutoria.js`: suporte bi-turma (`UNDB` + `CEUMA`), `try/catch` por PDF, validação de tamanho de PDF antes do Base64, troca atômica (só apagar consolidado antigo após sucesso completo do lote), `LockService` e Daisy-Chain.
+  - [x] `Webhook.js`, `NotificationUtils.js`, `SheetsLogger.js`, `TurmaRouter.js`, `Setup.js`: `doPost` assíncrono com `WEBHOOK_SECRET`, e-mail HTML reportando sucessos e falhas, cache de `Sheet` + modelo real, limpeza de triggers órfãos.
+- [x] Validação de laboratório:
+  - [x] Verificação sintática (`node --check`) de todos os 19 arquivos `.js`.
+  - [x] Suíte de 12 testes unitários e de integração em Node.js com mocks do Google Apps Script (100% aprovados).
+- [x] Registrar histórico analítico em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Redesign Visual dos PDFs Premium (Editorial Contemporâneo) & Refactoring Defensivo — Concluído & Validado
 - [x] Brainstorming e alinhamento de design concluídos via `/medhelp-brainstorming` com Understanding Lock aprovado pelo usuário.
 - [x] Especificação e ciclo V.L.A.E.G. documentados na Seção 23 de [research.md](file:///home/vvgfilhos/medhelp/research.md).
 - [x] Refatorar [`colab_gerador_pdf_premium.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/pdf-premium/colab_gerador_pdf_premium.ipynb):

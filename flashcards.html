@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#556B2F">
+  <title>Flashcards — Medhelp</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="flashcards.css">
+
+  <!-- Google Analytics 4 (GA4) — Mesma propriedade do Portal Medhelp -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- Cabeçalho mínimo em uma linha -->
+    <header class="header">
+      <div class="header-left">
+        <a href="index.html" class="back-link" aria-label="Voltar ao portal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar</span>
+        </a>
+        <h1 id="group-title" class="group-title">Flashcards</h1>
+      </div>
+
+      <div class="header-right">
+        <span id="card-counter" class="counter" aria-live="polite">0 / 0</span>
+        <button type="button" id="btn-shuffle" class="btn-subtle" aria-label="Embaralhar cartões">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
+          </svg>
+          <span>Embaralhar</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Seletor simples de grupos (só aparece se abrir sem ?grupo= e houver >1 grupo) -->
+    <nav id="group-tabs" class="group-tabs hidden" aria-label="Grupos de flashcards"></nav>
+
+    <!-- Seletor evidente de Assuntos -->
+    <section id="topics-section" class="topics-section hidden" aria-label="Filtrar por assunto">
+      <div class="topics-label">Assuntos</div>
+      <div id="topic-filters" class="topic-filters" role="tablist"></div>
+    </section>
+
+    <!-- Linha fina de progresso (silenciosa) -->
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-track">
+      <div class="progress-fill" id="progress-bar-fill" style="width: 0%;"></div>
+    </div>
+
+    <!-- Área Principal do Cartão -->
+    <main id="card-stage" class="stage">
+      <article id="flashcard" class="card" tabindex="0" aria-label="Flashcard">
+        <div id="card-topic-subtle" class="card-topic-subtle hidden"></div>
+        <div id="card-question" class="card-question"></div>
+
+        <div id="card-answer-wrap" class="card-answer-wrap hidden" aria-live="polite">
+          <hr class="card-rule">
+          <div id="card-answer" class="card-answer"></div>
+        </div>
+      </article>
+
+      <!-- Ações diretas abaixo do cartão -->
+      <div id="reveal-bar" class="action-bar action-bar-single">
+        <button type="button" id="btn-reveal" class="btn-primary">Ver resposta</button>
+      </div>
+
+      <div id="rating-bar" class="action-bar action-bar-dual hidden" role="group" aria-label="Avaliar cartão">
+        <button type="button" id="btn-review" class="btn-review">Revisar</button>
+        <button type="button" id="btn-known" class="btn-known">Já sei</button>
+      </div>
+    </main>
+
+    <!-- Tela simples de conclusão -->
+    <section id="session-complete" class="complete-box hidden" aria-live="polite">
+      <h2 class="complete-title">Fim dos cartões</h2>
+      <p id="complete-summary" class="complete-summary"></p>
+      <div class="complete-actions">
+        <button type="button" id="btn-complete-restart" class="btn-primary">Recomeçar</button>
+        <a href="index.html" class="btn-outline">Voltar ao portal</a>
+      </div>
+    </section>
+
+    <!-- Erro de carregamento -->
+    <section id="load-error" class="complete-box hidden" role="alert">
+      <h2 class="complete-title">Sem flashcards disponíveis</h2>
+      <p id="load-error-msg" class="complete-summary">Não foi possível carregar os cartões.</p>
+    </section>
+
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="flashcards-data.js" defer></script>
+  <script src="flashcards.js" defer></script>
+</body>
+</html>
