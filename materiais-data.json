@@ -1,0 +1,1489 @@
+{
+  "versao": 1,
+  "sincronizado": true,
+  "geradoEm": "2026-12-23T20:44:59.738Z",
+  "hash": "61539e4d1d3ae5d4285ba50b02c69957759d0d54a077078a6b1a29acd8464f08",
+  "totalArquivos": 96,
+  "blocos": [
+    {
+      "id": "tutoria",
+      "nome": "Módulo de Dor - Tutoria",
+      "nomeCurto": "Tutoria",
+      "driveId": "1GWZTVYpt8oQ4BLntAtYOxsG9Dg2zYomY",
+      "driveUrl": "https://drive.google.com/drive/folders/1GWZTVYpt8oQ4BLntAtYOxsG9Dg2zYomY",
+      "arquivosRaiz": [],
+      "pastas": [
+        {
+          "id": "problema-01",
+          "nome": "Problema 01",
+          "driveId": "1c_cHqCV4Q0wF8k5aufQU47ncHMsUwp9k",
+          "driveUrl": "https://drive.google.com/drive/folders/1c_cHqCV4Q0wF8k5aufQU47ncHMsUwp9k",
+          "totalArquivos": 4,
+          "arquivos": [
+            {
+              "id": "1gf6FDt07ggI8yjosnkSxn10yjdrqRZQ2",
+              "nome": "Objetivo 01",
+              "nomeOriginal": "Objetivo 01.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 0,
+              "atualizadoEm": "2026-11-16T21:08:59.540Z",
+              "urlAbrir": "https://drive.google.com/file/d/1gf6FDt07ggI8yjosnkSxn10yjdrqRZQ2/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1gf6FDt07ggI8yjosnkSxn10yjdrqRZQ2"
+            },
+            {
+              "id": "1BDuYtgfjbQA5clza7FZCoaocUQjbyR_r",
+              "nome": "Objetivo 02",
+              "nomeOriginal": "Objetivo 02.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 111444,
+              "atualizadoEm": "2026-11-10T01:13:57.725Z",
+              "urlAbrir": "https://drive.google.com/file/d/1BDuYtgfjbQA5clza7FZCoaocUQjbyR_r/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1BDuYtgfjbQA5clza7FZCoaocUQjbyR_r"
+            },
+            {
+              "id": "1RlAE3EylF4iagEjFhfqkGS3f-6N_iLh7",
+              "nome": "Objetivo 03",
+              "nomeOriginal": "Objetivo 03.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 521911,
+              "atualizadoEm": "2026-11-10T01:13:57.691Z",
+              "urlAbrir": "https://drive.google.com/file/d/1RlAE3EylF4iagEjFhfqkGS3f-6N_iLh7/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1RlAE3EylF4iagEjFhfqkGS3f-6N_iLh7"
+            },
+            {
+              "id": "1ugDm5PmV0fOb6IFeG5LVrOD80y8-6ctS",
+              "nome": "Objetivo 04",
+              "nomeOriginal": "Objetivo 04.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 570633,
+              "atualizadoEm": "2026-11-10T01:13:52.302Z",
+              "urlAbrir": "https://drive.google.com/file/d/1ugDm5PmV0fOb6IFeG5LVrOD80y8-6ctS/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1ugDm5PmV0fOb6IFeG5LVrOD80y8-6ctS"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "id": "problema-02",
+          "nome": "Problema 02",
+          "driveId": "1mg8umfNdWWpZTwkYMP9ETA18vgHTlXm2",
+          "driveUrl": "https://drive.google.com/drive/folders/1mg8umfNdWWpZTwkYMP9ETA18vgHTlXm2",
+          "totalArquivos": 4,
+          "arquivos": [
+            {
+              "id": "1tr7DC7n8WWaKMtV1bJxsf4-7f3ysHfOf",
+              "nome": "Objetivo 01",
+              "nomeOriginal": "Objetivo 01.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 386727,
+              "atualizadoEm": "2026-11-16T21:35:35.493Z",
+              "urlAbrir": "https://drive.google.com/file/d/1tr7DC7n8WWaKMtV1bJxsf4-7f3ysHfOf/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1tr7DC7n8WWaKMtV1bJxsf4-7f3ysHfOf"
+            },
+            {
+              "id": "1EsNHtOBRR_FOFi9SWAK7eYQGGofX71Tm",
+              "nome": "Objetivo 02",
+              "nomeOriginal": "Objetivo 02.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 678862,
+              "atualizadoEm": "2026-11-16T21:18:27.778Z",
+              "urlAbrir": "https://drive.google.com/file/d/1EsNHtOBRR_FOFi9SWAK7eYQGGofX71Tm/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1EsNHtOBRR_FOFi9SWAK7eYQGGofX71Tm"
+            },
+            {
+              "id": "1FXXtsfFRpi-GGE7S5s-Q3qZxpDEU3Yoo",
+              "nome": "Objetivo 03",
+              "nomeOriginal": "Objetivo 03.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 248137,
+              "atualizadoEm": "2026-11-16T21:19:37.537Z",
+              "urlAbrir": "https://drive.google.com/file/d/1FXXtsfFRpi-GGE7S5s-Q3qZxpDEU3Yoo/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1FXXtsfFRpi-GGE7S5s-Q3qZxpDEU3Yoo"
+            },
+            {
+              "id": "1pwnBfwaEaaxgLy6gm_s9glSSrTGfAbql",
+              "nome": "Objetivo 04",
+              "nomeOriginal": "Objetivo 04.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 433612,
+              "atualizadoEm": "2026-11-16T16:09:54.000Z",
+              "urlAbrir": "https://drive.google.com/file/d/1pwnBfwaEaaxgLy6gm_s9glSSrTGfAbql/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1pwnBfwaEaaxgLy6gm_s9glSSrTGfAbql"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "id": "problema-03",
+          "nome": "Problema 03",
+          "driveId": "1JNGHigprmKrR9hHuS50o7XK7ZobQI1BU",
+          "driveUrl": "https://drive.google.com/drive/folders/1JNGHigprmKrR9hHuS50o7XK7ZobQI1BU",
+          "totalArquivos": 5,
+          "arquivos": [
+            {
+              "id": "1hGEvrEhJ-P_uWdQBM7Rll9A1EH2EG9pf",
+              "nome": "Objetivo 01",
+              "nomeOriginal": "Objetivo 01.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 89742,
+              "atualizadoEm": "2026-11-26T01:14:06.567Z",
+              "urlAbrir": "https://drive.google.com/file/d/1hGEvrEhJ-P_uWdQBM7Rll9A1EH2EG9pf/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1hGEvrEhJ-P_uWdQBM7Rll9A1EH2EG9pf"
+            },
+            {
+              "id": "1n-EkuGScUPlyG7a4HIBjBE1LsSm5hYA5",
+              "nome": "Objetivo 02",
+              "nomeOriginal": "Objetivo 02.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 401790,
+              "atualizadoEm": "2026-11-26T01:26:31.839Z",
+              "urlAbrir": "https://drive.google.com/file/d/1n-EkuGScUPlyG7a4HIBjBE1LsSm5hYA5/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1n-EkuGScUPlyG7a4HIBjBE1LsSm5hYA5"
+            },
+            {
+              "id": "13jiGEYI5fhodCcS9EE_-PQLIQHGhszkC",
+              "nome": "Objetivo 03",
+              "nomeOriginal": "Objetivo 03.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 436511,
+              "atualizadoEm": "2026-11-26T01:18:43.780Z",
+              "urlAbrir": "https://drive.google.com/file/d/13jiGEYI5fhodCcS9EE_-PQLIQHGhszkC/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=13jiGEYI5fhodCcS9EE_-PQLIQHGhszkC"
+            },
+            {
+              "id": "1mEOU0eK7_WKMHGpLcCqBJWucG5xvwl4a",
+              "nome": "Objetivo 04",
+              "nomeOriginal": "Objetivo 04.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 306327,
+              "atualizadoEm": "2026-11-26T01:38:49.000Z",
+              "urlAbrir": "https://drive.google.com/file/d/1mEOU0eK7_WKMHGpLcCqBJWucG5xvwl4a/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1mEOU0eK7_WKMHGpLcCqBJWucG5xvwl4a"
+            },
+            {
+              "id": "1f6r67-Qg9_ybqjfgxSbu0l1PYwVSvXmR",
+              "nome": "Objetivo 05",
+              "nomeOriginal": "Objetivo 05.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 290766,
+              "atualizadoEm": "2026-11-26T01:41:25.175Z",
+              "urlAbrir": "https://drive.google.com/file/d/1f6r67-Qg9_ybqjfgxSbu0l1PYwVSvXmR/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1f6r67-Qg9_ybqjfgxSbu0l1PYwVSvXmR"
+            }
+          ],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "id": "outros",
+      "nome": "Outros",
+      "nomeCurto": "Outros",
+      "driveId": null,
+      "driveUrl": null,
+      "arquivosRaiz": [],
+      "pastas": [
+        {
+          "id": "lacuna-zero",
+          "nome": "Lacuna Zero",
+          "driveId": "12ZfSkcVjI3fmtViUeesWdIJtRfbEYFFP",
+          "driveUrl": "https://drive.google.com/drive/folders/12ZfSkcVjI3fmtViUeesWdIJtRfbEYFFP",
+          "totalArquivos": 2,
+          "arquivos": [
+            {
+              "id": "15EOk_ZK4p0hdLE_PaCL_UHpDgWd1vEkr",
+              "nome": "Lacuna - Endometriose (resumo)",
+              "nomeOriginal": "Lacuna - Endometriose (resumo).pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 98077,
+              "atualizadoEm": "2026-11-11T00:12:18.880Z",
+              "urlAbrir": "https://drive.google.com/file/d/15EOk_ZK4p0hdLE_PaCL_UHpDgWd1vEkr/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=15EOk_ZK4p0hdLE_PaCL_UHpDgWd1vEkr"
+            },
+            {
+              "id": "16gnMCEYXN1PPNKZ0cak00Ql1SbAXk2Ut",
+              "nome": "LZ_estudos_epidemiológicos_alunos",
+              "nomeOriginal": "LZ_estudos_epidemiológicos_alunos.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 806931,
+              "atualizadoEm": "2026-11-13T11:41:55.589Z",
+              "urlAbrir": "https://drive.google.com/file/d/16gnMCEYXN1PPNKZ0cak00Ql1SbAXk2Ut/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=16gnMCEYXN1PPNKZ0cak00Ql1SbAXk2Ut"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "id": "conferencias",
+          "nome": "Conferências",
+          "driveId": "12d8cwaMFHzbPBJrMBJK4Mo1xfuLnOE0j",
+          "driveUrl": "https://drive.google.com/drive/folders/12d8cwaMFHzbPBJrMBJK4Mo1xfuLnOE0j",
+          "totalArquivos": 3,
+          "arquivos": [
+            {
+              "id": "1izuNxRoMuKLB47SlcoHrm0dY-HycH0S8",
+              "nome": "Analgesia Pediátrica (slide)",
+              "nomeOriginal": "Analgesia Pediátrica (slide).pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 23530670,
+              "atualizadoEm": "2026-11-14T14:54:58.349Z",
+              "urlAbrir": "https://drive.google.com/file/d/1izuNxRoMuKLB47SlcoHrm0dY-HycH0S8/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1izuNxRoMuKLB47SlcoHrm0dY-HycH0S8"
+            },
+            {
+              "id": "1KZ_PRC_oh6jJUGgQmi6L9NMns6w3uY4U",
+              "nome": "Conferência - Analgesia Pediátrica (resumo)",
+              "nomeOriginal": "Conferência - Analgesia Pediátrica (resumo).pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 108369,
+              "atualizadoEm": "2026-11-14T14:53:05.415Z",
+              "urlAbrir": "https://drive.google.com/file/d/1KZ_PRC_oh6jJUGgQmi6L9NMns6w3uY4U/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1KZ_PRC_oh6jJUGgQmi6L9NMns6w3uY4U"
+            },
+            {
+              "id": "118_5Lnjh5pOJjjfI7JjF9wjNC5fU4LRT",
+              "nome": "Yellow Flags e Catastrofização",
+              "nomeOriginal": "Yellow Flags e Catastrofização.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 1021567,
+              "atualizadoEm": "2026-11-06T21:23:08.173Z",
+              "urlAbrir": "https://drive.google.com/file/d/118_5Lnjh5pOJjjfI7JjF9wjNC5fU4LRT/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=118_5Lnjh5pOJjjfI7JjF9wjNC5fU4LRT"
+            }
+          ],
+          "subpastas": []
+        }
+      ]
+    },
+    {
+      "id": "habilidades",
+      "nome": "Habilidades Médicas",
+      "nomeCurto": "Habilidades",
+      "driveId": "1ODVau9hF6KDBduocEMdebzpuFm0Y7ah5",
+      "driveUrl": "https://drive.google.com/drive/folders/1ODVau9hF6KDBduocEMdebzpuFm0Y7ah5",
+      "arquivosRaiz": [],
+      "pastas": [
+        {
+          "id": "habilidades-cirurgicas",
+          "nome": "Habilidades Cirúrgicas",
+          "driveId": "1C_rivnsGu00GaRl6dC_u3ehKF-oT8lQD",
+          "driveUrl": "https://drive.google.com/drive/folders/1C_rivnsGu00GaRl6dC_u3ehKF-oT8lQD",
+          "totalArquivos": 7,
+          "arquivos": [
+            {
+              "id": "1lqB57B9HGyQjV6uu4STqk7t5WXTWfdwe",
+              "nome": "01 - Cirurgia Segura - Resumo + Slide",
+              "nomeOriginal": "01 - Cirurgia Segura - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 6349024,
+              "atualizadoEm": "2026-11-18T01:32:38.388Z",
+              "urlAbrir": "https://drive.google.com/file/d/1lqB57B9HGyQjV6uu4STqk7t5WXTWfdwe/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1lqB57B9HGyQjV6uu4STqk7t5WXTWfdwe"
+            },
+            {
+              "id": "15uDijOECy_HRH8khDRiGSbq1m6xbV0cF",
+              "nome": "02 - Antissepsia e assepsia - Resumo + Slide",
+              "nomeOriginal": "02 - Antissepsia e assepsia - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 5304542,
+              "atualizadoEm": "2026-11-18T01:31:40.820Z",
+              "urlAbrir": "https://drive.google.com/file/d/15uDijOECy_HRH8khDRiGSbq1m6xbV0cF/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=15uDijOECy_HRH8khDRiGSbq1m6xbV0cF"
+            },
+            {
+              "id": "1P42MdvGGISBY5K5GJouoxKx8ocKaLNGm",
+              "nome": "03 - Instrumental Cirúrgico - Resumo + Slide - NÃO CAI",
+              "nomeOriginal": "03 - Instrumental Cirúrgico - Resumo + Slide - NÃO CAI.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 2612559,
+              "atualizadoEm": "2026-11-24T21:31:37.928Z",
+              "urlAbrir": "https://drive.google.com/file/d/1P42MdvGGISBY5K5GJouoxKx8ocKaLNGm/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1P42MdvGGISBY5K5GJouoxKx8ocKaLNGm"
+            },
+            {
+              "id": "1OEI5QCep783Ah3Ittt5eelFKnt0MzS1-",
+              "nome": "04 - Fios e Nós Cirúrgicos - Resumo + Slide",
+              "nomeOriginal": "04 - Fios e Nós Cirúrgicos - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 2600465,
+              "atualizadoEm": "2026-11-03T16:44:18.000Z",
+              "urlAbrir": "https://drive.google.com/file/d/1OEI5QCep783Ah3Ittt5eelFKnt0MzS1-/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1OEI5QCep783Ah3Ittt5eelFKnt0MzS1-"
+            },
+            {
+              "id": "1gGJIt7Czj9MIgushk2MT0VXNyIvJXAuv",
+              "nome": "05- Cicatrização - REsumo + Slide",
+              "nomeOriginal": "05- Cicatrização - REsumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 1962690,
+              "atualizadoEm": "2026-11-03T16:44:58.000Z",
+              "urlAbrir": "https://drive.google.com/file/d/1gGJIt7Czj9MIgushk2MT0VXNyIvJXAuv/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1gGJIt7Czj9MIgushk2MT0VXNyIvJXAuv"
+            },
+            {
+              "id": "1s9Ym6tyeLGOT3pqrLYwwHMCTcpOFKBFp",
+              "nome": "06 - Anestésicos Locais - Resumo + Slide",
+              "nomeOriginal": "06 - Anestésicos Locais - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 1922262,
+              "atualizadoEm": "2026-11-18T01:40:12.992Z",
+              "urlAbrir": "https://drive.google.com/file/d/1s9Ym6tyeLGOT3pqrLYwwHMCTcpOFKBFp/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1s9Ym6tyeLGOT3pqrLYwwHMCTcpOFKBFp"
+            },
+            {
+              "id": "1YkbION4Gkj35mVzvohP6wpJ5FS0P1rrT",
+              "nome": "07 - Infecções em Cirurgias - Resumo  + Slides",
+              "nomeOriginal": "07 - Infecções em Cirurgias - Resumo  + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 1470273,
+              "atualizadoEm": "2026-11-18T13:16:23.216Z",
+              "urlAbrir": "https://drive.google.com/file/d/1YkbION4Gkj35mVzvohP6wpJ5FS0P1rrT/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1YkbION4Gkj35mVzvohP6wpJ5FS0P1rrT"
+            }
+          ],
+          "subpastas": []
+        },
+        {
+          "id": "habilidades-clinicas",
+          "nome": "Habilidades Clínicas",
+          "driveId": "1dRhQ5Db9x6SSXqRI_ebzk2oVQOaPfXeb",
+          "driveUrl": "https://drive.google.com/drive/folders/1dRhQ5Db9x6SSXqRI_ebzk2oVQOaPfXeb",
+          "totalArquivos": 17,
+          "arquivos": [],
+          "subpastas": [
+            {
+              "id": "1uqRkEj2evGgcrGGDW1Gp6LVtBKhQBoQ7",
+              "nome": "Anamnese",
+              "driveId": "1uqRkEj2evGgcrGGDW1Gp6LVtBKhQBoQ7",
+              "driveUrl": "https://drive.google.com/drive/folders/1uqRkEj2evGgcrGGDW1Gp6LVtBKhQBoQ7",
+              "totalArquivos": 2,
+              "arquivos": [
+                {
+                  "id": "1A6H2qeFVxeb4XzjLu6-o-C0BIGHR0G0e",
+                  "nome": "Anamnese",
+                  "nomeOriginal": "Anamnese.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 12243611,
+                  "atualizadoEm": "2026-08-28T00:11:34.599Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1A6H2qeFVxeb4XzjLu6-o-C0BIGHR0G0e/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1A6H2qeFVxeb4XzjLu6-o-C0BIGHR0G0e"
+                },
+                {
+                  "id": "1bDzIFq88yjRll5fSaz-YNbZKsP6ljtEU",
+                  "nome": "LHM - Anamnese Hospitalar (resumo)",
+                  "nomeOriginal": "LHM - Anamnese Hospitalar (resumo).pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 45079,
+                  "atualizadoEm": "2026-08-28T00:10:49.268Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1bDzIFq88yjRll5fSaz-YNbZKsP6ljtEU/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1bDzIFq88yjRll5fSaz-YNbZKsP6ljtEU"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1LyFla3hhPeitEi-YayRtaQZXxxm0CZz5",
+              "nome": "Dor",
+              "driveId": "1LyFla3hhPeitEi-YayRtaQZXxxm0CZz5",
+              "driveUrl": "https://drive.google.com/drive/folders/1LyFla3hhPeitEi-YayRtaQZXxxm0CZz5",
+              "totalArquivos": 2,
+              "arquivos": [
+                {
+                  "id": "1oBId1jcStt6HlUgSZ1QzadB7radZwl2x",
+                  "nome": "Dor Diagnostico (slide)",
+                  "nomeOriginal": "Dor Diagnostico (slide).pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 1213415,
+                  "atualizadoEm": "2026-09-30T17:34:59.505Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1oBId1jcStt6HlUgSZ1QzadB7radZwl2x/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1oBId1jcStt6HlUgSZ1QzadB7radZwl2x"
+                },
+                {
+                  "id": "18G9rAifTnqIoA-p9YVyxUDWyHsObKzs9",
+                  "nome": "LHM - Dor (resumo)",
+                  "nomeOriginal": "LHM - Dor (resumo).pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 48715,
+                  "atualizadoEm": "2026-10-02T00:31:55.326Z",
+                  "urlAbrir": "https://drive.google.com/file/d/18G9rAifTnqIoA-p9YVyxUDWyHsObKzs9/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=18G9rAifTnqIoA-p9YVyxUDWyHsObKzs9"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1ayMGtN9sonBh-S4PGVehmZHCJqpQdI6W",
+              "nome": "Hemorragia Digestiva alta",
+              "driveId": "1ayMGtN9sonBh-S4PGVehmZHCJqpQdI6W",
+              "driveUrl": "https://drive.google.com/drive/folders/1ayMGtN9sonBh-S4PGVehmZHCJqpQdI6W",
+              "totalArquivos": 2,
+              "arquivos": [
+                {
+                  "id": "14_EGALveC6RysvMW7EH2ySYSqTc3UR_Q",
+                  "nome": "Hemorragia Digestiva Alta - Conduta",
+                  "nomeOriginal": "Hemorragia Digestiva Alta - Conduta.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 4527088,
+                  "atualizadoEm": "2026-08-28T00:11:29.300Z",
+                  "urlAbrir": "https://drive.google.com/file/d/14_EGALveC6RysvMW7EH2ySYSqTc3UR_Q/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=14_EGALveC6RysvMW7EH2ySYSqTc3UR_Q"
+                },
+                {
+                  "id": "1Pzd70zaNn-2XaJbl8c3nwVFGOsbp1XlV",
+                  "nome": "LHM - Hemorragia Digestiva Alta (resumo)",
+                  "nomeOriginal": "LHM - Hemorragia Digestiva Alta (resumo).pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 44719,
+                  "atualizadoEm": "2026-08-28T00:10:41.496Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1Pzd70zaNn-2XaJbl8c3nwVFGOsbp1XlV/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1Pzd70zaNn-2XaJbl8c3nwVFGOsbp1XlV"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1AciVO1sNXroQcV-wWkkDC7r3YuXDG77s",
+              "nome": "PROVA - Abdome Agudo",
+              "driveId": "1AciVO1sNXroQcV-wWkkDC7r3YuXDG77s",
+              "driveUrl": "https://drive.google.com/drive/folders/1AciVO1sNXroQcV-wWkkDC7r3YuXDG77s",
+              "totalArquivos": 2,
+              "arquivos": [
+                {
+                  "id": "1BbWExKz-PulLpgDy5-8rJZ7Jz8JW0WQf",
+                  "nome": "Abdome Agudo - Carla - Resumo + Slide",
+                  "nomeOriginal": "Abdome Agudo - Carla - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 1382539,
+                  "atualizadoEm": "2026-11-22T00:31:10.803Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1BbWExKz-PulLpgDy5-8rJZ7Jz8JW0WQf/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1BbWExKz-PulLpgDy5-8rJZ7Jz8JW0WQf"
+                },
+                {
+                  "id": "1Qhhq4Hk-jQwBUHWk9hfDQRpOgtVC0ug5",
+                  "nome": "Revisão Abdome Agudo - Mariana - Resumo + Slide",
+                  "nomeOriginal": "Revisão Abdome Agudo - Mariana - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 175228,
+                  "atualizadoEm": "2026-11-22T00:30:48.264Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1Qhhq4Hk-jQwBUHWk9hfDQRpOgtVC0ug5/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1Qhhq4Hk-jQwBUHWk9hfDQRpOgtVC0ug5"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "10nwYJBHrAwHkwhKaHbFxvVr4dPiUVTW5",
+              "nome": "PROVA - Ascite",
+              "driveId": "10nwYJBHrAwHkwhKaHbFxvVr4dPiUVTW5",
+              "driveUrl": "https://drive.google.com/drive/folders/10nwYJBHrAwHkwhKaHbFxvVr4dPiUVTW5",
+              "totalArquivos": 2,
+              "arquivos": [
+                {
+                  "id": "1rRn4PinQZAIZeXvrSWWthbvDSGg6DWY4",
+                  "nome": "Ascite e PBE - Resumo + Slide",
+                  "nomeOriginal": "Ascite e PBE - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 7058313,
+                  "atualizadoEm": "2026-11-22T00:31:51.203Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1rRn4PinQZAIZeXvrSWWthbvDSGg6DWY4/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1rRn4PinQZAIZeXvrSWWthbvDSGg6DWY4"
+                },
+                {
+                  "id": "1vPh-Zjv09mrIvCL38_1GcjZsxqB6-T8Y",
+                  "nome": "LHM - Ascite E Manejo (resumo)",
+                  "nomeOriginal": "LHM - Ascite E Manejo (resumo).pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 37681,
+                  "atualizadoEm": "2026-08-28T13:43:44.000Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1vPh-Zjv09mrIvCL38_1GcjZsxqB6-T8Y/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1vPh-Zjv09mrIvCL38_1GcjZsxqB6-T8Y"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1m7dVIIg4zBBZYXUkbiTu87nL-jvI3vL0",
+              "nome": "PROVA - Meningite",
+              "driveId": "1m7dVIIg4zBBZYXUkbiTu87nL-jvI3vL0",
+              "driveUrl": "https://drive.google.com/drive/folders/1m7dVIIg4zBBZYXUkbiTu87nL-jvI3vL0",
+              "totalArquivos": 1,
+              "arquivos": [
+                {
+                  "id": "1TnCPfZtFVFTyMjlWXyv_pT3P4DW1-uNC",
+                  "nome": "Revisão Meningite - Resumo + Slide",
+                  "nomeOriginal": "Revisão Meningite - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 5427590,
+                  "atualizadoEm": "2026-11-22T00:32:25.446Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1TnCPfZtFVFTyMjlWXyv_pT3P4DW1-uNC/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1TnCPfZtFVFTyMjlWXyv_pT3P4DW1-uNC"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1g0_ewNbWf-pdM7W1H5yF4jzIitm2EPbz",
+              "nome": "PROVA - PNEUMONIA",
+              "driveId": "1g0_ewNbWf-pdM7W1H5yF4jzIitm2EPbz",
+              "driveUrl": "https://drive.google.com/drive/folders/1g0_ewNbWf-pdM7W1H5yF4jzIitm2EPbz",
+              "totalArquivos": 1,
+              "arquivos": [
+                {
+                  "id": "10TQNT5hPkRKe-X2tRtIhtNcuSBlf6Jza",
+                  "nome": "Conferência - Pneumonia - Resumo + Slide",
+                  "nomeOriginal": "Conferência - Pneumonia - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 2556095,
+                  "atualizadoEm": "2026-11-22T00:32:58.807Z",
+                  "urlAbrir": "https://drive.google.com/file/d/10TQNT5hPkRKe-X2tRtIhtNcuSBlf6Jza/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=10TQNT5hPkRKe-X2tRtIhtNcuSBlf6Jza"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1dHDiA5qhsVJ6ejxkgDQN-jLZps7g7wh9",
+              "nome": "PROVA - SEPSE",
+              "driveId": "1dHDiA5qhsVJ6ejxkgDQN-jLZps7g7wh9",
+              "driveUrl": "https://drive.google.com/drive/folders/1dHDiA5qhsVJ6ejxkgDQN-jLZps7g7wh9",
+              "totalArquivos": 1,
+              "arquivos": [
+                {
+                  "id": "1-uGo4_fK0hDc8yOV3--CXy2YVieivTZN",
+                  "nome": "TBL - Sepse  - Resumo + Slide",
+                  "nomeOriginal": "TBL - Sepse  - Resumo + Slide.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 1201104,
+                  "atualizadoEm": "2026-11-22T00:33:36.659Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1-uGo4_fK0hDc8yOV3--CXy2YVieivTZN/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1-uGo4_fK0hDc8yOV3--CXy2YVieivTZN"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "18Uxhj6gQnIhssI3dwFeGsnGHerxWQxyQ",
+              "nome": "READs",
+              "driveId": "18Uxhj6gQnIhssI3dwFeGsnGHerxWQxyQ",
+              "driveUrl": "https://drive.google.com/drive/folders/18Uxhj6gQnIhssI3dwFeGsnGHerxWQxyQ",
+              "totalArquivos": 4,
+              "arquivos": [
+                {
+                  "id": "1oaih0WPnWH57Ba0eg8EmEGGaAqfTxEu_",
+                  "nome": "reads - Abdome Agudo",
+                  "nomeOriginal": "reads - Abdome Agudo.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 7722410,
+                  "atualizadoEm": "2026-09-29T23:52:25.098Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1oaih0WPnWH57Ba0eg8EmEGGaAqfTxEu_/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1oaih0WPnWH57Ba0eg8EmEGGaAqfTxEu_"
+                },
+                {
+                  "id": "1wBcYoCoX79bKk5KZWbyfLmv__i7uTkmc",
+                  "nome": "reads - Diarreia",
+                  "nomeOriginal": "reads - Diarreia.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 9591585,
+                  "atualizadoEm": "2026-11-11T11:01:01.505Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1wBcYoCoX79bKk5KZWbyfLmv__i7uTkmc/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1wBcYoCoX79bKk5KZWbyfLmv__i7uTkmc"
+                },
+                {
+                  "id": "12rdZY5aIKIyNG62BIIb5clW084EaElmm",
+                  "nome": "READS - Interpretação do líquido ascítico",
+                  "nomeOriginal": "READS - Interpretação do líquido ascítico.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 233971,
+                  "atualizadoEm": "2026-09-29T23:45:44.809Z",
+                  "urlAbrir": "https://drive.google.com/file/d/12rdZY5aIKIyNG62BIIb5clW084EaElmm/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=12rdZY5aIKIyNG62BIIb5clW084EaElmm"
+                },
+                {
+                  "id": "1ZpBOnr1K8QO5sttWxz88vRBTk69kVnLo",
+                  "nome": "UNDB_LHMV_READS_Sindromes_Febris_Diagnostico_Tratamento_Evolucao.docx",
+                  "nomeOriginal": "UNDB_LHMV_READS_Sindromes_Febris_Diagnostico_Tratamento_Evolucao.docx.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 263300,
+                  "atualizadoEm": "2026-11-10T17:32:54.126Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1ZpBOnr1K8QO5sttWxz88vRBTk69kVnLo/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1ZpBOnr1K8QO5sttWxz88vRBTk69kVnLo"
+                }
+              ],
+              "subpastas": []
+            }
+          ]
+        },
+        {
+          "id": "osce",
+          "nome": "OSCE",
+          "driveId": "1hSHeViOuDporaY1QleBkXSJ92mc5bjbI",
+          "driveUrl": "https://drive.google.com/drive/folders/1hSHeViOuDporaY1QleBkXSJ92mc5bjbI",
+          "totalArquivos": 16,
+          "arquivos": [
+            {
+              "id": "19Ba2NbF4x6sRZudHxCU7LIDJgl6ZEIE2",
+              "nome": "Checklist - Cirúrgico",
+              "nomeOriginal": "Checklist - Cirúrgico.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 1359019,
+              "atualizadoEm": "2026-11-26T20:12:13.591Z",
+              "urlAbrir": "https://drive.google.com/file/d/19Ba2NbF4x6sRZudHxCU7LIDJgl6ZEIE2/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=19Ba2NbF4x6sRZudHxCU7LIDJgl6ZEIE2"
+            },
+            {
+              "id": "1ugnuXACLvSIWfdvC9Vexfy90mK6X7sGq",
+              "nome": "Checklist - Clínica",
+              "nomeOriginal": "Checklist - Clínica.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 376136,
+              "atualizadoEm": "2026-11-26T20:13:07.763Z",
+              "urlAbrir": "https://drive.google.com/file/d/1ugnuXACLvSIWfdvC9Vexfy90mK6X7sGq/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1ugnuXACLvSIWfdvC9Vexfy90mK6X7sGq"
+            }
+          ],
+          "subpastas": [
+            {
+              "id": "1HNp2XCYL412jnTHsO40FwYHi9KJLjAnM",
+              "nome": "Cirúrgico",
+              "driveId": "1HNp2XCYL412jnTHsO40FwYHi9KJLjAnM",
+              "driveUrl": "https://drive.google.com/drive/folders/1HNp2XCYL412jnTHsO40FwYHi9KJLjAnM",
+              "totalArquivos": 5,
+              "arquivos": [
+                {
+                  "id": "1tUKxy7OuLugcbwZpyX9WKxb8pXAW318k",
+                  "nome": "Escovação Cirúrgica - OSCE",
+                  "nomeOriginal": "Escovação Cirúrgica - OSCE.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 13577018,
+                  "atualizadoEm": "2026-11-05T22:54:37.609Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1tUKxy7OuLugcbwZpyX9WKxb8pXAW318k/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1tUKxy7OuLugcbwZpyX9WKxb8pXAW318k"
+                },
+                {
+                  "id": "1plQmCK1EZ7yQFJHO-1fg0AFpTD7mqCW8",
+                  "nome": "Instrumentais - Foto Laboratório",
+                  "nomeOriginal": "Instrumentais - Foto Laboratório.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 923465,
+                  "atualizadoEm": "2026-11-05T15:16:56.732Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1plQmCK1EZ7yQFJHO-1fg0AFpTD7mqCW8/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1plQmCK1EZ7yQFJHO-1fg0AFpTD7mqCW8"
+                },
+                {
+                  "id": "1vHxLP6Ohr29q0HhP-zMfT8DH1ZWRMLif",
+                  "nome": "Instrumentais - GUIA COMPLETO",
+                  "nomeOriginal": "Instrumentais - GUIA COMPLETO.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 2372092,
+                  "atualizadoEm": "2026-11-05T15:17:18.101Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1vHxLP6Ohr29q0HhP-zMfT8DH1ZWRMLif/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1vHxLP6Ohr29q0HhP-zMfT8DH1ZWRMLif"
+                },
+                {
+                  "id": "16mG6_noPwp5Chhhu0seTEpssl_oZ3Prl",
+                  "nome": "Paramentação Cirúrgica - OSCE",
+                  "nomeOriginal": "Paramentação Cirúrgica - OSCE.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 2454346,
+                  "atualizadoEm": "2026-11-26T21:44:33.340Z",
+                  "urlAbrir": "https://drive.google.com/file/d/16mG6_noPwp5Chhhu0seTEpssl_oZ3Prl/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=16mG6_noPwp5Chhhu0seTEpssl_oZ3Prl"
+                },
+                {
+                  "id": "1VoPg7wONaLJ11CXrr5PJh0oOoxcpjI3O",
+                  "nome": "Suturas - OSCE",
+                  "nomeOriginal": "Suturas - OSCE.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 2282732,
+                  "atualizadoEm": "2026-11-26T21:30:06.717Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1VoPg7wONaLJ11CXrr5PJh0oOoxcpjI3O/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1VoPg7wONaLJ11CXrr5PJh0oOoxcpjI3O"
+                }
+              ],
+              "subpastas": []
+            },
+            {
+              "id": "1-Wd0ymT41C125yqzLAm_uqOsciYYJtD8",
+              "nome": "Clínico",
+              "driveId": "1-Wd0ymT41C125yqzLAm_uqOsciYYJtD8",
+              "driveUrl": "https://drive.google.com/drive/folders/1-Wd0ymT41C125yqzLAm_uqOsciYYJtD8",
+              "totalArquivos": 9,
+              "arquivos": [
+                {
+                  "id": "1pVAYNJINm8ouufh_a-YkmX9tJ6DrGzI7",
+                  "nome": "Meningite - ESTAÇÃO 02",
+                  "nomeOriginal": "Meningite - ESTAÇÃO 02.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 186862,
+                  "atualizadoEm": "2026-11-26T23:41:17.933Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1pVAYNJINm8ouufh_a-YkmX9tJ6DrGzI7/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1pVAYNJINm8ouufh_a-YkmX9tJ6DrGzI7"
+                },
+                {
+                  "id": "1o-86oVBpcZPbiVCPCm-adSsskiZSzeNx",
+                  "nome": "Pneumonia e Sepse - ESTAÇÃO 03",
+                  "nomeOriginal": "Pneumonia e Sepse - ESTAÇÃO 03.pdf",
+                  "ext": "PDF",
+                  "categoria": "pdf",
+                  "tamanhoBytes": 254298,
+                  "atualizadoEm": "2026-11-29T15:06:20.552Z",
+                  "urlAbrir": "https://drive.google.com/file/d/1o-86oVBpcZPbiVCPCm-adSsskiZSzeNx/view",
+                  "urlBaixar": "https://drive.google.com/uc?export=download&id=1o-86oVBpcZPbiVCPCm-adSsskiZSzeNx"
+                }
+              ],
+              "subpastas": [
+                {
+                  "id": "1qckPIjGEwp1wl17M5KJKwbeCXkI09PyS",
+                  "nome": "Abdome Agudo - ESTAÇÃO 01",
+                  "driveId": "1qckPIjGEwp1wl17M5KJKwbeCXkI09PyS",
+                  "driveUrl": "https://drive.google.com/drive/folders/1qckPIjGEwp1wl17M5KJKwbeCXkI09PyS",
+                  "totalArquivos": 4,
+                  "arquivos": [
+                    {
+                      "id": "1oYFtNsIWtODIJdLOdHTLTkkZdADTatPC",
+                      "nome": "Abdome Agudo - Obstrutivo, Perfurativo, Vascular",
+                      "nomeOriginal": "Abdome Agudo - Obstrutivo, Perfurativo, Vascular.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 181284,
+                      "atualizadoEm": "2026-11-26T23:18:39.974Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1oYFtNsIWtODIJdLOdHTLTkkZdADTatPC/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1oYFtNsIWtODIJdLOdHTLTkkZdADTatPC"
+                    },
+                    {
+                      "id": "1y5-hUj9EzitI3jBRV8ixs-tfsa4Y9Hhp",
+                      "nome": "Abdome Agudo Hemorrágico",
+                      "nomeOriginal": "Abdome Agudo Hemorrágico.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 177677,
+                      "atualizadoEm": "2026-11-26T23:21:55.686Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1y5-hUj9EzitI3jBRV8ixs-tfsa4Y9Hhp/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1y5-hUj9EzitI3jBRV8ixs-tfsa4Y9Hhp"
+                    },
+                    {
+                      "id": "1PYn5LeW3av4JWkRYN1Sc-Wg1g9ujL27d",
+                      "nome": "Abdome Agudo Inflamatório",
+                      "nomeOriginal": "Abdome Agudo Inflamatório.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 174760,
+                      "atualizadoEm": "2026-11-26T23:17:07.592Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1PYn5LeW3av4JWkRYN1Sc-Wg1g9ujL27d/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1PYn5LeW3av4JWkRYN1Sc-Wg1g9ujL27d"
+                    },
+                    {
+                      "id": "1L-TdC5wb3nGGFpdXU8kETX41-jW7yLCL",
+                      "nome": "Hemorragia Digestiva Alta / Abdome Agudo Perfurativo",
+                      "nomeOriginal": "Hemorragia Digestiva Alta / Abdome Agudo Perfurativo.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 196725,
+                      "atualizadoEm": "2026-11-26T23:25:26.986Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1L-TdC5wb3nGGFpdXU8kETX41-jW7yLCL/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1L-TdC5wb3nGGFpdXU8kETX41-jW7yLCL"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "143I6I4tkEl5_6CsykD-nzhKwl5kTCk-T",
+                  "nome": "Outras prováveis",
+                  "driveId": "143I6I4tkEl5_6CsykD-nzhKwl5kTCk-T",
+                  "driveUrl": "https://drive.google.com/drive/folders/143I6I4tkEl5_6CsykD-nzhKwl5kTCk-T",
+                  "totalArquivos": 3,
+                  "arquivos": [
+                    {
+                      "id": "1v90U_S79Y1KLkb88uG7ytVKlNZbyt4GD",
+                      "nome": "03 - Hepatites",
+                      "nomeOriginal": "03 - Hepatites.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 112445,
+                      "atualizadoEm": "2026-11-26T20:16:17.844Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1v90U_S79Y1KLkb88uG7ytVKlNZbyt4GD/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1v90U_S79Y1KLkb88uG7ytVKlNZbyt4GD"
+                    },
+                    {
+                      "id": "1FP4JcRmmUY-yf3kVO27IQLNdLrgcQtNw",
+                      "nome": "05 - Dengue",
+                      "nomeOriginal": "05 - Dengue.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 126045,
+                      "atualizadoEm": "2026-11-26T20:16:22.755Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1FP4JcRmmUY-yf3kVO27IQLNdLrgcQtNw/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1FP4JcRmmUY-yf3kVO27IQLNdLrgcQtNw"
+                    },
+                    {
+                      "id": "1RNZOtZvAjvzXP1LNBYCrUwB2W8RB49K2",
+                      "nome": "06 - Leptospirose",
+                      "nomeOriginal": "06 - Leptospirose.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 138967,
+                      "atualizadoEm": "2026-11-26T20:16:26.560Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1RNZOtZvAjvzXP1LNBYCrUwB2W8RB49K2/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1RNZOtZvAjvzXP1LNBYCrUwB2W8RB49K2"
+                    }
+                  ],
+                  "subpastas": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tfc",
+      "nome": "TFC",
+      "nomeCurto": "TFC",
+      "driveId": "13STTVplklklH6uatjbZ1P4QhR4ZUcnC5",
+      "driveUrl": "https://drive.google.com/drive/folders/13STTVplklklH6uatjbZ1P4QhR4ZUcnC5",
+      "arquivosRaiz": [],
+      "pastas": [
+        {
+          "id": "tfc-clinico",
+          "nome": "TFC Clínico",
+          "driveId": "1jjRSQTT_9ckfCei8aHxarXfgOyx4RK4T",
+          "driveUrl": "https://drive.google.com/drive/folders/1jjRSQTT_9ckfCei8aHxarXfgOyx4RK4T",
+          "totalArquivos": 17,
+          "arquivos": [
+            {
+              "id": "1lHARadXsWxM9xbOzLrpT-5smcneJLEJP",
+              "nome": "AINES - Resumo + Slides",
+              "nomeOriginal": "AINES - Resumo + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 8029836,
+              "atualizadoEm": "2026-11-18T12:50:30.449Z",
+              "urlAbrir": "https://drive.google.com/file/d/1lHARadXsWxM9xbOzLrpT-5smcneJLEJP/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1lHARadXsWxM9xbOzLrpT-5smcneJLEJP"
+            },
+            {
+              "id": "12zZGGTeTW0MW-zbJzrWNBiUme1KcRbCB",
+              "nome": "Analgésicos não opióides - Resumo + Slide",
+              "nomeOriginal": "Analgésicos não opióides - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 7892357,
+              "atualizadoEm": "2026-11-03T23:34:37.323Z",
+              "urlAbrir": "https://drive.google.com/file/d/12zZGGTeTW0MW-zbJzrWNBiUme1KcRbCB/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=12zZGGTeTW0MW-zbJzrWNBiUme1KcRbCB"
+            },
+            {
+              "id": "17XipLMsdUGXI_CBThiFcfaAz79a0tFZ4",
+              "nome": "Opióides - Resumo + Slides",
+              "nomeOriginal": "Opióides - Resumo + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 7193008,
+              "atualizadoEm": "2026-11-18T12:50:59.181Z",
+              "urlAbrir": "https://drive.google.com/file/d/17XipLMsdUGXI_CBThiFcfaAz79a0tFZ4/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=17XipLMsdUGXI_CBThiFcfaAz79a0tFZ4"
+            }
+          ],
+          "subpastas": [
+            {
+              "id": "15OSZnL-mtam9R9tvASvp4s-eRyhBsfIO",
+              "nome": "Assuntos Antigos",
+              "driveId": "15OSZnL-mtam9R9tvASvp4s-eRyhBsfIO",
+              "driveUrl": "https://drive.google.com/drive/folders/15OSZnL-mtam9R9tvASvp4s-eRyhBsfIO",
+              "totalArquivos": 14,
+              "arquivos": [],
+              "subpastas": [
+                {
+                  "id": "1ZMvG95c8v2MnezRJIxgcubSGlUIRwyqe",
+                  "nome": "Antiespasmódicos",
+                  "driveId": "1ZMvG95c8v2MnezRJIxgcubSGlUIRwyqe",
+                  "driveUrl": "https://drive.google.com/drive/folders/1ZMvG95c8v2MnezRJIxgcubSGlUIRwyqe",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1xgYGyw74k0j3js7GO7ZX05uhvtKTsY5M",
+                      "nome": "Roteiro 4 Class Antiespasmodicos",
+                      "nomeOriginal": "Roteiro 4 Class Antiespasmodicos.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 3593530,
+                      "atualizadoEm": "2026-08-27T22:39:11.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1xgYGyw74k0j3js7GO7ZX05uhvtKTsY5M/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1xgYGyw74k0j3js7GO7ZX05uhvtKTsY5M"
+                    },
+                    {
+                      "id": "1PHdo1dxNnwJkFbYajddEOsbvW75UWxUe",
+                      "nome": "TFC - Antiespasmódicos (resumo)",
+                      "nomeOriginal": "TFC - Antiespasmódicos (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 40300,
+                      "atualizadoEm": "2026-08-28T19:54:17.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1PHdo1dxNnwJkFbYajddEOsbvW75UWxUe/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1PHdo1dxNnwJkFbYajddEOsbvW75UWxUe"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1ixOcJS6laAsiklv6XVr6OPwXSutJmr4E",
+                  "nome": "Betalactâmicos",
+                  "driveId": "1ixOcJS6laAsiklv6XVr6OPwXSutJmr4E",
+                  "driveUrl": "https://drive.google.com/drive/folders/1ixOcJS6laAsiklv6XVr6OPwXSutJmr4E",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1IF87Z8Hh9ogWS4f_tNgi-swi-21_FVON",
+                      "nome": "Antibioticos B-lactamicos (slide)",
+                      "nomeOriginal": "Antibioticos B-lactamicos (slide).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 10858250,
+                      "atualizadoEm": "2026-09-29T18:55:25.672Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1IF87Z8Hh9ogWS4f_tNgi-swi-21_FVON/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1IF87Z8Hh9ogWS4f_tNgi-swi-21_FVON"
+                    },
+                    {
+                      "id": "1g2V-AGqVySiPO3t2dFCSr0QdSADQu6K7",
+                      "nome": "TFC - Antibióticos - Betalactâmicos",
+                      "nomeOriginal": "TFC - Antibióticos - Betalactâmicos.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 47641,
+                      "atualizadoEm": "2026-09-30T11:59:50.981Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1g2V-AGqVySiPO3t2dFCSr0QdSADQu6K7/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1g2V-AGqVySiPO3t2dFCSr0QdSADQu6K7"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1c-58b5XwXL1FFhz3qjf7TyJwNCZpsUdS",
+                  "nome": "Cefalosporinas e MAcrolídeos",
+                  "driveId": "1c-58b5XwXL1FFhz3qjf7TyJwNCZpsUdS",
+                  "driveUrl": "https://drive.google.com/drive/folders/1c-58b5XwXL1FFhz3qjf7TyJwNCZpsUdS",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "13A49FRCR8H5Bww2bMtrTBA-ASoJ7Jz3b",
+                      "nome": "Roteiro alunos ANTIBIÓTICO 2",
+                      "nomeOriginal": "Roteiro alunos ANTIBIÓTICO 2.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 10385076,
+                      "atualizadoEm": "2026-10-06T17:28:48.540Z",
+                      "urlAbrir": "https://drive.google.com/file/d/13A49FRCR8H5Bww2bMtrTBA-ASoJ7Jz3b/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=13A49FRCR8H5Bww2bMtrTBA-ASoJ7Jz3b"
+                    },
+                    {
+                      "id": "1U9aTHUUFk37DM805DRK3P_hTo1IzufOq",
+                      "nome": "TFC - Cefalosporinas E Macrolídeos (resumo)",
+                      "nomeOriginal": "TFC - Cefalosporinas E Macrolídeos (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 49707,
+                      "atualizadoEm": "2026-10-12T13:53:42.698Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1U9aTHUUFk37DM805DRK3P_hTo1IzufOq/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1U9aTHUUFk37DM805DRK3P_hTo1IzufOq"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1YxKut71CTmdt2L_t8rBoOSju5sYyYrCB",
+                  "nome": "DRGE",
+                  "driveId": "1YxKut71CTmdt2L_t8rBoOSju5sYyYrCB",
+                  "driveUrl": "https://drive.google.com/drive/folders/1YxKut71CTmdt2L_t8rBoOSju5sYyYrCB",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1j2_tcj8DPXsDHJk4pwyPx1ESRugrelTV",
+                      "nome": "Roteiro 1 DRGE pdf",
+                      "nomeOriginal": "Roteiro 1 DRGE pdf.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 8886375,
+                      "atualizadoEm": "2026-08-08T13:47:40.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1j2_tcj8DPXsDHJk4pwyPx1ESRugrelTV/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1j2_tcj8DPXsDHJk4pwyPx1ESRugrelTV"
+                    },
+                    {
+                      "id": "17zhL7qtmfBkHMzRQ5tLcs1QVPSK6-tsi",
+                      "nome": "TFC - Clínico - DRGE E IBPs (Resumo)",
+                      "nomeOriginal": "TFC - Clínico - DRGE E IBPs (Resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 52576,
+                      "atualizadoEm": "2026-08-23T20:07:54.426Z",
+                      "urlAbrir": "https://drive.google.com/file/d/17zhL7qtmfBkHMzRQ5tLcs1QVPSK6-tsi/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=17zhL7qtmfBkHMzRQ5tLcs1QVPSK6-tsi"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1YispOYBwyTt_GCkP8W568G--8GhagiM3",
+                  "nome": "Hepatite",
+                  "driveId": "1YispOYBwyTt_GCkP8W568G--8GhagiM3",
+                  "driveUrl": "https://drive.google.com/drive/folders/1YispOYBwyTt_GCkP8W568G--8GhagiM3",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1zWCiVw65UvBI0IGZ2Deq2-TXmlfUufm1",
+                      "nome": "Roteiro_2_Hepatites_Virais",
+                      "nomeOriginal": "Roteiro_2_Hepatites_Virais.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 5879886,
+                      "atualizadoEm": "2026-08-11T13:52:02.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1zWCiVw65UvBI0IGZ2Deq2-TXmlfUufm1/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1zWCiVw65UvBI0IGZ2Deq2-TXmlfUufm1"
+                    },
+                    {
+                      "id": "15Nszyg9kwUowz-741J-h6CABqTB0TBqq",
+                      "nome": "TFC - Hepatites Virais (resumo)",
+                      "nomeOriginal": "TFC - Hepatites Virais (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 45083,
+                      "atualizadoEm": "2026-08-23T20:08:00.770Z",
+                      "urlAbrir": "https://drive.google.com/file/d/15Nszyg9kwUowz-741J-h6CABqTB0TBqq/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=15Nszyg9kwUowz-741J-h6CABqTB0TBqq"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1oAeEaH-qTHFquseMybjIe2BEWnwyeGH0",
+                  "nome": "Hipertensão Portal",
+                  "driveId": "1oAeEaH-qTHFquseMybjIe2BEWnwyeGH0",
+                  "driveUrl": "https://drive.google.com/drive/folders/1oAeEaH-qTHFquseMybjIe2BEWnwyeGH0",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "17tAssTyYt_-0Wa-gd1ayMPwSWK1oSPZ7",
+                      "nome": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1)",
+                      "nomeOriginal": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 3315273,
+                      "atualizadoEm": "2026-08-18T17:33:16.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/17tAssTyYt_-0Wa-gd1ayMPwSWK1oSPZ7/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=17tAssTyYt_-0Wa-gd1ayMPwSWK1oSPZ7"
+                    },
+                    {
+                      "id": "1kwOo4Btr-COOGR4l6EwVF-8wnoypC2Jq",
+                      "nome": "TFC - Hipertensao Portal (Resumo)",
+                      "nomeOriginal": "TFC - Hipertensao Portal (Resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 47542,
+                      "atualizadoEm": "2026-08-23T20:08:10.251Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1kwOo4Btr-COOGR4l6EwVF-8wnoypC2Jq/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1kwOo4Btr-COOGR4l6EwVF-8wnoypC2Jq"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1oGsIeUPy6oyqwgm9-dz4cEJIjdVORaNW",
+                  "nome": "Pancreatite",
+                  "driveId": "1oGsIeUPy6oyqwgm9-dz4cEJIjdVORaNW",
+                  "driveUrl": "https://drive.google.com/drive/folders/1oGsIeUPy6oyqwgm9-dz4cEJIjdVORaNW",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1cESNUhCuS9v-RomniRaUH4oiwkhvLwuq",
+                      "nome": "Roteiro 5 TFC pancreatite aguda",
+                      "nomeOriginal": "Roteiro 5 TFC pancreatite aguda.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 6900046,
+                      "atualizadoEm": "2026-09-01T17:12:49.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1cESNUhCuS9v-RomniRaUH4oiwkhvLwuq/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1cESNUhCuS9v-RomniRaUH4oiwkhvLwuq"
+                    },
+                    {
+                      "id": "1DAZ5llxEANDgcA18D6MeYyCsBxRcO9x6",
+                      "nome": "TFC - Pancreatite Aguda (resumo)",
+                      "nomeOriginal": "TFC - Pancreatite Aguda (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 48174,
+                      "atualizadoEm": "2026-09-02T11:12:04.799Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1DAZ5llxEANDgcA18D6MeYyCsBxRcO9x6/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1DAZ5llxEANDgcA18D6MeYyCsBxRcO9x6"
+                    }
+                  ],
+                  "subpastas": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tfc-cirurgico",
+          "nome": "TFC Cirúrgico",
+          "driveId": "1VLKk0h7w3zhwjhT4Qn4AzxfjKrPH4JLy",
+          "driveUrl": "https://drive.google.com/drive/folders/1VLKk0h7w3zhwjhT4Qn4AzxfjKrPH4JLy",
+          "totalArquivos": 21,
+          "arquivos": [
+            {
+              "id": "1qnZ5u7m6NPQSIz53NlfVptPrjqvDtxPy",
+              "nome": "01 - TFC - Perioperatório - Resumos + Slides",
+              "nomeOriginal": "01 - TFC - Perioperatório - Resumos + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 2473790,
+              "atualizadoEm": "2026-11-17T17:49:17.623Z",
+              "urlAbrir": "https://drive.google.com/file/d/1qnZ5u7m6NPQSIz53NlfVptPrjqvDtxPy/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1qnZ5u7m6NPQSIz53NlfVptPrjqvDtxPy"
+            },
+            {
+              "id": "1UTmfpZlLBXvjOX05L-aF8rP1t2-QMmSt",
+              "nome": "02 - ATB Operatório - Resumo  + Slides",
+              "nomeOriginal": "02 - ATB Operatório - Resumo  + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 376781,
+              "atualizadoEm": "2026-11-20T14:13:22.153Z",
+              "urlAbrir": "https://drive.google.com/file/d/1UTmfpZlLBXvjOX05L-aF8rP1t2-QMmSt/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1UTmfpZlLBXvjOX05L-aF8rP1t2-QMmSt"
+            },
+            {
+              "id": "1yN1iexgUhX_WHMvT4CARt3zO8nUP9Cqo",
+              "nome": "03 - Hérnias Abdominais - Resumo + Slides",
+              "nomeOriginal": "03 - Hérnias Abdominais - Resumo + Slides.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 2221351,
+              "atualizadoEm": "2026-11-20T14:13:25.373Z",
+              "urlAbrir": "https://drive.google.com/file/d/1yN1iexgUhX_WHMvT4CARt3zO8nUP9Cqo/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1yN1iexgUhX_WHMvT4CARt3zO8nUP9Cqo"
+            },
+            {
+              "id": "1Cl0nr_W2yyWQuIKaqahMLm3xncf4WUtQ",
+              "nome": "04 - Complicações Cirúrgicas - Resumo + Slide",
+              "nomeOriginal": "04 - Complicações Cirúrgicas - Resumo + Slide.pdf",
+              "ext": "PDF",
+              "categoria": "pdf",
+              "tamanhoBytes": 2146037,
+              "atualizadoEm": "2026-11-20T14:13:28.339Z",
+              "urlAbrir": "https://drive.google.com/file/d/1Cl0nr_W2yyWQuIKaqahMLm3xncf4WUtQ/view",
+              "urlBaixar": "https://drive.google.com/uc?export=download&id=1Cl0nr_W2yyWQuIKaqahMLm3xncf4WUtQ"
+            }
+          ],
+          "subpastas": [
+            {
+              "id": "1GvUJFefm1BFAXonF6IVnk1psyBWY1e48",
+              "nome": "Assuntos Antigos",
+              "driveId": "1GvUJFefm1BFAXonF6IVnk1psyBWY1e48",
+              "driveUrl": "https://drive.google.com/drive/folders/1GvUJFefm1BFAXonF6IVnk1psyBWY1e48",
+              "totalArquivos": 17,
+              "arquivos": [],
+              "subpastas": [
+                {
+                  "id": "1W5GhVppaeRjtgVDUywVFhKSV_qTZFIDc",
+                  "nome": "Abdome Agudo",
+                  "driveId": "1W5GhVppaeRjtgVDUywVFhKSV_qTZFIDc",
+                  "driveUrl": "https://drive.google.com/drive/folders/1W5GhVppaeRjtgVDUywVFhKSV_qTZFIDc",
+                  "totalArquivos": 3,
+                  "arquivos": [
+                    {
+                      "id": "1MNVo5u7kMipjWVBsZAaoV8WnnBzx3GEV",
+                      "nome": "Abdome agudo (mapas mentais)",
+                      "nomeOriginal": "Abdome agudo (mapas mentais).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 2095679,
+                      "atualizadoEm": "2026-09-12T15:02:30.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1MNVo5u7kMipjWVBsZAaoV8WnnBzx3GEV/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1MNVo5u7kMipjWVBsZAaoV8WnnBzx3GEV"
+                    },
+                    {
+                      "id": "1uy6y1iIGNOlHmJshCBp5L3AEUwjnkC7P",
+                      "nome": "TFC - Abdome Agudo I (resumo)",
+                      "nomeOriginal": "TFC - Abdome Agudo I (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 42070,
+                      "atualizadoEm": "2026-08-28T17:43:42.462Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1uy6y1iIGNOlHmJshCBp5L3AEUwjnkC7P/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1uy6y1iIGNOlHmJshCBp5L3AEUwjnkC7P"
+                    },
+                    {
+                      "id": "1ORgINCK6rtO41E0unIyoA6oONOYHKdWz",
+                      "nome": "TFC - Abdome Agudo II (resumo)",
+                      "nomeOriginal": "TFC - Abdome Agudo II (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 48081,
+                      "atualizadoEm": "2026-08-28T17:43:40.722Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1ORgINCK6rtO41E0unIyoA6oONOYHKdWz/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1ORgINCK6rtO41E0unIyoA6oONOYHKdWz"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1jJAWphOLqxHYWSb7Fj9OCDKzVfDTbUtD",
+                  "nome": "Abdome Obstrutivo",
+                  "driveId": "1jJAWphOLqxHYWSb7Fj9OCDKzVfDTbUtD",
+                  "driveUrl": "https://drive.google.com/drive/folders/1jJAWphOLqxHYWSb7Fj9OCDKzVfDTbUtD",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1-7yqdzthWGKMxjdx-GcBVQsZt3c7kVaD",
+                      "nome": "Aula 4 - Adome agudo obstrutivo - 25.08.2026",
+                      "nomeOriginal": "Aula 4 - Adome agudo obstrutivo - 25.08.2026.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 2680931,
+                      "atualizadoEm": "2026-09-30T12:10:16.506Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1-7yqdzthWGKMxjdx-GcBVQsZt3c7kVaD/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1-7yqdzthWGKMxjdx-GcBVQsZt3c7kVaD"
+                    },
+                    {
+                      "id": "1Ng-i3F2iE_-MAx9zyHikbH8esvjxS-su",
+                      "nome": "TFC - Abdome Agudo Obstrutivo (resumo)",
+                      "nomeOriginal": "TFC - Abdome Agudo Obstrutivo (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 41438,
+                      "atualizadoEm": "2026-09-16T00:44:58.341Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1Ng-i3F2iE_-MAx9zyHikbH8esvjxS-su/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1Ng-i3F2iE_-MAx9zyHikbH8esvjxS-su"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1e9r3OOFAbxzI5DSZENzK3S4fDGyxPhR1",
+                  "nome": "Cicatrização",
+                  "driveId": "1e9r3OOFAbxzI5DSZENzK3S4fDGyxPhR1",
+                  "driveUrl": "https://drive.google.com/drive/folders/1e9r3OOFAbxzI5DSZENzK3S4fDGyxPhR1",
+                  "totalArquivos": 3,
+                  "arquivos": [
+                    {
+                      "id": "1dmuUTu9jJlnwIc4rnbf35Z6pIiUcugn4",
+                      "nome": "Aula 7 - Cicatrização de Feridas - 28.09.2026-1",
+                      "nomeOriginal": "Aula 7 - Cicatrização de Feridas - 28.09.2026-1.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 3872842,
+                      "atualizadoEm": "2026-09-29T18:51:39.015Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1dmuUTu9jJlnwIc4rnbf35Z6pIiUcugn4/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1dmuUTu9jJlnwIc4rnbf35Z6pIiUcugn4"
+                    },
+                    {
+                      "id": "1yn_he5HX-K3fTo5MLdTjWSBT-plIHIaa",
+                      "nome": "TFC - Cicatrização (resumo)",
+                      "nomeOriginal": "TFC - Cicatrização (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 53296,
+                      "atualizadoEm": "2026-09-30T12:07:35.140Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1yn_he5HX-K3fTo5MLdTjWSBT-plIHIaa/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1yn_he5HX-K3fTo5MLdTjWSBT-plIHIaa"
+                    },
+                    {
+                      "id": "10cgm7DmJzn2CdXaG-cZ-WqGGXhk3Y8Wp",
+                      "nome": "TFC - Intro. Cirurgia Plástica (resumo)",
+                      "nomeOriginal": "TFC - Intro. Cirurgia Plástica (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 41108,
+                      "atualizadoEm": "2026-09-30T12:06:36.222Z",
+                      "urlAbrir": "https://drive.google.com/file/d/10cgm7DmJzn2CdXaG-cZ-WqGGXhk3Y8Wp/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=10cgm7DmJzn2CdXaG-cZ-WqGGXhk3Y8Wp"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1h6CQQeDh0_RFce-sWJHogqrGBmFirW1W",
+                  "nome": "Esôfago",
+                  "driveId": "1h6CQQeDh0_RFce-sWJHogqrGBmFirW1W",
+                  "driveUrl": "https://drive.google.com/drive/folders/1h6CQQeDh0_RFce-sWJHogqrGBmFirW1W",
+                  "totalArquivos": 3,
+                  "arquivos": [
+                    {
+                      "id": "13pVjlbGuBawRKY0E7uGAv4jDlTIkg8kR",
+                      "nome": "Aula 1 - Doenças cirúrgicas do esôfago - 04.08.2026",
+                      "nomeOriginal": "Aula 1 - Doenças cirúrgicas do esôfago - 04.08.2026.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 1890022,
+                      "atualizadoEm": "2026-08-05T22:39:32.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/13pVjlbGuBawRKY0E7uGAv4jDlTIkg8kR/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=13pVjlbGuBawRKY0E7uGAv4jDlTIkg8kR"
+                    },
+                    {
+                      "id": "1R7z7mUSbWHxApA-S9grrPKevv9iYXX_A",
+                      "nome": "doenças do esôfago (mapas mentais)",
+                      "nomeOriginal": "doenças do esôfago (mapas mentais).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 1922365,
+                      "atualizadoEm": "2026-09-12T15:04:15.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1R7z7mUSbWHxApA-S9grrPKevv9iYXX_A/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1R7z7mUSbWHxApA-S9grrPKevv9iYXX_A"
+                    },
+                    {
+                      "id": "1Pg0ioCHCZUBElEUmIxfcvGZNKUJsLQsM",
+                      "nome": "TFC - Acalasia e DRGE (resumo)",
+                      "nomeOriginal": "TFC - Acalasia e DRGE (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 50955,
+                      "atualizadoEm": "2026-08-11T21:52:01.701Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1Pg0ioCHCZUBElEUmIxfcvGZNKUJsLQsM/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1Pg0ioCHCZUBElEUmIxfcvGZNKUJsLQsM"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1ff0Mjhwf-G70zo4YXwhb0lFnoMQU5wUC",
+                  "nome": "Hemorragia Digestiva",
+                  "driveId": "1ff0Mjhwf-G70zo4YXwhb0lFnoMQU5wUC",
+                  "driveUrl": "https://drive.google.com/drive/folders/1ff0Mjhwf-G70zo4YXwhb0lFnoMQU5wUC",
+                  "totalArquivos": 4,
+                  "arquivos": [
+                    {
+                      "id": "1uH7jDT-KXQtxLiaisrJHzSB--S-eAbuD",
+                      "nome": "Aula 2 - Hemorragia digestiva - 11.02.2026",
+                      "nomeOriginal": "Aula 2 - Hemorragia digestiva - 11.02.2026.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 1808192,
+                      "atualizadoEm": "2026-06-03T14:12:29.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1uH7jDT-KXQtxLiaisrJHzSB--S-eAbuD/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1uH7jDT-KXQtxLiaisrJHzSB--S-eAbuD"
+                    },
+                    {
+                      "id": "1pvek4LlYLUxWpmcBEq9J4ocpwZaIDxdr",
+                      "nome": "HDA e HDB (mapas mentais)",
+                      "nomeOriginal": "HDA e HDB (mapas mentais).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 1070738,
+                      "atualizadoEm": "2026-09-12T15:02:54.000Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1pvek4LlYLUxWpmcBEq9J4ocpwZaIDxdr/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1pvek4LlYLUxWpmcBEq9J4ocpwZaIDxdr"
+                    },
+                    {
+                      "id": "1-nwyfTPqcY38_6HypkRFbLiQKslXH9jl",
+                      "nome": "TFC - Hemorragia Digestiva Alta (resumo)",
+                      "nomeOriginal": "TFC - Hemorragia Digestiva Alta (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 48239,
+                      "atualizadoEm": "2026-08-27T22:41:26.861Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1-nwyfTPqcY38_6HypkRFbLiQKslXH9jl/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1-nwyfTPqcY38_6HypkRFbLiQKslXH9jl"
+                    },
+                    {
+                      "id": "13ArFtRxzeFWx_2kPYIa_Xx8Z-xFwBiqg",
+                      "nome": "TFC - Hemorragia Digestiva Baixa (resumo)",
+                      "nomeOriginal": "TFC - Hemorragia Digestiva Baixa (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 40761,
+                      "atualizadoEm": "2026-08-27T22:41:43.130Z",
+                      "urlAbrir": "https://drive.google.com/file/d/13ArFtRxzeFWx_2kPYIa_Xx8Z-xFwBiqg/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=13ArFtRxzeFWx_2kPYIa_Xx8Z-xFwBiqg"
+                    }
+                  ],
+                  "subpastas": []
+                },
+                {
+                  "id": "1d7Pl3CB0FN3J5VimuX28d8ybRCxQjFHL",
+                  "nome": "REMIT e ACERTO",
+                  "driveId": "1d7Pl3CB0FN3J5VimuX28d8ybRCxQjFHL",
+                  "driveUrl": "https://drive.google.com/drive/folders/1d7Pl3CB0FN3J5VimuX28d8ybRCxQjFHL",
+                  "totalArquivos": 2,
+                  "arquivos": [
+                    {
+                      "id": "1q-sseiHVfojico52Ixkgrh8bqI_qLBi1",
+                      "nome": "Aula 6 REMIT e ACERTO",
+                      "nomeOriginal": "Aula 6 REMIT e ACERTO.pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 1476580,
+                      "atualizadoEm": "2026-09-23T23:50:24.147Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1q-sseiHVfojico52Ixkgrh8bqI_qLBi1/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1q-sseiHVfojico52Ixkgrh8bqI_qLBi1"
+                    },
+                    {
+                      "id": "1LzKKXfhm_mqefhNTPd4bBQ_6McaRdBAk",
+                      "nome": "TFC - Resposta Metabólica E Endócrina Ao Trauma (resumo)",
+                      "nomeOriginal": "TFC - Resposta Metabólica E Endócrina Ao Trauma (resumo).pdf",
+                      "ext": "PDF",
+                      "categoria": "pdf",
+                      "tamanhoBytes": 54142,
+                      "atualizadoEm": "2026-09-30T12:06:28.677Z",
+                      "urlAbrir": "https://drive.google.com/file/d/1LzKKXfhm_mqefhNTPd4bBQ_6McaRdBAk/view",
+                      "urlBaixar": "https://drive.google.com/uc?export=download&id=1LzKKXfhm_mqefhNTPd4bBQ_6McaRdBAk"
+                    }
+                  ],
+                  "subpastas": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
