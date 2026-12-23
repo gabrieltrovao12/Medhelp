@@ -1,8 +1,8 @@
 {
   "versao": 1,
   "sincronizado": true,
-  "geradoEm": "2026-12-23T20:44:59.738Z",
-  "hash": "61539e4d1d3ae5d4285ba50b02c69957759d0d54a077078a6b1a29acd8464f08",
+  "geradoEm": "2026-12-23T21:01:24.943Z",
+  "hash": "0b620687700b94c18b30e4e73a16c1a6e90d393898e6068a05eec5c82d1afd36",
   "totalArquivos": 96,
   "blocos": [
     {
@@ -641,7 +641,7 @@
                 },
                 {
                   "id": "1ZpBOnr1K8QO5sttWxz88vRBTk69kVnLo",
-                  "nome": "UNDB_LHMV_READS_Sindromes_Febris_Diagnostico_Tratamento_Evolucao.docx",
+                  "nome": "UNDB_LHMV_READS_Sindromes_Febris_Diagnostico_Tratamento_Evolucao",
                   "nomeOriginal": "UNDB_LHMV_READS_Sindromes_Febris_Diagnostico_Tratamento_Evolucao.docx.pdf",
                   "ext": "PDF",
                   "categoria": "pdf",
@@ -1016,8 +1016,8 @@
                   "arquivos": [
                     {
                       "id": "13A49FRCR8H5Bww2bMtrTBA-ASoJ7Jz3b",
-                      "nome": "Roteiro alunos ANTIBIÓTICO 2",
-                      "nomeOriginal": "Roteiro alunos ANTIBIÓTICO 2.pdf",
+                      "nome": "Roteiro alunos ANTIBIÓTICO 2",
+                      "nomeOriginal": "Roteiro alunos ANTIBIÓTICO 2.pdf",
                       "ext": "PDF",
                       "categoria": "pdf",
                       "tamanhoBytes": 10385076,
@@ -1112,8 +1112,8 @@
                   "arquivos": [
                     {
                       "id": "17tAssTyYt_-0Wa-gd1ayMPwSWK1oSPZ7",
-                      "nome": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1)",
-                      "nomeOriginal": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1).pdf",
+                      "nome": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1)",
+                      "nomeOriginal": "Roteiro 03 Hipertensão_Portal_Baveno_VII (1).pdf",
                       "ext": "PDF",
                       "categoria": "pdf",
                       "tamanhoBytes": 3315273,
