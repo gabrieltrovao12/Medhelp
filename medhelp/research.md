@@ -184,12 +184,168 @@ Auditoria arquitetural (`/workspace-analyst`) e de código (`/refactor`) nos 3 n
 5. **Gatilho (G):**
    - Fluxo de publicação em 1 passo (via CLI Python ou pedido direto no Antigravity) com validação automática pré-escrita (bloqueia publicação se 0 cards válidos forem extraídos) + suíte de testes unitários em Python e validação visual no navegador antes de alterar os links em produção no `index.html`.
 
+---
 
+## 27. Refatoração Visual e Estrutural do Portal (`index.html` + `styles.css`)
 
+### 27.1 Diagnóstico
+- O `index.html` / `styles.css` atual ainda carrega traços visuais genéricos/datados (emojis nos botões e cabeçalhos, badge com ponto verde brilhante, barra colorida de 4px no topo de cada card, sombras flutuantes no hover e grid `auto-fit` de 3 colunas que deixa um vazio na 2ª linha com 5 blocos) e diverge visualmente da linguagem limpa e direta já aprovada em `flashcards.html`/`flashcards.css`.
+- Pontos técnicos identificados no `/refactor`: ausência de `rel="noopener noreferrer"` nos links externos (`target="_blank"`), uso de estilos inline (`style="cursor: default;"`, `style="border-top-color..."`), marcação `role="tablist"` incompleta sem `tabpanel`, falta de `<header>`/`<main>`/`<nav>` semânticos, falta de `preconnect` para Google Fonts e setas invisíveis (`opacity: 0`) em telas sensíveis ao toque (iPad/celular).
 
+### 27.2 Especificação (Ciclo V.L.A.E.G.)
+1. **Visão (V):** Manter os 5 blocos existentes (`Módulo de Dor - Tutoria`, `Outros`, `Habilidades Médicas`, `TFC`, `Flashcards`), todos os 17 links preservados integralmente e o filtro por categoria, simplificando o visual para ficar direto, funcional e sem estética de IA.
+2. **Link (L):** Preservar 100% dos seletores esperados por `analytics.js` (`.pasta-bloco`, `.pasta-header`, `.pasta-nome`, `.sub-item`, `.sub-nome`, `.filtro-btn`, `data-filtro`, `data-categoria`) e todas as URLs do Google Drive e `flashcards.html?grupo=...`.
+3. **Arquitetura (A):**
+   - HTML semântico (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`) sem estilos inline e com `rel="noopener noreferrer"` nos links externos.
+   - Grid 2 colunas balanceado em desktop/iPad (`max-width: 920px`): Linha 1 (`Tutoria` | `Outros`), Linha 2 (`Habilidades Médicas` | `TFC`), Linha 3 (`Flashcards` em largura total com os 3 acessos `Modular`, `TFC`, `LHM` lado a lado em 3 colunas; empilhado em mobile).
+   - Script de filtragem limpo usando classe CSS (`.is-hidden`) e atributo `aria-pressed` (substituindo `style.display` inline e `role="tab"` incompleto).
+4. **Estilo (E):** Unificação total com a paleta de `flashcards.css` (`#F8F9F6` fundo, `#FFFFFF` cards, `#556B2F` verde musgo, `#1F2D3A` texto principal, `#5F6E7B` texto secundário, `#E3E7DF` bordas). Remoção completa de emojis, pontos brilhantes, faixas grossas no topo dos cards, sombras exageradas e textos promocionais. Ícones SVG minimalistas discretos apenas nos cabeçalhos, setas sempre visíveis com suavidade para toque em iPad/celular, e foco acessível (`:focus-visible`).
+5. **Gatilho (G):** Validação automatizada de integridade HTML, preservação integral dos 17 links, contrato de seletores do `analytics.js` e sintaxe JS antes da revisão final do usuário.
 
+---
 
+## 28. Brainstorming & Especificação: Agenda Semanal e Mensal no Portal (`agenda.html` + Faixa Semanal no `index.html`)
 
+### 28.1 Decision Log (Brainstorming Validado via `/medhelp-brainstorming`)
+- **D1 (Posicionamento):** Faixa compacta no topo do `index.html` ("Esta semana" + lembretes curtos) com botão de 1 clique para a agenda mensal completa (`agenda.html`), evitando quebra de layout no celular.
+- **D2 (Fonte de dados):** Arquivo estático no repositório (`agenda-data.js`) alimentado pelos planejamentos das matérias e atualizado semanalmente sob demanda (via Antigravity ou edição direta), publicado no GitHub Pages.
+- **D3 (Conteúdo):** Marcos datados (provas, abertura/fechamento de problema, OSCE, TFC, simulados, IESC, feriados, observação curta como *provável data*) + avisos/lembretes pontuais opcionais apenas na faixa do `index.html` (`lembretes: []` vazio por padrão; ausente da `agenda.html`). **Sem** destaque de "Hoje" e **sem** contagem regressiva.
+- **D4 (Interação e grade):** Eventos 100% somente leitura (sem links clicáveis) + grade mensal Segunda a Sábado (sábado compacto, igual à referência visual) no desktop/iPad, virando lista vertical limpa por dia no celular.
+- **D5 (Abordagem escolhida — Opção A refinada):** `agenda-data.js` único alimentando ambos (`index.html` e `agenda.html`), exibindo na `agenda.html` apenas o mês atual em maior destaque visual (`is-mes-atual` + selo `Mês atual`) seguido dos próximos meses em sequência (sem botão de meses anteriores).
 
+### 28.2 Ciclo V.L.A.E.G.
+1. **Visão (V):**
+   - **Entrada:** `agenda-data.js` contendo `titulo`, `lembretes` (lista de strings curtas da semana) e `eventos` (`{ data: 'YYYY-MM-DD', titulo, tipo, nota? }`).
+   - **Saída:** Faixa semanal enxuta no `index.html` + página completa `agenda.html` (`agenda.css`, `agenda.js`), espelhados via symlink em `/home/vvgfilhos/medhelp/`.
+2. **Link (L):** Zero backend, zero login, compatível com `file://` e GitHub Pages; telemetria leve via GA4 já configurado (`G-ZRZ8CP11KF`, `transport_type: 'beacon'`).
+3. **Arquitetura (A):**
+   - Parser de datas 100% local (`parseLocalDate('YYYY-MM-DD')` sem drift de fuso UTC-3).
+   - Lógica de semana Seg–Sáb (domingo já antecipa a semana seguinte); fallback automático para próximos marcos caso a semana atual esteja vazia.
+   - Renderização segura via DOM (`createElement` + `textContent`, zero `innerHTML`).
+4. **Estilo (E):** Mesma linguagem visual leve e fluida do `index.html` e `flashcards.html` (`#F8F9F6`, `#FFFFFF`, `#556B2F`, `Playfair Display` + `Inter`), etiquetas coloridas discretas e legíveis (WCAG AA) por categoria, sem cara de dashboard de IA.
+5. **Gatilho (G):** Validação sintática (`node --check`), testes unitários de calendário/fuso/semana em Node.js, verificação HTML/CSS e preservação integral dos links e eventos GA4 do portal.
 
+---
 
+## 29. Alinhamento & Refatoração Cirúrgica do `medhelp-flashcards` (Apps Script ↔ Leitor Web Nativo)
+
+### 29.1 Diagnóstico
+Com a substituição do NotebookLM pelo leitor nativo minimalista (`flashcards.html` / `flashcards.js`) e pelo compilador `publicar_flashcards_site.py`, a auditoria (`/medhelp-developer-core` + `/refactor`) em `scripts/apps-script/medhelp-flashcards/` identificou 5 pontos de alinhamento e limpeza estrutural:
+1. **Higiene e Contrato do Markdown Gerado:** LLMs ocasionalmente envolvem a saída em cercas ```` ```markdown ````, usam recuo de 1 espaço em subitens (o `flashcards.js` exige `>= 2` espaços `  - ` para listas aninhadas), inserem `<br>` ou deixam linhas em branco acidentais no meio de uma resposta em lista (o que trunca a resposta no parser). Também não havia validação de contagem mínima de cards válidos antes de gravar no Drive.
+2. **Prompts OCANES (`Config.js`):** Ainda referenciavam exclusivamente o plugin do Obsidian, sem explicitar o recuo obrigatório de 2 espaços (`  - `) nem proibir cercas de código ```` ``` ```` e cabeçalhos internos.
+3. **Mapeamento de Grupos do Portal e Títulos de Assunto (`NamingUtils.js`, `TurmaRouter.js`, `Trigger_Tutoria.js`):**
+   - Arquivos com termos `OSCE`/`Habilidades` caíam em `'Geral'` em vez de `'LHM'`, e `TBL`/`Problema`/`Modular` caíam em `'Geral'` em vez da pasta Modular/Conferência.
+   - `Trigger_Tutoria.js` injetava emoji `## 📎 NomeDoPDF` nos cabeçalhos de seção que alimentam os botões de `Assuntos` no leitor iPad-first (violando a diretriz zero-emoji/minimalista).
+4. **Metadados & Relatório (`DriveUtils.js`, `NotificationUtils.js`):** Faltava indicar o `Grupo Portal` (`Modular`, `TFC`, `LHM`, `Lacuna Zero`) e a contagem de cards válidos no cabeçalho `>` do `.md` e no e-mail HTML (que ainda usava cabeçalho escuro `#0F172A` em vez da paleta Verde Musgo `#556B2F`).
+5. **Code Smells (`/refactor`):** Cálculo duplicado de backoff com Full Jitter em `GeminiAPI.js`, função longa `_processarPdfsTutoria` em `Trigger_Tutoria.js`, e helpers de `LockService`/triggers acoplados dentro de `Trigger_Resumos.js` sendo chamados globalmente por `Trigger_Tutoria.js` e `Webhook.js`.
+
+### 29.2 Ciclo V.L.A.E.G.
+1. **Visão (V):** Preservar 100% da compatibilidade com pastas/deduplicação do Drive e Obsidian, garantindo que todo `.md` salvo pelo Apps Script seja ingerido por `publicar_flashcards_site.py` com **0 avisos** e renderizado com **100% de fidelidade** em `flashcards.html`.
+2. **Link (L):** Manter `GEMINI_MODELS` intacto (`gemini-helium` + cascata `3.8-flash` / `3.6-flash` / `3.5-flash-lite`), `safetySettings: BLOCK_NONE`, `WEBHOOK_SECRET` e `LockService`.
+3. **Arquitetura (A):**
+   - Novo módulo `MarkdownUtils.js`: `higienizarFlashcards(rawText)` + `contarCardsValidos(markdownText)`.
+   - `NamingUtils.js` & `TurmaRouter.js`: ampliar `detectarCategoria` (`OSCE`/`Habilidades` → `LHM`; `TBL`/`Problema`/`Modular` → `Conferência`), adicionar alias `'Modular'` em `TurmaRouter.js`, `mapearGrupoPortal(categoria)` e `extrairAssuntoLimpo(nomeArquivo)`.
+   - `Setup.js`: centralizar `executarComLock`, `_limparTriggersFlashcards` e `_agendarTriggerFlashcards`.
+   - `Trigger_Resumos.js` & `Trigger_Tutoria.js`: sanitizar e validar `totalCards > 0` antes de salvar, cabeçalhos `## Assunto` limpos sem emoji na Tutoria e extração de `_processarPdfTutoriaUnico`.
+   - `GeminiAPI.js`: extrair `_aguardarBackoffComJitter` eliminando duplicação.
+4. **Estilo (E):** Prompts OCANES alinhados ao leitor iPad-first (2 espaços em sublistas, zero cercas de código, zero emojis) e relatório de e-mail em Verde Musgo (`#556B2F`) informando total de cards gerados.
+5. **Gatilho (G):** Validação sintática (`node --check`) + suíte integrada Node.js (mocks GAS) acoplada ao compilador Python real (`publicar_flashcards_site.py`) para comprovar paridade ponta a ponta antes de qualquer `clasp push`.
+
+---
+
+## 30. Brainstorming & Especificação: Leitor Nativo de Simulados / Questões 1-a-1 no Portal + Sincronização OCANES com Google AI Studio (Item 30)
+
+### 30.1 Diagnóstico & Decision Log (Brainstorming Validado via `/medhelp-brainstorming`)
+- **Motivação:** Substituir a revisão passiva por PDF estático (onde o aluno precisa rolar até a última página para consultar a tabela de gabarito, sofrendo spoilers e viés posicional — ex: 12/13 respostas na letra `A` no caderno de Dor) por um simulado interativo 1-a-1 no mesmo padrão minimalista iPad-first dos Flashcards, alimentado em 1 passo pelos arquivos `.md` gerados no Google AI Studio.
+- **Decisões Travadas:**
+  1. **D1 (Escopo 100% Objetivo):** Apenas questões objetivas de 4 alternativas (`A–D`, cobrindo Múltipla Escolha Direta, Assertivas Romanas `I–IV` e Comandos Compostos). Questões discursivas foram removidas diretamente do prompt do Google AI Studio.
+  2. **D2 (Layout no Portal — Grid `2×3`):** Bloco **Questões / Simulados** posicionado ao lado de **Flashcards** na 3ª linha do `index.html`, utilizando os mesmos grupos (`Modular`, `TFC`, `LHM`) e filtros internos por Bloco/Assunto no leitor.
+  3. **D3 (Fluxo de Interação 1-a-1):** Selecionar alternativa → botão **Responder** (evitando toque acidental em telas touch) → feedback visual imediato (verde/vermelho) + gabarito + mini justificativa curta → botão **Próxima** → tela de encerramento com placar e botão **"Refazer só as que errei"**.
+  4. **D4 (Anti-Viés de Alternativas):** Embaralhamento automático da ordem das alternativas (`A–D`) por sessão no front-end (com remapeamento dinâmico da letra correta e salvaguarda contra opções autoreferenciais) + instrução explícita de balanceamento (~25% por letra) no prompt OCANES.
+  5. **D5 (Sincronização OCANES):** Refatoração cirúrgica do prompt do Google AI Studio (`docs/Prompt-Questoes-AI-Studio.md`), proibindo menção a letras `A–D` dentro do texto da justificativa para preservar consistência após o embaralhamento.
+  6. **D6 (Requisitos Não-Funcionais):** Arquitetura 100% estática e zero-login no GitHub Pages, persistência local em `localStorage`, suporte offline (`file://`) e telemetria GA4 (`G-ZRZ8CP11KF`, `transport_type: 'beacon'`).
+  7. **D7 (Arquitetura — Opção B):** Leitor dedicado (`questoes.html`, `questoes.css`, `questoes.js`) desacoplado de `flashcards.*` + contrato `.md` estritamente inline (`**Gabarito:** X` e `**Justificativa:** ...` logo após a alternativa `D)`), eliminando erros de pareamento de numeração do LLM em listas longas.
+
+### 30.2 Ciclo V.L.A.E.G.
+1. **Visão (V):**
+   - **Entrada:** Arquivos `.md` gerados no Google AI Studio organizados por grupo (`Modular`, `TFC`, `LHM`), com blocos temáticos `# Bloco X — Subtema`, questões `## Questão XX`, vinheta clínica, proposições romanas opcionais (`I.`, `II.`...), alternativas `A)` a `D)`, `**Gabarito:** [A-D]` e `**Justificativa:** [síntese curta]`.
+   - **Saída:** `questoes-data.json` e `questoes-data.js` (`window.MEDHELP_QUESTOES_DATA`) + leitor interativo `questoes.html`, `questoes.css`, `questoes.js` na raiz `/home/vvgfilhos/` (com *symlinks* em `/home/vvgfilhos/medhelp/`) + atualização do `index.html` e `styles.css`.
+2. **Link (L):**
+   - Zero backend, zero login, zero chaves expostas.
+   - Telemetria GA4 (`G-ZRZ8CP11KF`) rastreando cliques de entrada via `analytics.js` (`.pasta-bloco`, `.sub-item`) e eventos internos de estudo (`questao_open_group`, `questao_filter_topic`, `questao_answer`, `questao_retry_wrong`, `questao_session_complete`).
+3. **Arquitetura (A):**
+   - `docs/Prompt-Questoes-AI-Studio.md`: Prompt OCANES oficial sincronizado com o contrato inline.
+   - `scripts/python/publicar_questoes_site.py`: Parser defensivo (suporta contrato inline principal + fallback opcional para tabela de gabarito ao final caso necessário para legados, higieniza cercas ```` ``` ```` e metadados, extrai blocos temáticos, valida presença estrita de alternativas `A–D`, gabarito válido e justificativa não-vazia, gera IDs determinísticos SHA-1 e grava saídas de forma atômica via `tempfile` + `os.replace`).
+   - `questoes.html`, `questoes.css`, `questoes.js`: Renderizador Markdown XSS-safe (suporte a parágrafos clínicos, negrito, itálico, código inline, setas `→` e destaque tipográfico para proposições romanas `I.`, `II.`, `III.`, `IV.`), embaralhador Fisher-Yates de alternativas com detector de opções autoreferenciais, confirmação em 2 passos (`Selecionar` → `Responder`), persistência de respostas (`corretas` e `erradas`) em `localStorage` (`medhelp_q_v1_<grupo>`) e modo focado **"Refazer só as que errei"**.
+   - `index.html` & `styles.css`: Conversão da 3ª linha em par simétrico `Flashcards` | `Questões` (grid `2×3` em desktop/iPad, empilhado em mobile).
+4. **Estilo (E):**
+   - Paleta editorial orgânica unificada (`#F8F9F6` fundo, `#FFFFFF` superfície, `#556B2F` Verde Musgo, `#1F2D3A` texto, `Playfair Display` + `Inter`), estados semânticos sóbrios de acerto (verde musgo suave) e erro (terracota suave `#FCF2F0` / `#9E3327` com contraste WCAG AA), alvos de toque `>= 52px` para iPad/celular e zero emojis ou ornamentos artificiais.
+5. **Gatilho (G):**
+   - Validação sintática (`node --check`, `python3 -m py_compile`), suíte de testes unitários em diretório temporário (cobrindo casos válidos, proposições romanas, erros de validação, XSS e embaralhamento) e compilação inicial real com as 13 questões objetivas do caderno de **Dor** (5 blocos temáticos) já prontas para uso.
+
+---
+
+## 31. Auditoria & Refatoração Cirúrgica Global do Portal Web (`/refactor` — Item 31)
+
+### 31.1 Diagnóstico Consolidado
+1. **Cache Stale de Dados no iPad/GitHub Pages:** `flashcards-data.js`, `questoes-data.js` e `agenda-data.js` eram referenciados sem `?v=...` nos HTMLs, permitindo que o Safari móvel exibisse cartões/questões antigos após novos deploys.
+2. **Duplicação Estrutural (Violação DRY):**
+   - `publicar_flashcards_site.py` e `publicar_questoes_site.py` duplicavam ~180 linhas de utilitários (`slugify`, `clean_section_title`, `atomic_write_text`, `expand_source_paths`, `parse_group_cli_spec`, `DEFAULT_GROUP_META`), além de `publicar_flashcards_site.py` manter permissão `0600` (`mkstemp`) em `flashcards-data.*`.
+   - `flashcards.css` e `questoes.css` duplicavam ~230 linhas de layout base (`.header`, `.group-tabs`, `.topics-section`, `.progress-track`, `.action-bar`, `.btn-*`, `.complete-box`, `.toast`).
+   - `flashcards.js` e `questoes.js` duplicavam ~140 linhas de infraestrutura (GA4, sanitizador Markdown, Fisher-Yates, `localStorage`, `toast`, pílulas de assunto).
+3. **Bugs Sutis & Acessibilidade:**
+   - Regex de itálico em `renderInlineMarkdown` falhava quando `*termo*` vinha imediatamente entre aspas (`"*dor em aperto*"` → `&quot;*dor em aperto*&quot;`).
+   - `flashcards.js` fazia fallback silencioso para `grupos[0]` quando `?grupo=...` ainda não possuía cartões publicados, divergindo do estado limpo *"Em breve"* de `questoes.js`.
+   - Filtros de `Assuntos` usavam `role="tablist"`/`role="tab"` sem `tabpanel` e com `innerHTML`, em vez de `role="group"` + `aria-pressed` via DOM puro.
+   - Links internos (`flashcards.html`, `questoes.html`) no `index.html` usavam `target="_blank"`, empilhando abas duplicadas ao acionar `← Voltar`.
+4. **Código Morto & Funções Longas:**
+   - `analytics.js` continha listeners mortos da antiga barra `.filtro-btn`, clonagem de `.badge-tag`/`.badge-status` e evento `click_item_em_breve`, e `index.html` mantinha atributos `data-categoria` órfãos.
+   - `renderMonthSection` (`agenda.js`, 118 linhas), `renderStemMarkdown` e `submitAnswer` (`questoes.js`) excediam o limite de responsabilidade única (< 50 linhas).
+
+### 31.2 Especificação da Refatoração (Ciclo V.L.A.E.G.)
+1. **Visão (V):** Preservar 100% das funcionalidades e estética do portal, eliminando duplicação, código morto, bugs de cache/itálico/fallback e inconsistências de acessibilidade/navegação.
+2. **Link (L):** Manter `G-ZRZ8CP11KF` (`transport_type: 'beacon'`) e todos os nomes de eventos GA4 existentes intactos.
+3. **Arquitetura (A):**
+   - `scripts/python/_site_publish_utils.py`: Utilitários compartilhados de compilação, escrita atômica `0644` e carimbo automático `?v=<sha1_8>` nos `<script src="*-data.js">` dos HTMLs.
+   - `study-base.css` & `study-core.js` (em `/home/vvgfilhos/` + symlinks em `medhelp/`): Base visual e núcleo JS compartilhado entre `flashcards.*` e `questoes.*` (`window.MedhelpStudyCore`), deixando cada leitor focado apenas na sua mecânica de estudo.
+   - Limpeza de `index.html`, `analytics.js` e decomposição modular em `agenda.js` e `questoes.js`.
+4. **Estilo (E):** Unificação total dos tokens cromáticos `:root` (`#F8F9F6`, `#FFFFFF`, `#556B2F`, `#1F2D3A`, `#5F6E7B`, `#E3E7DF`) entre `styles.css`, `agenda.css` e `study-base.css`.
+5. **Gatilho (G):** Suíte automatizada validando compiladores Python, carimbo `?v=`, `node --check` em todos os scripts, testes unitários de `study-core.js` / `flashcards.js` / `questoes.js` / `agenda.js`, integridade HTML/CSS e symlinks.
+
+---
+
+## 32. Catálogo Espelhado do Google Drive no Portal (`medhelp-catalogo-drive` + `materiais.html` — Item 32)
+
+### 32.1 Diagnóstico & Decisões de Brainstorming (D1–D6 / Opção A)
+A navegação bruta por pastas do Google Drive em celulares e iPads prejudicava a experiência dos alunos (múltiplos toques, interface poluída e URLs misturando `/u/0/` e `/u/1/` que falhavam em dispositivos com conta única). Após entrevista estruturada (`/medhelp-brainstorming`), foram travadas as seguintes decisões:
+- **D1 — Sincronização Automática GAS → GitHub Pages:** Um projeto Apps Script dedicado (`scripts/apps-script/medhelp-catalogo-drive/`) varre o Drive periodicamente (15 min) e atualiza o catálogo via GitHub Contents API **somente quando o hash canônico mudar** (0 ms para o aluno, sem `git push` manual e imune a picos pré-prova).
+- **D2 — Tela Nativa `materiais.html`:** Mesmo padrão editorial iPad-first de `flashcards.html`, `questoes.html` e `agenda.html`, reaproveitando `study-base.css` e `study-core.js`.
+- **D3 — Varredura Recursiva e Multi-Formato:** Suporte tanto a arquivos soltos quanto a subpastas internas (até 4 níveis, resolução segura de atalhos sem ciclos e ordenação natural `pt-BR`), cobrindo PDFs, mapas mentais (`PNG`/`JPG`), slides (`PPTX`), documentos e Google Docs/Slides/Sheets nativos.
+- **D4 — Segurança no Drive + Ações Duplas (`Abrir` e `Baixar`):** Metadados leves públicos no catálogo (`materiais-data.json`), mantendo 100% da proteção de acesso via ACL do Google Drive, com botões `Abrir` (`/view`) e `Baixar` (`uc?export=download` ou `/export?format=pdf`) + link discreto *"Abrir pasta no Drive"*.
+- **D5 — Conta Google Única & Normalização de Links:** Todas as 13 pastas do portal residem/são acessíveis na mesma conta Google; todas as URLs são normalizadas sem `/u/0/` ou `/u/1/`.
+- **D6 — Arquitetura Opção A (`materiais-data.json` isolado + SWR):** O bot commita **exclusivamente** `materiais-data.json` (zero risco de conflito de Git em `index.html` ou `materiais.html`), enquanto `materiais.js` aplica *Stale-While-Revalidate* (`localStorage` 0 ms + `fetch` com `cache: 'no-cache'`) para eliminar cache stale no Safari/iPad.
+
+### 32.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - **Entradas:** 4 blocos e 10 subpastas do Google Drive mapeados em `Config.js` (mesmos 13 IDs de `index.html`).
+   - **Saídas:** `materiais-data.json` (~10–25 KB) na raiz do repositório GitHub Pages (`gabrieltrovao12/Medhelp`), consumido por `materiais.html`.
+2. **Link (L):**
+   - Escopo mínimo no GAS (`drive.readonly`, `script.external_request`, `script.send_mail`, `script.scriptapp`, `userinfo.email`).
+   - Credencial `GITHUB_TOKEN` (Fine-Grained PAT restrito a `Contents: Read and write` em `gabrieltrovao12/Medhelp`) armazenada exclusivamente em `PropertiesService.getScriptProperties()`.
+   - Função `diagnosticarConexao()` para validar token do GitHub e leitura das 13 pastas do Drive antes de ativar o trigger.
+3. **Arquitetura (A):**
+   - **Módulo GAS (`scripts/apps-script/medhelp-catalogo-drive/`):**
+     - `appsscript.json`: manifesto V8 (`America/Sao_Paulo`) com escopo `drive.readonly`.
+     - `Config.js`: constantes de timeout (4.5 min), profundidade máxima (4), filtros (`_`, `.`), config GitHub e mapa completo dos 4 blocos (`tutoria`, `outros`, `habilidades`, `tfc`).
+     - `DriveScanner.js`: varredura recursiva defensiva, resolução de atalhos anti-ciclo, limpeza de extensão no título exibido, classificação de tipo/tamanho, URLs `urlAbrir`/`urlBaixar` e hash SHA-256 canônico (excluindo `geradoEm` para evitar commits sem mudança real).
+     - `GitHubPublisher.js`: cliente GitHub Contents API com *Exponential Backoff + Full Jitter*, codificação Base64 UTF-8, retry automático em `409 Conflict` e alerta por e-mail com *throttling* (12h) em caso de `401/403` (token expirado).
+     - `Main.js`: `sincronizarCatalogoDrive()` (com `LockService` e Daisy-Chain em `TIMEOUT_PREVENTIVO`), `forcarSincronizacaoCatalogo()`, `diagnosticarConexao()`, `configurarTokenGitHub()` e `instalarTriggerCatalogo()`.
+   - **Frontend (`materiais.html`, `materiais.css`, `materiais.js` + `materiais-data.json` inicial):**
+     - Navegação via `materiais.html?bloco=<id>&pasta=<id>` (ou `?bloco=<id>` para visão consolidada *"Todos"* do bloco).
+     - Pílulas de pasta no topo (`Todos` + subpastas do bloco), busca instantânea por nome, renderização de arquivos soltos e seções de subpastas recursivas via DOM puro (`createElement`/`textContent`, zero `innerHTML`), selo discreto `Novo` (últimos 7 dias), estado limpo para sincronização inicial/pasta vazia com botão direto *"Abrir pasta no Google Drive"* e eventos GA4 (`materiais_open_pasta`, `materiais_click_abrir`, `materiais_click_baixar`, `materiais_click_drive_folder`).
+   - **Portal & Git (`index.html`, `README.md`, `.gitignore`):**
+     - Atualização dos links dos 4 blocos de materiais em `index.html` para `materiais.html?bloco=...` (mesma aba, compatível com `← Voltar` e preservando `analytics.js`), atualização da whitelist do `/.gitignore` (incluindo `materiais.*`, `study-*` e `questoes.*`) e criação dos symlinks em `medhelp/`.
+4. **Estilo (E):**
+   - Paleta editorial orgânica (`#F8F9F6`, `#FFFFFF`, `#556B2F` Verde Musgo, `#1F2D3A`, `Playfair Display` + `Inter`), badges tipográficos sóbrios por formato (`PDF`, `SLIDE`, `DOC`, `MAPA`), alvos de toque confortáveis para iPad/celular (`>= 44–52px`) e zero emojis.
+5. **Gatilho (G):**
+   - Suíte automatizada em diretório temporário validando: sintaxe `node --check` em todos os scripts GAS e frontend, simulação VM completa do GAS (`DriveApp` mockado com subpastas recursivas, Google Docs, atalhos, arquivos `_rascunho`, idempotência de hash SHA-256, UTF-8 Base64, retry `409`/`429` e alerta `401`), simulação DOM de `materiais.js` (SWR, filtros, busca, XSS, GA4), integridade HTML/CSS e symlinks.

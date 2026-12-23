@@ -2,7 +2,27 @@
 // GATILHO E LÓGICA DE NEGÓCIO: RESUMOS PARA FLASHCARDS
 // ============================================================
 
+const _TRIGGER_CONTINUACAO_RESUMOS = 'continuarFlashcardsDeResumos';
+
+/**
+ * Entry point protegido por LockService (acionado por Trigger Temporal ou Webhook assíncrono).
+ */
 function processarFlashcardsDeResumos() {
+  executarComLock('processarFlashcardsDeResumos', _executarCicloFlashcardsResumos);
+}
+
+/**
+ * Entry point para triggers one-shot (Webhook assíncrono e Daisy-Chain Quota-Buster).
+ */
+function continuarFlashcardsDeResumos() {
+  _limparTriggersFlashcards(_TRIGGER_CONTINUACAO_RESUMOS);
+  processarFlashcardsDeResumos();
+}
+
+/**
+ * Executa o ciclo bi-turma de geração de flashcards a partir dos resumos .md.
+ */
+function _executarCicloFlashcardsResumos() {
   const tempoInicio = Date.now();
   console.log(`\n============================================================`);
   console.log(`[INÍCIO] Fluxo de Resumos -> Flashcards (bi-turma)`);
@@ -13,16 +33,21 @@ function processarFlashcardsDeResumos() {
     return;
   }
 
-  // Bi-turma: itera sobre turmas com pastas de entrada configuradas
   const turmasAtivas = getTurmasAtivas();
   console.log(`[TURMA_ROUTER] Turmas ativas: ${turmasAtivas.join(', ')}`);
 
   let sucesso = 0;
-  let quarentena = 0; // Arquivos sem prefixo de turma — não são falhas do sistema
+  let totalCardsGerados = 0;
+  let falhas = 0;
+  let pulados = 0;
+  let quarentena = 0;
+  let atingiuTimeout = false;
+  const turmasAfetadas = new Set();
 
   for (const turmaId of turmasAtivas) {
     if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
       console.warn('[AVISO] Proteção de Tempo Limite (4.5 min) atingida antes de processar todas as turmas.');
+      atingiuTimeout = true;
       break;
     }
 
@@ -37,24 +62,59 @@ function processarFlashcardsDeResumos() {
 
     console.log(`[${turmaId}] ${arquivos.length} resumo(s) encontrado(s). Processando lote...`);
 
-    for (const arquivo of arquivos) {
+    for (let i = 0; i < arquivos.length; i++) {
       if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
         console.warn(`[AVISO] Tempo limite atingido durante o lote de ${turmaId}.`);
+        atingiuTimeout = true;
         break;
       }
 
-      const resultado = _processarResumoUnico(arquivo, apiKey, tempoInicio, turmaId, turmaConfig);
-      if (resultado === true) sucesso++;
-      else if (resultado === 'QUARENTENA') quarentena++;
-      // resultado === false = falha de API ou I/O, que não é contabilizado no sucesso
+      const resItem = _processarResumoUnico(arquivos[i], apiKey, tempoInicio, turmaId);
+      if (resItem.status === 'SUCESSO') {
+        sucesso++;
+        totalCardsGerados += resItem.cards;
+        turmasAfetadas.add(turmaId);
+      } else if (resItem.status === 'PULADO') {
+        pulados++;
+      } else if (resItem.status === 'QUARENTENA') {
+        quarentena++;
+      } else {
+        falhas++;
+        turmasAfetadas.add(turmaId);
+      }
+
+      // Throttling preditivo somente quando houve chamada real à API e resta próximo item + tempo
+      const houveChamadaApi = (resItem.status === 'SUCESSO' || resItem.status === 'ERRO_API');
+      if (houveChamadaApi && i < arquivos.length - 1 &&
+          (Date.now() - tempoInicio + CONFIG.DELAY_ENTRE_ARQUIVOS_MS) < CONFIG.TEMPO_LIMITE_MS) {
+        Utilities.sleep(CONFIG.DELAY_ENTRE_ARQUIVOS_MS);
+      }
     }
+
+    if (atingiuTimeout) break;
   }
 
   const duracao = Math.round((Date.now() - tempoInicio) / 1000);
-  console.log(`[FIM] Concluído em ${duracao}s. Sucessos: ${sucesso} | Quarentena: ${quarentena}`);
+  console.log(
+    `[FIM] Concluído em ${duracao}s. Sucessos: ${sucesso} (${totalCardsGerados} cards) | ` +
+    `Falhas: ${falhas} | Pulados: ${pulados} | Quarentena: ${quarentena} | Timeout: ${atingiuTimeout}`
+  );
   console.log(`============================================================\n`);
 
-  NotificationUtils.sendSuccessReport('Resumos', sucesso, duracao, 'Flashcards_Prontos');
+  if (atingiuTimeout) {
+    _agendarTriggerFlashcards(_TRIGGER_CONTINUACAO_RESUMOS, CONFIG.DAISY_CHAIN_DELAY_MS || 60000);
+  }
+
+  NotificationUtils.sendExecutionReport({
+    moduleName: 'Resumos',
+    successCount: sucesso,
+    totalCards: totalCardsGerados,
+    failureCount: falhas,
+    quarantineCount: quarentena,
+    duration: duracao,
+    outputFolder: 'Flashcards_Prontos',
+    turmas: Array.from(turmasAfetadas)
+  });
 }
 
 /**
@@ -68,10 +128,8 @@ function _getResumosPendentes(idPastaEntrada) {
   const arquivosUnicosMap = new Map();
 
   arquivosBrutos.forEach(f => {
-    if (f.getName().toLowerCase().endsWith('.md')) {
-      if (!arquivosUnicosMap.has(f.getName())) {
-        arquivosUnicosMap.set(f.getName(), f);
-      }
+    if (f.getName().toLowerCase().endsWith('.md') && !arquivosUnicosMap.has(f.getName())) {
+      arquivosUnicosMap.set(f.getName(), f);
     }
   });
 
@@ -79,73 +137,108 @@ function _getResumosPendentes(idPastaEntrada) {
 }
 
 /**
- * Processa um único arquivo de resumo.
+ * Processa um único arquivo de resumo com isolamento de exceções, sanitização Markdown
+ * e validação de contagem de cards para o leitor web nativo.
  *
  * @param {GoogleAppsScript.Drive.File} arquivo
  * @param {string} apiKey
  * @param {number} tempoInicio
- * @param {string} turmaId      - Sigla da turma ('UNDB' | 'CEUMA')
- * @param {Object} turmaConfig  - Config da turma (vem do TurmaRouter)
- * @returns {true|false|'QUARENTENA'} true=sucesso, false=falha processamento, 'QUARENTENA'=arquivo sem turma
+ * @param {string} turmaId
+ * @returns {{status: 'SUCESSO'|'PULADO'|'QUARENTENA'|'ERRO'|'ERRO_API', cards: number}}
  */
-function _processarResumoUnico(arquivo, apiKey, tempoInicio, turmaId, turmaConfig) {
+function _processarResumoUnico(arquivo, apiKey, tempoInicio, turmaId) {
+  const inicioArquivo = Date.now();
   const nomeOriginal = arquivo.getName();
-  const pastaOrigemId = arquivo.getParents().hasNext() ? arquivo.getParents().next().getId() : null;
+  const parents = arquivo.getParents();
+  const pastaOrigemId = parents.hasNext() ? parents.next().getId() : null;
 
-  // Validação de turma por prefixo de nome (defesa dupla)
   const turmaDetectada = detectarTurma(nomeOriginal, pastaOrigemId);
   if (turmaDetectada === 'QUARENTENA') {
-    console.warn(`[QUARENTENA][${turmaId}] Arquivo "${nomeOriginal}" sem prefixo de turma reconhecível. Ignorando.`);
+    console.warn(`[QUARENTENA][${turmaId}] Arquivo "${nomeOriginal}" sem turma reconhecível. Ignorando.`);
     SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeOriginal, disciplina: '—', status: 'TURMA_DESCONHECIDA', duracao: 0 });
-    return 'QUARENTENA'; // Não é uma falha do sistema, é nome incorreto
+    return { status: 'QUARENTENA', cards: 0 };
+  }
+
+  const turmaEfetiva = (turmaDetectada !== turmaId && getConfigTurma(turmaDetectada)) ? turmaDetectada : turmaId;
+  if (turmaEfetiva !== turmaId) {
+    console.warn(`[TURMA_ROUTER] "${nomeOriginal}" encontrado em ${turmaId}, roteando para ${turmaEfetiva}.`);
   }
 
   const disciplina = NamingUtils.detectarDisciplina(nomeOriginal);
   const nomeDestino = NamingUtils.gerarNomeFlashcardLimpo(nomeOriginal);
   const categoria = NamingUtils.detectarCategoria(nomeOriginal);
+  const grupoPortal = NamingUtils.mapearGrupoPortal(categoria);
+  const idPastaSaida = obterPastaSaidaFlashcard(turmaEfetiva, categoria);
 
-  // Obtém a pasta de saída correta para esta turma + categoria
-  const idPastaSaida = obterPastaSaidaFlashcard(turmaId, categoria);
+  console.log(`\n[LENDO][${turmaEfetiva}] "${nomeOriginal}" -> Destino: "${nomeDestino}" | Grupo: "${grupoPortal}" | Disc: "${disciplina}"`);
 
-  console.log(`\n[LENDO][${turmaId}] "${nomeOriginal}" -> Destino: "${nomeDestino}" | Categoria: "${categoria}"`);
-
-  // Verifica duplicata na pasta CORRETA desta turma (não na UNDB por padrão)
-  const pastaDestino = DriveApp.getFolderById(idPastaSaida);
-  const arquivosExistentes = pastaDestino.getFilesByName(nomeDestino);
-  if (arquivosExistentes.hasNext()) {
-    console.log(`[PULO][${turmaId}] Flashcard já existe em "${idPastaSaida}" ("${nomeDestino}"). Ignorando.`);
-    return false;
+  if (DriveUtils.checkArquivoExistente(nomeDestino, disciplina, categoria, idPastaSaida)) {
+    console.log(`[PULO][${turmaEfetiva}] Flashcard "${nomeDestino}" já existe. Ignorando.`);
+    return { status: 'PULADO', cards: 0 };
   }
 
   let texto = '';
   try {
     texto = arquivo.getBlob().getDataAsString('UTF-8');
-    if (texto.trim().length < 50) throw new Error('Conteúdo insuficiente');
+    if (texto.trim().length < 50) throw new Error('Conteúdo insuficiente (< 50 caracteres)');
   } catch (e) {
-    console.error(`[ERRO][${turmaId}] Falha ao extrair texto: ${e.message}`);
-    return false;
+    console.error(`[ERRO][${turmaEfetiva}] Falha ao extrair texto de "${nomeOriginal}": ${e.message}`);
+    SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeOriginal, disciplina, status: `ERRO_LEITURA [${turmaEfetiva}]`, duracao: 0 });
+    return { status: 'ERRO', cards: 0 };
   }
 
-  let geradoComSucesso = false;
-  const flashcards = GeminiAPI.gerarApenasTexto(texto, disciplina, apiKey);
-
-  if (flashcards) {
-    try {
-      const metaData = `> **Fonte Original:** ${nomeOriginal}`;
-      DriveUtils.saveMarkdownToFolder(nomeDestino, flashcards, disciplina, metaData, idPastaSaida);
-      console.log(`[SUCESSO][${turmaId}] Salvo o arquivo "${nomeDestino}".`);
-      SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeDestino, disciplina, status: `SUCESSO [${turmaId}]`, duracao: Math.round((Date.now() - tempoInicio) / 1000) });
-      geradoComSucesso = true;
-    } catch (e) {
-      console.error(`[ERRO][${turmaId}] Falha ao salvar no Drive: ${e.message}`);
-      SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeDestino, disciplina, status: `ERRO [${turmaId}]`, duracao: 0 });
-    }
-  } else {
-    console.error(`[ERRO][${turmaId}] Gemini não retornou dados.`);
-    SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeOriginal, disciplina, status: `ERRO_API [${turmaId}]`, duracao: 0 });
+  let resposta;
+  try {
+    resposta = GeminiAPI.gerarApenasTexto(texto, disciplina, apiKey, { tempoInicio: tempoInicio });
+  } catch (e) {
+    const duracaoErro = Math.round((Date.now() - inicioArquivo) / 1000);
+    console.error(`[ERRO_API][${turmaEfetiva}] Falha no Gemini para "${nomeOriginal}": ${e.message}`);
+    SheetsLogger.registrar({ script: 'Resumos', arquivo: nomeOriginal, disciplina, status: `ERRO_API [${turmaEfetiva}]`, duracao: duracaoErro });
+    return { status: 'ERRO_API', cards: 0 };
   }
 
-  Utilities.sleep(CONFIG.DELAY_ENTRE_ARQUIVOS_MS); // Throttling Preditivo
-  return geradoComSucesso;
+  const markdownLimpo = MarkdownUtils.higienizarFlashcards(resposta.texto);
+  const totalCards = MarkdownUtils.contarCardsValidos(markdownLimpo);
+
+  if (totalCards === 0) {
+    const duracaoFmt = Math.round((Date.now() - inicioArquivo) / 1000);
+    console.error(`[ERRO_FORMATO][${turmaEfetiva}] Modelo ${resposta.modeloUtilizado} não retornou cards válidos (Pergunta/?/Resposta) para "${nomeOriginal}".`);
+    SheetsLogger.registrar({
+      script: 'Resumos',
+      arquivo: nomeOriginal,
+      disciplina,
+      status: `ERRO_FORMATO [${turmaEfetiva}]`,
+      duracao: duracaoFmt,
+      modelo: resposta.modeloUtilizado
+    });
+    return { status: 'ERRO_API', cards: 0 };
+  }
+
+  try {
+    const metaData = `> **Fonte Original:** ${nomeOriginal}`;
+    DriveUtils.saveMarkdownToFolder(nomeDestino, markdownLimpo, disciplina, metaData, idPastaSaida, categoria, { totalCards: totalCards });
+    const duracaoArquivo = Math.round((Date.now() - inicioArquivo) / 1000);
+    console.log(`[SUCESSO][${turmaEfetiva}] Salvo "${nomeDestino}" (${totalCards} cards) via ${resposta.modeloUtilizado} em ${duracaoArquivo}s.`);
+    SheetsLogger.registrar({
+      script: 'Resumos',
+      arquivo: nomeDestino,
+      disciplina,
+      status: `SUCESSO [${turmaEfetiva}] (${totalCards} cards)`,
+      duracao: duracaoArquivo,
+      modelo: resposta.modeloUtilizado
+    });
+    return { status: 'SUCESSO', cards: totalCards };
+  } catch (e) {
+    const duracaoErro = Math.round((Date.now() - inicioArquivo) / 1000);
+    console.error(`[ERRO_IO][${turmaEfetiva}] Falha ao salvar "${nomeDestino}" no Drive: ${e.message}`);
+    SheetsLogger.registrar({
+      script: 'Resumos',
+      arquivo: nomeDestino,
+      disciplina,
+      status: `ERRO_IO [${turmaEfetiva}]`,
+      duracao: duracaoErro,
+      modelo: resposta.modeloUtilizado
+    });
+    return { status: 'ERRO_API', cards: 0 };
+  }
 }
-

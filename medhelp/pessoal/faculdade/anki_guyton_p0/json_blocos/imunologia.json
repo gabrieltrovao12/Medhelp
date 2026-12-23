@@ -1,0 +1,307 @@
+{
+  "bloco": "imunologia",
+  "area": "Imunologia",
+  "deck": "Fisiologia::Imunologia",
+  "capitulos": [
+    {
+      "numero": 34,
+      "titulo": "Resistência do Corpo a Infecções: I. Leucócitos, Granulócitos, Sistema Mononuclear Fagocitário e Processo Inflamatório",
+      "cards": [
+        {
+          "id": "G14-C34-01",
+          "tipo": "cloze",
+          "subtopico": "Proporções normais de leucócitos",
+          "frente": "A contagem normal de leucócitos no sangue adulto é de ≈ {{c1::7.000/μL}}, com predomínio de {{c2::neutrófilos (~62%) e linfócitos (~30%)}}, seguidos por monócitos (~5%), eosinófilos (~2%) e basófilos (~0,4%).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Os valores referenciais exatos do Guyton são neutrófilos 62,0%, linfócitos 30,0%, monócitos 5,3%, eosinófilos 2,3% e basófilos 0,4%. Neutrófilos e monócitos concentram a defesa fagocítica aguda.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-02",
+          "tipo": "basico",
+          "subtopico": "Neutrófilos vs. Monócitos/Macrófagos",
+          "frente": "Compare <b>neutrófilos</b> e <b>monócitos/macrófagos teciduais</b> quanto à maturação sanguínea, meia-vida e capacidade fagocítica.",
+          "verso": "<ul><li><b>Neutrófilos:</b> já circulam maduros (1ª linha circulante); vida curta no sangue (~4–8 h) e nos tecidos (~4–5 dias); fagocitam ~3–20 bactérias e morrem.</li><li><b>Monócitos → Macrófagos:</b> circulam imaturos (~10–20 h) e amadurecem nos tecidos; vivem meses a anos; fagocitam até ~100 bactérias e partículas maiores, sobrevivendo após a digestão.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Macrófagos também possuem lipases potentes capazes de digerir membranas lipídicas espessas (como a do bacilo da tuberculose) e apresentam antígenos aos linfócitos.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-03",
+          "tipo": "cloze",
+          "subtopico": "Sistema mononuclear fagocitário",
+          "frente": "No <b>sistema reticuloendotelial (mononuclear fagocitário)</b>, os macrófagos teciduais fixos recebem nomes específicos conforme o órgão: {{c1::células de Kupffer}} nos sinusoides hepáticos, {{c2::histiócitos}} na pele/subcutâneo, macrófagos alveolares nos pulmões e micróglia no SNC.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> As células de Kupffer removem quase todas as bactérias que entram no sangue portal a partir do intestino antes que alcancem a circulação sistêmica.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-04",
+          "tipo": "cloze",
+          "subtopico": "Etapas da migração leucocitária",
+          "frente": "Na migração leucocitária ao foco inflamatório, após a <b>marginação</b> endotelial, ocorrem sequencialmente: {{c1::rolamento (mediado por selectinas)}} → {{c2::adesão firme (mediada por integrinas)}} → diapedese → quimiotaxia.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Citocinas inflamatórias (como TNF e IL-1) induzem o endotélio capilar/venular a expressar selectinas e ICAM-1, que interagem com as integrinas dos neutrófilos antes da passagem entre células endoteliais (diapedese).",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-05",
+          "tipo": "basico",
+          "subtopico": "Quimiotaxia",
+          "frente": "Quais são os principais sinais químicos que desencadeiam a <b>quimiotaxia</b> leucocitária e qual tipo de movimento os fagócitos utilizam nos tecidos?",
+          "verso": "<b>Sinais quimiotáticos:</b> toxinas bacterianas/virais, produtos de degeneração tecidual, fragmentos do complemento (especialmente <b>C5a</b>) e leucotrienos (ex.: LTB<sub>4</sub>).<br><b>Movimento:</b> movimento <b>ameboide</b> a favor do gradiente de concentração (eficaz até ~100 μm do foco).",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> A quimiotaxia direciona neutrófilos e macrófagos ao epicentro da lesão porque a concentração das substâncias quimiotáticas é máxima na fonte inflamatória.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-06",
+          "tipo": "cloze",
+          "subtopico": "Fagocitose e opsonização",
+          "frente": "Na fagocitose, o revestimento de microrganismos por substâncias que facilitam o reconhecimento e a ingestão pelos fagócitos chama-se {{c1::opsonização}}, sendo mediado principalmente por {{c2::IgG e C3b}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Estruturas normais do corpo têm superfícies lisas e camada proteica protetora que repelem fagócitos; já superfícies ásperas ou marcadas por IgG/C3b ligam-se a receptores de membrana do fagócito e disparam a englobação.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-07",
+          "tipo": "cloze",
+          "subtopico": "Destruição intracelular e burst oxidativo",
+          "frente": "No <b>burst oxidativo</b> do fagossomo, a enzima {{c1::NADPH oxidase}} gera íon superóxido (O<sub>2</sub><sup>−</sup>) e H<sub>2</sub>O<sub>2</sub>, e a enzima lisossomal {{c2::mieloperoxidase (MPO)}} converte H<sub>2</sub>O<sub>2</sub> + Cl<sup>−</sup> em hipoclorito (HOCl), potente agente bactericida.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> A deficiência genética de NADPH oxidase causa a doença granulomatosa crônica (DGC), caracterizada por infecções recorrentes por bactérias catalase-positivas (como <i>S. aureus</i>).",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-08",
+          "tipo": "cloze",
+          "subtopico": "Linhas de defesa na inflamação (1ª e 2ª)",
+          "frente": "Nas 4 linhas sequenciais de defesa da inflamação, a <b>1ª linha</b> (minutos) consiste na ativação dos {{c1::macrófagos teciduais residentes}}, e a <b>2ª linha</b> (~1 hora) corresponde à {{c2::invasão neutrofílica}} oriunda do sangue.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Macrófagos teciduais perdem suas fixações em minutos e migram para o foco, liberando citocinas (TNF, IL-1) que atraem maciçamente neutrófilos circulantes na primeira hora.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-09",
+          "tipo": "cloze",
+          "subtopico": "Linhas de defesa na inflamação (3ª e 4ª)",
+          "frente": "A <b>3ª linha</b> de defesa na inflamação é a {{c1::segunda invasão macrofágica}} (monócitos sanguíneos que se diferenciam nos tecidos) e a <b>4ª linha</b> é o {{c2::aumento da produção medular de granulócitos e monócitos}} estimulado por TNF, IL-1, GM-CSF, G-CSF e M-CSF.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Os macrófagos ativados no foco inflamatório secretam esses fatores de feedback que multiplicam a hematopoiese mieloide em 3–4 dias, sustentando a resposta por semanas se necessário.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-10",
+          "tipo": "basico",
+          "subtopico": "Neutrofilia aguda",
+          "frente": "Por que ocorre <b>neutrofilia</b> sanguínea em poucas horas após o início de uma inflamação aguda, se a medula óssea leva 3–4 dias para produzir novos neutrófilos?",
+          "verso": "Produtos inflamatórios (como <b>TNF e IL-1</b>) liberam rapidamente neutrófilos já maduros da <b>reserva medular</b> para a circulação e deslocam neutrófilos do <b>pool marginal</b> endotelial, elevando a contagem de ~4.000–5.000 para 15.000–25.000/μL em poucas horas.",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> A medula óssea armazena cerca de 3 vezes mais granulócitos maduros do que o total circulante no sangue (suprimento para ~6 dias), garantindo resposta imediata.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-11",
+          "tipo": "basico",
+          "subtopico": "Efeito muralha (walling-off)",
+          "frente": "Qual é o mecanismo do <b>efeito \"muralha\" (<i>walling-off</i>)</b> na inflamação e por que infecções por <b>estafilococos</b> ficam mais localizadas do que infecções por <b>estreptococos</b>?",
+          "verso": "<b>Mecanismo:</b> ↑ permeabilidade capilar extravasa <b>fibrinogênio</b>, formando coágulos de fibrina nos espaços teciduais e linfáticos que bloqueiam o fluxo de líquido e retêm bactérias.<br><b>Estafilococos vs. Estreptococos:</b> estafilococos causam destruição celular rápida e <i>walling-off</i> precoce (abscesso localizado); estreptococos induzem menos necrose inicial, retardando a muralha e facilitando a disseminação tecidual.",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Por disseminarem-se rapidamente antes do bloqueio linfático, infecções estreptocócicas tendem a provocar celulite e sepse com mais facilidade do que abscessos estafilocócicos isolados.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-12",
+          "tipo": "cloze",
+          "subtopico": "Eosinófilos e parasitas",
+          "frente": "Embora sejam fagócitos fracos, os <b>eosinófilos</b> são fundamentais na defesa contra {{c1::parasitas (helmintos)}}, aderindo-se a eles e liberando enzimas hidrolíticas, espécies reativas de O<sub>2</sub> e {{c2::polipeptídeo larvicida (proteína básica principal)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Helmintos são grandes demais para serem fagocitados; por isso, os eosinófilos realizam citotoxicidade extracelular sobre a superfície parasitária (ex.: esquistossomose e triquinose).",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-13",
+          "tipo": "basico",
+          "subtopico": "Eosinófilos em reações alérgicas",
+          "frente": "Como os <b>eosinófilos</b> são recrutados para tecidos em reações alérgicas e qual é sua função moduladora nesses locais?",
+          "verso": "São atraídos pelo <b>fator quimiotático eosinofílico</b> liberado por mastócitos e basófilos ativados; no tecido, <b>detoxificam mediadores inflamatórios</b> e fagocitam complexos antígeno-anticorpo, ajudando a limitar a propagação da inflamação alérgica.",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Por essa razão, pacientes com asma alérgica ou rinite apresentam eosinofilia sanguínea e infiltrado eosinofílico nas vias aéreas.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        },
+        {
+          "id": "G14-C34-14",
+          "tipo": "basico",
+          "subtopico": "Basófilos e mastócitos",
+          "frente": "Qual mecanismo ativa <b>basófilos</b> (sangue) e <b>mastócitos</b> (tecidos) nas reações alérgicas e quais mediadores principais são liberados?",
+          "verso": "<b>Ativação:</b> ligação do antígeno específico a anticorpos <b>IgE</b> fixados à membrana celular → degranulação.<br><b>Mediadores:</b> <b>histamina</b>, <b>heparina</b>, <b>bradicinina</b>, serotonina e <b>leucotrienos</b> (substância de reação lenta da anafilaxia).",
+          "extra": "<b>Guyton 14ª ed., Cap. 34:</b> Esses mediadores provocam vasodilatação local, ↑ permeabilidade capilar, edema e broncoconstrição, enquanto a heparina impede a coagulação sanguínea local.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap34"]
+        }
+      ]
+    },
+    {
+      "numero": 35,
+      "titulo": "Resistência do Corpo a Infecções: II. Imunidade e Alergia",
+      "cards": [
+        {
+          "id": "G14-C35-01",
+          "tipo": "basico",
+          "subtopico": "Imunidade inata vs. adquirida",
+          "frente": "Como a <b>imunidade inata</b> difere da <b>imunidade adquirida</b> e quais são os dois tipos de imunidade adquirida?",
+          "verso": "<ul><li><b>Inata:</b> inespecífica e imediata (fagocitose, pele, acidez gástrica, lisozima, complemento alternativo).</li><li><b>Adquirida:</b> altamente específica e com memória, dividida em <b>humoral</b> (linfócitos B → anticorpos circulantes) e <b>celular</b> (linfócitos T ativados que destroem agentes/células-alvo).</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A imunidade adquirida só se desenvolve após a exposição ao invasor (ou vacina) e depende do reconhecimento de determinantes antigênicos (epítopos) específicos.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-02",
+          "tipo": "cloze",
+          "subtopico": "Maturação linfocitária",
+          "frente": "Embora ambos derivem de células-tronco hematopoiéticas pluripotentes, os <b>linfócitos T</b> são pré-processados no {{c1::timo}}, enquanto os <b>linfócitos B</b> são pré-processados no {{c2::fígado fetal (vida intrauterina) e na medula óssea (após o nascimento)}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A remoção do timo antes do nascimento impede o desenvolvimento da imunidade celular (ex.: síndrome de DiGeorge, com aplasia tímica e infecções virais/fúngicas graves).",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-03",
+          "tipo": "cloze",
+          "subtopico": "Seleção clonal e tolerância",
+          "frente": "Durante o pré-processamento no timo e na medula óssea, clones de linfócitos que reagem contra antígenos próprios do organismo sofrem {{c1::deleção clonal (eliminação) ou inibição}}, estabelecendo a {{c2::tolerância imunológica}}.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A quebra da tolerância aos autoantígenos gera doenças autoimunes, como febre reumática, glomerulonefrite, miastenia gravis e lúpus eritematoso sistêmico.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-04",
+          "tipo": "cloze",
+          "subtopico": "Estrutura das imunoglobulinas",
+          "frente": "Na molécula de anticorpo (2 cadeias pesadas + 2 leves), a {{c1::porção variável (Fab)}} liga-se especificamente ao antígeno, enquanto a {{c2::porção constante (Fc)}} determina difusão tecidual, ativação do complemento, aderência celular e passagem placentária.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A maioria das IgG é bivalente (dois sítios de ligação ao antígeno), permitindo aglutinação, precipitação e neutralização direta de toxinas ou vírus.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-05",
+          "tipo": "cloze",
+          "subtopico": "Classes de anticorpos (IgG e IgM)",
+          "frente": "Entre as imunoglobulinas séricas, a {{c1::IgG}} corresponde a ~75% do total, atravessa a placenta e promove opsonização; já a {{c2::IgM}} é um pentâmero predominante na resposta primária e potente ativador do complemento.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Por possuir 10 sítios de ligação (estrutura pentamérica), uma única molécula de IgM ligada ao antígeno já ativa eficientemente a via clássica do complemento.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-06",
+          "tipo": "cloze",
+          "subtopico": "Classes de anticorpos (IgA, IgE e IgD)",
+          "frente": "Quanto às demais imunoglobulinas, a {{c1::IgA}} protege mucosas e secreções externas (leite materno, saliva, trato GI/respiratório), a {{c2::IgE}} medeia alergias imediatas e defesa antiparasitária, e a <b>IgD</b> atua como receptor de membrana em linfócitos B.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A IgE circula em concentrações mínimas no plasma porque fica predominantemente ligada por sua porção Fc a receptores de alta afinidade em mastócitos e basófilos.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-07",
+          "tipo": "basico",
+          "subtopico": "Resposta primária vs. secundária",
+          "frente": "Como a <b>resposta imune humoral secundária</b> difere da <b>primária</b> quanto à latência, ao título de anticorpos, à classe predominante e à base celular?",
+          "verso": "<ul><li><b>Latência:</b> muito mais curta (horas a poucos dias vs. ~1 semana na primária).</li><li><b>Magnitude e duração:</b> título muito maior e persistente por meses/anos.</li><li><b>Classe e base celular:</b> predomínio rápido de <b>IgG</b> (em vez de IgM inicial) devido à expansão acelerada de <b>células B de memória</b>.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Esse é o princípio fisiológico das doses de reforço vacinal, que amplificam drasticamente o reservatório de células de memória e a afinidade dos anticorpos.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-08",
+          "tipo": "cloze",
+          "subtopico": "Vias de ativação do complemento",
+          "frente": "No sistema complemento, a {{c1::via clássica}} é ativada pela ligação de C1 à porção Fc de complexos antígeno-anticorpo (IgM ou IgG), enquanto a {{c2::via alternativa}} ocorre sem necessidade de anticorpos ao contato direto com polissacarídeos de microrganismos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Ambas as vias convergem na clivagem de C3 e amplificam em cascata a inflamação, a opsonização e a lise direta de bactérias.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-09",
+          "tipo": "cloze",
+          "subtopico": "Produtos-chave do complemento",
+          "frente": "Entre os produtos efetores do complemento, {{c1::C3b}} promove opsonização e fagocitose, {{c2::C5b-9}} forma o complexo de ataque à membrana (lise osmótica do patógeno), e <b>C3a/C5a</b> atuam como anafilatoxinas e quimiotáticos.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A deficiência terminal do complemento (C5–C9) impede a formação do complexo lítico e predispõe a infecções recorrentes por bactérias encapsuladas como <i>Neisseria</i>.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-10",
+          "tipo": "basico",
+          "subtopico": "Anafilatoxinas do complemento",
+          "frente": "Quais efeitos inflamatórios locais são produzidos pelos fragmentos <b>C3a</b> e <b>C5a</b> do sistema complemento?",
+          "verso": "<ul><li><b>Ativação de mastócitos e basófilos:</b> liberação de histamina e mediadores → vasodilatação local e ↑ permeabilidade capilar.</li><li><b>Quimiotaxia (especialmente C5a):</b> atrai neutrófilos e macrófagos ao local da invasão.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> C3a, C4a e C5a potencializam o edema inflamatório e o fluxo sanguíneo local, facilitando a chegada de proteínas plasmáticas e fagócitos.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-11",
+          "tipo": "cloze",
+          "subtopico": "MHC classe I",
+          "frente": "As moléculas de <b>MHC classe I</b> estão presentes em {{c1::todas as células nucleadas}} e apresentam antígenos {{c2::endógenos (ex.: proteínas virais ou tumorais)}} aos linfócitos T citotóxicos CD8<sup>+</sup>.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Ao exibir peptídeos intracelulares na membrana, o MHC classe I permite que os linfócitos T CD8<sup>+</sup> identifiquem e eliminem células próprias infectadas por vírus.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-12",
+          "tipo": "cloze",
+          "subtopico": "MHC classe II",
+          "frente": "As moléculas de <b>MHC classe II</b> são expressas exclusivamente em {{c1::células apresentadoras de antígenos (APCs: macrófagos, células dendríticas e linfócitos B)}} e apresentam antígenos {{c2::exógenos}} aos linfócitos T auxiliares CD4<sup>+</sup>.",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> As células dendríticas são as APCs mais potentes do organismo; além do MHC classe II, os macrófagos secretam IL-1 para coestimular a ativação dos linfócitos T auxiliares.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-13",
+          "tipo": "basico",
+          "subtopico": "Linfócitos T auxiliares (CD4+)",
+          "frente": "Como os <b>linfócitos T auxiliares (CD4<sup>+</sup>)</b> coordenam a resposta imune adquirida por meio de suas linfocinas/citocinas?",
+          "verso": "Atuam como reguladores centrais liberando linfocinas (ex.: <b>IL-2</b>, IL-4, IL-5, IL-6, IFN-γ e GM-CSF) que:<ul><li>Estimulam proliferação de <b>linfócitos T citotóxicos CD8<sup>+</sup></b> e amplificam os próprios T CD4<sup>+</sup> (feedback positivo da IL-2).</li><li>Promovem diferenciação de <b>linfócitos B em plasmócitos</b> produtores de anticorpos.</li><li>Ativam a capacidade microbicida dos <b>macrófagos</b>.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Os linfócitos T auxiliares representam mais de três quartos de todos os linfócitos T; sem suas linfocinas, o restante do sistema imune fica praticamente paralisado.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-14",
+          "tipo": "basico",
+          "subtopico": "Correlação clínica: HIV/AIDS",
+          "frente": "Por que a destruição seletiva dos linfócitos T <b>CD4<sup>+</sup></b> pelo vírus <b>HIV</b> compromete tanto a imunidade celular quanto a humoral?",
+          "verso": "Porque os linfócitos T CD4<sup>+</sup> fornecem as citocinas essenciais (como <b>IL-2, IL-4, IL-5 e IL-6</b>) para ativar linfócitos T CD8<sup>+</sup>, macrófagos e a diferenciação de linfócitos B em plasmócitos; sua depleção causa falência imune global e susceptibilidade a infecções oportunistas.",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Na AIDS, a queda acentuada da contagem de CD4<sup>+</sup> elimina o eixo coordenador central da resposta adaptativa, levando à morte por infecções que seriam facilmente controladas em imunocompetentes.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-15",
+          "tipo": "cloze",
+          "subtopico": "Linfócitos T citotóxicos (CD8+)",
+          "frente": "Ao reconhecer células infectadas por vírus ou tumorais via MHC classe I, os <b>linfócitos T citotóxicos (CD8<sup>+</sup>)</b> liberam {{c1::perforinas}} (que abrem poros na membrana-alvo) e {{c2::granzimas}} (que induzem apoptose).",
+          "verso": "",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Após destruir uma célula-alvo por edema osmótico/apoptose, o mesmo linfócito T citotóxico desliga-se intacto e pode matar diversas outras células infectadas em sequência.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-16",
+          "tipo": "basico",
+          "subtopico": "Imunidade ativa vs. passiva",
+          "frente": "Compare <b>imunidade ativa</b> e <b>imunidade passiva</b> quanto à origem da proteção, início de ação, duração e exemplos.",
+          "verso": "<ul><li><b>Ativa:</b> o próprio organismo produz anticorpos/células T e memória (infecção natural ou <b>vacinas</b> — patógenos mortos, atenuados ou toxoides); início mais lento, proteção duradoura.</li><li><b>Passiva:</b> transferência de anticorpos ou linfócitos prontos (<b>soros hiperimunes</b> ou <b>IgG materna</b> transplacentária); proteção imediata, porém temporária (semanas a meses), sem gerar memória.</li></ul>",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> A imunidade passiva é vital em emergências (ex.: soro antitetânico, antirrábico ou antiofídico) nas quais não há tempo hábil para aguardar a resposta imune primária.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-17",
+          "tipo": "basico",
+          "subtopico": "Alergia imediata (mediada por IgE)",
+          "frente": "Qual é o mecanismo da <b>alergia imediata (atópica/anafilática)</b> e quais são suas manifestações clínicas clássicas?",
+          "verso": "<b>Mecanismo:</b> reexposição ao alérgeno promove ligação cruzada de <b>IgE</b> aderida a mastócitos e basófilos → degranulação imediata de <b>histamina</b> e <b>leucotrienos (SRS-A)</b> → vasodilatação, ↑ permeabilidade capilar e broncoconstrição.<br><b>Clínica:</b> choque anafilático, urticária, rinite alérgica (febre do feno) e asma.",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> Na asma, os leucotrienos (substância de reação lenta da anafilaxia) são os principais responsáveis pelo broncoespasmo prolongado, explicando por que anti-histamínicos isolados têm baixo efeito nessa condição.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        },
+        {
+          "id": "G14-C35-18",
+          "tipo": "basico",
+          "subtopico": "Hipersensibilidade tardia",
+          "frente": "Como a <b>hipersensibilidade tardia</b> difere da alergia imediata quanto ao mediador imunológico, ao tempo de aparecimento e aos exemplos clássicos?",
+          "verso": "<b>Mediador:</b> <b>linfócitos T ativados</b> (imunidade celular, independente de IgE/anticorpos), que liberam citocinas e recrutam macrófagos ao local.<br><b>Tempo:</b> surge tardiamente (~24–72 h após reexposição).<br><b>Exemplos:</b> dermatite de contato (ex.: hera venenosa) e reação tuberculínica (PPD).",
+          "extra": "<b>Guyton 14ª ed., Cap. 35:</b> O dano tecidual na hipersensibilidade tardia resulta principalmente da intensa infiltração de macrófagos ativados e edema local desencadeados pelas linfocinas dos linfócitos T.",
+          "tags": ["fisiologia", "guyton", "P0", "imunologia", "guyton::cap35"]
+        }
+      ]
+    }
+  ]
+}

@@ -32,6 +32,7 @@ EXPECTED_BLOCKS = [
     "respiratorio",
     "sna",
     "endocrino",
+    "imunologia",
 ]
 
 EXPECTED_CHAPTERS = {
@@ -45,6 +46,8 @@ EXPECTED_CHAPTERS = {
     28: ("Renal e Líquidos Corporais", "Fisiologia::Renal e Líquidos Corporais", (20, 25)),
     30: ("Renal e Líquidos Corporais", "Fisiologia::Renal e Líquidos Corporais", (12, 15)),
     31: ("Renal e Líquidos Corporais", "Fisiologia::Renal e Líquidos Corporais", (20, 25)),
+    34: ("Imunologia", "Fisiologia::Imunologia", (12, 16)),
+    35: ("Imunologia", "Fisiologia::Imunologia", (15, 20)),
     37: ("Hemostasia", "Fisiologia::Hemostasia", (18, 22)),
     38: ("Respiratório", "Fisiologia::Respiratório", (15, 20)),
     40: ("Respiratório", "Fisiologia::Respiratório", (15, 20)),
@@ -62,6 +65,7 @@ DECK_IDS = {
     "Fisiologia::Respiratório": 1940100004,
     "Fisiologia::Sistema Nervoso Autônomo": 1940100005,
     "Fisiologia::Endócrino": 1940100006,
+    "Fisiologia::Imunologia": 1940100007,
 }
 
 AREA_MD_FILES = [
@@ -71,6 +75,7 @@ AREA_MD_FILES = [
     ("Respiratório", "04_Respiratorio.md"),
     ("Sistema Nervoso Autônomo", "05_Sistema_Nervoso_Autonomo.md"),
     ("Endócrino", "06_Endocrino.md"),
+    ("Imunologia", "07_Imunologia.md"),
 ]
 
 SHARED_CSS = """
@@ -479,7 +484,12 @@ def build_apkg(chapters_data):
     apkg_path = EXPORT_DIR / "Fisiologia_Guyton_P0_Completo.apkg"
     package = genanki.Package(list(decks.values()))
     package.write_to_file(str(apkg_path))
-    return apkg_path, total_notes, total_anki_cards
+
+    # Pacote incremental exclusivo de Imunologia (adiciona Fisiologia::Imunologia sem duplicar os demais)
+    imuno_apkg_path = EXPORT_DIR / "Fisiologia_Guyton_P0_Imunologia.apkg"
+    genanki.Package([decks["Fisiologia::Imunologia"]]).write_to_file(str(imuno_apkg_path))
+
+    return apkg_path, imuno_apkg_path, total_notes, total_anki_cards
 
 
 def build_tsv(chapters_data):
@@ -552,7 +562,8 @@ def build_markdown(chapters_data, total_notes, total_anki_cards, cloze_count, ba
         "",
         "### Opção 1 — 1 Clique (Recomendada): `.apkg`",
         "1. No Anki, vá em **Arquivo → Importar** e selecione `anki_export/Fisiologia_Guyton_P0_Completo.apkg`.",
-        "2. O pacote cria automaticamente o baralho pai **Fisiologia** com os **6 sub-baralhos**, todas as **tags** (`guyton::capXX`, `P0`, etc.) e os modelos visuais **Guyton P0 - Cloze** e **Guyton P0 - Básico** (com suporte a modo claro e escuro).",
+        "2. O pacote cria automaticamente o baralho pai **Fisiologia** com os **7 sub-baralhos**, todas as **tags** (`guyton::capXX`, `P0`, etc.) e os modelos visuais **Guyton P0 - Cloze** e **Guyton P0 - Básico** (com suporte a modo claro e escuro).",
+        "3. Para adicionar **apenas** Imunologia a uma importação prévia, use `anki_export/Fisiologia_Guyton_P0_Imunologia.apkg`.",
         "",
         "### Opção 2 — Importação via `.txt` (usando seus tipos de nota nativos)",
         "1. Importe `anki_export/Guyton_P0_Anki_Cloze.txt` selecionando o tipo de nota **Omissão de palavras (Cloze)**.",
@@ -670,16 +681,18 @@ def main():
 
     print(f"Todos os {len(chapters_data)} capítulos validados sem erros!\n")
 
-    apkg_path, total_notes, total_anki_cards = build_apkg(chapters_data)
+    apkg_path, imuno_apkg_path, total_notes, total_anki_cards = build_apkg(chapters_data)
     cloze_path, basic_path, cloze_count, basic_count = build_tsv(chapters_data)
     index_path = build_markdown(chapters_data, total_notes, total_anki_cards, cloze_count, basic_count)
     db_notes, db_cards, deck_names = verify_apkg(apkg_path)
+    imuno_notes, imuno_cards, imuno_decks = verify_apkg(imuno_apkg_path)
 
     print("=== COMPILAÇÃO E VERIFICAÇÃO FINAL ===")
     print(f"Notas totais:       {total_notes} (Cloze: {cloze_count} | Básico: {basic_count})")
     print(f"Cartões Anki (DB):  {db_cards} (Notas no SQLite: {db_notes})")
     print(f"Sub-baralhos no DB: {deck_names}")
-    print(f"APKG:               {apkg_path} ({apkg_path.stat().st_size:,} bytes)")
+    print(f"APKG Completo:      {apkg_path} ({apkg_path.stat().st_size:,} bytes)")
+    print(f"APKG Imunologia:    {imuno_apkg_path} ({imuno_apkg_path.stat().st_size:,} bytes | {imuno_notes} notas / {imuno_cards} cartões | {imuno_decks})")
     print(f"TSV Cloze:          {cloze_path}")
     print(f"TSV Básico:         {basic_path}")
     print(f"Índice Markdown:    {index_path}")

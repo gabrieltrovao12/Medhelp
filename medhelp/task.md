@@ -1,6 +1,53 @@
 # Tarefas do Projeto - Medhelp
 
-## FASE ATUAL: Leitor Nativo de Flashcards no Portal + Script Publicador (Item 26) — Concluído & Publicado
+## FASE ATUAL: Catálogo Espelhado do Drive no Portal (`medhelp-catalogo-drive` + `materiais.html` — Item 32) — Concluído & Validado
+- [x] Brainstorming estruturado (`/medhelp-brainstorming`) com Understanding Lock e Decision Log (D1–D6, Opção A) aprovados pelo usuário.
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 32 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Criar módulo Apps Script [`scripts/apps-script/medhelp-catalogo-drive/`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-catalogo-drive) (`appsscript.json`, `Config.js`, `DriveScanner.js`, `GitHubPublisher.js`, `Main.js`, `README.md`).
+- [x] Criar interface web nativa iPad-first ([`materiais.html`](file:///home/vvgfilhos/materiais.html), [`materiais.css`](file:///home/vvgfilhos/materiais.css), [`materiais.js`](file:///home/vvgfilhos/materiais.js), [`materiais-data.json`](file:///home/vvgfilhos/materiais-data.json) + symlinks em `medhelp/`).
+- [x] Integrar links dos 4 blocos de materiais em [`index.html`](file:///home/vvgfilhos/index.html) e atualizar whitelists de [`.gitignore`](file:///home/vvgfilhos/.gitignore) e [`README.md`](file:///home/vvgfilhos/medhelp/README.md).
+- [x] Executar suíte completa de testes de laboratório (VM Apps Script + DOM Frontend + XSS + HTML/CSS + symlinks) e registrar em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Auditoria & Refatoração Global do Portal Web (`/refactor` — Item 31) — Concluído & Validado
+- [x] Diagnóstico forense completo (`/refactor`) dos HTMLs, CSS, JS e compiladores Python documentado na Seção 31 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Extrair [`scripts/python/_site_publish_utils.py`](file:///home/vvgfilhos/medhelp/scripts/python/_site_publish_utils.py) (escrita atômica `0644`, utilitários DRY e cache-busting automático `?v=<hash>` nos HTMLs) e refatorar [`publicar_flashcards_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_flashcards_site.py) + [`publicar_questoes_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_questoes_site.py).
+- [x] Extrair [`study-base.css`](file:///home/vvgfilhos/study-base.css) e [`study-core.js`](file:///home/vvgfilhos/study-core.js) (+ symlinks em `medhelp/`), corrigindo regex de `*itálico*` entre aspas, acessibilidade `role="group"` + `aria-pressed` sem `innerHTML` e estado *"Em breve"* unificado em `flashcards.*` e `questoes.*`.
+- [x] Limpar código morto em [`analytics.js`](file:///home/vvgfilhos/analytics.js) e [`index.html`](file:///home/vvgfilhos/index.html) (navegação interna na mesma aba, cache-busting `?v=`), unificar tokens `:root` e decompor funções longas em [`agenda.js`](file:///home/vvgfilhos/agenda.js) e [`questoes.js`](file:///home/vvgfilhos/questoes.js).
+- [x] Executar suíte completa de regressão (Python + Node VM + HTML/CSS) e registrar em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Simulados / Questões 1-a-1 no Portal + Sincronização OCANES com Google AI Studio (Item 30) — Concluído & Validado
+- [x] Brainstorming estruturado (`/medhelp-brainstorming`) e mapeamento (`/workspace-analyst`) com Understanding Lock e Decision Log (D1–D7, Opção B) aprovados.
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 30 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Sincronizar e documentar o prompt OCANES do Google AI Studio em [`docs/Prompt-Questoes-AI-Studio.md`](file:///home/vvgfilhos/medhelp/docs/Prompt-Questoes-AI-Studio.md) (100% objetivas, balanceamento `A–D`, gabarito + mini justificativa inline sem referenciar letras móveis).
+- [x] Criar compilador/publicador [`scripts/python/publicar_questoes_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_questoes_site.py) (`.md` inline → `questoes-data.json` + `questoes-data.js` com escrita atômica e validação estrita).
+- [x] Construir leitor nativo minimalista iPad-first ([`questoes.html`](file:///home/vvgfilhos/questoes.html), [`questoes.css`](file:///home/vvgfilhos/questoes.css), [`questoes.js`](file:///home/vvgfilhos/questoes.js) em `/home/vvgfilhos/` + symlinks em `medhelp/`).
+- [x] Atualizar [`index.html`](file:///home/vvgfilhos/index.html) e [`styles.css`](file:///home/vvgfilhos/styles.css) para grid `2×3` equilibrado (`Flashcards` ao lado de `Questões e Simulados` com grupos `Modular`, `TFC`, `LHM`).
+- [x] Compilar simulado inicial de **Dor** (13 questões objetivas dos 5 blocos) + validar em laboratório (`node --check`, testes unitários Python/JS, XSS, retry de erradas, integridade HTML/CSS e `analytics.js`) e registrar em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Alinhamento & Refatoração do `medhelp-flashcards` (Apps Script ↔ Leitor Nativo do Portal) — Concluído & Validado
+- [x] Auditoria completa dos 12 arquivos de `scripts/apps-script/medhelp-flashcards/` (`/medhelp-developer-core` + `/refactor`).
+- [x] Especificação e ciclo V.L.A.E.G. documentados na Seção 29 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Criar [`MarkdownUtils.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/MarkdownUtils.js) (sanitização de cercas ```` ``` ````, sublistas de 2 espaços `  - `, reparo de linhas em branco intra-resposta e validação `contarCardsValidos`).
+- [x] Atualizar [`Config.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Config.js), [`NamingUtils.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/NamingUtils.js), [`TurmaRouter.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/TurmaRouter.js) e [`DriveUtils.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/DriveUtils.js).
+- [x] Refatorar [`Setup.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Setup.js), [`Trigger_Resumos.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Trigger_Resumos.js), [`Trigger_Tutoria.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Trigger_Tutoria.js), [`GeminiAPI.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/GeminiAPI.js) e [`NotificationUtils.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/NotificationUtils.js).
+- [x] Executar validação de laboratório (`node --check` + suíte integrada GAS → `publicar_flashcards_site.py` → `flashcards.js`) e registrar em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Agenda Semanal e Mensal no Portal (`index.html` + `agenda.html`) — Concluído & Validado
+- [x] Brainstorming estruturado (`/medhelp-brainstorming`) com Understanding Lock e Decision Log (D1–D5) aprovados.
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 28 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Criar [`agenda-data.js`](file:///home/vvgfilhos/agenda-data.js), [`agenda.js`](file:///home/vvgfilhos/agenda.js), [`agenda.html`](file:///home/vvgfilhos/agenda.html) e [`agenda.css`](file:///home/vvgfilhos/agenda.css) + symlinks em `medhelp/`.
+- [x] Integrar faixa compacta semanal ("Esta semana" + lembretes + link 1 clique) no [`index.html`](file:///home/vvgfilhos/index.html) e [`styles.css`](file:///home/vvgfilhos/styles.css).
+- [x] Validar em laboratório (`node --check`, testes unitários de datas/semana/calendário, integridade HTML/CSS e `analytics.js`).
+- [x] Registrar entrega em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Refatoração Visual e Estrutural do Portal (`index.html` + `styles.css`) — Concluído & Validado
+- [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 27 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Refatorar [`index.html`](file:///home/vvgfilhos/index.html) (HTML semântico, remoção de emojis/estilos inline, `rel="noopener noreferrer"`, filtro limpo com `aria-pressed`).
+- [x] Refatorar [`styles.css`](file:///home/vvgfilhos/styles.css) (alinhamento visual com `flashcards.css`, grid 2 colunas + faixa de Flashcards, ergonomia iPad/mobile, zero estética genérica de IA).
+- [x] Validar em laboratório (integridade HTML, preservação dos 16 links, contrato de seletores do `analytics.js` e sintaxe JS).
+- [x] Registrar alterações em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Leitor Nativo de Flashcards no Portal + Script Publicador (Item 26) — Concluído & Publicado
 - [x] Brainstorming estruturado (`/medhelp-brainstorming`) com Understanding Lock e Decision Log validados.
 - [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 26 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
 - [x] Criar script compilador/publicador [`scripts/python/publicar_flashcards_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_flashcards_site.py) (`.md` Obsidian `?`, `Q:/R:` e `::` → `flashcards-data.json` + `flashcards-data.js`).

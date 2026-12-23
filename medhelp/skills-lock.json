@@ -25,6 +25,31 @@
       "source": "smithery.ai",
       "sourceType": "well-known",
       "computedHash": "5ea13a6d9f0d4bb694405d79acd00cadec0d21bb138c4dd10fcf3c500cb835c2"
+    },
+    "pdf": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "computedHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee"
+    },
+    "canvas-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "computedHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b"
+    },
+    "copywriting": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "computedHash": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1"
+    },
+    "creating-landing-pages": {
+      "source": "khaliqgant/lobber",
+      "sourceType": "github",
+      "computedHash": "f63fcde305ab16e08b4c9a7edb71419cfda0b38d508c8a2fa7ae21a3b4e7b7a6"
+    },
+    "social-proof-and-testimonials": {
+      "source": "social-media-skills/skills",
+      "sourceType": "github",
+      "computedHash": "fc8cb1dff23ebc6d28a362b574224fa552e7372821c17b6879e672c57fde252b"
     }
   }
 }

@@ -1,11 +1,32 @@
 // ============================================================
-// GATILHO E LÓGICA DE NEGÓCIO: PDFs DE TUTORIA PARA FLASHCARDS
+// GATILHO E LÓGICA DE NEGÓCIO: PDFs DE TUTORIA PARA FLASHCARDS (BI-TURMA)
 // ============================================================
 
+const _TRIGGER_CONTINUACAO_TUTORIA = 'continuarFlashcardsDeTutoria';
+
+/**
+ * Entry point protegido por LockService para geração de flashcards de Tutoria (bi-turma).
+ */
 function processarFlashcardsDeTutoria() {
+  executarComLock('processarFlashcardsDeTutoria', _executarCicloFlashcardsTutoria);
+}
+
+/**
+ * Entry point para trigger one-shot Daisy-Chain.
+ */
+function continuarFlashcardsDeTutoria() {
+  _limparTriggersFlashcards(_TRIGGER_CONTINUACAO_TUTORIA);
+  processarFlashcardsDeTutoria();
+}
+
+/**
+ * Executa o ciclo bi-turma de tutoria com gravação atômica (só substitui
+ * o consolidado antigo se TODOS os PDFs do lote forem gerados sem erro nem timeout).
+ */
+function _executarCicloFlashcardsTutoria() {
   const tempoInicio = Date.now();
   console.log(`\n============================================================`);
-  console.log(`[INÍCIO] Fluxo de Tutoria -> Flashcards`);
+  console.log(`[INÍCIO] Fluxo de Tutoria -> Flashcards (bi-turma)`);
 
   const apiKey = CONFIG.getApiKey();
   if (!apiKey) {
@@ -13,47 +34,110 @@ function processarFlashcardsDeTutoria() {
     return;
   }
 
-  const resultPdfs = _getTutoriaPdfs();
-  if (!resultPdfs || resultPdfs.arquivos.length === 0) {
-    console.log(`[INFO] Nenhum PDF de tutoria encontrado.`);
-    return;
-  }
+  const turmasTutoria = getTurmasAtivasTutoria();
+  console.log(`[TURMA_ROUTER] Turmas com pasta de Tutoria ativa: ${turmasTutoria.join(', ')}`);
 
-  const { arquivos, totalObjetivosGeral } = resultPdfs;
-  console.log(`[INFO] Encontrados ${arquivos.length} PDF(s) de Tutoria com ~${totalObjetivosGeral} objetivos. Inspecionando lote...`);
+  let totalLotesSalvos = 0;
+  let totalCardsGerados = 0;
+  let totalFalhas = 0;
+  let atingiuTimeout = false;
+  const turmasAfetadas = new Set();
 
-  const nomeDestino = _gerarNomeDestinoTutoria(arquivos);
-  
-  if (!_verificarDeduplicacao(arquivos, nomeDestino)) {
-    return; // Já existe e está atualizado
-  }
+  for (const turmaId of turmasTutoria) {
+    if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
+      console.warn('[AVISO] Proteção de Tempo Limite (4.5 min) atingida antes de concluir todas as turmas de Tutoria.');
+      atingiuTimeout = true;
+      break;
+    }
 
-  const { blocosConsolidados, metaNomes } = _processarPdfsTutoria(arquivos, totalObjetivosGeral, apiKey, tempoInicio);
+    const resultPdfs = _getTutoriaPdfs(turmaId);
+    if (!resultPdfs || resultPdfs.arquivos.length === 0) {
+      console.log(`[INFO][${turmaId}] Nenhum PDF de tutoria encontrado.`);
+      continue;
+    }
 
-  if (blocosConsolidados.length > 0) {
-    _salvarConsolidadoTutoria(nomeDestino, blocosConsolidados, metaNomes);
+    const { arquivos, totalObjetivosGeral } = resultPdfs;
+    console.log(`[INFO][${turmaId}] Encontrados ${arquivos.length} PDF(s) de Tutoria com ~${totalObjetivosGeral} objetivo(s).`);
+
+    const nomeDestino = _gerarNomeDestinoTutoria(arquivos);
+    const idPastaDestino = obterPastaSaidaFlashcard(turmaId, 'Tutoria');
+    const dedup = _verificarDeduplicacao(arquivos, nomeDestino, idPastaDestino);
+
+    if (!dedup.deveProcessar) {
+      console.log(`[PULO][${turmaId}] O consolidado "${nomeDestino}" já existe e está atualizado.`);
+      continue;
+    }
+
+    const resLote = _processarPdfsTutoria(arquivos, totalObjetivosGeral, apiKey, tempoInicio, turmaId);
+    totalFalhas += resLote.falhas;
+    if (resLote.atingiuTimeout) atingiuTimeout = true;
+
+    // Garantia atômica: só salva e substitui o antigo se TODOS os PDFs do lote tiveram sucesso
+    const loteCompleto = !resLote.atingiuTimeout && resLote.falhas === 0 && resLote.blocosConsolidados.length === arquivos.length;
+
+    if (loteCompleto) {
+      const salvo = _salvarConsolidadoTutoria(
+        nomeDestino,
+        resLote.blocosConsolidados,
+        resLote.metaNomes,
+        idPastaDestino,
+        dedup.arquivoExistente,
+        turmaId,
+        resLote.totalCards
+      );
+      if (salvo) {
+        totalLotesSalvos++;
+        totalCardsGerados += resLote.totalCards;
+        turmasAfetadas.add(turmaId);
+      } else {
+        totalFalhas++;
+        turmasAfetadas.add(turmaId);
+      }
+    } else {
+      turmasAfetadas.add(turmaId);
+      console.warn(
+        `[ROLLBACK SEGURO][${turmaId}] Lote incompleto (${resLote.blocosConsolidados.length}/${arquivos.length} PDFs, ` +
+        `falhas=${resLote.falhas}, timeout=${resLote.atingiuTimeout}). Consolidado anterior preservado sem sobrescrita parcial.`
+      );
+    }
+
+    if (atingiuTimeout) break;
   }
 
   const duracao = Math.round((Date.now() - tempoInicio) / 1000);
-  console.log(`[FIM] Concluído em ${duracao}s.`);
+  console.log(`[FIM] Tutoria concluída em ${duracao}s. Consolidados salvos: ${totalLotesSalvos} (${totalCardsGerados} cards) | Falhas: ${totalFalhas} | Timeout: ${atingiuTimeout}`);
   console.log(`============================================================\n`);
 
-  NotificationUtils.sendSuccessReport('Tutoria', blocosConsolidados.length, duracao, 'Tutoria');
+  if (atingiuTimeout) {
+    _agendarTriggerFlashcards(_TRIGGER_CONTINUACAO_TUTORIA, CONFIG.DAISY_CHAIN_DELAY_MS || 60000);
+  }
+
+  NotificationUtils.sendExecutionReport({
+    moduleName: 'Tutoria',
+    successCount: totalLotesSalvos,
+    totalCards: totalCardsGerados,
+    failureCount: totalFalhas,
+    duration: duracao,
+    outputFolder: 'Tutoria',
+    turmas: Array.from(turmasAfetadas)
+  });
 }
 
 /**
- * Lê a pasta de tutoria e retorna os PDFs deduplicados e o total de objetivos.
+ * Lê a pasta de tutoria de uma turma e retorna os PDFs deduplicados e o total de objetivos.
+ *
+ * @param {string} turmaId
  * @returns {{arquivos: GoogleAppsScript.Drive.File[], totalObjetivosGeral: number}|null}
  */
-function _getTutoriaPdfs() {
-  // Por enquanto, Tutoria processa apenas UNDB.
-  // Expandir para bi-turma em fase futura quando CEUMA tiver pasta de tutoria.
-  const turmaConfig = getConfigTurma('UNDB');
+function _getTutoriaPdfs(turmaId) {
+  const turmaConfig = getConfigTurma(turmaId);
+  if (!turmaConfig || !turmaConfig.ID_PASTA_ENTRADA_TUTORIA) return null;
+
   let folder;
   try {
-    folder = DriveApp.getFolderById(turmaConfig.ID_PASTA_ENTRADA_TUTORIA);
-  } catch(e) {
-    console.error(`[ERRO] Falha ao acessar pasta Tutoria: ${e.message}`);
+    folder = DriveUtils.obterPastaCacheada(turmaConfig.ID_PASTA_ENTRADA_TUTORIA);
+  } catch (e) {
+    console.error(`[ERRO][${turmaId}] Falha ao acessar pasta Tutoria: ${e.message}`);
     return null;
   }
 
@@ -61,113 +145,222 @@ function _getTutoriaPdfs() {
   const arquivosUnicosMap = new Map();
   let totalObjetivosGeral = 0;
 
-  while(iter.hasNext()) {
+  while (iter.hasNext()) {
     const f = iter.next();
+    if (f.isTrashed()) continue;
     if (!arquivosUnicosMap.has(f.getName())) {
       arquivosUnicosMap.set(f.getName(), f);
-      totalObjetivosGeral += ((f.getName().match(/\//g) || []).length + 1);
+      totalObjetivosGeral += NamingUtils.contarObjetivosNoNome(f.getName());
     }
   }
 
   return {
     arquivos: Array.from(arquivosUnicosMap.values()),
-    totalObjetivosGeral
+    totalObjetivosGeral: totalObjetivosGeral
   };
 }
 
 /**
- * @param {GoogleAppsScript.Drive.File[]} arquivos 
+ * Gera o nome consolidado do arquivo de saída da tutoria (ordenado para determinismo).
+ * @param {GoogleAppsScript.Drive.File[]} arquivos
  * @returns {string}
  */
 function _gerarNomeDestinoTutoria(arquivos) {
-  const nomesParaOArquivo = arquivos.map(f => f.getName().replace(/\.pdf$/i, '').replace(/\//g, '-')).join(' + ');
-  return NamingUtils.gerarNomeFlashcardLimpo(`Tutoria - ${nomesParaOArquivo}`);
+  const nomesOrdenados = arquivos
+    .map(f => f.getName().replace(/\.pdf$/i, '').replace(/\//g, '-'))
+    .sort();
+  return NamingUtils.gerarNomeFlashcardLimpo(`Tutoria - ${nomesOrdenados.join(' + ')}`);
 }
 
 /**
- * @param {GoogleAppsScript.Drive.File[]} arquivos 
- * @param {string} nomeDestino 
- * @returns {boolean} true se deve prosseguir, false se deve abortar (pulo)
+ * Verifica se o consolidado já existe e se está atualizado.
+ * NÃO exclui o arquivo existente aqui — a substituição só acontece após o novo lote completar.
+ *
+ * @param {GoogleAppsScript.Drive.File[]} arquivos
+ * @param {string} nomeDestino
+ * @param {string} idPastaDestino
+ * @returns {{deveProcessar: boolean, arquivoExistente: GoogleAppsScript.Drive.File|null}}
  */
-function _verificarDeduplicacao(arquivos, nomeDestino) {
-  const arquivoExistente = DriveUtils.checkIfFileExists(nomeDestino, 'Tutoria', 'Tutoria');
+function _verificarDeduplicacao(arquivos, nomeDestino, idPastaDestino) {
+  const arquivoExistente = DriveUtils.checkArquivoExistente(nomeDestino, 'Tutoria', 'Tutoria', idPastaDestino);
   if (arquivoExistente) {
-    const dataCards = arquivoExistente.getDateCreated().getTime();
+    const dataCards = Math.max(arquivoExistente.getDateCreated().getTime(), arquivoExistente.getLastUpdated().getTime());
     const pdfAtualizado = arquivos.some(f => f.getLastUpdated().getTime() > dataCards);
-    
+
     if (!pdfAtualizado) {
-      console.log(`[PULO] O consolidado "${nomeDestino}" já existe e está atualizado.`);
-      return false;
+      return { deveProcessar: false, arquivoExistente: arquivoExistente };
     }
-    
-    console.log(`[INFO] Mudança detectada nos PDFs. Deletando "${nomeDestino}" antigo para regeneração.`);
-    arquivoExistente.setTrashed(true);
+
+    console.log(`[INFO] Mudança detectada nos PDFs. Consolidado "${nomeDestino}" será regenerado com substituição atômica.`);
   }
-  return true;
+  return { deveProcessar: true, arquivoExistente: arquivoExistente };
 }
 
 /**
- * @param {GoogleAppsScript.Drive.File[]} arquivos 
- * @param {number} totalObjetivosGeral 
- * @param {string} apiKey 
- * @param {number} tempoInicio 
- * @returns {{blocosConsolidados: string[], metaNomes: string[]}}
+ * Processa um único PDF de tutoria: valida tamanho, extrai Base64, chama Gemini e
+ * higieniza/valida os cards gerados, retornando o bloco H2 limpo (sem emoji) pronto
+ * para virar pílula de "Assuntos" no leitor nativo do portal.
+ *
+ * @param {GoogleAppsScript.Drive.File} arquivo
+ * @param {number} totalObjetivosGeral
+ * @param {string} apiKey
+ * @param {number} tempoInicio
+ * @param {string} turmaId
+ * @returns {{ok: boolean, bloco: string, metaNome: string, cards: number}}
  */
-function _processarPdfsTutoria(arquivos, totalObjetivosGeral, apiKey, tempoInicio) {
+function _processarPdfTutoriaUnico(arquivo, totalObjetivosGeral, apiKey, tempoInicio, turmaId) {
+  const inicioArquivo = Date.now();
+  const nomeOriginal = arquivo.getName();
+  const limiteLocal = NamingUtils.calcularLimiteFlashcardsTutoria(nomeOriginal, totalObjetivosGeral);
+  const maxBytes = CONFIG.MAX_PDF_BYTES || (18 * 1024 * 1024);
+
+  console.log(`\n[LENDO][${turmaId}] PDF Tutoria: "${nomeOriginal}" -> Meta: ${limiteLocal} cards`);
+
+  const tamanhoBytes = arquivo.getSize();
+  if (tamanhoBytes > maxBytes) {
+    const mb = (tamanhoBytes / (1024 * 1024)).toFixed(1);
+    console.error(`[ERRO][${turmaId}] PDF "${nomeOriginal}" excede o limite seguro (${mb} MB > ${(maxBytes / (1024 * 1024)).toFixed(0)} MB). Pulando.`);
+    SheetsLogger.registrar({ script: 'Tutoria', arquivo: nomeOriginal, disciplina: 'Tutoria', status: `ERRO_TAMANHO [${turmaId}]`, duracao: 0 });
+    return { ok: false, bloco: '', metaNome: '', cards: 0 };
+  }
+
+  let pdfBase64 = '';
+  try {
+    pdfBase64 = Utilities.base64Encode(arquivo.getBlob().getBytes());
+  } catch (e) {
+    console.error(`[ERRO][${turmaId}] Falha ao ler/codificar PDF "${nomeOriginal}": ${e.message}`);
+    SheetsLogger.registrar({ script: 'Tutoria', arquivo: nomeOriginal, disciplina: 'Tutoria', status: `ERRO_LEITURA [${turmaId}]`, duracao: 0 });
+    return { ok: false, bloco: '', metaNome: '', cards: 0 };
+  }
+
+  let resposta;
+  try {
+    resposta = GeminiAPI.gerarComPDF(pdfBase64, nomeOriginal, limiteLocal, apiKey, { tempoInicio: tempoInicio });
+  } catch (e) {
+    const duracaoErro = Math.round((Date.now() - inicioArquivo) / 1000);
+    console.error(`[ERRO_API][${turmaId}] Falha no Gemini para "${nomeOriginal}": ${e.message}`);
+    SheetsLogger.registrar({ script: 'Tutoria', arquivo: nomeOriginal, disciplina: 'Tutoria', status: `ERRO_API [${turmaId}]`, duracao: duracaoErro });
+    return { ok: false, bloco: '', metaNome: '', cards: 0 };
+  }
+
+  const markdownLimpo = MarkdownUtils.higienizarFlashcards(resposta.texto);
+  const cardsValidos = MarkdownUtils.contarCardsValidos(markdownLimpo);
+  const duracaoArquivo = Math.round((Date.now() - inicioArquivo) / 1000);
+
+  if (cardsValidos === 0) {
+    console.error(`[ERRO_FORMATO][${turmaId}] Modelo ${resposta.modeloUtilizado} retornou 0 cards válidos para "${nomeOriginal}".`);
+    SheetsLogger.registrar({
+      script: 'Tutoria',
+      arquivo: nomeOriginal,
+      disciplina: 'Tutoria',
+      status: `ERRO_FORMATO [${turmaId}]`,
+      duracao: duracaoArquivo,
+      modelo: resposta.modeloUtilizado
+    });
+    return { ok: false, bloco: '', metaNome: '', cards: 0 };
+  }
+
+  const tituloAssunto = NamingUtils.extrairAssuntoLimpo(nomeOriginal);
+  console.log(`[SUCESSO][${turmaId}] "${nomeOriginal}" -> Assunto "${tituloAssunto}" (${cardsValidos} cards) via ${resposta.modeloUtilizado} em ${duracaoArquivo}s.`);
+  SheetsLogger.registrar({
+    script: 'Tutoria',
+    arquivo: nomeOriginal,
+    disciplina: 'Tutoria',
+    status: `SUCESSO [${turmaId}] (${cardsValidos} cards)`,
+    duracao: duracaoArquivo,
+    modelo: resposta.modeloUtilizado
+  });
+
+  return {
+    ok: true,
+    bloco: `## ${tituloAssunto}\n\n${markdownLimpo}`,
+    metaNome: `> - ${nomeOriginal}`,
+    cards: cardsValidos
+  };
+}
+
+/**
+ * Processa o lote de PDFs da tutoria com guarda de timeout e throttling preditivo.
+ *
+ * @param {GoogleAppsScript.Drive.File[]} arquivos
+ * @param {number} totalObjetivosGeral
+ * @param {string} apiKey
+ * @param {number} tempoInicio
+ * @param {string} turmaId
+ * @returns {{blocosConsolidados: string[], metaNomes: string[], totalCards: number, falhas: number, atingiuTimeout: boolean}}
+ */
+function _processarPdfsTutoria(arquivos, totalObjetivosGeral, apiKey, tempoInicio, turmaId) {
   const blocosConsolidados = [];
   const metaNomes = [];
+  let totalCards = 0;
+  let falhas = 0;
+  let atingiuTimeout = false;
 
-  for (const arquivo of arquivos) {
+  for (let i = 0; i < arquivos.length; i++) {
     if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
-      console.warn('[AVISO] Proteção de Tempo Limite (4.5 min) atingida. Encerrando lote de tutoria de forma parcial.');
+      console.warn(`[AVISO][${turmaId}] Proteção de Tempo Limite (4.5 min) atingida durante lote de tutoria.`);
+      atingiuTimeout = true;
       break;
     }
 
-    const nomeOriginal = arquivo.getName();
-    const limiteLocal = NamingUtils.calcularLimiteFlashcardsTutoria(nomeOriginal, totalObjetivosGeral);
-    
-    console.log(`\n[LENDO] PDF Tutoria: "${nomeOriginal}" -> Meta: ${limiteLocal} cards`);
-
-    let pdfBase64 = "";
-    try {
-      pdfBase64 = Utilities.base64Encode(arquivo.getBlob().getBytes());
-    } catch (e) {
-      console.error(`[ERRO] Falha ao extrair PDF: ${e.message}`);
-      continue;
-    }
-
-    const flashcards = GeminiAPI.gerarComPDF(pdfBase64, nomeOriginal, limiteLocal, apiKey);
-    if (flashcards) {
-      blocosConsolidados.push(`## 📎 ${nomeOriginal.replace(/\.pdf$/i, '')}\n\n${flashcards.trim()}`);
-      metaNomes.push(`> - ${nomeOriginal}`);
-      console.log(`[SUCESSO] Conteúdo gerado para ${nomeOriginal}.`);
-      SheetsLogger.registrar({ script: 'Tutoria', arquivo: nomeOriginal, disciplina: 'Tutoria', status: 'SUCESSO', duracao: Math.round((Date.now() - tempoInicio) / 1000) });
+    const item = _processarPdfTutoriaUnico(arquivos[i], totalObjetivosGeral, apiKey, tempoInicio, turmaId);
+    if (item.ok) {
+      blocosConsolidados.push(item.bloco);
+      metaNomes.push(item.metaNome);
+      totalCards += item.cards;
     } else {
-      console.error(`[ERRO] Gemini não retornou dados para o PDF.`);
-      SheetsLogger.registrar({ script: 'Tutoria', arquivo: nomeOriginal, disciplina: 'Tutoria', status: 'ERRO_API', duracao: 0 });
+      falhas++;
     }
 
-    Utilities.sleep(CONFIG.DELAY_ENTRE_ARQUIVOS_MS); // Throttling Preditivo
+    if (i < arquivos.length - 1 &&
+        (Date.now() - tempoInicio + CONFIG.DELAY_ENTRE_ARQUIVOS_MS) < CONFIG.TEMPO_LIMITE_MS) {
+      Utilities.sleep(CONFIG.DELAY_ENTRE_ARQUIVOS_MS);
+    }
   }
 
-  return { blocosConsolidados, metaNomes };
+  return { blocosConsolidados, metaNomes, totalCards, falhas, atingiuTimeout };
 }
 
 /**
- * @param {string} nomeDestino 
- * @param {string[]} blocosConsolidados 
- * @param {string[]} metaNomes 
+ * Salva o consolidado final e só envia o arquivo antigo para a lixeira se um novo arquivo
+ * separado tiver sido criado com sucesso.
+ *
+ * @param {string} nomeDestino
+ * @param {string[]} blocosConsolidados
+ * @param {string[]} metaNomes
+ * @param {string} idPastaDestino
+ * @param {GoogleAppsScript.Drive.File|null} arquivoAnterior
+ * @param {string} turmaId
+ * @param {number} totalCards
+ * @returns {boolean}
  */
-function _salvarConsolidadoTutoria(nomeDestino, blocosConsolidados, metaNomes) {
+function _salvarConsolidadoTutoria(nomeDestino, blocosConsolidados, metaNomes, idPastaDestino, arquivoAnterior, turmaId, totalCards) {
   try {
     const conteudoFinal = blocosConsolidados.join('\n\n---\n\n');
     const metaDataHeader = `> **Fontes Originais:**\n${metaNomes.join('\n')}`;
 
-    // Usa a pasta de flashcards de Tutoria/Conferência da UNDB via TurmaRouter
-    const idPastaDestino = obterPastaSaidaFlashcard('UNDB', 'Tutoria');
-    DriveUtils.saveMarkdownToFolder(nomeDestino, conteudoFinal, 'Tutoria', metaDataHeader, idPastaDestino);
-    console.log(`\n[SUCESSO GLOBAL] Consolidado "${nomeDestino}" salvo.`);
+    const arquivoSalvo = DriveUtils.saveMarkdownToFolder(
+      nomeDestino,
+      conteudoFinal,
+      'Tutoria',
+      metaDataHeader,
+      idPastaDestino,
+      'Tutoria',
+      { totalCards: totalCards }
+    );
+
+    if (arquivoAnterior && arquivoSalvo && arquivoAnterior.getId() !== arquivoSalvo.getId()) {
+      try {
+        arquivoAnterior.setTrashed(true);
+      } catch (trashErr) {
+        console.warn(`[DRIVE][${turmaId}] Falha ao remover consolidado legado: ${trashErr.message}`);
+      }
+    }
+
+    console.log(`\n[SUCESSO GLOBAL][${turmaId}] Consolidado "${nomeDestino}" salvo (${totalCards} cards).`);
+    return true;
   } catch (e) {
-    console.error(`[ERRO] Falha ao salvar consolidado no Drive: ${e.message}`);
+    console.error(`[ERRO][${turmaId}] Falha ao salvar consolidado no Drive: ${e.message}`);
+    return false;
   }
 }

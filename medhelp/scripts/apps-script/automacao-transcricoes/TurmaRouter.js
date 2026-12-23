@@ -3,11 +3,11 @@
  * ============================================================
  * Fonte de verdade por turma para o módulo de Transcrições.
  *
- * INSTRUÇÕES DE SETUP (CEUMA):
- * 1. Você deve criar as 4 pastas no seu próprio Drive.
- * 2. Pegue os IDs (código na URL de cada pasta) e preencha
- *    os campos marcados como '[PENDENTE]' no bloco 'CEUMA'.
- * 3. Faça clasp push após preencher.
+ * NOTA OPERACIONAL:
+ * UNDB e CEUMA compartilham atualmente o mesmo ID_PASTA_AUDIOS.
+ * A exclusão de áudios opera estritamente pelos nomes exatos listados no
+ * cabeçalho **AUDIOS_ORIGEM:** de cada transcrição. Evite nomes genéricos
+ * duplicados entre turmas até que CEUMA possua pasta de áudios dedicada.
  * ============================================================
  */
 
@@ -31,13 +31,12 @@ const TURMAS = {
 
   // ----------------------------------------------------------
   // TURMA: CEUMA (operador técnico — pastas separadas no mesmo Drive)
-  // PREENCHER APÓS CRIAR AS PASTAS
   // ----------------------------------------------------------
   'CEUMA': {
     ID_PASTA_ENTRADA:    '1M8aiwpKDCvdsf5Sfo-QqiQ_XfmqbjJBF',
     ID_PASTA_RESUMOS:    '1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT',
     ID_PASTA_ARQUIVADOS: '181of4x0woQd4HsivzS1ecaOZnQm5GJhp',
-    ID_PASTA_AUDIOS:     '1rXV-eovjzQvAQxVNWQtROIh7L_1oNAEC',
+    ID_PASTA_AUDIOS:     '1rXV-eovjzQvAQxVNWQtROIh7L_1oNAEC', // Compartilhada com UNDB
     MONITOR:             'Gabriel Torquato',
   },
 
@@ -54,11 +53,11 @@ const TURMAS = {
  *   - Fallback final:   'QUARENTENA' — arquivo será abortado e logado
  *
  * @param {string} nomeArquivo - Nome do arquivo sem extensão
- * @param {string} pastaOrigemId - ID da pasta onde o arquivo foi encontrado
+ * @param {string|null} pastaOrigemId - ID da pasta onde o arquivo foi encontrado
  * @returns {string} Sigla da turma ('UNDB' | 'CEUMA' | 'QUARENTENA')
  */
 function detectarTurma(nomeArquivo, pastaOrigemId) {
-  const nomeUpper = (nomeArquivo || '').toUpperCase();
+  const nomeUpper = (nomeArquivo || '').trim().toUpperCase();
 
   // Sinal primário: prefixo no nome ("SIGLA - ...")
   for (const sigla of Object.keys(TURMAS)) {

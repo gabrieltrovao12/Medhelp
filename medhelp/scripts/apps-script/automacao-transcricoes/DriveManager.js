@@ -4,6 +4,21 @@
  * Funções agnósticas de turma — recebem IDs de pasta via parâmetro (TurmaRouter), nunca via CONFIG.
  */
 
+const _DRIVE_FOLDER_CACHE = {};
+
+/**
+ * Obtém uma pasta do Drive com cache por execução para evitar chamadas redundantes em loop.
+ *
+ * @param {string} folderId
+ * @returns {GoogleAppsScript.Drive.Folder}
+ */
+function obterPastaCacheada(folderId) {
+  if (!_DRIVE_FOLDER_CACHE[folderId]) {
+    _DRIVE_FOLDER_CACHE[folderId] = DriveApp.getFolderById(folderId);
+  }
+  return _DRIVE_FOLDER_CACHE[folderId];
+}
+
 /**
  * Lê o cabeçalho AUDIOS_ORIGEM do .txt e exclui (move para lixeira)
  * todos os áudios correspondentes na pasta de áudios da turma.
@@ -28,9 +43,11 @@ function excluirAudiosDaAula(textoBruto, nomeArquivo, idPastaAudios) {
     }
 
     const nomesAudios = match[1].trim().split(',').map(n => n.trim()).filter(Boolean);
+    if (nomesAudios.length === 0) return;
+
     console.log(`[ÁUDIO] ${nomesAudios.length} áudio(s) identificado(s) para exclusão: ${nomesAudios.join(', ')}`);
 
-    const pastaAudios = DriveApp.getFolderById(idPastaAudios);
+    const pastaAudios = obterPastaCacheada(idPastaAudios);
 
     nomesAudios.forEach(nomeAudio => {
       try {
@@ -55,33 +72,31 @@ function excluirAudiosDaAula(textoBruto, nomeArquivo, idPastaAudios) {
 }
 
 /**
- * Obtém todos os arquivos .txt da pasta de entrada de forma robusta.
- * Não depende estritamente de MimeType.PLAIN_TEXT para evitar falhas com arquivos
- * criados via Colab FUSE / Google Drive Desktop (que usam application/octet-stream ou text/x-plain).
- * 
+ * Obtém estritamente arquivos .txt pendentes da pasta de entrada.
+ * Filtra por extensão `.txt` (independente do MIME type) para suportar uploads via
+ * Colab FUSE / Drive Desktop (que podem vir como application/octet-stream) sem
+ * ingerir acidentalmente binários (.m4a, .zip, .pptx) ou outros formatos (.md, .csv).
+ *
  * @param {GoogleAppsScript.Drive.Folder} pastaEntrada
  * @returns {Array<GoogleAppsScript.Drive.File>}
  */
 function obterArquivosTextoPendentes(pastaEntrada) {
   const iterador = pastaEntrada.getFiles();
   const pendentes = [];
-  
+
   while (iterador.hasNext()) {
     const f = iterador.next();
     const nome = f.getName();
-    const mime = f.getMimeType();
-    
-    if (nome.toLowerCase().endsWith('.txt') || mime === MimeType.PLAIN_TEXT || mime.startsWith('text/') || mime === 'application/octet-stream') {
-      if (!f.isTrashed()) {
-        pendentes.push(f);
-      }
+
+    if (nome.toLowerCase().endsWith('.txt') && !f.isTrashed()) {
+      pendentes.push(f);
     }
   }
   return pendentes;
 }
 
 /**
- * Utiltário: Lista os arquivos pendentes nas pastas de entrada de todas as turmas ativas.
+ * Utilitário: Lista os arquivos pendentes nas pastas de entrada de todas as turmas ativas.
  * Execute manualmente para checar a fila no Apps Script Editor antes de acionar o pipeline.
  */
 function listarFilaPendente() {
@@ -90,7 +105,7 @@ function listarFilaPendente() {
 
   turmasAtivas.forEach(turmaId => {
     const cfg = getConfigTurma(turmaId);
-    const pastaEntrada = DriveApp.getFolderById(cfg.ID_PASTA_ENTRADA);
+    const pastaEntrada = obterPastaCacheada(cfg.ID_PASTA_ENTRADA);
     const pendentes = obterArquivosTextoPendentes(pastaEntrada);
 
     console.log(`\n[FILA][${turmaId}] Arquivos .txt pendentes:`);
@@ -105,7 +120,7 @@ function listarFilaPendente() {
 
 /**
  * Lê o conteúdo em texto bruto de um arquivo.
- * @param {GoogleAppsScript.Drive.File} arquivo 
+ * @param {GoogleAppsScript.Drive.File} arquivo
  * @returns {string}
  */
 function lerConteudoArquivo(arquivo) {
@@ -113,7 +128,9 @@ function lerConteudoArquivo(arquivo) {
 }
 
 /**
- * Salva o conteúdo formatado em um novo arquivo .md na pasta de resumos da turma.
+ * Salva o conteúdo formatado em um arquivo .md na pasta de resumos da turma.
+ * Caso já exista um arquivo com o mesmo nome na pasta (ex: retentativa após erro
+ * no arquivamento), atualiza o conteúdo in-place para evitar duplicatas no Drive.
  *
  * @param {string} titulo          - Nome do arquivo (sem .md)
  * @param {string} conteudo        - Conteúdo markdown
@@ -121,8 +138,20 @@ function lerConteudoArquivo(arquivo) {
  * @returns {GoogleAppsScript.Drive.File}
  */
 function salvarResumo(titulo, conteudo, idPastaResumos) {
-  const pastaResumos = DriveApp.getFolderById(idPastaResumos);
-  return pastaResumos.createFile(titulo + '.md', conteudo, MimeType.PLAIN_TEXT);
+  const pastaResumos = obterPastaCacheada(idPastaResumos);
+  const nomeArquivo = `${titulo}.md`;
+  const existentes = pastaResumos.getFilesByName(nomeArquivo);
+
+  while (existentes.hasNext()) {
+    const existente = existentes.next();
+    if (!existente.isTrashed()) {
+      console.warn(`[DRIVE] "${nomeArquivo}" já existia na pasta de resumos. Atualizando conteúdo sem duplicar.`);
+      existente.setContent(conteudo);
+      return existente;
+    }
+  }
+
+  return pastaResumos.createFile(nomeArquivo, conteudo, MimeType.PLAIN_TEXT);
 }
 
 /**
@@ -132,6 +161,6 @@ function salvarResumo(titulo, conteudo, idPastaResumos) {
  * @param {string} idPastaArquivados - ID da pasta de arquivados da turma (vem do TurmaRouter)
  */
 function arquivarArquivo(arquivo, idPastaArquivados) {
-  const pastaArquivados = DriveApp.getFolderById(idPastaArquivados);
+  const pastaArquivados = obterPastaCacheada(idPastaArquivados);
   arquivo.moveTo(pastaArquivados);
 }

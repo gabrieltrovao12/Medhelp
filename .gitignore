@@ -1,13 +1,57 @@
-# Python
+# ==============================================================================
+# Whitelist da Raiz ($HOME) — Repositório Medhelp + GitHub Pages
+# Ignora todos os arquivos e pastas pessoais do Linux na raiz por padrão e
+# libera explicitamente apenas o diretório /medhelp/ e os arquivos do portal.
+# ==============================================================================
+/*
+
+# Projeto principal
+!/medhelp/
+
+# Arquivos raiz do Portal Medhelp (GitHub Pages)
+!/.gitignore
+!/.nojekyll
+!/_config.yml
+!/index.html
+!/styles.css
+!/analytics.js
+!/study-base.css
+!/study-core.js
+!/flashcards.html
+!/flashcards.css
+!/flashcards.js
+!/flashcards-data.js
+!/flashcards-data.json
+!/questoes.html
+!/questoes.css
+!/questoes.js
+!/questoes-data.js
+!/questoes-data.json
+!/materiais.html
+!/materiais.css
+!/materiais.js
+!/materiais-data.json
+!/agenda.html
+!/agenda.css
+!/agenda.js
+!/agenda-data.js
+
+# ==============================================================================
+# Exclusões gerais dentro dos diretórios rastreados
+# ==============================================================================
+# Python / Ambientes
 __pycache__/
 *.pyc
 *.pyo
+.venv/
 
 # Node
 node_modules/
 **/node_modules/
 
-# OS / IDE
+# Credenciais / Temporários / OS / IDE
+.env
 .DS_Store
 .vscode/
 .idea/
+*.bak

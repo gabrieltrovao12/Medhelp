@@ -2,11 +2,6 @@
  * TurmaRouter.js — medhelp-flashcards
  * ============================================================
  * Fonte de verdade por turma para o módulo de Flashcards.
- *
- * INSTRUÇÕES DE SETUP (CEUMA):
- * 1. Você deve criar as pastas no seu próprio Drive.
- * 2. Preencha os campos '[PENDENTE]' no bloco 'CEUMA' abaixo.
- * 3. Faça clasp push após preencher.
  * ============================================================
  */
 
@@ -27,6 +22,7 @@ const TURMAS = {
       'TFC':         '1MU8tqPAss0E8gAkky15eVQjStQWbhJEa',
       'LHM':         '1xeKf5DCbIWl_OTLggw5PHeeN4XTRU9dZ',
       'Conferência': '15sMBhmUoiO8MVHt2Lzo1X3K7SklRC5o8',
+      'Modular':     '15sMBhmUoiO8MVHt2Lzo1X3K7SklRC5o8',
       'Lacuna Zero': '1Bkz6ElXUXJzyGxo_isC24S3TyEWleLOL',
       // Aliases para compatibilidade legada
       'Tutoria':     '15sMBhmUoiO8MVHt2Lzo1X3K7SklRC5o8',
@@ -37,14 +33,12 @@ const TURMAS = {
 
   // ----------------------------------------------------------
   // TURMA: CEUMA (monitor parceiro — pastas compartilhadas)
-  // PREENCHER APÓS RECEBER OS IDs DO MONITOR
-  // Nota: sem subpastas por categoria na primeira iteração.
   // ----------------------------------------------------------
   'CEUMA': {
     ID_PASTA_ENTRADA_RESUMOS:  '1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT',
     ID_PASTA_ENTRADA_TUTORIA:  '1f6yaGoYPaBVgUsw5db08H79yu3ptPJkj',
     ID_PASTA_SAIDA_FLASHCARDS: '1qGfgH_QDk0o_3kfmLsd4IU_vZOcAD01l',
-    PASTAS_SAIDA_CATEGORIAS:   {}, // Expandir depois do setup completo
+    PASTAS_SAIDA_CATEGORIAS:   {}, // Usa ID_PASTA_SAIDA_FLASHCARDS como destino
     MONITOR: 'Gabriel Torquato',
   },
 
@@ -57,15 +51,15 @@ const TURMAS = {
 /**
  * Detecta a turma de um arquivo usando sistema híbrido:
  *   - Sinal primário:   prefixo no nome do arquivo (ex: "CEUMA - TFC - ...")
- *   - Sinal secundário: ID da pasta de origem
+ *   - Sinal secundário: ID da pasta de origem (Resumos ou Tutoria)
  *   - Fallback final:   'QUARENTENA'
  *
  * @param {string} nomeArquivo    - Nome do arquivo
- * @param {string} pastaOrigemId  - ID da pasta onde o arquivo foi encontrado
+ * @param {string|null} pastaOrigemId  - ID da pasta onde o arquivo foi encontrado
  * @returns {string} 'UNDB' | 'CEUMA' | 'QUARENTENA'
  */
 function detectarTurma(nomeArquivo, pastaOrigemId) {
-  const nomeUpper = (nomeArquivo || '').toUpperCase();
+  const nomeUpper = (nomeArquivo || '').trim().toUpperCase();
 
   // Sinal primário: prefixo no nome
   for (const sigla of Object.keys(TURMAS)) {
@@ -75,7 +69,7 @@ function detectarTurma(nomeArquivo, pastaOrigemId) {
     }
   }
 
-  // Sinal secundário: pasta de entrada de resumos
+  // Sinal secundário: pasta de entrada de resumos ou tutoria
   for (const [sigla, cfg] of Object.entries(TURMAS)) {
     if (
       pastaOrigemId &&
@@ -108,8 +102,8 @@ function getConfigTurma(sigla) {
  * Usa subpasta por categoria se disponível; caso contrário, pasta geral.
  *
  * @param {string} sigla      - 'UNDB' | 'CEUMA'
- * @param {string} categoria  - 'TFC' | 'LHM' | 'Conferência' | 'Lacuna Zero' | ''
- * @returns {string} ID da pasta de destino
+ * @param {string} categoria  - 'TFC' | 'LHM' | 'Conferência' | 'Lacuna Zero' | 'Tutoria' | ''
+ * @returns {string|null} ID da pasta de destino
  */
 function obterPastaSaidaFlashcard(sigla, categoria) {
   const cfg = TURMAS[sigla];
@@ -122,11 +116,21 @@ function obterPastaSaidaFlashcard(sigla, categoria) {
 }
 
 /**
- * Retorna todas as siglas de turmas com IDs de entrada preenchidos (não-PENDENTE).
+ * Retorna todas as siglas de turmas com pasta de entrada de resumos configurada.
  * @returns {string[]}
  */
 function getTurmasAtivas() {
   return Object.entries(TURMAS)
     .filter(([, cfg]) => cfg.ID_PASTA_ENTRADA_RESUMOS && !cfg.ID_PASTA_ENTRADA_RESUMOS.includes('[PENDENTE]'))
+    .map(([sigla]) => sigla);
+}
+
+/**
+ * Retorna todas as siglas de turmas com pasta de entrada de tutoria configurada.
+ * @returns {string[]}
+ */
+function getTurmasAtivasTutoria() {
+  return Object.entries(TURMAS)
+    .filter(([, cfg]) => cfg.ID_PASTA_ENTRADA_TUTORIA && !cfg.ID_PASTA_ENTRADA_TUTORIA.includes('[PENDENTE]'))
     .map(([sigla]) => sigla);
 }

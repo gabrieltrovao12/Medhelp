@@ -1,0 +1,624 @@
+/* ==========================================================================
+   MEDHELP AGENDA — HIERARQUIA CLARA NO MÊS ATUAL E CONTINUIDADE NOS SEGUINTES
+   ========================================================================== */
+
+:root {
+  --verde: #556B2F;
+  --verde-hover: #455825;
+  --verde-claro: #A3B18A;
+  --verde-soft: rgba(85, 107, 47, 0.075);
+  --verde-borda: rgba(85, 107, 47, 0.24);
+
+  --bg: #F8F9F6;
+  --surface: #FFFFFF;
+  --surface-head: rgba(232, 235, 228, 0.24);
+  --surface-muted: #FAFBF9;
+  --texto: #1F2D3A;
+  --texto-sec: #5F6E7B;
+  --borda: #E3E7DF;
+
+  /* Categorias — tintas orgânicas com contraste WCAG AA */
+  --cat-tutoria-bg: #EEF2E6;
+  --cat-tutoria-txt: #3B4D1E;
+  --cat-tutoria-accent: #556B2F;
+
+  --cat-prova-bg: #FBF0EE;
+  --cat-prova-txt: #8B2E24;
+  --cat-prova-accent: #A83B2E;
+
+  --cat-habilidades-bg: #EDF3F7;
+  --cat-habilidades-txt: #234B69;
+  --cat-habilidades-accent: #35688F;
+
+  --cat-simulado-bg: #FCF5E8;
+  --cat-simulado-txt: #7A4D10;
+  --cat-simulado-accent: #A66A17;
+
+  --cat-iesc-bg: #F3EFF7;
+  --cat-iesc-txt: #4F336B;
+  --cat-iesc-accent: #6B488E;
+
+  --cat-feriado-bg: #F1F3F2;
+  --cat-feriado-txt: #4A565E;
+  --cat-feriado-accent: #6D7B84;
+
+  --cat-geral-bg: #F4F5F2;
+  --cat-geral-txt: #3E4C56;
+  --cat-geral-accent: #6B7A62;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--texto);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   CONTAINER E CABEÇALHO
+   ========================================================================== */
+
+.agenda-page {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 28px 24px 52px;
+}
+
+.agenda-header {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.agenda-header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--texto-sec);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 6px 10px 6px 6px;
+  margin-left: -6px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  color: var(--verde);
+  background: var(--verde-soft);
+  outline: none;
+}
+
+.modulo-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--verde);
+  background: var(--verde-soft);
+  border: 1px solid var(--verde-borda);
+  border-radius: 99px;
+  padding: 4px 13px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.agenda-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--verde);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+/* ==========================================================================
+   LEGENDA DISCRETA DE CATEGORIAS
+   ========================================================================== */
+
+.agenda-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-bottom: 20px;
+  padding: 0 2px;
+}
+
+.legenda-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  color: var(--texto-sec);
+  font-weight: 500;
+}
+
+.legenda-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ev-dot-tutoria { background: var(--cat-tutoria-accent); }
+.ev-dot-prova { background: var(--cat-prova-accent); }
+.ev-dot-habilidades { background: var(--cat-habilidades-accent); }
+.ev-dot-simulado { background: var(--cat-simulado-accent); }
+.ev-dot-iesc { background: var(--cat-iesc-accent); }
+.ev-dot-feriado { background: var(--cat-feriado-accent); }
+.ev-dot-geral { background: var(--cat-geral-accent); }
+
+/* ==========================================================================
+   HIERARQUIA DE MESES: MÊS EM FOCO vs. PRÓXIMOS MESES
+   ========================================================================== */
+
+.meses-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.proximos-meses-divisor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  margin-bottom: -6px;
+}
+
+.proximos-meses-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--texto-sec);
+  white-space: nowrap;
+}
+
+.proximos-meses-linha {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--borda);
+}
+
+.mes-bloco {
+  background: var(--surface);
+  border: 1px solid rgba(85, 107, 47, 0.11);
+  border-top: 2px solid var(--verde-claro);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(36, 51, 66, 0.025);
+}
+
+/* Protagonismo visual para o mês atual */
+.mes-bloco.is-mes-atual {
+  border-color: var(--verde-borda);
+  border-top: 4px solid var(--verde);
+  box-shadow: 0 12px 32px rgba(85, 107, 47, 0.085);
+}
+
+.mes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 20px;
+  background: var(--surface-head);
+  border-bottom: 1px solid var(--borda);
+}
+
+.mes-bloco.is-mes-atual .mes-header {
+  padding: 17px 22px;
+  background: var(--verde-soft);
+  border-bottom-color: rgba(85, 107, 47, 0.16);
+}
+
+.mes-header-esq {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mes-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.mes-bloco.is-mes-atual .mes-titulo {
+  font-size: 1.45rem;
+  color: var(--verde);
+}
+
+.mes-badge-atual {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: var(--verde);
+  border-radius: 99px;
+  padding: 3px 10px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.mes-contagem {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.mes-bloco.is-mes-atual .mes-contagem {
+  color: var(--verde);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   GRADE SEGUNDA A SÁBADO (SÁBADO COMPACTO)
+   ========================================================================== */
+
+.grade-cabecalho,
+.grade-linha {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(108px, 0.72fr);
+}
+
+.grade-cabecalho {
+  border-bottom: 1px solid var(--borda);
+  background: var(--surface-muted);
+}
+
+.grade-dia-semana {
+  padding: 9px 10px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-sec);
+  border-right: 1px solid var(--borda);
+}
+
+.mes-bloco.is-mes-atual .grade-dia-semana {
+  color: var(--texto);
+}
+
+.grade-dia-semana:last-child {
+  border-right: none;
+}
+
+.grade-dia-semana.is-sabado {
+  background: rgba(230, 234, 226, 0.25);
+}
+
+.grade-linha {
+  border-bottom: 1px solid var(--borda);
+}
+
+.grade-linha:last-child {
+  border-bottom: none;
+}
+
+.grade-celula {
+  min-height: 84px;
+  padding: 8px 9px 10px;
+  border-right: 1px solid var(--borda);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.mes-bloco.is-mes-atual .grade-celula {
+  min-height: 106px;
+  padding: 10px 10px 12px;
+}
+
+.grade-celula:last-child {
+  border-right: none;
+}
+
+.grade-celula.is-sabado {
+  background: rgba(248, 249, 246, 0.75);
+}
+
+.grade-celula.is-vazia {
+  background: var(--surface-muted);
+  min-height: 70px;
+}
+
+.mes-bloco.is-mes-atual .grade-celula.is-vazia {
+  min-height: 86px;
+}
+
+.celula-numero {
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.mes-bloco.is-mes-atual .celula-numero {
+  font-size: 0.85rem;
+}
+
+.grade-celula.tem-evento .celula-numero {
+  color: var(--texto);
+}
+
+.celula-eventos {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Etiquetas de evento — 100% somente leitura */
+.ev-chip {
+  border-radius: 6px;
+  padding: 5px 7px;
+  border-left: 3px solid var(--cat-geral-accent);
+  background: var(--cat-geral-bg);
+  color: var(--cat-geral-txt);
+  font-size: 0.79rem;
+  line-height: 1.32;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  word-break: break-word;
+}
+
+.mes-bloco.is-mes-atual .ev-chip {
+  font-size: 0.83rem;
+  padding: 6px 8px;
+}
+
+.ev-titulo {
+  font-weight: 550;
+}
+
+.ev-nota {
+  font-size: 0.73rem;
+  opacity: 0.82;
+  font-weight: 400;
+}
+
+.ev-tutoria {
+  background: var(--cat-tutoria-bg);
+  color: var(--cat-tutoria-txt);
+  border-left-color: var(--cat-tutoria-accent);
+}
+
+.ev-prova {
+  background: var(--cat-prova-bg);
+  color: var(--cat-prova-txt);
+  border-left-color: var(--cat-prova-accent);
+}
+
+.ev-habilidades {
+  background: var(--cat-habilidades-bg);
+  color: var(--cat-habilidades-txt);
+  border-left-color: var(--cat-habilidades-accent);
+}
+
+.ev-simulado {
+  background: var(--cat-simulado-bg);
+  color: var(--cat-simulado-txt);
+  border-left-color: var(--cat-simulado-accent);
+}
+
+.ev-iesc {
+  background: var(--cat-iesc-bg);
+  color: var(--cat-iesc-txt);
+  border-left-color: var(--cat-iesc-accent);
+}
+
+.ev-feriado {
+  background: var(--cat-feriado-bg);
+  color: var(--cat-feriado-txt);
+  border-left-color: var(--cat-feriado-accent);
+}
+
+/* Rodapé de eventos em domingo (só aparece se houver data de domingo) */
+.mes-domingos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--borda);
+  background: var(--surface-muted);
+}
+
+.mes-domingos-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-sec);
+}
+
+.mes-domingos-itens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Lista mobile fica oculta no desktop/iPad */
+.mes-lista-mobile {
+  display: none;
+}
+
+.agenda-vazia {
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--texto-sec);
+  font-size: 0.94rem;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+
+.agenda-footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borda);
+  font-size: 0.8rem;
+  color: var(--texto-sec);
+  text-align: center;
+}
+
+/* ==========================================================================
+   RESPONSIVO: IPAD RETRATO E CELULAR (LISTA VERTICAL LIMPA)
+   ========================================================================== */
+
+@media (max-width: 860px) {
+  .agenda-page {
+    padding: 22px 16px 40px;
+  }
+
+  .grade-cabecalho,
+  .grade-linha {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(88px, 0.72fr);
+  }
+
+  .grade-celula {
+    min-height: 80px;
+    padding: 7px 7px 9px;
+  }
+
+  .mes-bloco.is-mes-atual .grade-celula {
+    min-height: 96px;
+    padding: 8px 8px 10px;
+  }
+
+  .ev-chip,
+  .mes-bloco.is-mes-atual .ev-chip {
+    font-size: 0.76rem;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 680px) {
+  .agenda-page {
+    padding: 18px 14px 32px;
+  }
+
+  .agenda-titulo {
+    font-size: 1.5rem;
+  }
+
+  .mes-header,
+  .mes-bloco.is-mes-atual .mes-header {
+    padding: 13px 16px;
+  }
+
+  .mes-titulo {
+    font-size: 1.1rem;
+  }
+
+  .mes-bloco.is-mes-atual .mes-titulo {
+    font-size: 1.24rem;
+  }
+
+  /* Troca grade por lista vertical limpa por dia */
+  .mes-grade-wrap {
+    display: none;
+  }
+
+  .mes-lista-mobile {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-dia {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(230, 234, 226, 0.75);
+  }
+
+  .mobile-dia:last-child {
+    border-bottom: none;
+  }
+
+  .mobile-dia-data {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--texto-sec);
+    font-variant-numeric: tabular-nums;
+    padding-top: 5px;
+  }
+
+  .mobile-dia-eventos {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mobile-dia-eventos .ev-chip,
+  .mes-bloco.is-mes-atual .mobile-dia-eventos .ev-chip {
+    font-size: 0.86rem;
+    padding: 7px 10px;
+  }
+
+  .mes-vazio-mobile {
+    margin: 0;
+    padding: 16px;
+    font-size: 0.88rem;
+    color: var(--texto-sec);
+  }
+
+  .agenda-footer {
+    margin-top: 26px;
+  }
+}

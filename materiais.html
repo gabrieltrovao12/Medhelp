@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de Materiais Medhelp — visualize ou baixe PDFs, resumos, slides e mapas mentais direto no iPad ou celular.">
+  <meta name="theme-color" content="#556B2F">
+  <title>Materiais — Medhelp</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="study-base.css?v=1">
+  <link rel="stylesheet" href="materiais.css?v=2">
+
+  <!-- Google Analytics 4 (GA4) — Mesma propriedade do Portal Medhelp -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
+</head>
+<body>
+
+  <div class="page materiais-page">
+
+    <!-- Cabeçalho mínimo em uma linha -->
+    <header class="header">
+      <div class="header-left">
+        <a href="index.html" class="back-link" aria-label="Voltar ao portal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar</span>
+        </a>
+        <h1 id="group-title" class="group-title">Materiais</h1>
+      </div>
+
+      <div class="header-right">
+        <span id="files-counter" class="counter" aria-live="polite"></span>
+        <a id="btn-drive-folder" href="https://drive.google.com" target="_blank" rel="noopener noreferrer" class="btn-subtle btn-drive-link hidden" aria-label="Abrir pasta no Google Drive">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+          </svg>
+          <span>Pasta no Drive</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Seletor de blocos (exibido apenas quando aberto sem ?bloco= e sem ?pasta=) -->
+    <nav id="group-tabs" class="group-tabs hidden" aria-label="Blocos de materiais"></nav>
+
+    <!-- Seletor de Pastas da disciplina -->
+    <section id="folders-section" class="topics-section hidden" aria-labelledby="folders-label">
+      <div id="folders-label" class="topics-label">Pastas</div>
+      <div id="folder-filters" class="topic-filters" role="group" aria-labelledby="folders-label"></div>
+    </section>
+
+    <!-- Busca instantânea (aparece automaticamente quando há >= 5 arquivos) -->
+    <div id="search-wrap" class="search-wrap hidden">
+      <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5" />
+      </svg>
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Filtrar arquivo por nome..."
+        aria-label="Filtrar arquivo por nome"
+        autocomplete="off"
+      >
+      <button type="button" id="btn-clear-search" class="search-clear hidden" aria-label="Limpar filtro">Limpar</button>
+    </div>
+
+    <!-- Lista principal de arquivos e subpastas -->
+    <main id="catalog-stage" class="catalog-stage" aria-live="polite"></main>
+
+    <!-- Estado: Catálogo aguardando 1ª sincronização ou pasta ainda sem arquivos -->
+    <section id="empty-state" class="complete-box hidden" aria-live="polite">
+      <h2 id="empty-title" class="complete-title">Em breve</h2>
+      <p id="empty-msg" class="complete-summary"></p>
+      <div class="complete-actions">
+        <a id="btn-empty-drive" href="https://drive.google.com" target="_blank" rel="noopener noreferrer" class="btn-primary">Abrir pasta no Google Drive</a>
+        <a href="index.html" class="btn-outline">Voltar ao portal</a>
+      </div>
+    </section>
+
+    <!-- Nota discreta sobre conta Google autorizada no iPad/celular -->
+    <footer class="materiais-footer">
+      <p class="acesso-hint">
+        Acesso protegido pelo Google Drive. Se aparecer solicitação de permissão ao abrir ou baixar, confira se o navegador está conectado ao seu e-mail cadastrado no Medhelp.
+      </p>
+    </footer>
+
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="study-core.js?v=1" defer></script>
+  <script src="materiais.js?v=3" defer></script>
+</body>
+</html>

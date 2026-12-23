@@ -50,6 +50,17 @@
       "env": {
         "BRAVE_API_KEY": "${BRAVE_API_KEY}"
       }
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mauricio.wolff/mcp-obsidian",
+        "/home/vvgfilhos/Gdrive/Obsidian/Faculdade de Medicina1"
+      ]
     }
   }
 }

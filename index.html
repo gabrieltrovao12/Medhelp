@@ -1,199 +1,286 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portal de Materiais de Apoio Medhelp — Módulo de Dor. Acesse materiais de Tutoria, Lacuna Zero, Conferências, Habilidades Médicas, TFC e Flashcards.">
-<meta name="theme-color" content="#556B2F">
-<title>Portal Medhelp - Materiais de Apoio</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de Materiais de Apoio Medhelp — Módulo de Dor. Acesse materiais de Tutoria, Lacuna Zero, Conferências, Habilidades Médicas, TFC, Flashcards e Questões.">
+  <meta name="theme-color" content="#556B2F">
+  <title>Portal Medhelp — Materiais de Apoio</title>
 
-<!-- Google Analytics 4 (GA4) Integration Script -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
-<script src="analytics.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
+  <script src="analytics.js?v=2" defer></script>
 </head>
 <body>
 
-<div class="portal">
+  <div class="portal">
 
-  <h1 class="portal-titulo">2026.2 - Material de apoio Medhelp</h1>
-  
-  <div class="modulo-badge">
-    <span class="modulo-badge-dot"></span>
-    <span class="modulo-badge-texto">Módulo Atual: <strong>Módulo de Dor</strong></span>
+    <header class="portal-header">
+      <div class="portal-header-top">
+        <h1 class="portal-titulo">2026.2 - Material de apoio Medhelp</h1>
+        <span class="modulo-badge">Módulo de Dor</span>
+      </div>
+      <p class="portal-instrucoes">
+        Clique na disciplina para abrir ou baixar os materiais, ou pratique nos flashcards e questões abaixo.
+      </p>
+    </header>
+
+    <section id="agenda-semana" class="agenda-semana" aria-labelledby="agenda-semana-titulo">
+      <div class="agenda-semana-topo">
+        <div class="agenda-semana-ident">
+          <span class="agenda-icone-wrap" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </span>
+          <h2 id="agenda-semana-titulo" class="agenda-semana-titulo">Esta semana</h2>
+          <span id="agenda-semana-periodo" class="agenda-semana-periodo" hidden></span>
+        </div>
+
+        <a href="agenda.html" class="agenda-cta">
+          <span>Ver agenda completa</span>
+          <svg class="icon agenda-cta-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <div id="agenda-semana-eventos" class="agenda-semana-eventos"></div>
+      <div id="agenda-semana-lembretes" class="agenda-semana-lembretes" hidden></div>
+    </section>
+
+    <main class="grid-pastas">
+
+      <!-- 1. TUTORIA -->
+      <section class="pasta-bloco" aria-labelledby="titulo-tutoria">
+        <a href="materiais.html?bloco=tutoria" class="pasta-header" aria-label="Acessar materiais de Tutoria - Módulo de Dor">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            </svg>
+          </span>
+          <h2 id="titulo-tutoria" class="pasta-nome">Módulo de Dor - Tutoria</h2>
+          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+        <div class="subpastas-lista">
+          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-01" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Problema 01</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-02" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Problema 02</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-03" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Problema 03</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. OUTROS (LACUNA ZERO E CONFERÊNCIAS) -->
+      <section class="pasta-bloco bloco-outros" aria-labelledby="titulo-outros">
+        <div class="pasta-header header-estatico">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+            </svg>
+          </span>
+          <h2 id="titulo-outros" class="pasta-nome">Outros</h2>
+        </div>
+        <div class="subpastas-lista">
+          <a href="materiais.html?bloco=outros&amp;pasta=lacuna-zero" class="sub-item" aria-label="Acessar materiais de Lacuna Zero">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Lacuna Zero</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=outros&amp;pasta=conferencias" class="sub-item" aria-label="Acessar materiais de Conferências">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Conferências</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. HABILIDADES MÉDICAS -->
+      <section class="pasta-bloco" aria-labelledby="titulo-habilidades">
+        <a href="materiais.html?bloco=habilidades" class="pasta-header" aria-label="Acessar materiais de Habilidades Médicas">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+              <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+              <circle cx="20" cy="10" r="2" />
+            </svg>
+          </span>
+          <h2 id="titulo-habilidades" class="pasta-nome">Habilidades Médicas</h2>
+          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+        <div class="subpastas-lista">
+          <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-cirurgicas" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Habilidades Cirúrgicas</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-clinicas" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">Habilidades Clínicas</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=habilidades&amp;pasta=osce" class="sub-item" aria-label="Acessar materiais de OSCE">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">OSCE</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. TFC -->
+      <section class="pasta-bloco" aria-labelledby="titulo-tfc">
+        <a href="materiais.html?bloco=tfc" class="pasta-header" aria-label="Acessar materiais de TFC">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+          </span>
+          <h2 id="titulo-tfc" class="pasta-nome">TFC</h2>
+          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+        <div class="subpastas-lista">
+          <a href="materiais.html?bloco=tfc&amp;pasta=tfc-clinico" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">TFC Clínico</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="materiais.html?bloco=tfc&amp;pasta=tfc-cirurgico" class="sub-item">
+            <span class="sub-marcador" aria-hidden="true"></span>
+            <span class="sub-nome">TFC Cirúrgico</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. FLASHCARDS -->
+      <section class="pasta-bloco pasta-bloco-flashcards" aria-labelledby="titulo-flashcards">
+        <div class="pasta-header header-estatico">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <rect x="2" y="6" width="16" height="14" rx="2" />
+              <path d="M6 6V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2" />
+            </svg>
+          </span>
+          <h2 id="titulo-flashcards" class="pasta-nome">Flashcards</h2>
+        </div>
+        <div class="subpastas-lista">
+          <a href="flashcards.html?grupo=modular" class="sub-item" aria-label="Acessar Flashcards Modular">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">Modular</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="flashcards.html?grupo=tfc" class="sub-item" aria-label="Acessar Flashcards TFC">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">TFC</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="flashcards.html?grupo=lhm" class="sub-item" aria-label="Acessar Flashcards LHM">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">LHM</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. QUESTÕES E SIMULADOS -->
+      <section class="pasta-bloco pasta-bloco-questoes" aria-labelledby="titulo-questoes">
+        <div class="pasta-header header-estatico">
+          <span class="pasta-icone-wrap" aria-hidden="true">
+            <svg class="icon pasta-icone" viewBox="0 0 24 24">
+              <rect x="8" y="2" width="8" height="4" rx="1" />
+              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+              <path d="m9 14 2 2 4-4" />
+            </svg>
+          </span>
+          <h2 id="titulo-questoes" class="pasta-nome">Questões e Simulados</h2>
+        </div>
+        <div class="subpastas-lista">
+          <a href="questoes.html?grupo=modular" class="sub-item" aria-label="Acessar Questões Modular">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">Modular</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="questoes.html?grupo=tfc" class="sub-item" aria-label="Acessar Questões TFC">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">TFC</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="questoes.html?grupo=lhm" class="sub-item" aria-label="Acessar Questões LHM">
+            <span class="sub-marcador destaque" aria-hidden="true"></span>
+            <span class="sub-nome">LHM</span>
+            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="portal-footer">
+      Desenvolvido por Gabriel Trovão &copy; 2026
+    </footer>
+
   </div>
 
-  <p class="portal-instrucoes">
-    Clique na disciplina para acessar a pasta correspondente no Google Drive. Cada módulo contém mapas mentais, resumos de aulas/conferências, roteiro dos objetivos de tutoria e sugestões de vídeos no YouTube.
-  </p>
-
-  <!-- Barra de Filtros / Navegação por Categoria -->
-  <div class="filtros-container" role="tablist" aria-label="Filtrar materiais por categoria">
-    <button type="button" id="filtro-todos" class="filtro-btn ativo" data-filtro="todos" role="tab" aria-selected="true">Todos</button>
-    <button type="button" id="filtro-tutoria" class="filtro-btn" data-filtro="tutoria" role="tab" aria-selected="false">📚 Tutoria</button>
-    <button type="button" id="filtro-outros" class="filtro-btn" data-filtro="outros" role="tab" aria-selected="false">🗂️ Outros (Lacuna &amp; Conf)</button>
-    <button type="button" id="filtro-habilidades" class="filtro-btn" data-filtro="habilidades" role="tab" aria-selected="false">🩺 Habilidades &amp; TFC</button>
-    <button type="button" id="filtro-flashcards" class="filtro-btn" data-filtro="flashcards" role="tab" aria-selected="false">🔄 Flashcards</button>
-  </div>
-
-  <div class="grid-pastas">
-
-    <!-- 1. TUTORIA -->
-    <div class="pasta-bloco" data-categoria="tutoria">
-      <a href="https://drive.google.com/drive/u/0/folders/1GWZTVYpt8oQ4BLntAtYOxsG9Dg2zYomY" target="_blank" class="pasta-header" aria-label="Acessar pasta de Tutoria - Módulo de Dor">
-        <span class="pasta-icone">📚</span>
-        <span class="pasta-nome">Módulo de Dor - Tutoria</span>
-        <span class="pasta-seta">→</span>
-      </a>
-      <div class="subpastas-lista">
-        <a href="https://drive.google.com/drive/u/0/folders/1c_cHqCV4Q0wF8k5aufQU47ncHMsUwp9k" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">Problema 01</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/0/folders/1mg8umfNdWWpZTwkYMP9ETA18vgHTlXm2" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">Problema 02</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/0/folders/1JNGHigprmKrR9hHuS50o7XK7ZobQI1BU" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">Problema 03</span>
-          <span class="sub-seta">→</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- 2. OUTROS (LACUNA ZERO, CONFERÊNCIAS) - CABEÇALHO NÃO CLICÁVEL -->
-    <div class="pasta-bloco bloco-outros" data-categoria="outros">
-      <div class="pasta-header header-estatico" style="cursor: default;">
-        <span class="pasta-icone">🗂️</span>
-        <span class="pasta-nome">Outros</span>
-      </div>
-      <div class="subpastas-lista">
-        <a href="https://drive.google.com/drive/u/0/folders/12ZfSkcVjI3fmtViUeesWdIJtRfbEYFFP" target="_blank" class="sub-item" aria-label="Acessar pasta de Lacuna Zero no Drive">
-          <span class="sub-marcador destaque"></span>
-          <span class="sub-nome">Lacuna Zero</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/0/folders/12d8cwaMFHzbPBJrMBJK4Mo1xfuLnOE0j" target="_blank" class="sub-item" aria-label="Acessar pasta de Conferências no Drive">
-          <span class="sub-marcador destaque"></span>
-          <span class="sub-nome">Conferências</span>
-          <span class="sub-seta">→</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- 3. HABILIDADES MÉDICAS -->
-    <div class="pasta-bloco" data-categoria="habilidades">
-      <a href="https://drive.google.com/drive/u/1/folders/1ODVau9hF6KDBduocEMdebzpuFm0Y7ah5" target="_blank" class="pasta-header" aria-label="Acessar pasta principal de Habilidades Médicas">
-        <span class="pasta-icone">🩺</span>
-        <span class="pasta-nome">Habilidades Médicas</span>
-        <span class="pasta-seta">→</span>
-      </a>
-      <div class="subpastas-lista">
-        <a href="https://drive.google.com/drive/u/1/folders/1C_rivnsGu00GaRl6dC_u3ehKF-oT8lQD" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">Habilidades Cirúrgicas</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/1/folders/1dRhQ5Db9x6SSXqRI_ebzk2oVQOaPfXeb" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">Habilidades Clínicas</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/0/folders/1hSHeViOuDporaY1QleBkXSJ92mc5bjbI" target="_blank" class="sub-item" aria-label="Acessar pasta de OSCE no Drive">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">OSCE</span>
-          <span class="sub-seta">→</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- 4. TFC -->
-    <div class="pasta-bloco" data-categoria="habilidades">
-      <a href="https://drive.google.com/drive/u/1/folders/13STTVplklklH6uatjbZ1P4QhR4ZUcnC5" target="_blank" class="pasta-header" aria-label="Acessar pasta principal de TFC">
-        <span class="pasta-icone">🔬</span>
-        <span class="pasta-nome">TFC</span>
-        <span class="pasta-seta">→</span>
-      </a>
-      <div class="subpastas-lista">
-        <a href="https://drive.google.com/drive/u/1/folders/1jjRSQTT_9ckfCei8aHxarXfgOyx4RK4T" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">TFC Clínico</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="https://drive.google.com/drive/u/0/folders/1VLKk0h7w3zhwjhT4Qn4AzxfjKrPH4JLy" target="_blank" class="sub-item">
-          <span class="sub-marcador"></span>
-          <span class="sub-nome">TFC Cirúrgico</span>
-          <span class="sub-seta">→</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- 5. FLASHCARDS -->
-    <div class="pasta-bloco" data-categoria="flashcards" style="border-top-color: var(--verde-musgo);">
-      <div class="pasta-header" style="cursor: default;">
-        <span class="pasta-icone">🔄</span>
-        <span class="pasta-nome">Flashcards</span>
-      </div>
-      <div class="subpastas-lista">
-        <a href="flashcards.html?grupo=modular" target="_blank" class="sub-item" aria-label="Acessar Flashcards Modular">
-          <span class="sub-marcador destaque"></span>
-          <span class="sub-nome">Modular</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="flashcards.html?grupo=tfc" target="_blank" class="sub-item" aria-label="Acessar Flashcards TFC">
-          <span class="sub-marcador destaque"></span>
-          <span class="sub-nome">TFC</span>
-          <span class="sub-seta">→</span>
-        </a>
-        <a href="flashcards.html?grupo=lhm" target="_blank" class="sub-item" aria-label="Acessar Flashcards LHM">
-          <span class="sub-marcador destaque"></span>
-          <span class="sub-nome">LHM</span>
-          <span class="sub-seta">→</span>
-        </a>
-      </div>
-    </div>
-
-  </div>
-
-  <footer class="portal-footer">
-    Desenvolvido por Gabriel Trovão &copy; 2026
-  </footer>
-
-</div>
-
-<!-- Script de Filtragem e Interatividade -->
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const botoes = document.querySelectorAll('.filtro-btn');
-    const blocos = document.querySelectorAll('.pasta-bloco');
-
-    botoes.forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        const filtro = this.getAttribute('data-filtro');
-
-        botoes.forEach(b => {
-          b.classList.remove('ativo');
-          b.setAttribute('aria-selected', 'false');
-        });
-        this.classList.add('ativo');
-        this.setAttribute('aria-selected', 'true');
-
-        blocos.forEach(function(bloco) {
-          const categoria = bloco.getAttribute('data-categoria');
-          if (filtro === 'todos' || categoria === filtro) {
-            bloco.style.display = 'flex';
-          } else {
-            bloco.style.display = 'none';
-          }
-        });
-      });
-    });
-  });
-</script>
-
+  <script src="agenda-data.js?v=8bbcb8a1" defer></script>
+  <script src="agenda.js?v=2" defer></script>
 </body>
 </html>

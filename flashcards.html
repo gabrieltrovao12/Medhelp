@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flashcards Medhelp — revisão rápida de alto rendimento antes da prova.">
   <meta name="theme-color" content="#556B2F">
   <title>Flashcards — Medhelp</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="flashcards.css">
+  <link rel="stylesheet" href="study-base.css?v=1">
+  <link rel="stylesheet" href="flashcards.css?v=2">
 
   <!-- Google Analytics 4 (GA4) — Mesma propriedade do Portal Medhelp -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
@@ -45,12 +47,12 @@
     <nav id="group-tabs" class="group-tabs hidden" aria-label="Grupos de flashcards"></nav>
 
     <!-- Seletor evidente de Assuntos -->
-    <section id="topics-section" class="topics-section hidden" aria-label="Filtrar por assunto">
-      <div class="topics-label">Assuntos</div>
-      <div id="topic-filters" class="topic-filters" role="tablist"></div>
+    <section id="topics-section" class="topics-section hidden" aria-labelledby="topics-label">
+      <div id="topics-label" class="topics-label">Assuntos</div>
+      <div id="topic-filters" class="topic-filters" role="group" aria-labelledby="topics-label"></div>
     </section>
 
-    <!-- Linha fina de progresso (silenciosa) -->
+    <!-- Linha fina de progresso -->
     <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-track">
       <div class="progress-fill" id="progress-bar-fill" style="width: 0%;"></div>
     </div>
@@ -88,17 +90,30 @@
       </div>
     </section>
 
+    <!-- Estado Vazio (quando um grupo do portal ainda não possui cartões publicados) -->
+    <section id="empty-group" class="complete-box hidden" aria-live="polite">
+      <h2 id="empty-group-title" class="complete-title">Em breve</h2>
+      <p id="empty-group-msg" class="complete-summary">Os flashcards deste grupo serão liberados próximo à avaliação.</p>
+      <div class="complete-actions">
+        <a href="index.html" class="btn-primary">Voltar ao portal</a>
+      </div>
+    </section>
+
     <!-- Erro de carregamento -->
     <section id="load-error" class="complete-box hidden" role="alert">
       <h2 class="complete-title">Sem flashcards disponíveis</h2>
       <p id="load-error-msg" class="complete-summary">Não foi possível carregar os cartões.</p>
+      <div class="complete-actions">
+        <a href="index.html" class="btn-outline">Voltar ao portal</a>
+      </div>
     </section>
 
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="flashcards-data.js" defer></script>
-  <script src="flashcards.js" defer></script>
+  <script src="flashcards-data.js?v=60684f01" defer></script>
+  <script src="study-core.js?v=1" defer></script>
+  <script src="flashcards.js?v=2" defer></script>
 </body>
 </html>

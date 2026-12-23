@@ -1,0 +1,554 @@
+/* ==========================================================================
+   MEDHELP MATERIAIS — CATÁLOGO ESPELHADO DO GOOGLE DRIVE (IPAD & MOBILE FIRST)
+   Complementa study-base.css com listagem editorial limpa e subpastas recursivas
+   ========================================================================== */
+
+.materiais-page {
+  max-width: 860px;
+}
+
+.btn-drive-link {
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   BARRA DE BUSCA INSTANTÂNEA
+   ========================================================================== */
+
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--borda-forte);
+  border-radius: 11px;
+  padding: 0 12px 0 14px;
+  margin-bottom: 18px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-wrap:focus-within {
+  border-color: var(--verde);
+  box-shadow: 0 0 0 3px var(--verde-soft);
+}
+
+.search-icon {
+  width: 17px;
+  height: 17px;
+  color: var(--texto-sec);
+}
+
+.search-input {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 0.95rem;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 10px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--texto-sec);
+  opacity: 0.78;
+}
+
+.search-clear {
+  appearance: none;
+  border: 1px solid var(--borda);
+  background: var(--bg);
+  color: var(--texto-sec);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.search-clear:hover,
+.search-clear:focus-visible {
+  color: var(--verde);
+  border-color: var(--verde-borda);
+  outline: none;
+}
+
+/* ==========================================================================
+   CARTÕES DE PASTA & SEÇÕES CONSOLIDADAS ("TODOS")
+   ========================================================================== */
+
+.catalog-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.folder-panel {
+  background: var(--surface);
+  border: 1px solid rgba(85, 107, 47, 0.13);
+  border-top: 3px solid var(--verde);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(36, 51, 66, 0.03);
+}
+
+.folder-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  background: rgba(232, 235, 228, 0.24);
+  border-bottom: 1px solid var(--borda);
+}
+
+.folder-panel-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+}
+
+.folder-panel-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.folder-panel-count {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.folder-panel-drive {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--verde);
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: var(--verde-soft);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.folder-panel-drive:hover,
+.folder-panel-drive:focus-visible {
+  border-color: var(--verde-borda);
+  background: rgba(85, 107, 47, 0.13);
+  outline: none;
+}
+
+/* ==========================================================================
+   LINHAS DE ARQUIVO (ABRIR & BAIXAR)
+   ========================================================================== */
+
+.file-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(227, 231, 223, 0.72);
+  transition: background-color 0.15s ease;
+}
+
+.file-row:last-child {
+  border-bottom: none;
+}
+
+.file-row:hover {
+  background: rgba(248, 249, 246, 0.85);
+}
+
+.file-info-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1 1 0;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.file-info-link:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.file-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  padding: 4px 7px;
+  margin-top: 1px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.badge-pdf {
+  background: #EEF2E6;
+  color: #3B4D1E;
+}
+
+.badge-slide {
+  background: #FCF5E8;
+  color: #7A4D10;
+}
+
+.badge-imagem {
+  background: #EDF3F7;
+  color: #234B69;
+}
+
+.badge-doc {
+  background: #F4F5F2;
+  color: #3E4C56;
+}
+
+.badge-planilha {
+  background: #EAF4EE;
+  color: #23573A;
+}
+
+.badge-arquivo {
+  background: #F1F3F2;
+  color: #4A565E;
+}
+
+.file-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.file-name-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.file-name {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--texto);
+  line-height: 1.38;
+  word-break: break-word;
+  transition: color 0.15s ease;
+}
+
+.file-info-link:hover .file-name {
+  color: var(--verde);
+}
+
+.file-new-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: var(--verde-soft);
+  color: var(--verde);
+  border: 1px solid var(--verde-borda);
+}
+
+.file-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-file-open,
+.btn-file-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-file-open:active,
+.btn-file-download:active {
+  transform: scale(0.98);
+}
+
+.btn-file-open {
+  background: var(--surface);
+  color: var(--texto);
+  border: 1px solid var(--borda-forte);
+}
+
+.btn-file-open:hover,
+.btn-file-open:focus-visible {
+  border-color: var(--verde);
+  color: var(--verde);
+  background: var(--verde-soft);
+  outline: none;
+}
+
+.btn-file-download {
+  background: var(--verde);
+  color: #FFFFFF;
+  border: 1px solid var(--verde);
+}
+
+.btn-file-download:hover,
+.btn-file-download:focus-visible {
+  background: var(--verde-hover);
+  border-color: var(--verde-hover);
+  outline: none;
+}
+
+.btn-file-open .icon,
+.btn-file-download .icon {
+  width: 15px;
+  height: 15px;
+}
+
+/* ==========================================================================
+   SUBPASTAS INTERNAS RECURSIVAS (<details>)
+   ========================================================================== */
+
+.subfolders-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px 14px;
+}
+
+/* Cada nível de subpasta tem uma família de cor própria (accent = faixa/ícone, tint = fundo, line = borda) */
+.subfolder-block {
+  --sf-accent: #556B2F;
+  --sf-tint: #EEF2E6;
+  --sf-line: #CBD6B8;
+  border: 1px solid var(--sf-line);
+  border-left: 5px solid var(--sf-accent);
+  border-radius: 10px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.subfolder-block.depth-2 {
+  --sf-accent: #35688F;
+  --sf-tint: #EAF1F7;
+  --sf-line: #BFD3E3;
+}
+
+.subfolder-block.depth-3 {
+  --sf-accent: #A66A17;
+  --sf-tint: #FBF3E4;
+  --sf-line: #E8D3AC;
+}
+
+.subfolder-block.depth-4 {
+  --sf-accent: #6B488E;
+  --sf-tint: #F2EDF7;
+  --sf-line: #D5C6E3;
+}
+
+.subfolder-block .subfolders-wrap {
+  padding: 10px 10px 12px;
+  background: rgba(248, 249, 246, 0.6);
+  border-top: 1px solid var(--sf-line);
+}
+
+.subfolder-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 16px;
+  background: var(--sf-tint);
+  cursor: pointer;
+  user-select: none;
+  transition: filter 0.15s ease;
+}
+
+.subfolder-summary::-webkit-details-marker {
+  display: none;
+}
+
+.subfolder-summary:hover,
+.subfolder-summary:focus-visible {
+  filter: brightness(0.97);
+  outline: none;
+}
+
+details[open] > .subfolder-summary {
+  border-bottom: 1px solid var(--sf-line);
+}
+
+.subfolder-summary-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.subfolder-icon-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--sf-accent);
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.subfolder-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.subfolder-name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--texto);
+  line-height: 1.3;
+}
+
+.subfolder-count {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sf-accent);
+  background: var(--surface);
+  border: 1px solid var(--sf-line);
+  border-radius: 99px;
+  padding: 1px 9px;
+  font-variant-numeric: tabular-nums;
+}
+
+.subfolder-chevron {
+  width: 16px;
+  height: 16px;
+  color: var(--texto-sec);
+  transition: transform 0.2s ease;
+}
+
+details[open] > .subfolder-summary .subfolder-chevron {
+  transform: rotate(90deg);
+}
+
+.subfolder-chevron {
+  color: var(--sf-accent);
+}
+
+.subfolder-empty {
+  margin: 0;
+  padding: 13px 20px;
+  font-size: 0.87rem;
+  color: var(--texto-sec);
+}
+
+.search-empty-box {
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--texto-sec);
+  font-size: 0.94rem;
+}
+
+/* ==========================================================================
+   RODAPÉ DISCRETO DE ORIENTAÇÃO DE ACESSO
+   ========================================================================== */
+
+.materiais-footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borda);
+}
+
+.acesso-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--texto-sec);
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ==========================================================================
+   RESPONSIVO (CELULAR < 640px)
+   ========================================================================== */
+
+@media (max-width: 640px) {
+  .folder-panel-head {
+    padding: 12px 14px;
+  }
+
+  .folder-panel-title {
+    font-size: 1.05rem;
+  }
+
+  .file-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+    padding: 13px 14px;
+  }
+
+  .file-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .btn-file-open,
+  .btn-file-download {
+    min-height: 44px;
+    width: 100%;
+  }
+
+  .subfolders-wrap {
+    padding: 10px 8px 12px;
+  }
+
+  .subfolder-summary {
+    padding: 11px 12px;
+  }
+}

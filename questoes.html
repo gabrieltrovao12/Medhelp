@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simulados e Questões Comentadas Medhelp — estudo ativo questão por questão com gabarito imediato e justificativa direta.">
+  <meta name="theme-color" content="#556B2F">
+  <title>Questões — Medhelp</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="study-base.css?v=1">
+  <link rel="stylesheet" href="questoes.css?v=2">
+
+  <!-- Google Analytics 4 (GA4) — Mesma propriedade do Portal Medhelp -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
+</head>
+<body>
+
+  <div class="page page-questoes">
+
+    <!-- Cabeçalho mínimo em uma linha -->
+    <header class="header">
+      <div class="header-left">
+        <a href="index.html" class="back-link" aria-label="Voltar ao portal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar</span>
+        </a>
+        <h1 id="group-title" class="group-title">Questões</h1>
+      </div>
+
+      <div class="header-right">
+        <span id="question-counter" class="counter" aria-live="polite">0 / 0</span>
+        <button type="button" id="btn-shuffle" class="btn-subtle" aria-label="Embaralhar ordem das questões">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
+          </svg>
+          <span>Embaralhar</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Seletor simples de grupos (só aparece se abrir sem ?grupo= e houver >1 grupo) -->
+    <nav id="group-tabs" class="group-tabs hidden" aria-label="Grupos de questões"></nav>
+
+    <!-- Seletor evidente de Blocos / Assuntos -->
+    <section id="topics-section" class="topics-section hidden" aria-labelledby="topics-label">
+      <div id="topics-label" class="topics-label">Assuntos</div>
+      <div id="topic-filters" class="topic-filters" role="group" aria-labelledby="topics-label"></div>
+    </section>
+
+    <!-- Linha fina de progresso -->
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-track">
+      <div class="progress-fill" id="progress-bar-fill" style="width: 0%;"></div>
+    </div>
+
+    <!-- Palco Principal da Questão -->
+    <main id="question-stage" class="stage">
+      <article id="question-card" class="card" aria-label="Questão objetiva">
+        <div id="question-topic-subtle" class="question-topic-subtle hidden"></div>
+        <div id="question-stem" class="question-stem"></div>
+
+        <div id="options-list" class="options-list" role="radiogroup" aria-label="Alternativas"></div>
+
+        <div id="feedback-box" class="feedback-box hidden" aria-live="polite">
+          <div id="feedback-status" class="feedback-status"></div>
+          <p id="feedback-justification" class="feedback-justification"></p>
+        </div>
+      </article>
+
+      <!-- Barra de Ação: Responder -> Próxima -->
+      <div class="action-bar action-bar-single">
+        <button type="button" id="btn-submit" class="btn-primary" disabled>Responder</button>
+        <button type="button" id="btn-next" class="btn-primary hidden">Próxima questão</button>
+      </div>
+    </main>
+
+    <!-- Tela de Conclusão da Sessão / Bloco -->
+    <section id="session-complete" class="complete-box hidden" aria-live="polite">
+      <div id="complete-score" class="complete-score"></div>
+      <h2 id="complete-title" class="complete-title">Simulado concluído</h2>
+      <p id="complete-summary" class="complete-summary"></p>
+      <div class="complete-actions">
+        <button type="button" id="btn-retry-wrong" class="btn-review hidden">Refazer só as que errei</button>
+        <button type="button" id="btn-complete-restart" class="btn-primary">Recomeçar tudo</button>
+        <a href="index.html" class="btn-outline">Voltar ao portal</a>
+      </div>
+    </section>
+
+    <!-- Estado Vazio (quando um grupo do portal ainda não possui questões publicadas) -->
+    <section id="empty-group" class="complete-box hidden" aria-live="polite">
+      <h2 id="empty-group-title" class="complete-title">Em breve</h2>
+      <p id="empty-group-msg" class="complete-summary">As questões deste grupo serão liberadas próximo à avaliação.</p>
+      <div class="complete-actions">
+        <a href="index.html" class="btn-primary">Voltar ao portal</a>
+      </div>
+    </section>
+
+    <!-- Erro de carregamento -->
+    <section id="load-error" class="complete-box hidden" role="alert">
+      <h2 class="complete-title">Sem questões disponíveis</h2>
+      <p id="load-error-msg" class="complete-summary">Não foi possível carregar o simulado.</p>
+      <div class="complete-actions">
+        <a href="index.html" class="btn-outline">Voltar ao portal</a>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="questoes-data.js?v=9728c84d" defer></script>
+  <script src="study-core.js?v=1" defer></script>
+  <script src="questoes.js?v=2" defer></script>
+</body>
+</html>

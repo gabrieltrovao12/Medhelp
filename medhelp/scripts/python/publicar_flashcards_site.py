@@ -6,17 +6,6 @@ Converte arquivos Markdown (.md) no padrão Obsidian Spaced Repetition
 (Pergunta / ? / Resposta em tópicos) organizados em grupos (ex: Modular,
 TFC, LHM) nos arquivos estáticos `flashcards-data.json` e `flashcards-data.js`
 consumidos pelo leitor nativo do Portal Medhelp (`flashcards.html`).
-
-Uso via CLI:
-  python3 scripts/python/publicar_flashcards_site.py \
-    --modulo "Módulo de Dor" \
-    --grupo "Modular|Conferências e Tutoria|arq1.md,arq2.md" \
-    --grupo "TFC|Clínico e Cirúrgico|arq3.md" \
-    --grupo "LHM|Habilidades Médicas|arq4.md" \
-    --out-dir /home/vvgfilhos
-
-Uso via Manifesto JSON:
-  python3 scripts/python/publicar_flashcards_site.py --config manifesto.json
 """
 
 from __future__ import annotations
@@ -25,13 +14,24 @@ import argparse
 import datetime as dt
 import hashlib
 import json
-import os
 import re
 import sys
-import tempfile
-import unicodedata
 from pathlib import Path
 from typing import Any
+
+from _site_publish_utils import (
+    HTML_COMMENT_RE,
+    SEPARATOR_RE,
+    TAG_ONLY_RE,
+    atomic_write_text,
+    build_default_group_meta,
+    clean_section_title,
+    compute_content_version,
+    expand_source_paths,
+    parse_group_cli_spec,
+    slugify,
+    stamp_html_asset_version,
+)
 
 
 # ==============================================================================
@@ -39,67 +39,26 @@ from typing import Any
 # ==============================================================================
 
 SR_COMMENT_RE = re.compile(r"<!--\s*SR:[^>]*-->", re.IGNORECASE)
-HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
-LEADING_EMOJI_RE = re.compile(r"^[\W_]+(?=\w)", re.UNICODE)
-TAG_ONLY_RE = re.compile(r"^(?:#[A-Za-zÀ-ÿ0-9_/-]+\s*)+$")
-SEPARATOR_RE = re.compile(r"^[-*_]{3,}\s*$")
 HEADING_H1_RE = re.compile(r"^#\s+(.+)$")
 HEADING_H2_RE = re.compile(r"^#{2,3}\s+(.+)$")
 QR_QUESTION_RE = re.compile(r"^(?:Q|P)\s*:\s*(.+)$", re.IGNORECASE)
 QR_ANSWER_RE = re.compile(r"^(?:R|A)\s*:\s*(.*)$", re.IGNORECASE)
 INLINE_DOUBLE_COLON_RE = re.compile(r"^(.+?)\s*::\s*(.+)$")
 
-DEFAULT_GROUP_META: dict[str, dict[str, str]] = {
-    "modular": {
-        "icone": "layers",
-        "descricao": "Conferências, tutorias e temas centrais do módulo para revisão rápida pré-prova.",
-        "tag": "Prova Modular",
-    },
-    "tfc": {
-        "icone": "microscope",
-        "descricao": "Conceitos clínico-cirúrgicos e raciocínio diagnóstico de TFC.",
-        "tag": "TFC",
-    },
-    "lhm": {
-        "icone": "stethoscope",
-        "descricao": "Semiologia, condutas práticas e pontos-chave de Habilidades Médicas e OSCE.",
-        "tag": "Habilidades",
-    },
-    "lacuna-zero": {
-        "icone": "sparkles",
-        "descricao": "Pontos críticos de alto rendimento para fechar lacunas antes da avaliação.",
-        "tag": "Lacuna Zero",
-    },
-}
+DEFAULT_GROUP_META = build_default_group_meta("flashcards")
 
 
 # ==============================================================================
-# UTILITÁRIOS
+# UTILITÁRIOS ESPECÍFICOS DE FLASHCARDS
 # ==============================================================================
-
-def slugify(text: str) -> str:
-    """Converte um texto em slug ASCII seguro para URLs e chaves."""
-    normalized = unicodedata.normalize("NFKD", text or "")
-    ascii_only = normalized.encode("ascii", "ignore").decode("ascii")
-    slug = re.sub(r"[^a-zA-Z0-9]+", "-", ascii_only.lower()).strip("-")
-    return slug or "grupo"
-
 
 def clean_topic_name(filename: str) -> str:
     """Extrai um rótulo limpo de tema a partir do nome do arquivo .md."""
-    stem = Path(filename).stem
-    stem = stem.replace("_", " ")
+    stem = Path(filename).stem.replace("_", " ")
     stem = re.sub(r"\s*[-–—]\s*Flashcards\s*$", "", stem, flags=re.IGNORECASE)
     stem = re.sub(r"\s+Flashcards\s*$", "", stem, flags=re.IGNORECASE)
     stem = re.sub(r"\s+", " ", stem).strip(" -–—")
     return stem or "Geral"
-
-
-def clean_section_title(raw: str) -> str:
-    """Remove emojis decorativos iniciais e espaços extras de subtítulos H2/H3."""
-    cleaned = raw.strip()
-    cleaned = re.sub(r"^[^\wÀ-ÿ(]+", "", cleaned, flags=re.UNICODE).strip()
-    return cleaned or raw.strip()
 
 
 def make_card_id(group_id: str, question: str) -> str:
@@ -108,28 +67,6 @@ def make_card_id(group_id: str, question: str) -> str:
     digest = hashlib.sha1(f"{group_id}|{norm_q}".encode("utf-8")).hexdigest()
     return f"{group_id[:6]}_{digest[:10]}"
 
-
-def atomic_write_text(dest: Path, content: str) -> None:
-    """Escreve arquivo no disco de forma atômica via arquivo temporário + replace."""
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_path = tempfile.mkstemp(prefix=f".{dest.name}.", dir=str(dest.parent))
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(content)
-            fh.flush()
-            os.fsync(fh.fileno())
-        os.replace(tmp_path, dest)
-    except Exception:
-        try:
-            os.unlink(tmp_path)
-        except OSError:
-            pass
-        raise
-
-
-# ==============================================================================
-# PARSER OBSIDIAN SPACED REPETITION (.MD)
-# ==============================================================================
 
 def strip_yaml_frontmatter(text: str) -> str:
     """Remove bloco YAML frontmatter (--- ... ---) no início do arquivo, se houver."""
@@ -141,17 +78,17 @@ def strip_yaml_frontmatter(text: str) -> str:
     return text
 
 
+# ==============================================================================
+# PARSER OBSIDIAN SPACED REPETITION (.MD)
+# ==============================================================================
+
 def parse_obsidian_flashcards(
     raw_text: str,
     source_name: str,
     group_id: str,
 ) -> tuple[list[dict[str, Any]], list[str]]:
     """
-    Faz parsing de um arquivo .md de flashcards no padrão:
-      Pergunta (1 ou mais linhas contíguas)
-      ?
-      Resposta em tópicos ou texto (até linha em branco / separador / heading)
-
+    Faz parsing de um arquivo .md de flashcards nos formatos Q:/R:, `::` ou `Pergunta / ? / Resposta`.
     Retorna (cards, warnings).
     """
     warnings: list[str] = []
@@ -170,7 +107,6 @@ def parse_obsidian_flashcards(
     while i < n:
         stripped = lines[i].strip()
 
-        # Ignora linhas vazias, comentários SR/HTML isolados e tags puras (#study)
         if not stripped:
             i += 1
             continue
@@ -183,7 +119,6 @@ def parse_obsidian_flashcards(
             i += 1
             continue
 
-        # Metadados iniciais (> **Disciplina/Tema:** ...) e título H1
         if HEADING_H1_RE.match(stripped):
             i += 1
             continue
@@ -197,7 +132,6 @@ def parse_obsidian_flashcards(
             i += 1
             continue
 
-        # Subseção H2/H3 (ex: ## 📎 Objetivo 05) vira subtema do card
         m_h2 = HEADING_H2_RE.match(stripped)
         if m_h2:
             in_header_block = False
@@ -205,10 +139,6 @@ def parse_obsidian_flashcards(
             i += 1
             continue
 
-        # A partir daqui, tentamos ler um card em um dos 3 formatos suportados:
-        # 1) Formato Q:/R: (ou P:/R:, Q:/A:)
-        # 2) Formato inline Obsidian (Pergunta :: Resposta)
-        # 3) Formato padrão Obsidian multiline (Pergunta / ? / Resposta)
         in_header_block = False
 
         # --- Formato 1: Q: / R: ---
@@ -306,7 +236,6 @@ def parse_obsidian_flashcards(
             j += 1
 
         if not found_q_sep:
-            # Bloco de texto sem delimitador "?" — avança e registra aviso se relevante
             if q_lines and not q_lines[0].startswith(">"):
                 warnings.append(
                     f"[{source_name}:L{i + 1}] Bloco ignorado sem delimitador '?': "
@@ -320,7 +249,6 @@ def parse_obsidian_flashcards(
             i = j + 1
             continue
 
-        # Captura linhas da resposta após o "?"
         a_lines: list[str] = []
         k = j + 1
         while k < n:
@@ -330,7 +258,6 @@ def parse_obsidian_flashcards(
                 break
             if SEPARATOR_RE.match(s) or HEADING_H2_RE.match(s) or HEADING_H1_RE.match(s):
                 break
-            # Se encontrar comentário SR isolado, encerra ou ignora sem quebrar resposta
             if SR_COMMENT_RE.fullmatch(s):
                 k += 1
                 continue
@@ -348,8 +275,6 @@ def parse_obsidian_flashcards(
 
         question_text = " ".join(q_lines).strip()
         answer_text = "\n".join(a_lines).strip()
-
-        # Define tema amigável (se arquivo tem subseções como "Objetivo 05", usa-a para filtro fino)
         tema_label = current_section if current_section else base_topic
 
         cards.append(
@@ -361,7 +286,6 @@ def parse_obsidian_flashcards(
                 "fonte": base_topic,
             }
         )
-
         i = k
 
     return cards, warnings
@@ -370,55 +294,6 @@ def parse_obsidian_flashcards(
 # ==============================================================================
 # MONTAGEM DE GRUPOS E COMPILAÇÃO
 # ==============================================================================
-
-def expand_source_paths(raw_paths: list[str]) -> list[Path]:
-    """Expande caminhos de arquivos .md ou diretórios contendo .md em ordem determinística."""
-    resolved: list[Path] = []
-    for item in raw_paths:
-        p = Path(item).expanduser()
-        if not p.exists():
-            raise FileNotFoundError(f"Caminho não encontrado: {p}")
-        if p.is_dir():
-            md_files = sorted(p.glob("*.md"), key=lambda x: x.name.lower())
-            resolved.extend(md_files)
-        elif p.suffix.lower() == ".md":
-            resolved.append(p)
-        else:
-            raise ValueError(f"Arquivo ignorado (não é .md): {p}")
-    return resolved
-
-
-def parse_group_cli_spec(spec: str) -> dict[str, Any]:
-    """
-    Aceita dois formatos convenientes via CLI:
-      1) "Nome|Descrição opcional|arq1.md,arq2.md"
-      2) "Nome=arq1.md,arq2.md"
-    """
-    if "|" in spec:
-        parts = [p.strip() for p in spec.split("|")]
-        if len(parts) == 2:
-            nome, files_str = parts
-            descricao = ""
-        elif len(parts) >= 3:
-            nome, descricao = parts[0], parts[1]
-            files_str = "|".join(parts[2:])
-        else:
-            raise ValueError(f"Especificação de --grupo inválida: {spec!r}")
-    elif "=" in spec:
-        nome, files_str = [p.strip() for p in spec.split("=", 1)]
-        descricao = ""
-    else:
-        raise ValueError(
-            f"Formato inválido em --grupo: {spec!r}. "
-            "Use 'Nome|Descrição|arq1.md,arq2.md' ou 'Nome=arq1.md,arq2.md'."
-        )
-
-    arquivos = [f.strip() for f in files_str.split(",") if f.strip()]
-    if not nome or not arquivos:
-        raise ValueError(f"Grupo sem nome ou sem arquivos .md: {spec!r}")
-
-    return {"nome": nome, "descricao": descricao, "arquivos": arquivos}
-
 
 def compile_flashcards_bundle(
     modulo: str,
@@ -516,7 +391,7 @@ def compile_flashcards_bundle(
 
 
 def write_bundle_outputs(bundle: dict[str, Any], out_dir: Path) -> tuple[Path, Path]:
-    """Grava flashcards-data.json e flashcards-data.js de forma atômica."""
+    """Grava flashcards-data.json/.js de forma atômica (0644) e carimba ?v= no flashcards.html."""
     json_path = out_dir / "flashcards-data.json"
     js_path = out_dir / "flashcards-data.js"
 
@@ -529,6 +404,9 @@ def write_bundle_outputs(bundle: dict[str, Any], out_dir: Path) -> tuple[Path, P
 
     atomic_write_text(json_path, json_str)
     atomic_write_text(js_path, js_str)
+
+    version = compute_content_version(json_str)
+    stamp_html_asset_version(out_dir / "flashcards.html", "flashcards-data.js", version)
     return json_path, js_path
 
 
