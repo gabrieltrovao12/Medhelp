@@ -408,3 +408,43 @@ Inspeção completa das 5 páginas do portal (`index.html`, `materiais.html`, `f
    - **Home (`index.html`, `styles.css`, `agenda.js` apresentacional):** cabeçalho editorial com eyebrow `MEDHELP · 2026.2 · MÓDULO DE DOR`, título limpo em `Playfair Display` e instrução concisa; remoção das barras `border-top: 3px` nos 7 blocos; marcação puramente apresentacional em `renderWeeklyStrip` (`is-hoje`, `is-proximo`, `is-passado` + selo discreto `Hoje`/`Próximo`) sem tocar na lógica de negócio de `getWeeklySummary`.
    - **Superfícies, Leitura e Touch (`study-base.css`, `materiais.css`, `flashcards.css`, `questoes.css`, `agenda.css`):** geometria concêntrica (`outer = inner + padding`), alinhamento óptico de padding em botões com ícone (`2px` menor no lado do ícone), substituição de bordas unilaterais por bordas completas suaves, medida de leitura `64–68ch` com revelação suave de 180 ms sem 3D, alvos de toque `>= 44px` em desktop/iPad/mobile e isolamento de `:hover` sob `@media (hover: hover)`.
 4. **Estilo (E) & Gatilho (G):** Inspeção visual renderizada em viewports desktop e mobile via `impeccable shot` / `measure align` e validação automatizada de regressão (sintaxe JS, contratos DOM/GA4, links e symlinks).
+
+
+---
+
+## 35. Reestruturação Editorial 2 Colunas da Home & Catálogo Híbrido Inteligente (`index` + `materiais` — Item 35)
+
+### 35.1 Diagnóstico Estrutural e Tese Espacial (`impeccable layout` + `better-ui`)
+1. **Home (`index.html` + `styles.css`):**
+   - No layout anterior em coluna única (`max-width: 960px`), a faixa horizontal `"Esta semana"` empurrava os materiais para baixo e o grid `2×3` exibia simultaneamente todas as 16 linhas internas dos 6 cartões com o mesmo peso visual, sem contadores quantitativos de cards, questões ou arquivos.
+   - **Tese espacial:** separar a página em **2 colunas assimétricas** no desktop/iPad (`minmax(0, 1.55fr) minmax(300px, 0.95fr)`, empilhando em `1fr` em `<= 860px`):
+     - **Coluna Principal (Esquerda):** abre com **Prática Ativa** em destaque verde sálvia (`#F3F6EE` / borda `--verde-borda` / ícone `#556B2F`) em 2 cartões lado a lado (`Flashcards` e `Questões e Simulados`) com contadores reais (`90 cards`, `13 questões`, `Em breve`), seguida pelas **Pastas do Drive em Fichário Acordeão** (`<details class="pasta-bloco pasta-acordeao">`) em estética papel/pedra sem cabeçalho verde, iniciando apenas `Tutoria` aberta (`open`) e mantendo `Habilidades Médicas`, `TFC` e `Outros` recolhidos em 1 linha escaneável com badge `N pastas · X arq.`.
+     - **Coluna Lateral Sticky (Direita, `#agenda-semana`):** cartão vertical `"Esta semana"` com cabeçalho sólido em Verde Musgo (`#556B2F`), linha do tempo vertical dos compromissos (passados atenuados com contraste `>= 4.5:1`, marco `Hoje`/`Próximo` em caixa `--verde-soft`) e botão inferior de largura total `"Abrir agenda mensal"`. A ordem DOM (`main` → `aside`) coincide 100% com a leitura esquerda→direita no desktop e prioriza estudo ativo + Tutoria na primeira dobra do celular (`<= 860px`).
+2. **Catálogo de Materiais (`materiais.html` + `materiais.css` + `materiais.js`):**
+   - O modelo anterior usava apenas pílulas horizontais de 1º nível e `<details>` internos com 4 cores diferentes por profundidade (`depth-2` azul, `depth-3` âmbar, `depth-4` roxo), dificultando a navegação profunda em pastas como `TFC Clínico > Assuntos Antigos` e `Habilidades > OSCE > Clínico` em telas largas e gerando ruído cromático no celular.
+   - **Tese espacial (Híbrido Inteligente com breakpoint `820px`):**
+     - **Desktop e iPad Paisagem (`> 820px`) — Explorer em 2 Colunas:** sidebar sticky à esquerda (`260px`, superfície verde sálvia `#F3F6EE`, `overscroll-behavior: contain`) com árvore hierárquica completa do bloco ativo (`Todos os arquivos` + pastas e subpastas recursivas com conector de nível e contadores, nó ativo em `#556B2F` com texto `#FFFFFF`; filhos internos de pastas arquivadas como `Assuntos Antigos` expandem na árvore sob demanda ao selecionar o nó) + painel principal branco (`#FFFFFF`) à direita contendo: (1) cabeçalho com **Breadcrumb clicável** + contador + `"Abrir no Drive"`, (2) **Faixa de Subpastas Clicáveis** sincronizada com a árvore (posicionando pastas históricas discretamente ao final), e (3) lista direta de arquivos com badges de formato, selo `Novo` e ações `Abrir` / `Baixar`.
+     - **Mobile e Telas Estreitas (`<= 820px`) — Pílulas + Árvore Monocromática:** oculta a sidebar fixa, exibe pílulas horizontais no topo e renderiza subpastas recursivas em `<details>` estritamente monocromáticos: nível 1 em oliva suave (`#F1F4EC` / borda `#D8E0CE`) e níveis 2+ em pedra quente (`#F5F4EF` / borda `#E5E4DE`) conectados por linha-guia vertical fina (`1.5px solid #D6DDD0`), iniciando `Assuntos Antigos` recolhido por padrão.
+     - **Busca Instantânea (`#search-input`):** pesquisa transversal em todo o escopo selecionado, achatando/exibindo automaticamente arquivos correspondentes de subpastas profundas com trilha da pasta de origem (`file-origin-path`).
+
+### 35.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - Entradas: `flashcards-data.js` (`window.MEDHELP_FLASHCARDS_DATA`), `questoes-data.js` (`window.MEDHELP_QUESTOES_DATA`), `agenda-data.js` (`window.MEDHELP_AGENDA_DATA`) e `materiais-data.json` (cache `localStorage` `medhelp_materiais_cache_v1` + `fetch` `no-cache`).
+   - Saídas: interface reestruturada na Home (`index.html`, `styles.css`, `home.js`) e no Catálogo (`materiais.html`, `materiais.css`, `materiais.js`), mantendo 100% de compatibilidade com `analytics.js`, `agenda.js`, `_site_publish_utils.py`, GitHub Pages (`/home/vvgfilhos/`) e symlinks em `/home/vvgfilhos/medhelp/`.
+2. **Link (L):**
+   - Zero modificação em IDs de pastas do Google Drive, URLs de visualização/download, dados de `*-data.js` / `*-data.json` ou ID GA4 (`G-ZRZ8CP11KF`).
+   - Carregamento seguro de `materiais-data.json` em `home.js` com `try/catch`, leitura instantânea de `localStorage` (`medhelp_materiais_cache_v1`) e fallback limpo (exibindo apenas `3 pastas` sem números quebrados caso aberto via `file://` offline sem cache).
+3. **Arquitetura (A):**
+   - **`index.html` + `styles.css` + `home.js` (+ symlink `medhelp/home.js` e whitelist em `/.gitignore`):**
+     - Preservação estrita do contrato DOM de `analytics.js`: todo item navegável permanece como `a.sub-item[href]` dentro de `.pasta-bloco` contendo `.pasta-nome`, com o rótulo isolado em `.sub-nome` e a contagem separada em `.sub-count`.
+     - Preservação estrita do contrato DOM de `agenda.js`: `#agenda-semana`, `#agenda-semana-titulo`, `#agenda-semana-periodo`, `#agenda-semana-eventos`, `#agenda-semana-lembretes` e `.agenda-cta`.
+     - Atualização de `publicar_flashcards_site.py` e `publicar_questoes_site.py` para carimbar `stamp_html_asset_version` também em `index.html` a cada publicação futura.
+   - **`materiais.html` + `materiais.css` + `materiais.js`:**
+     - Resolução hierárquica de nós (`findNodePath`) suportando `?bloco=`, `?pasta=` e `?sub=` com sincronização `history.replaceState` sem quebrar rotas existentes.
+     - Adaptação responsiva sincronizada via CSS + `window.matchMedia('(max-width: 820px)')` mantendo estado único entre árvore lateral, breadcrumb, faixa de subpastas clicáveis, pílulas mobile e busca instantânea.
+     - Construção 100% DOM pura (`createElement`, `createElementNS`, `textContent` — zero `innerHTML`).
+4. **Estilo (E) — `applying-brand-guidelines` + `impeccable` + `better-ui`:**
+   - Modo claro obrigatório (`#F8F9F6`, `#FFFFFF`, `#FAFBF8`, `#F3F6EE`), uso estrito do Verde Musgo (`#556B2F`) apenas em `"Esta semana"`, `Flashcards`/`Questões` e controles primários ativos.
+   - Raios concêntricos (`outerRadius = innerRadius + padding`), alinhamento óptico de `2px` no lado de ícones, `stroke-width: 1.5px` com `vector-effect: non-scaling-stroke`, alvos de toque `>= 44px` em 100% dos controles interativos, `:hover` isolado em `@media (hover: hover)` e contraste WCAG AA `>= 4.5:1`.
+5. **Gatilho (G):**
+   - Validação sintática (`node --check`), testes automatizados de contratos DOM/GA4/SWR/rotas, `impeccable detect`, `impeccable measure align` (`0 findings`) e inspeção visual renderizada em `1440×900`, `1024×768`, `768×1024` e `390×844`.

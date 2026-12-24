@@ -9,8 +9,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
 
   <!-- Google Analytics 4 (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
@@ -28,249 +28,312 @@
       </p>
     </header>
 
-    <section id="agenda-semana" class="agenda-semana" aria-labelledby="agenda-semana-titulo">
-      <div class="agenda-semana-topo">
-        <div class="agenda-semana-ident">
-          <span class="agenda-icone-wrap" aria-hidden="true">
-            <svg class="icon" viewBox="0 0 24 24">
-              <rect x="3" y="4" width="18" height="18" rx="2" />
-              <line x1="16" y1="2" x2="16" y2="6" />
-              <line x1="8" y1="2" x2="8" y2="6" />
-              <line x1="3" y1="10" x2="21" y2="10" />
-            </svg>
-          </span>
-          <h2 id="agenda-semana-titulo" class="agenda-semana-titulo">Esta semana</h2>
-          <span id="agenda-semana-periodo" class="agenda-semana-periodo" hidden></span>
-        </div>
+    <div class="portal-layout">
 
-        <a href="agenda.html" class="agenda-cta">
-          <span>Ver agenda completa</span>
-          <svg class="icon agenda-cta-seta" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-      </div>
+      <!-- COLUNA PRINCIPAL (ESQUERDA): PRÁTICA ATIVA + FICHÁRIO ACORDEÃO DE PASTAS -->
+      <main class="portal-main">
 
-      <div id="agenda-semana-eventos" class="agenda-semana-eventos"></div>
-      <div id="agenda-semana-lembretes" class="agenda-semana-lembretes" hidden></div>
-    </section>
+        <!-- SEÇÃO 1: PRÁTICA ATIVA EM DESTAQUE VERDE -->
+        <section class="pratica-grid" aria-label="Prática ativa">
 
-    <main class="grid-pastas">
+          <!-- FLASHCARDS -->
+          <section class="pasta-bloco pasta-pratica pasta-bloco-flashcards" aria-labelledby="titulo-flashcards">
+            <div class="pasta-header header-estatico">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <rect x="2" y="6" width="16" height="14" rx="2" />
+                  <path d="M6 6V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2" />
+                </svg>
+              </span>
+              <h2 id="titulo-flashcards" class="pasta-nome">Flashcards</h2>
+              <span class="pratica-total-badge" data-total-kind="flashcards" hidden></span>
+            </div>
+            <div class="subpastas-lista">
+              <a href="flashcards.html?grupo=modular" class="sub-item" aria-label="Acessar Flashcards Modular">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">Modular</span>
+                <span class="sub-count" data-fc-count="modular"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="flashcards.html?grupo=tfc" class="sub-item" aria-label="Acessar Flashcards TFC">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">TFC</span>
+                <span class="sub-count" data-fc-count="tfc"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="flashcards.html?grupo=lhm" class="sub-item" aria-label="Acessar Flashcards LHM">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">LHM</span>
+                <span class="sub-count" data-fc-count="lhm"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </section>
 
-      <!-- 1. TUTORIA -->
-      <section class="pasta-bloco" aria-labelledby="titulo-tutoria">
-        <a href="materiais.html?bloco=tutoria" class="pasta-header" aria-label="Acessar materiais de Tutoria - Módulo de Dor">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
-            </svg>
-          </span>
-          <h2 id="titulo-tutoria" class="pasta-nome">Módulo de Dor - Tutoria</h2>
-          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-        <div class="subpastas-lista">
-          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-01" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Problema 01</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-02" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Problema 02</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=tutoria&amp;pasta=problema-03" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Problema 03</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+          <!-- QUESTÕES E SIMULADOS -->
+          <section class="pasta-bloco pasta-pratica pasta-bloco-questoes" aria-labelledby="titulo-questoes">
+            <div class="pasta-header header-estatico">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <rect x="8" y="2" width="8" height="4" rx="1" />
+                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                  <path d="m9 14 2 2 4-4" />
+                </svg>
+              </span>
+              <h2 id="titulo-questoes" class="pasta-nome">Questões e Simulados</h2>
+              <span class="pratica-total-badge" data-total-kind="questoes" hidden></span>
+            </div>
+            <div class="subpastas-lista">
+              <a href="questoes.html?grupo=modular" class="sub-item" aria-label="Acessar Questões Modular">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">Modular</span>
+                <span class="sub-count" data-q-count="modular"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="questoes.html?grupo=tfc" class="sub-item" aria-label="Acessar Questões TFC">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">TFC</span>
+                <span class="sub-count" data-q-count="tfc"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="questoes.html?grupo=lhm" class="sub-item" aria-label="Acessar Questões LHM">
+                <span class="sub-marcador destaque" aria-hidden="true"></span>
+                <span class="sub-nome">LHM</span>
+                <span class="sub-count" data-q-count="lhm"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </section>
 
-      <!-- 2. OUTROS (LACUNA ZERO E CONFERÊNCIAS) -->
-      <section class="pasta-bloco bloco-outros" aria-labelledby="titulo-outros">
-        <div class="pasta-header header-estatico">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
-            </svg>
-          </span>
-          <h2 id="titulo-outros" class="pasta-nome">Outros</h2>
-        </div>
-        <div class="subpastas-lista">
-          <a href="materiais.html?bloco=outros&amp;pasta=lacuna-zero" class="sub-item" aria-label="Acessar materiais de Lacuna Zero">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Lacuna Zero</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=outros&amp;pasta=conferencias" class="sub-item" aria-label="Acessar materiais de Conferências">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Conferências</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+        </section>
 
-      <!-- 3. HABILIDADES MÉDICAS -->
-      <section class="pasta-bloco" aria-labelledby="titulo-habilidades">
-        <a href="materiais.html?bloco=habilidades" class="pasta-header" aria-label="Acessar materiais de Habilidades Médicas">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
-              <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
-              <circle cx="20" cy="10" r="2" />
-            </svg>
-          </span>
-          <h2 id="titulo-habilidades" class="pasta-nome">Habilidades Médicas</h2>
-          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-        <div class="subpastas-lista">
-          <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-cirurgicas" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Habilidades Cirúrgicas</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-clinicas" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">Habilidades Clínicas</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=habilidades&amp;pasta=osce" class="sub-item" aria-label="Acessar materiais de OSCE">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">OSCE</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+        <!-- SEÇÃO 2: PASTAS DO GOOGLE DRIVE EM FICHÁRIO ACORDEÃO -->
+        <section class="fichario-pastas" aria-label="Pastas de materiais por disciplina">
 
-      <!-- 4. TFC -->
-      <section class="pasta-bloco" aria-labelledby="titulo-tfc">
-        <a href="materiais.html?bloco=tfc" class="pasta-header" aria-label="Acessar materiais de TFC">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
-              <polyline points="14 2 14 8 20 8" />
-              <line x1="16" y1="13" x2="8" y2="13" />
-              <line x1="16" y1="17" x2="8" y2="17" />
-            </svg>
-          </span>
-          <h2 id="titulo-tfc" class="pasta-nome">TFC</h2>
-          <svg class="icon pasta-seta" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-        <div class="subpastas-lista">
-          <a href="materiais.html?bloco=tfc&amp;pasta=tfc-clinico" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">TFC Clínico</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="materiais.html?bloco=tfc&amp;pasta=tfc-cirurgico" class="sub-item">
-            <span class="sub-marcador" aria-hidden="true"></span>
-            <span class="sub-nome">TFC Cirúrgico</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+          <!-- 1. TUTORIA (ABERTO POR PADRÃO) -->
+          <details class="pasta-bloco pasta-acordeao" open>
+            <summary class="pasta-summary">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                </svg>
+              </span>
+              <h2 id="titulo-tutoria" class="pasta-nome">Módulo de Dor - Tutoria</h2>
+              <span class="pasta-meta-badge" data-bloco-count="tutoria" data-pastas-label="3 pastas">3 pastas</span>
+              <svg class="icon pasta-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div class="subpastas-lista">
+              <a href="materiais.html?bloco=tutoria&amp;pasta=problema-01" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Problema 01</span>
+                <span class="sub-count" data-pasta-count="tutoria/problema-01"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=tutoria&amp;pasta=problema-02" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Problema 02</span>
+                <span class="sub-count" data-pasta-count="tutoria/problema-02"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=tutoria&amp;pasta=problema-03" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Problema 03</span>
+                <span class="sub-count" data-pasta-count="tutoria/problema-03"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=tutoria" class="sub-item sub-item-todos" aria-label="Ver todos os arquivos de Tutoria">
+                <span class="sub-nome">Ver todos os arquivos de Tutoria</span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </details>
 
-      <!-- 5. FLASHCARDS -->
-      <section class="pasta-bloco pasta-bloco-flashcards" aria-labelledby="titulo-flashcards">
-        <div class="pasta-header header-estatico">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <rect x="2" y="6" width="16" height="14" rx="2" />
-              <path d="M6 6V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2" />
-            </svg>
-          </span>
-          <h2 id="titulo-flashcards" class="pasta-nome">Flashcards</h2>
-        </div>
-        <div class="subpastas-lista">
-          <a href="flashcards.html?grupo=modular" class="sub-item" aria-label="Acessar Flashcards Modular">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">Modular</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="flashcards.html?grupo=tfc" class="sub-item" aria-label="Acessar Flashcards TFC">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">TFC</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="flashcards.html?grupo=lhm" class="sub-item" aria-label="Acessar Flashcards LHM">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">LHM</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+          <!-- 2. HABILIDADES MÉDICAS (RECOLHIDO POR PADRÃO) -->
+          <details class="pasta-bloco pasta-acordeao">
+            <summary class="pasta-summary">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                  <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                  <circle cx="20" cy="10" r="2" />
+                </svg>
+              </span>
+              <h2 id="titulo-habilidades" class="pasta-nome">Habilidades Médicas</h2>
+              <span class="pasta-meta-badge" data-bloco-count="habilidades" data-pastas-label="3 pastas">3 pastas</span>
+              <svg class="icon pasta-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div class="subpastas-lista">
+              <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-cirurgicas" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Habilidades Cirúrgicas</span>
+                <span class="sub-count" data-pasta-count="habilidades/habilidades-cirurgicas"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=habilidades&amp;pasta=habilidades-clinicas" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Habilidades Clínicas</span>
+                <span class="sub-count" data-pasta-count="habilidades/habilidades-clinicas"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=habilidades&amp;pasta=osce" class="sub-item" aria-label="Acessar materiais de OSCE">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">OSCE</span>
+                <span class="sub-count" data-pasta-count="habilidades/osce"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=habilidades" class="sub-item sub-item-todos" aria-label="Ver todos os arquivos de Habilidades Médicas">
+                <span class="sub-nome">Ver todos os arquivos de Habilidades Médicas</span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </details>
 
-      <!-- 6. QUESTÕES E SIMULADOS -->
-      <section class="pasta-bloco pasta-bloco-questoes" aria-labelledby="titulo-questoes">
-        <div class="pasta-header header-estatico">
-          <span class="pasta-icone-wrap" aria-hidden="true">
-            <svg class="icon pasta-icone" viewBox="0 0 24 24">
-              <rect x="8" y="2" width="8" height="4" rx="1" />
-              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
-              <path d="m9 14 2 2 4-4" />
-            </svg>
-          </span>
-          <h2 id="titulo-questoes" class="pasta-nome">Questões e Simulados</h2>
-        </div>
-        <div class="subpastas-lista">
-          <a href="questoes.html?grupo=modular" class="sub-item" aria-label="Acessar Questões Modular">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">Modular</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="questoes.html?grupo=tfc" class="sub-item" aria-label="Acessar Questões TFC">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">TFC</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="questoes.html?grupo=lhm" class="sub-item" aria-label="Acessar Questões LHM">
-            <span class="sub-marcador destaque" aria-hidden="true"></span>
-            <span class="sub-nome">LHM</span>
-            <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+          <!-- 3. TFC (RECOLHIDO POR PADRÃO) -->
+          <details class="pasta-bloco pasta-acordeao">
+            <summary class="pasta-summary">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </span>
+              <h2 id="titulo-tfc" class="pasta-nome">TFC</h2>
+              <span class="pasta-meta-badge" data-bloco-count="tfc" data-pastas-label="2 pastas">2 pastas</span>
+              <svg class="icon pasta-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div class="subpastas-lista">
+              <a href="materiais.html?bloco=tfc&amp;pasta=tfc-clinico" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">TFC Clínico</span>
+                <span class="sub-count" data-pasta-count="tfc/tfc-clinico"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=tfc&amp;pasta=tfc-cirurgico" class="sub-item">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">TFC Cirúrgico</span>
+                <span class="sub-count" data-pasta-count="tfc/tfc-cirurgico"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=tfc" class="sub-item sub-item-todos" aria-label="Ver todos os arquivos de TFC">
+                <span class="sub-nome">Ver todos os arquivos de TFC</span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </details>
 
-    </main>
+          <!-- 4. OUTROS (RECOLHIDO POR PADRÃO) -->
+          <details class="pasta-bloco pasta-acordeao bloco-outros">
+            <summary class="pasta-summary">
+              <span class="pasta-icone-wrap" aria-hidden="true">
+                <svg class="icon pasta-icone" viewBox="0 0 24 24">
+                  <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+                </svg>
+              </span>
+              <h2 id="titulo-outros" class="pasta-nome">Outros</h2>
+              <span class="pasta-meta-badge" data-bloco-count="outros" data-pastas-label="2 pastas">2 pastas</span>
+              <svg class="icon pasta-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div class="subpastas-lista">
+              <a href="materiais.html?bloco=outros&amp;pasta=lacuna-zero" class="sub-item" aria-label="Acessar materiais de Lacuna Zero">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Lacuna Zero</span>
+                <span class="sub-count" data-pasta-count="outros/lacuna-zero"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="materiais.html?bloco=outros&amp;pasta=conferencias" class="sub-item" aria-label="Acessar materiais de Conferências">
+                <span class="sub-marcador" aria-hidden="true"></span>
+                <span class="sub-nome">Conferências</span>
+                <span class="sub-count" data-pasta-count="outros/conferencias"></span>
+                <svg class="icon sub-seta" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </details>
+
+        </section>
+
+      </main>
+
+      <!-- COLUNA LATERAL STICKY (DIREITA): AGENDA VERTICAL "ESTA SEMANA" -->
+      <aside class="portal-sidebar" aria-label="Agenda acadêmica semanal">
+        <section id="agenda-semana" class="agenda-semana" aria-labelledby="agenda-semana-titulo">
+          <div class="agenda-semana-topo">
+            <span class="agenda-icone-wrap" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </span>
+            <div class="agenda-semana-titulos">
+              <h2 id="agenda-semana-titulo" class="agenda-semana-titulo">Esta semana</h2>
+              <span id="agenda-semana-periodo" class="agenda-semana-periodo" hidden></span>
+            </div>
+          </div>
+
+          <div id="agenda-semana-eventos" class="agenda-semana-eventos"></div>
+          <div id="agenda-semana-lembretes" class="agenda-semana-lembretes" hidden></div>
+
+          <div class="agenda-semana-rodape">
+            <a href="agenda.html" class="agenda-cta">
+              <span>Abrir agenda mensal</span>
+              <svg class="icon agenda-cta-seta" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </section>
+      </aside>
+
+    </div>
 
     <footer class="portal-footer">
       Desenvolvido por Gabriel Trovão &copy; 2026
@@ -278,7 +341,10 @@
 
   </div>
 
+  <script src="flashcards-data.js?v=60684f01" defer></script>
+  <script src="questoes-data.js?v=9728c84d" defer></script>
   <script src="agenda-data.js?v=8bbcb8a1" defer></script>
   <script src="agenda.js?v=3" defer></script>
+  <script src="home.js?v=1" defer></script>
 </body>
 </html>

@@ -407,6 +407,7 @@ def write_bundle_outputs(bundle: dict[str, Any], out_dir: Path) -> tuple[Path, P
 
     version = compute_content_version(json_str)
     stamp_html_asset_version(out_dir / "flashcards.html", "flashcards-data.js", version)
+    stamp_html_asset_version(out_dir / "index.html", "flashcards-data.js", version)
     return json_path, js_path
 
 

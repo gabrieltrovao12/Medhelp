@@ -1,11 +1,12 @@
 /* ==========================================================================
-   PORTAL MEDHELP — ESTÉTICA EDITORIAL ORGÂNICA, LIMPA E CONCÊNTRICA
+   PORTAL MEDHELP — ESTÉTICA EDITORIAL EM 2 COLUNAS, ORGÂNICA E CONCÊNTRICA
    ========================================================================== */
 
 :root {
   /* Paleta Institucional Medhelp */
   --verde: #556B2F;
   --verde-hover: #455825;
+  --verde-tinta-forte: #3B4D1E;
   --verde-claro: #A3B18A;
   --verde-soft: rgba(85, 107, 47, 0.08);
   --verde-soft-hover: rgba(85, 107, 47, 0.13);
@@ -71,7 +72,7 @@ html, body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -100,9 +101,9 @@ html, body {
    ========================================================================== */
 
 .portal {
-  max-width: 960px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: var(--space-10) var(--space-6) 52px;
+  padding: var(--space-8) var(--space-6) 52px;
 }
 
 .portal-header {
@@ -137,284 +138,42 @@ html, body {
   color: var(--texto-sec);
   line-height: 1.56;
   margin: 10px 0 0;
-  max-width: 62ch;
+  max-width: 64ch;
   text-wrap: pretty;
 }
 
 /* ==========================================================================
-   FAIXA COMPACTA DA AGENDA SEMANAL
+   GRID EDITORIAL EM 2 COLUNAS ASSIMÉTRICAS (DESKTOP / IPAD > 860px)
    ========================================================================== */
 
-.agenda-semana {
-  background: var(--surface);
-  border: 1px solid var(--verde-borda);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
-  margin-bottom: var(--space-6);
+.portal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.95fr);
+  gap: var(--space-6);
+  align-items: start;
 }
 
-/* outer 16px = inner 8px + 8px padding */
-.agenda-semana-topo {
+.portal-main {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 14px;
-  padding: 8px 8px 8px 10px;
-  background: var(--verde);
-  color: #FFFFFF;
-}
-
-.agenda-semana-ident {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
+  flex-direction: column;
+  gap: var(--space-6);
   min-width: 0;
 }
 
-.agenda-icone-wrap {
-  width: 34px;
-  height: 34px;
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  color: #FFFFFF;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.agenda-icone-wrap .icon {
-  width: 16px;
-  height: 16px;
-}
-
-.agenda-semana-titulo {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.12rem;
-  font-weight: 700;
-  color: #FFFFFF;
-  margin: 0;
-  line-height: 1.2;
-}
-
-.agenda-semana-periodo {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.84);
-  font-variant-numeric: tabular-nums;
-}
-
-/* Alinhamento óptico: 2px menor no lado do ícone (trailing arrow) + alvo >= 44px */
-.agenda-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 8px 12px 8px 14px;
-  border-radius: var(--radius-sm);
-  background: #FFFFFF;
-  border: 1px solid transparent;
-  color: var(--verde);
-  font-size: 0.84rem;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-  box-shadow: 0 1px 2px rgba(20, 30, 12, 0.12);
-  transition: background-color 150ms ease, color 150ms ease, transform 120ms ease;
-}
-
-.agenda-cta:active {
-  background: #EFF3E8;
-  transform: scale(0.99);
-}
-
-.agenda-cta:focus-visible {
-  outline: 2px solid #FFFFFF;
-  outline-offset: 2px;
-}
-
-.agenda-cta-seta {
-  width: 15px;
-  height: 15px;
-  transition: transform 180ms var(--ease);
-}
-
-/* outer 16px = inner 8px + 8px padding */
-.agenda-semana-eventos {
-  padding: 8px;
-}
-
-.agenda-semana-vazio {
-  margin: 8px 10px;
-  font-size: 0.9rem;
-  color: var(--texto-sec);
-}
-
-.semana-lista {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.semana-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 9px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid transparent;
-  font-size: 0.91rem;
-  line-height: 1.42;
-}
-
-.semana-item + .semana-item:not(.is-destaque) {
-  border-top-color: var(--borda-suave);
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
-}
-
-.semana-item.is-destaque + .semana-item {
-  border-top-color: transparent;
-}
-
-.semana-item.is-passado {
-  opacity: 0.62;
-}
-
-.semana-item.is-destaque {
-  background: var(--verde-soft);
-  border-color: var(--verde-borda);
-  border-radius: var(--radius-sm);
-}
-
-.semana-data {
-  flex-shrink: 0;
-  min-width: 64px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--texto-sec);
-  font-variant-numeric: tabular-nums;
-}
-
-.semana-item.is-destaque .semana-data {
-  color: var(--verde);
-  font-weight: 700;
-}
-
-.semana-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
-.ev-dot-tutoria { background: #556B2F; }
-.ev-dot-prova { background: #A83B2E; }
-.ev-dot-habilidades { background: #35688F; }
-.ev-dot-simulado { background: #A66A17; }
-.ev-dot-iesc { background: #6B488E; }
-.ev-dot-feriado { background: #6D7B84; }
-.ev-dot-geral { background: #6B7A62; }
-
-.semana-texto {
-  flex: 1 1 0;
+.portal-sidebar {
+  position: sticky;
+  top: var(--space-6);
   min-width: 0;
-  color: var(--texto);
-}
-
-.semana-titulo {
-  font-weight: 500;
-}
-
-.semana-item.is-destaque .semana-titulo {
-  font-weight: 600;
-}
-
-.semana-nota {
-  font-size: 0.82rem;
-  color: var(--texto-sec);
-  font-weight: 400;
-}
-
-.semana-foco-badge {
-  flex-shrink: 0;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  padding: 2px 8px;
-  border-radius: var(--radius-pill);
-  background: var(--verde);
-  color: #FFFFFF;
-  border: 1px solid var(--verde);
-  white-space: nowrap;
-}
-
-.semana-tag {
-  flex-shrink: 0;
-  font-size: 0.74rem;
-  font-weight: 600;
-  padding: 2px 9px;
-  border-radius: var(--radius-pill);
-  white-space: nowrap;
-}
-
-.ev-tag-tutoria { background: #EEF2E6; color: #3B4D1E; }
-.ev-tag-prova { background: #FBF0EE; color: #8B2E24; }
-.ev-tag-habilidades { background: #EDF3F7; color: #234B69; }
-.ev-tag-simulado { background: #FCF5E8; color: #7A4D10; }
-.ev-tag-iesc { background: #F3EFF7; color: #4F336B; }
-.ev-tag-feriado { background: #F1F3F2; color: #4A565E; }
-.ev-tag-geral { background: #F4F5F2; color: #3E4C56; }
-
-.agenda-semana-lembretes {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  padding: 11px 18px 13px;
-  border-top: 1px solid var(--borda);
-  background: var(--surface-muted);
-}
-
-.lembretes-label {
-  flex-shrink: 0;
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--verde);
-}
-
-.lembretes-lista {
-  margin: 0;
-  padding-left: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.lembrete-item {
-  font-size: 0.85rem;
-  color: var(--texto-sec);
-  line-height: 1.44;
 }
 
 /* ==========================================================================
-   GRID UNIFICADO DE 6 BLOCOS (2x3) — SUPERFÍCIES PAPEL SOBRE MESA
+   SEÇÃO 1 (ESQUERDA): PRÁTICA ATIVA EM DESTAQUE VERDE SÁLVIA
    ========================================================================== */
 
-.grid-pastas {
+.pratica-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-5);
-  align-items: stretch;
+  column-gap: var(--space-4);
 }
 
 .pasta-bloco {
@@ -423,42 +182,38 @@ html, body {
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-card);
-  display: flex;
-  flex-direction: column;
-  height: 100%;
   transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+/* Subgrid mantém os cabeçalhos dos dois cartões de prática 100% nivelados */
+.pasta-pratica {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 2;
+  background: var(--surface-practice);
+  border-color: var(--verde-borda);
 }
 
 /* Cabeçalho do Card: outer 16px = inner 6px + 10px inset */
 .pasta-header {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
   min-height: 56px;
-  padding: 10px 16px 10px 10px;
+  padding: 10px 14px 10px 10px;
   text-decoration: none;
   color: var(--texto);
   background: var(--surface-head);
   border-bottom: 1px solid var(--borda);
-  transition: background-color 160ms ease, color 160ms ease;
-}
-
-a.pasta-header {
-  padding-inline-end: 14px;
-}
-
-a.pasta-header:active {
-  background: var(--verde-soft);
-  color: var(--verde);
-}
-
-a.pasta-header:focus-visible {
-  outline: 2px solid var(--verde);
-  outline-offset: -2px;
 }
 
 .header-estatico {
   cursor: default;
+}
+
+.pasta-pratica .pasta-header {
+  background: var(--surface-practice);
+  border-bottom-color: rgba(85, 107, 47, 0.18);
 }
 
 .pasta-icone-wrap {
@@ -475,19 +230,7 @@ a.pasta-header:focus-visible {
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
-a.pasta-header .pasta-icone-wrap {
-  color: var(--verde);
-}
-
-/* Destaque sutil em verde para os blocos de Prática Ativa (Flashcards e Questões) */
-.pasta-bloco-flashcards .pasta-header,
-.pasta-bloco-questoes .pasta-header {
-  background: var(--surface-practice);
-  border-bottom-color: rgba(85, 107, 47, 0.16);
-}
-
-.pasta-bloco-flashcards .pasta-icone-wrap,
-.pasta-bloco-questoes .pasta-icone-wrap {
+.pasta-pratica .pasta-icone-wrap {
   background: var(--verde);
   border-color: var(--verde);
   color: #FFFFFF;
@@ -495,37 +238,125 @@ a.pasta-header .pasta-icone-wrap {
 
 .pasta-nome {
   font-family: 'Playfair Display', serif;
-  font-size: 1.16rem;
+  font-size: 1.12rem;
   font-weight: 700;
   margin: 0;
-  flex-grow: 1;
+  flex: 1 1 auto;
+  min-width: 0;
+  line-height: 1.24;
+  color: var(--texto);
+}
+
+.pasta-pratica .pasta-nome {
+  font-size: 1.08rem;
+}
+
+.pratica-total-badge {
+  flex-shrink: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--verde-tinta-forte);
+  background: var(--surface);
+  border: 1px solid var(--verde-borda);
+  border-radius: var(--radius-pill);
+  padding: 3px 9px;
   line-height: 1.25;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
-.pasta-seta {
-  width: 16px;
-  height: 16px;
-  color: var(--verde-claro);
-  transition: transform 180ms var(--ease), color 160ms ease;
+.pasta-pratica .subpastas-lista {
+  background: var(--surface);
 }
 
-/* Lista de Subpastas */
-.subpastas-lista {
+/* ==========================================================================
+   SEÇÃO 2 (ESQUERDA): PASTAS DO DRIVE EM FICHÁRIO ACORDEÃO (<details>)
+   Estética limpa papel/pedra — sem barra verde no topo
+   ========================================================================== */
+
+.fichario-pastas {
   display: flex;
   flex-direction: column;
-  flex-grow: 1;
+  gap: var(--space-3);
 }
 
-/* Alinhamento óptico: 18px à esquerda / 16px à direita (lado da seta) + alvo >= 48px */
-.sub-item {
+/* outer 16px = inner 6px + 10px padding; alvo de toque >= 56px */
+.pasta-summary {
+  list-style: none;
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 48px;
-  padding: 12px 16px 12px 18px;
-  text-decoration: none;
+  min-height: 56px;
+  padding: 10px 14px 10px 10px;
+  background: var(--surface-head);
+  color: var(--texto);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.pasta-summary::-webkit-details-marker {
+  display: none;
+}
+
+.pasta-summary::marker {
+  content: '';
+}
+
+.pasta-summary:active {
+  background: var(--surface-muted);
+}
+
+.pasta-summary:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: -2px;
+}
+
+.pasta-acordeao[open] > .pasta-summary {
+  border-bottom: 1px solid var(--borda);
+}
+
+.pasta-meta-badge {
+  flex-shrink: 0;
+  font-size: 0.76rem;
+  font-weight: 600;
   color: var(--texto-sec);
-  font-size: 0.95rem;
+  background: var(--bg);
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+  line-height: 1.25;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pasta-chevron {
+  width: 17px;
+  height: 17px;
+  color: var(--texto-sec);
+  transition: transform 180ms var(--ease), color 150ms ease;
+}
+
+.pasta-acordeao[open] > .pasta-summary .pasta-chevron {
+  transform: rotate(180deg);
+}
+
+/* Lista de Subpastas e Grupos */
+.subpastas-lista {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Alinhamento óptico: 16px à esquerda / 14px à direita (lado da seta) + alvo >= 48px */
+.sub-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 48px;
+  padding: 11px 14px 11px 16px;
+  text-decoration: none;
+  color: var(--texto);
+  font-size: 0.94rem;
   border-bottom: 1px solid var(--borda-suave);
   transition: background-color 150ms ease, color 150ms ease;
 }
@@ -558,58 +389,411 @@ a.pasta-header .pasta-icone-wrap {
 }
 
 .sub-nome {
-  flex-grow: 1;
+  flex: 1 1 auto;
+  min-width: 0;
+  font-weight: 500;
+}
+
+.pasta-acordeao .sub-item {
+  color: var(--texto);
+}
+
+.pasta-acordeao .sub-nome {
   font-weight: 450;
+}
+
+.sub-count {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sub-count:empty {
+  display: none;
+}
+
+.pasta-pratica .sub-count:not(.is-soon) {
+  color: var(--verde-tinta-forte);
+  background: var(--surface-practice);
+  border: 1px solid rgba(85, 107, 47, 0.18);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+  font-size: 0.75rem;
+}
+
+.sub-count.is-soon {
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--texto-sec);
+  background: var(--bg);
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
 }
 
 .sub-seta {
   width: 15px;
   height: 15px;
-  color: var(--verde-claro);
-  opacity: 0.65;
+  color: var(--texto-sec);
+  opacity: 0.72;
   transition: opacity 150ms ease, transform 180ms var(--ease), color 150ms ease;
 }
 
-.pasta-bloco-flashcards .sub-item,
-.pasta-bloco-questoes .sub-item {
+.pasta-pratica .sub-seta {
+  color: var(--verde);
+  opacity: 0.8;
+}
+
+/* Rodapé discreto "Ver todos os arquivos de [Disciplina]" no acordeão */
+.sub-item-todos {
+  min-height: 44px;
+  padding: 10px 14px 10px 16px;
+  background: var(--surface-head);
+  color: var(--texto-sec);
+  font-size: 0.85rem;
+}
+
+.sub-item-todos .sub-nome {
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   COLUNA LATERAL STICKY (DIREITA): CARD VERTICAL "ESTA SEMANA"
+   ========================================================================== */
+
+.agenda-semana {
+  background: var(--surface);
+  border: 1px solid var(--verde-borda);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+/* outer 16px = inner 8px + 8px padding */
+.agenda-semana-topo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px 10px 10px;
+  background: var(--verde);
+  color: #FFFFFF;
+}
+
+.agenda-icone-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-xs);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.agenda-icone-wrap .icon {
+  width: 17px;
+  height: 17px;
+}
+
+.agenda-semana-titulos {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.agenda-semana-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.agenda-semana-periodo {
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: #F4F7EF;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Linha do tempo vertical limpa: outer 16px = inner 8px + 8px padding */
+.agenda-semana-eventos {
+  padding: 8px;
+}
+
+.agenda-semana-vazio {
+  margin: 8px 10px;
+  font-size: 0.9rem;
+  color: var(--texto-sec);
+}
+
+.semana-lista {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.semana-lista::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  bottom: 16px;
+  width: 1.5px;
+  background: var(--borda);
+  pointer-events: none;
+}
+
+.semana-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 12px auto 1fr auto;
+  column-gap: 10px;
+  row-gap: 2px;
+  align-items: center;
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 0.89rem;
+  line-height: 1.4;
+}
+
+.semana-dot {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: start;
+  justify-self: center;
+  margin-top: 5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--surface);
+  z-index: 1;
+}
+
+.semana-item.is-destaque .semana-dot {
+  box-shadow: 0 0 0 3px #EFF3E8;
+}
+
+.semana-data {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.semana-foco-badge {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--verde);
+  color: #FFFFFF;
+  border: 1px solid var(--verde);
+  white-space: nowrap;
+}
+
+.semana-tag {
+  grid-column: 4;
+  grid-row: 1;
+  justify-self: end;
+  font-size: 0.71rem;
+  font-weight: 600;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.semana-texto {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  min-width: 0;
   color: var(--texto);
 }
 
-/* Hover apenas em dispositivos com ponteiro real (evita estado preso no iPad/celular) */
+.semana-titulo {
+  font-weight: 500;
+}
+
+.semana-nota {
+  font-size: 0.8rem;
+  color: var(--texto-sec);
+  font-weight: 400;
+}
+
+/* Compromissos passados suavemente atenuados com contraste >= 4.5:1 */
+.semana-item.is-passado .semana-texto,
+.semana-item.is-passado .semana-titulo {
+  color: var(--texto-sec);
+  font-weight: 400;
+}
+
+.semana-item.is-passado .semana-dot {
+  background: var(--borda-forte);
+}
+
+.semana-item.is-passado .semana-tag {
+  background: var(--bg);
+  color: var(--texto-sec);
+}
+
+/* Compromisso de Hoje ou Próximo destacado */
+.semana-item.is-destaque {
+  background: var(--verde-soft);
+  border-color: var(--verde-borda);
+}
+
+.semana-item.is-destaque .semana-data {
+  color: var(--verde-tinta-forte);
+  font-weight: 700;
+}
+
+.semana-item.is-destaque .semana-titulo {
+  font-weight: 600;
+}
+
+.ev-dot-tutoria { background: #556B2F; }
+.ev-dot-prova { background: #A83B2E; }
+.ev-dot-habilidades { background: #35688F; }
+.ev-dot-simulado { background: #A66A17; }
+.ev-dot-iesc { background: #6B488E; }
+.ev-dot-feriado { background: #6D7B84; }
+.ev-dot-geral { background: #6B7A62; }
+
+.ev-tag-tutoria { background: #EEF2E6; color: #3B4D1E; }
+.ev-tag-prova { background: #FBF0EE; color: #8B2E24; }
+.ev-tag-habilidades { background: #EDF3F7; color: #234B69; }
+.ev-tag-simulado { background: #FCF5E8; color: #7A4D10; }
+.ev-tag-iesc { background: #F3EFF7; color: #4F336B; }
+.ev-tag-feriado { background: #F1F3F2; color: #4A565E; }
+.ev-tag-geral { background: #F4F5F2; color: #3E4C56; }
+
+.agenda-semana-lembretes {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 14px 12px;
+  border-top: 1px solid var(--borda);
+  background: var(--surface-muted);
+}
+
+.lembretes-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--verde);
+}
+
+.lembretes-lista {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.lembrete-item {
+  font-size: 0.84rem;
+  color: var(--texto-sec);
+  line-height: 1.44;
+}
+
+/* Rodapé com botão largura total: outer 16px = inner 8px + 8px padding */
+.agenda-semana-rodape {
+  padding: 8px;
+  border-top: 1px solid var(--borda-suave);
+  background: var(--surface-head);
+}
+
+/* Alinhamento óptico: 16px esq / 14px dir (lado da seta) + alvo >= 44px */
+.agenda-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 14px 9px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-practice);
+  border: 1px solid var(--verde-borda);
+  color: var(--verde-tinta-forte);
+  font-size: 0.87rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms ease;
+}
+
+.agenda-cta:active {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #FFFFFF;
+  transform: scale(0.99);
+}
+
+.agenda-cta:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.agenda-cta-seta {
+  width: 15px;
+  height: 15px;
+  transition: transform 180ms var(--ease);
+}
+
+/* ==========================================================================
+   HOVER ISOLADO APENAS PARA PONTEIROS REAIS
+   ========================================================================== */
+
 @media (hover: hover) {
-  .agenda-cta:hover {
-    background: #F4F7EF;
-    color: var(--verde-hover);
-  }
-
-  .agenda-cta:hover .agenda-cta-seta {
-    transform: translateX(2px);
-  }
-
   .pasta-bloco:hover {
     border-color: var(--borda-forte);
     box-shadow: var(--shadow-card-hover);
   }
 
-  a.pasta-header:hover {
-    background: var(--verde-soft);
-    color: var(--verde);
+  .pasta-pratica:hover {
+    border-color: var(--verde);
   }
 
-  a.pasta-header:hover .pasta-icone-wrap {
-    background: var(--surface);
-    border-color: var(--verde-borda);
-    color: var(--verde);
+  .pasta-summary:hover {
+    background: var(--surface-muted);
   }
 
-  a.pasta-header:hover .pasta-seta {
-    color: var(--verde);
-    transform: translateX(3px);
+  .pasta-summary:hover .pasta-icone-wrap {
+    border-color: var(--borda-forte);
+    color: var(--texto);
+  }
+
+  .pasta-summary:hover .pasta-chevron {
+    color: var(--texto);
   }
 
   .sub-item:hover {
     background: var(--verde-soft);
-    color: var(--verde);
+    color: var(--verde-tinta-forte);
   }
 
   .sub-item:hover .sub-marcador {
@@ -620,7 +804,17 @@ a.pasta-header .pasta-icone-wrap {
   .sub-item:hover .sub-seta {
     opacity: 1;
     color: var(--verde);
-    transform: translateX(3px);
+    transform: translateX(2px);
+  }
+
+  .agenda-cta:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #FFFFFF;
+  }
+
+  .agenda-cta:hover .agenda-cta-seta {
+    transform: translateX(2px);
   }
 }
 
@@ -638,12 +832,23 @@ a.pasta-header .pasta-icone-wrap {
 }
 
 /* ==========================================================================
-   RESPONSIVO (CELULAR <= 680px)
+   RESPONSIVO: EMPILHAMENTO EM 1 COLUNA (<= 860px) E CELULAR (<= 620px)
    ========================================================================== */
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .portal-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
   .portal {
-    padding: 22px 14px 36px;
+    padding: 20px 14px 36px;
   }
 
   .portal-header {
@@ -665,72 +870,54 @@ a.pasta-header .pasta-icone-wrap {
     margin-top: 8px;
   }
 
-  .agenda-semana {
-    margin-bottom: 18px;
+  .portal-main {
+    gap: 18px;
   }
 
-  .agenda-semana-topo {
-    padding: 8px;
-  }
-
-  .agenda-semana-titulo {
-    font-size: 1.05rem;
-  }
-
-  .agenda-cta {
-    padding: 8px 10px 8px 12px;
-    font-size: 0.81rem;
-  }
-
-  .agenda-semana-eventos {
-    padding: 6px;
-  }
-
-  .semana-item {
-    gap: 8px;
-    padding: 9px 10px;
-    font-size: 0.88rem;
-  }
-
-  .semana-data {
-    min-width: 56px;
-    font-size: 0.78rem;
-  }
-
-  .semana-tag {
-    display: none;
-  }
-
-  .agenda-semana-lembretes {
-    flex-direction: column;
-    gap: 6px;
-    padding: 10px 14px 12px;
-  }
-
-  .grid-pastas {
+  .pratica-grid {
     grid-template-columns: 1fr;
-    gap: 14px;
+    row-gap: 14px;
   }
 
-  .pasta-header {
+  .pasta-pratica {
+    display: flex;
+    flex-direction: column;
+    grid-row: auto;
+  }
+
+  .pasta-header,
+  .pasta-summary {
     min-height: 52px;
-    padding: 8px 14px 8px 8px;
+    padding: 8px 12px 8px 8px;
   }
 
   .pasta-icone-wrap {
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     border-radius: var(--radius-sm);
   }
 
   .pasta-nome {
-    font-size: 1.08rem;
+    font-size: 1.05rem;
   }
 
   .sub-item {
     min-height: 48px;
-    padding: 12px 14px 12px 16px;
+    padding: 11px 12px 11px 14px;
     font-size: 0.92rem;
+  }
+
+  .agenda-semana-topo {
+    padding: 8px 12px 8px 8px;
+  }
+
+  .agenda-icone-wrap {
+    border-radius: var(--radius-sm);
+  }
+
+  .semana-item {
+    padding: 8px 10px;
+    font-size: 0.87rem;
   }
 
   .portal-footer {

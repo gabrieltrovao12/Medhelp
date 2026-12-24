@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Catálogo de Materiais Medhelp — visualize ou baixe PDFs, resumos, slides e mapas mentais direto no iPad ou celular.">
+  <meta name="description" content="Catálogo de Materiais Medhelp — visualize ou baixe PDFs, resumos, slides e mapas mentais direto no iPad, computador ou celular.">
   <meta name="theme-color" content="#556B2F">
   <title>Materiais — Medhelp</title>
 
@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="study-base.css?v=2">
-  <link rel="stylesheet" href="materiais.css?v=3">
+  <link rel="stylesheet" href="materiais.css?v=4">
 
   <!-- Google Analytics 4 (GA4) — Mesma propriedade do Portal Medhelp -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
@@ -46,13 +46,13 @@
     <!-- Seletor de blocos (exibido apenas quando aberto sem ?bloco= e sem ?pasta=) -->
     <nav id="group-tabs" class="group-tabs hidden" aria-label="Blocos de materiais"></nav>
 
-    <!-- Seletor de Pastas da disciplina -->
-    <section id="folders-section" class="topics-section hidden" aria-labelledby="folders-label">
+    <!-- Seletor horizontal de Pastas (exibido apenas em telas estreitas <= 820px) -->
+    <section id="folders-section" class="topics-section mobile-folders-section hidden" aria-labelledby="folders-label">
       <div id="folders-label" class="topics-label">Pastas</div>
       <div id="folder-filters" class="topic-filters" role="group" aria-labelledby="folders-label"></div>
     </section>
 
-    <!-- Busca instantânea (aparece automaticamente quando há >= 5 arquivos) -->
+    <!-- Busca instantânea transversal -->
     <div id="search-wrap" class="search-wrap hidden">
       <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="11" cy="11" r="7" />
@@ -69,8 +69,14 @@
       <button type="button" id="btn-clear-search" class="search-clear hidden" aria-label="Limpar filtro">Limpar</button>
     </div>
 
-    <!-- Lista principal de arquivos e subpastas -->
-    <main id="catalog-stage" class="catalog-stage" aria-live="polite"></main>
+    <!-- Layout Híbrido: Explorer 2 colunas (> 820px) / Coluna única monocromática (<= 820px) -->
+    <div id="explorer-layout" class="explorer-layout">
+      <aside id="explorer-sidebar" class="explorer-sidebar" aria-label="Árvore de pastas">
+        <nav id="explorer-tree" class="explorer-tree" aria-label="Navegação hierárquica de pastas"></nav>
+      </aside>
+
+      <main id="catalog-stage" class="catalog-stage" aria-live="polite"></main>
+    </div>
 
     <!-- Estado: Catálogo aguardando 1ª sincronização ou pasta ainda sem arquivos -->
     <section id="empty-state" class="complete-box hidden" aria-live="polite">
@@ -94,6 +100,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <script src="study-core.js?v=1" defer></script>
-  <script src="materiais.js?v=3" defer></script>
+  <script src="materiais.js?v=4" defer></script>
 </body>
 </html>
