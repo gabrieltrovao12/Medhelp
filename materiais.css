@@ -1,6 +1,6 @@
 /* ==========================================================================
    MEDHELP MATERIAIS — CATÁLOGO ESPELHADO DO GOOGLE DRIVE (IPAD & MOBILE FIRST)
-   Complementa study-base.css com listagem editorial limpa e subpastas recursivas
+   Complementa study-base.css com superfícies limpas, raios concêntricos e touch >= 44px
    ========================================================================== */
 
 .materiais-page {
@@ -12,19 +12,21 @@
 }
 
 /* ==========================================================================
-   BARRA DE BUSCA INSTANTÂNEA
+   BARRA DE BUSCA INSTANTÂNEA (outer 12px = inner 8px + 4px inset)
    ========================================================================== */
 
 .search-wrap {
   position: relative;
   display: flex;
   align-items: center;
+  min-height: 52px;
   background: var(--surface);
   border: 1px solid var(--borda-forte);
-  border-radius: 11px;
-  padding: 0 12px 0 14px;
+  border-radius: var(--radius-md);
+  box-shadow: 0 1px 2px rgba(31, 45, 58, 0.025);
+  padding: 4px 4px 4px 14px;
   margin-bottom: 18px;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .search-wrap:focus-within {
@@ -46,35 +48,43 @@
   font-family: inherit;
   font-size: 0.95rem;
   width: 100%;
-  min-height: 46px;
-  padding: 10px 10px;
+  min-height: 44px;
+  padding: 8px 10px;
   outline: none;
 }
 
 .search-input::placeholder {
   color: var(--texto-sec);
-  opacity: 0.78;
+  opacity: 1;
 }
 
 .search-clear {
   appearance: none;
+  min-height: 44px;
   border: 1px solid var(--borda);
   background: var(--bg);
   color: var(--texto-sec);
   font-family: inherit;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  padding: 5px 10px;
-  border-radius: 7px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
 }
 
-.search-clear:hover,
-.search-clear:focus-visible {
+.search-clear:active {
   color: var(--verde);
   border-color: var(--verde-borda);
-  outline: none;
+  background: var(--verde-soft);
+}
+
+.search-clear:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
 }
 
 /* ==========================================================================
@@ -89,20 +99,21 @@
 
 .folder-panel {
   background: var(--surface);
-  border: 1px solid rgba(85, 107, 47, 0.13);
-  border-top: 3px solid var(--verde);
-  border-radius: 12px;
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(36, 51, 66, 0.03);
+  box-shadow: var(--shadow-card);
 }
 
+/* outer 16px = inner 8px + 8px padding */
 .folder-panel-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 20px;
-  background: rgba(232, 235, 228, 0.24);
+  padding: 8px 8px 8px 18px;
+  min-height: 54px;
+  background: var(--surface-head);
   border-bottom: 1px solid var(--borda);
 }
 
@@ -134,23 +145,28 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.8rem;
+  min-height: 44px;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--verde);
   text-decoration: none;
-  padding: 5px 10px;
-  border-radius: 7px;
+  padding: 8px 13px;
+  border-radius: var(--radius-sm);
   background: var(--verde-soft);
-  border: 1px solid transparent;
+  border: 1px solid var(--verde-borda);
   white-space: nowrap;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
 }
 
-.folder-panel-drive:hover,
+.folder-panel-drive:active {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #FFFFFF;
+}
+
 .folder-panel-drive:focus-visible {
-  border-color: var(--verde-borda);
-  background: rgba(85, 107, 47, 0.13);
-  outline: none;
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
 }
 
 /* ==========================================================================
@@ -168,17 +184,13 @@
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 14px 20px;
-  border-bottom: 1px solid rgba(227, 231, 223, 0.72);
-  transition: background-color 0.15s ease;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--borda-suave);
+  transition: background-color 150ms ease;
 }
 
 .file-row:last-child {
   border-bottom: none;
-}
-
-.file-row:hover {
-  background: rgba(248, 249, 246, 0.85);
 }
 
 .file-info-link {
@@ -187,6 +199,7 @@
   gap: 12px;
   flex: 1 1 0;
   min-width: 0;
+  padding: 2px 0;
   text-decoration: none;
   color: inherit;
 }
@@ -194,7 +207,7 @@
 .file-info-link:focus-visible {
   outline: 2px solid var(--verde);
   outline-offset: 3px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
 }
 
 .file-badge {
@@ -202,11 +215,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 46px;
+  min-width: 48px;
   padding: 4px 7px;
   margin-top: 1px;
-  border-radius: 6px;
-  font-size: 0.7rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(31, 45, 58, 0.07);
+  font-size: 0.69rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -216,16 +230,19 @@
 .badge-pdf {
   background: #EEF2E6;
   color: #3B4D1E;
+  border-color: rgba(85, 107, 47, 0.18);
 }
 
 .badge-slide {
   background: #FCF5E8;
   color: #7A4D10;
+  border-color: rgba(166, 106, 23, 0.2);
 }
 
 .badge-imagem {
   background: #EDF3F7;
   color: #234B69;
+  border-color: rgba(53, 104, 143, 0.18);
 }
 
 .badge-doc {
@@ -236,6 +253,7 @@
 .badge-planilha {
   background: #EAF4EE;
   color: #23573A;
+  border-color: rgba(35, 87, 58, 0.18);
 }
 
 .badge-arquivo {
@@ -261,13 +279,9 @@
   font-size: 0.96rem;
   font-weight: 500;
   color: var(--texto);
-  line-height: 1.38;
+  line-height: 1.4;
   word-break: break-word;
-  transition: color 0.15s ease;
-}
-
-.file-info-link:hover .file-name {
-  color: var(--verde);
+  transition: color 150ms ease;
 }
 
 .file-new-pill {
@@ -278,7 +292,7 @@
   text-transform: uppercase;
   letter-spacing: 0.04em;
   padding: 2px 7px;
-  border-radius: 99px;
+  border-radius: var(--radius-pill);
   background: var(--verde-soft);
   color: var(--verde);
   border: 1px solid var(--verde-borda);
@@ -291,25 +305,32 @@
   flex-shrink: 0;
 }
 
+/* Alinhamento óptico: 2px menor no lado do ícone (leading icon) + alvo >= 44px em iPad/desktop/celular */
 .btn-file-open,
 .btn-file-download {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 40px;
-  padding: 8px 13px;
-  border-radius: 9px;
+  min-height: 44px;
+  padding: 8px 14px 8px 12px;
+  border-radius: var(--radius-sm);
   font-size: 0.84rem;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 100ms ease;
 }
 
 .btn-file-open:active,
 .btn-file-download:active {
   transform: scale(0.98);
+}
+
+.btn-file-open:focus-visible,
+.btn-file-download:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
 }
 
 .btn-file-open {
@@ -318,12 +339,10 @@
   border: 1px solid var(--borda-forte);
 }
 
-.btn-file-open:hover,
-.btn-file-open:focus-visible {
+.btn-file-open:active {
   border-color: var(--verde);
   color: var(--verde);
   background: var(--verde-soft);
-  outline: none;
 }
 
 .btn-file-download {
@@ -332,11 +351,9 @@
   border: 1px solid var(--verde);
 }
 
-.btn-file-download:hover,
-.btn-file-download:focus-visible {
+.btn-file-download:active {
   background: var(--verde-hover);
   border-color: var(--verde-hover);
-  outline: none;
 }
 
 .btn-file-open .icon,
@@ -346,49 +363,47 @@
 }
 
 /* ==========================================================================
-   SUBPASTAS INTERNAS RECURSIVAS (<details>)
+   SUBPASTAS INTERNAS RECURSIVAS (<details>) — outer 16px = inner 8px + 8px
    ========================================================================== */
 
 .subfolders-wrap {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding: 12px 14px 14px;
+  padding: 8px;
 }
 
-/* Cada nível de subpasta tem uma família de cor própria (accent = faixa/ícone, tint = fundo, line = borda) */
 .subfolder-block {
   --sf-accent: #556B2F;
-  --sf-tint: #EEF2E6;
-  --sf-line: #CBD6B8;
+  --sf-tint: #F4F6EF;
+  --sf-line: #D4DEC4;
   border: 1px solid var(--sf-line);
-  border-left: 5px solid var(--sf-accent);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
   background: var(--surface);
   overflow: hidden;
 }
 
 .subfolder-block.depth-2 {
   --sf-accent: #35688F;
-  --sf-tint: #EAF1F7;
-  --sf-line: #BFD3E3;
+  --sf-tint: #F0F5F9;
+  --sf-line: #C7D8E6;
 }
 
 .subfolder-block.depth-3 {
   --sf-accent: #A66A17;
-  --sf-tint: #FBF3E4;
-  --sf-line: #E8D3AC;
+  --sf-tint: #FCF6EC;
+  --sf-line: #EAD7B6;
 }
 
 .subfolder-block.depth-4 {
   --sf-accent: #6B488E;
-  --sf-tint: #F2EDF7;
-  --sf-line: #D5C6E3;
+  --sf-tint: #F5F1F9;
+  --sf-line: #D9CCE6;
 }
 
 .subfolder-block .subfolders-wrap {
-  padding: 10px 10px 12px;
-  background: rgba(248, 249, 246, 0.6);
+  padding: 8px;
+  background: var(--surface-muted);
   border-top: 1px solid var(--sf-line);
 }
 
@@ -399,21 +414,20 @@
   justify-content: space-between;
   gap: 10px;
   min-height: 52px;
-  padding: 12px 16px;
+  padding: 10px 14px 10px 10px;
   background: var(--sf-tint);
   cursor: pointer;
   user-select: none;
-  transition: filter 0.15s ease;
+  transition: filter 150ms ease;
 }
 
 .subfolder-summary::-webkit-details-marker {
   display: none;
 }
 
-.subfolder-summary:hover,
 .subfolder-summary:focus-visible {
-  filter: brightness(0.97);
-  outline: none;
+  outline: 2px solid var(--sf-accent);
+  outline-offset: -2px;
 }
 
 details[open] > .subfolder-summary {
@@ -433,7 +447,7 @@ details[open] > .subfolder-summary {
   justify-content: center;
   width: 30px;
   height: 30px;
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
   background: var(--sf-accent);
   color: #FFFFFF;
   flex-shrink: 0;
@@ -445,19 +459,19 @@ details[open] > .subfolder-summary {
 }
 
 .subfolder-name {
-  font-size: 0.98rem;
-  font-weight: 700;
+  font-size: 0.96rem;
+  font-weight: 600;
   color: var(--texto);
   line-height: 1.3;
 }
 
 .subfolder-count {
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   font-weight: 700;
   color: var(--sf-accent);
   background: var(--surface);
   border: 1px solid var(--sf-line);
-  border-radius: 99px;
+  border-radius: var(--radius-pill);
   padding: 1px 9px;
   font-variant-numeric: tabular-nums;
 }
@@ -465,21 +479,17 @@ details[open] > .subfolder-summary {
 .subfolder-chevron {
   width: 16px;
   height: 16px;
-  color: var(--texto-sec);
-  transition: transform 0.2s ease;
+  color: var(--sf-accent);
+  transition: transform 180ms var(--ease);
 }
 
 details[open] > .subfolder-summary .subfolder-chevron {
   transform: rotate(90deg);
 }
 
-.subfolder-chevron {
-  color: var(--sf-accent);
-}
-
 .subfolder-empty {
   margin: 0;
-  padding: 13px 20px;
+  padding: 13px 18px;
   font-size: 0.87rem;
   color: var(--texto-sec);
 }
@@ -487,11 +497,49 @@ details[open] > .subfolder-summary .subfolder-chevron {
 .search-empty-box {
   background: var(--surface);
   border: 1px solid var(--borda);
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
   padding: 28px 20px;
   text-align: center;
   color: var(--texto-sec);
   font-size: 0.94rem;
+}
+
+@media (hover: hover) {
+  .search-clear:hover {
+    color: var(--verde);
+    border-color: var(--verde-borda);
+    background: var(--verde-soft);
+  }
+
+  .folder-panel-drive:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #FFFFFF;
+  }
+
+  .file-row:hover {
+    background: var(--surface-muted);
+  }
+
+  .file-info-link:hover .file-name {
+    color: var(--verde);
+  }
+
+  .btn-file-open:hover {
+    border-color: var(--verde);
+    color: var(--verde);
+    background: var(--verde-soft);
+  }
+
+  .btn-file-download:hover {
+    background: var(--verde-hover);
+    border-color: var(--verde-hover);
+  }
+
+  .subfolder-summary:hover {
+    filter: brightness(0.98);
+  }
 }
 
 /* ==========================================================================
@@ -505,20 +553,22 @@ details[open] > .subfolder-summary .subfolder-chevron {
 }
 
 .acesso-hint {
-  margin: 0;
+  margin: 0 auto;
+  max-width: 64ch;
   font-size: 0.8rem;
   color: var(--texto-sec);
-  line-height: 1.5;
+  line-height: 1.54;
   text-align: center;
+  text-wrap: pretty;
 }
 
 /* ==========================================================================
-   RESPONSIVO (CELULAR < 640px)
+   RESPONSIVO (CELULAR <= 640px)
    ========================================================================== */
 
 @media (max-width: 640px) {
   .folder-panel-head {
-    padding: 12px 14px;
+    padding: 8px 8px 8px 14px;
   }
 
   .folder-panel-title {
@@ -545,10 +595,10 @@ details[open] > .subfolder-summary .subfolder-chevron {
   }
 
   .subfolders-wrap {
-    padding: 10px 8px 12px;
+    padding: 8px;
   }
 
   .subfolder-summary {
-    padding: 11px 12px;
+    padding: 10px 12px 10px 10px;
   }
 }

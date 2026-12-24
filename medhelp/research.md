@@ -349,3 +349,62 @@ A navegação bruta por pastas do Google Drive em celulares e iPads prejudicava 
    - Paleta editorial orgânica (`#F8F9F6`, `#FFFFFF`, `#556B2F` Verde Musgo, `#1F2D3A`, `Playfair Display` + `Inter`), badges tipográficos sóbrios por formato (`PDF`, `SLIDE`, `DOC`, `MAPA`), alvos de toque confortáveis para iPad/celular (`>= 44–52px`) e zero emojis.
 5. **Gatilho (G):**
    - Suíte automatizada em diretório temporário validando: sintaxe `node --check` em todos os scripts GAS e frontend, simulação VM completa do GAS (`DriveApp` mockado com subpastas recursivas, Google Docs, atalhos, arquivos `_rascunho`, idempotência de hash SHA-256, UTF-8 Base64, retry `409`/`429` e alerta `401`), simulação DOM de `materiais.js` (SWR, filtros, busca, XSS, GA4), integridade HTML/CSS e symlinks.
+
+---
+
+## 33. Higienização e Otimização do Orçamento de Tokens de Customizações (Item 33)
+
+### 33.1 Diagnóstico Forense do Consumo de Tokens (Screenshot de Plugins)
+O painel de Customizações acusou consumo elevado em dois orçamentos independentes de 20.000 tokens cada:
+- **Other Customizations: `14.571 / 20.000 tokens (72,9%)`**
+  - **Skills (`14.052 tokens` — 96 breakdowns):**
+    1. **Plugins Globais do Marketplace (`74` das `96` skills — ~77% do consumo de Skills):** 6 plugins instalados globalmente em `~/.gemini/config/plugins/` estão ativos simultaneamente em todos os projetos:
+       - `chemistry` (14 skills de quimioinformática/RDKit/ChEMBL)
+       - `genomics` (18 skills de genômica/AlphaGenome/ClinVar/gnomAD)
+       - `structural-biology` (18 skills de AlphaFold/PyMOL/PDB + 1 Rule + 1 MCP)
+       - `scientific-literature` (19 skills de arXiv/bioRxiv/OpenFDA/`predictingthepast` + 2 MCPs)
+       - `science-overview` (1 skill)
+       - `firebase` (13 skills de Firebase/Firestore/Xcode + 1 Rule + 1 Subagent `firestore-rules-author`)
+    2. **Skills Locais do Workspace (`22` skills em `medhelp/.agents/skills/`):**
+       - **13 Core Medhelp & Medicina:** `medhelp-developer-core`, `medhelp-prompt-engineering`, `medhelp-brainstorming`, `workspace-analyst`, `applying-brand-guidelines` (paleta Verde Musgo do Medhelp), `criar-flashcards`, `publicar-flashcards-notebooklm`, `elaborar-questoes-prova`, `resumo-tutoria`, `roteiro-osce-lhm`, `roteiro-rco`, `estrategista-intervencao-5w2h`, `orquestrador-estudos-datasus`.
+       - **6 Skills Externas Genéricas / Marketing / Templates (`skills-lock.json` — candidatas à remoção):** `social-proof-and-testimonials` (frontmatter de 1.080 B com referências inexistentes como WoopSocial), `copywriting` (18,6 KB, referências órfãs), `creating-landing-pages` (SaaS genérico), `canvas-design` (arte estática + dezenas de fontes `.ttf` pesadas em `canvas-fonts/`), `scientific-slides` (50,2 KB LaTeX Beamer), `skill-creator` (33 KB de evals do Smithery).
+       - **3 Utilitários Técnicos Externos (`skills-lock.json`):** `refactor`, `pdf`, `frontend-design` (parcialmente sobreposto à Seção 5 de `medhelp-developer-core`).
+  - **Subagents (`109 tokens` — 1 breakdown):** `firestore-rules-author` (injetado pelo plugin `firebase`, sem uso no Medhelp).
+  - **MCP Tools (`410 tokens` — 8 breakdowns):** Inclui 2 MCPs do plugin `scientific-literature` e `brave-search` configurado com chave placeholder inválida (`"COLE_SUA_CHAVE_BRAVE_AQUI"`), além de entradas órfãs `pubmed` e `consensus` em `mcp_config.json` / `.agents/mcp.json`.
+- **Rules: `5.464 / 20.000 tokens (27,3%)` — 4 breakdowns:**
+  1. `~/.gemini/GEMINI.md` (regra global `user_global`, 4.984 B)
+  2. `medhelp/.agents/AGENTS.md` (7.926 B — **~85% duplicado** palavra por palavra de `~/.gemini/GEMINI.md`, injetando OCANES, Protocolo Zero, V.L.A.E.G. e Debugging duas vezes em todo turno)
+  3. `~/.gemini/config/plugins/firebase/rules/remote-env-auth.md` (do plugin `firebase`)
+  4. `~/.gemini/config/plugins/structural-biology/rules/AGENTS.md` (do plugin `structural-biology`)
+
+### 33.2 Plano Técnico de Otimização (Ciclo V.L.A.E.G.)
+1. **Visão (V):** Reduzir o consumo de *Other Customizations* de ~73% (`14.571 tokens`, 96 skills) para **~10–15% (~2.000–3.000 tokens, ~14–16 skills)** e o de *Rules* de ~27,3% (`5.464 tokens`) para **~10–12% (~2.000 tokens)**, sem perder nenhuma capacidade real do Medhelp ou dos estudos médicos.
+2. **Link (L):** Respeitar integralmente as restrições do Language Server (`config.json` nunca é editado manualmente; plugins globais são desativados/desinstalados via links diretos `customization://<dir>` na UI com efeito imediato sem restart) e preservar credenciais válidas de `gdrive` e `github-mcp-server`.
+3. **Arquitetura (A):**
+   - **Plugins Globais:** Fornecer links diretos `customization://<dir>` para desativação/desinstalação em 1 clique dos plugins não utilizados (`firebase`, `chemistry`, `genomics`, `structural-biology`, `science-overview` e, opcionalmente, `scientific-literature`).
+   - **Skills do Workspace (`medhelp/.agents/skills/` + `skills-lock.json` + `README.md`):** Remover as skills externas não utilizadas aprovadas pelo usuário, limpar `skills-lock.json` e enxugar `description` verbosas no frontmatter YAML das skills mantidas.
+   - **Deduplicação de Rules (`medhelp/.agents/AGENTS.md`):** Manter em `.agents/AGENTS.md` apenas as regras específicas do repositório Medhelp (complementares ao `~/.gemini/GEMINI.md` global), eliminando a repetição integral das mesmas seções.
+   - **Higiene de MCP (`~/.gemini/config/mcp_config.json` e `medhelp/.agents/mcp.json`):** Remover servidores quebrados/sem chave configurada (`brave-search` com placeholder, `pubmed`/`consensus` inativos via Smithery), se autorizado.
+4. **Estilo (E) & Gatilho (G):** Validar integridade do YAML frontmatter de todas as skills remanescentes, JSON válido em `skills-lock.json` / `mcp.json`, atualização do contador em `README.md` e registro em `task.md` e `system_log.md`.
+
+
+---
+
+## 34. Refinamento Visual Editorial e Polimento de Superfícies do Portal (`applying-brand-guidelines` + `impeccable` + `better-ui` — Item 34)
+
+### 34.1 Diagnóstico Consolidado
+Inspeção completa das 5 páginas do portal (`index.html`, `materiais.html`, `flashcards.html`, `questoes.html`, `agenda.html`) e das 6 folhas de estilo (`styles.css`, `study-base.css`, `materiais.css`, `flashcards.css`, `questoes.css`, `agenda.css`) identificou oportunidades pontuais de acabamento visual (Refinement, preservando 100% da arquitetura, navegação, contratos JS e GA4):
+1. **Deriva de Tokens e Ícones:** variações sutis entre `styles.css`, `study-base.css` e `agenda.css` em `--verde-soft` (`0.07` / `0.075` / `0.08`), `--verde-borda` (`0.22` / `0.24` / `0.28`), divisores hardcoded em `rgba(...)` e `stroke-width` heterogêneo nos SVGs (`1.85`, `1.9`, `2`).
+2. **Excesso de Barras Superiores/Laterais e Raios Não-Concêntricos:** repetição de `border-top: 3px solid var(--verde)` em 7 blocos consecutivos na Home (`.agenda-semana` + 6 `.pasta-bloco`), além de `.folder-panel`, `.mes-bloco` e barras laterais (`border-left`) em caixas arredondadas, combinadas com raios internos desconectados do padding (`12px` externo com `9px` interno e `18px` de padding).
+3. **Cabeçalho e Faixa Semanal da Home:** redundância textual entre `h1` (`2026.2 - Material de apoio Medhelp`) e `.modulo-badge` (`Módulo de Dor`), e ausência de diferenciação sutil entre eventos já passados na semana e o compromisso de hoje / próximo marco na faixa `"Esta semana"`.
+4. **Ergonomia Touch e `:hover` em Dispositivos de Toque:** regras `:hover` fora de `@media (hover: hover)` (causando estado "preso" após toque no iPad/iPhone) e controles auxiliares abaixo do piso ergonômico de `44px` (`.agenda-cta`, `.back-link`, `.btn-subtle`, `.group-tab`, `.topic-pill`, `.search-clear`, `.folder-panel-drive`, `.btn-file-open`/`.btn-file-download` no iPad).
+5. **Conforto de Leitura no Estudo Ativo (`flashcards` e `questoes`):** ausência de limite de largura de linha (`ch`) e `text-wrap: pretty` dentro dos cartões largos, transição seca na revelação da resposta e oportunidade de maior nitidez nos estados selecionado/correto/incorreto.
+
+### 34.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):** Elevar a coesão editorial e o acabamento tátil ("papel sobre mesa") nas 5 páginas do portal em modo claro orgânico (`#F8F9F6` / `#FFFFFF` / `#556B2F` / `#A3B18A` / `#1F2D3A` / `#5F6E7B`, `Playfair Display` + `Inter`), mantendo intactos o layout, o grid `2×3` unificado da Home, os links, os dados e o rastreamento GA4.
+2. **Link (L):** Zero alteração em chaves, rotas, URLs de destino, contratos de dados (`*-data.js` / `*-data.json`) ou eventos do `analytics.js` / GA4.
+3. **Arquitetura (A):**
+   - **Tokens Unificados (`styles.css`, `study-base.css`, `agenda.css`):** padronização de cores, opacidades (`--verde-soft: rgba(85, 107, 47, 0.08)`, `--verde-borda: rgba(85, 107, 47, 0.24)`), bordas (`--borda: #E3E7DF`, `--borda-suave: #ECEFE9`, `--borda-forte: #CFD6C9`), escala de espaçamento base `4px`, sombra mínima natural de contato (`--shadow-card`), raios concêntricos (`--radius-xs: 6px`, `--radius-sm: 8px`, `--radius-md: 12px`, `--radius-lg: 16px`) e `stroke-width: 1.5px` uniforme com `vector-effect: non-scaling-stroke` em todos os `.icon`.
+   - **Home (`index.html`, `styles.css`, `agenda.js` apresentacional):** cabeçalho editorial com eyebrow `MEDHELP · 2026.2 · MÓDULO DE DOR`, título limpo em `Playfair Display` e instrução concisa; remoção das barras `border-top: 3px` nos 7 blocos; marcação puramente apresentacional em `renderWeeklyStrip` (`is-hoje`, `is-proximo`, `is-passado` + selo discreto `Hoje`/`Próximo`) sem tocar na lógica de negócio de `getWeeklySummary`.
+   - **Superfícies, Leitura e Touch (`study-base.css`, `materiais.css`, `flashcards.css`, `questoes.css`, `agenda.css`):** geometria concêntrica (`outer = inner + padding`), alinhamento óptico de padding em botões com ícone (`2px` menor no lado do ícone), substituição de bordas unilaterais por bordas completas suaves, medida de leitura `64–68ch` com revelação suave de 180 ms sem 3D, alvos de toque `>= 44px` em desktop/iPad/mobile e isolamento de `:hover` sob `@media (hover: hover)`.
+4. **Estilo (E) & Gatilho (G):** Inspeção visual renderizada em viewports desktop e mobile via `impeccable shot` / `measure align` e validação automatizada de regressão (sintaxe JS, contratos DOM/GA4, links e symlinks).

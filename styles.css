@@ -1,26 +1,63 @@
 /* ==========================================================================
-   PORTAL MEDHELP — LEVE, FLUIDO E DIRETO
+   PORTAL MEDHELP — ESTÉTICA EDITORIAL ORGÂNICA, LIMPA E CONCÊNTRICA
    ========================================================================== */
 
 :root {
+  /* Paleta Institucional Medhelp */
   --verde: #556B2F;
   --verde-hover: #455825;
   --verde-claro: #A3B18A;
-  --verde-soft: rgba(85, 107, 47, 0.07);
-  --verde-borda: rgba(85, 107, 47, 0.22);
+  --verde-soft: rgba(85, 107, 47, 0.08);
+  --verde-soft-hover: rgba(85, 107, 47, 0.13);
+  --verde-borda: rgba(85, 107, 47, 0.24);
 
+  /* Superfícies ("Papel sobre mesa") e Tipografia */
   --bg: #F8F9F6;
   --surface: #FFFFFF;
-  --surface-head: rgba(232, 235, 228, 0.22);
+  --surface-muted: #FAFBF9;
+  --surface-head: #FAFBF8;
   --texto: #1F2D3A;
   --texto-sec: #5F6E7B;
   --borda: #E3E7DF;
+  --borda-suave: #ECEFE9;
+  --borda-forte: #CFD6C9;
 
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Escala de Espaçamento (Base 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Raios de Borda Concêntricos (outer = inner + padding) */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Elevação natural mínima e traço único de ícones */
+  --shadow-card:
+    0 1px 2px rgba(31, 45, 58, 0.04),
+    0 2px 6px -1px rgba(31, 45, 58, 0.025);
+  --shadow-card-hover:
+    0 2px 5px rgba(31, 45, 58, 0.055),
+    0 8px 18px -6px rgba(31, 45, 58, 0.05);
+  --icon-stroke: 1.5px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *, *::before, *::after {
   box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(85, 107, 47, 0.16);
+  color: var(--texto);
 }
 
 html, body {
@@ -31,81 +68,76 @@ html, body {
   color: var(--texto);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
   overflow-x: hidden;
   -webkit-overflow-scrolling: touch;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 .icon {
+  display: block;
   width: 18px;
   height: 18px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.85;
+  stroke-width: var(--icon-stroke);
   stroke-linecap: round;
   stroke-linejoin: round;
   flex-shrink: 0;
 }
 
+.icon * {
+  vector-effect: non-scaling-stroke;
+}
+
 /* ==========================================================================
-   CONTAINER & CABEÇALHO
+   CONTAINER & CABEÇALHO EDITORIAL
    ========================================================================== */
 
 .portal {
-  max-width: 980px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 36px 24px 52px;
+  padding: var(--space-10) var(--space-6) 52px;
 }
 
 .portal-header {
-  margin-bottom: 28px;
+  padding-bottom: var(--space-5);
+  margin-bottom: var(--space-6);
+  border-bottom: 1px solid var(--borda);
 }
 
-.portal-header-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px 18px;
-  padding-bottom: 14px;
-  margin-bottom: 12px;
-  border-bottom: 1px solid var(--borda);
+.portal-eyebrow {
+  margin: 0 0 var(--space-2);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--verde);
+  line-height: 1.3;
 }
 
 .portal-titulo {
   font-family: 'Playfair Display', serif;
-  font-size: 1.9rem;
+  font-size: 2.05rem;
   font-weight: 700;
-  color: var(--verde);
+  color: var(--texto);
   margin: 0;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-}
-
-.modulo-badge {
-  display: inline-flex;
-  align-items: center;
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--verde);
-  background: var(--verde-soft);
-  border: 1px solid var(--verde-borda);
-  border-radius: 99px;
-  padding: 5px 14px;
-  line-height: 1.3;
-  white-space: nowrap;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 .portal-instrucoes {
-  font-size: 0.94rem;
+  font-size: 0.95rem;
   color: var(--texto-sec);
-  line-height: 1.55;
-  margin: 0;
-  max-width: 680px;
-}
-
-[hidden] {
-  display: none !important;
+  line-height: 1.56;
+  margin: 10px 0 0;
+  max-width: 62ch;
+  text-wrap: pretty;
 }
 
 /* ==========================================================================
@@ -114,21 +146,21 @@ html, body {
 
 .agenda-semana {
   background: var(--surface);
-  border: 1px solid rgba(85, 107, 47, 0.11);
-  border-top: 3px solid var(--verde);
-  border-radius: 12px;
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(36, 51, 66, 0.035);
-  margin-bottom: 22px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: var(--space-6);
 }
 
+/* outer 16px = inner 8px + 8px padding */
 .agenda-semana-topo {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px 14px;
-  padding: 13px 20px;
+  gap: 8px 14px;
+  padding: 8px 8px 8px 10px;
   background: var(--surface-head);
   border-bottom: 1px solid var(--borda);
 }
@@ -142,10 +174,11 @@ html, body {
 }
 
 .agenda-icone-wrap {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: rgba(85, 107, 47, 0.1);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--borda-suave);
   color: var(--verde);
   display: inline-flex;
   align-items: center;
@@ -174,12 +207,14 @@ html, body {
   font-variant-numeric: tabular-nums;
 }
 
+/* Alinhamento óptico: 2px menor no lado do ícone (trailing arrow) + alvo >= 44px */
 .agenda-cta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 7px 13px;
-  border-radius: 8px;
+  min-height: 44px;
+  padding: 8px 12px 8px 14px;
+  border-radius: var(--radius-sm);
   background: var(--verde-soft);
   border: 1px solid var(--verde-borda);
   color: var(--verde);
@@ -187,33 +222,33 @@ html, body {
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
 }
 
-.agenda-cta:hover,
-.agenda-cta:focus-visible {
+.agenda-cta:active {
   background: var(--verde);
   border-color: var(--verde);
   color: #FFFFFF;
-  outline: none;
+}
+
+.agenda-cta:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
 }
 
 .agenda-cta-seta {
-  width: 14px;
-  height: 14px;
-  transition: transform 0.2s var(--ease);
+  width: 15px;
+  height: 15px;
+  transition: transform 180ms var(--ease);
 }
 
-.agenda-cta:hover .agenda-cta-seta {
-  transform: translateX(3px);
-}
-
+/* outer 16px = inner 8px + 8px padding */
 .agenda-semana-eventos {
-  padding: 6px 20px;
+  padding: 8px;
 }
 
 .agenda-semana-vazio {
-  margin: 10px 0;
+  margin: 8px 10px;
   font-size: 0.9rem;
   color: var(--texto-sec);
 }
@@ -222,29 +257,54 @@ html, body {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .semana-item {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 10px;
-  padding: 9px 0;
-  border-bottom: 1px solid rgba(230, 234, 226, 0.7);
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
   font-size: 0.91rem;
-  line-height: 1.4;
+  line-height: 1.42;
 }
 
-.semana-item:last-child {
-  border-bottom: none;
+.semana-item + .semana-item:not(.is-destaque) {
+  border-top-color: var(--borda-suave);
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.semana-item.is-destaque + .semana-item {
+  border-top-color: transparent;
+}
+
+.semana-item.is-passado {
+  opacity: 0.62;
+}
+
+.semana-item.is-destaque {
+  background: var(--verde-soft);
+  border-color: var(--verde-borda);
+  border-radius: var(--radius-sm);
 }
 
 .semana-data {
   flex-shrink: 0;
-  min-width: 66px;
+  min-width: 64px;
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--texto-sec);
   font-variant-numeric: tabular-nums;
+}
+
+.semana-item.is-destaque .semana-data {
+  color: var(--verde);
+  font-weight: 700;
 }
 
 .semana-dot {
@@ -252,7 +312,6 @@ html, body {
   height: 7px;
   border-radius: 50%;
   flex-shrink: 0;
-  transform: translateY(-1px);
 }
 
 .ev-dot-tutoria { background: #556B2F; }
@@ -273,18 +332,42 @@ html, body {
   font-weight: 500;
 }
 
+.semana-item.is-destaque .semana-titulo {
+  font-weight: 600;
+}
+
 .semana-nota {
   font-size: 0.82rem;
   color: var(--texto-sec);
   font-weight: 400;
 }
 
+.semana-foco-badge {
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--verde);
+  border: 1px solid var(--verde-borda);
+  white-space: nowrap;
+}
+
+.semana-item.is-hoje .semana-foco-badge {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #FFFFFF;
+}
+
 .semana-tag {
   flex-shrink: 0;
   font-size: 0.74rem;
   font-weight: 600;
-  padding: 2px 8px;
-  border-radius: 99px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
   white-space: nowrap;
 }
 
@@ -300,9 +383,9 @@ html, body {
   display: flex;
   align-items: baseline;
   gap: 12px;
-  padding: 11px 20px 13px;
+  padding: 11px 18px 13px;
   border-top: 1px solid var(--borda);
-  background: rgba(248, 249, 246, 0.75);
+  background: var(--surface-muted);
 }
 
 .lembretes-label {
@@ -325,54 +408,52 @@ html, body {
 .lembrete-item {
   font-size: 0.85rem;
   color: var(--texto-sec);
-  line-height: 1.42;
+  line-height: 1.44;
 }
 
 /* ==========================================================================
-   GRID DE PASTAS
+   GRID UNIFICADO DE 6 BLOCOS (2x3) — SUPERFÍCIES PAPEL SOBRE MESA
    ========================================================================== */
 
 .grid-pastas {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: var(--space-5);
   align-items: stretch;
 }
 
 .pasta-bloco {
   background: var(--surface);
-  border: 1px solid rgba(85, 107, 47, 0.11);
-  border-top: 3px solid var(--verde);
-  border-radius: 12px;
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(36, 51, 66, 0.035);
+  box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
   height: 100%;
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.25s ease;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
 }
 
-.pasta-bloco:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(85, 107, 47, 0.085);
-  border-color: rgba(85, 107, 47, 0.24);
-}
-
-/* Cabeçalho do Card */
+/* Cabeçalho do Card: outer 16px = inner 6px + 10px inset */
 .pasta-header {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 18px 20px;
+  min-height: 56px;
+  padding: 10px 16px 10px 10px;
   text-decoration: none;
   color: var(--texto);
   background: var(--surface-head);
   border-bottom: 1px solid var(--borda);
-  transition: background-color 0.25s ease, color 0.25s ease;
+  transition: background-color 160ms ease, color 160ms ease;
 }
 
-a.pasta-header:hover {
-  background: rgba(163, 177, 138, 0.14);
+a.pasta-header {
+  padding-inline-end: 14px;
+}
+
+a.pasta-header:active {
+  background: var(--verde-soft);
   color: var(--verde);
 }
 
@@ -386,26 +467,26 @@ a.pasta-header:focus-visible {
 }
 
 .pasta-icone-wrap {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  background: rgba(85, 107, 47, 0.1);
-  color: var(--verde);
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-xs);
+  background: var(--bg);
+  border: 1px solid var(--borda-suave);
+  color: var(--texto-sec);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background-color 0.25s ease, color 0.25s ease;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
-a.pasta-header:hover .pasta-icone-wrap {
-  background: var(--verde);
-  color: #FFFFFF;
+a.pasta-header .pasta-icone-wrap {
+  color: var(--verde);
 }
 
 .pasta-nome {
   font-family: 'Playfair Display', serif;
-  font-size: 1.18rem;
+  font-size: 1.16rem;
   font-weight: 700;
   margin: 0;
   flex-grow: 1;
@@ -416,12 +497,7 @@ a.pasta-header:hover .pasta-icone-wrap {
   width: 16px;
   height: 16px;
   color: var(--verde-claro);
-  transition: transform 0.25s var(--ease), color 0.25s ease;
-}
-
-a.pasta-header:hover .pasta-seta {
-  color: var(--verde);
-  transform: translateX(4px);
+  transition: transform 180ms var(--ease), color 160ms ease;
 }
 
 /* Lista de Subpastas */
@@ -431,25 +507,26 @@ a.pasta-header:hover .pasta-seta {
   flex-grow: 1;
 }
 
+/* Alinhamento óptico: 18px à esquerda / 16px à direita (lado da seta) + alvo >= 48px */
 .sub-item {
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 50px;
-  padding: 14px 20px;
+  min-height: 48px;
+  padding: 12px 16px 12px 18px;
   text-decoration: none;
   color: var(--texto-sec);
   font-size: 0.95rem;
-  border-bottom: 1px solid rgba(230, 234, 226, 0.7);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  border-bottom: 1px solid var(--borda-suave);
+  transition: background-color 150ms ease, color 150ms ease;
 }
 
 .sub-item:last-child {
   border-bottom: none;
 }
 
-.sub-item:hover {
-  background: rgba(163, 177, 138, 0.1);
+.sub-item:active {
+  background: var(--verde-soft);
   color: var(--verde);
 }
 
@@ -462,18 +539,13 @@ a.pasta-header:hover .pasta-seta {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--verde-claro);
+  background: var(--borda-forte);
   flex-shrink: 0;
-  transition: transform 0.2s var(--ease), background-color 0.2s ease;
+  transition: transform 160ms var(--ease), background-color 150ms ease;
 }
 
 .sub-marcador.destaque {
-  background: var(--verde);
-}
-
-.sub-item:hover .sub-marcador {
-  transform: scale(1.35);
-  background: var(--verde);
+  background: var(--verde-claro);
 }
 
 .sub-nome {
@@ -485,20 +557,63 @@ a.pasta-header:hover .pasta-seta {
   width: 15px;
   height: 15px;
   color: var(--verde-claro);
-  opacity: 0.55;
-  transition: opacity 0.2s ease, transform 0.25s var(--ease), color 0.2s ease;
+  opacity: 0.65;
+  transition: opacity 150ms ease, transform 180ms var(--ease), color 150ms ease;
 }
 
-.sub-item:hover .sub-seta {
-  opacity: 1;
-  color: var(--verde);
-  transform: translateX(4px);
-}
-
-/* Blocos interativos nativos (Flashcards e Questões — par simétrico na 3ª linha do grid 2x3) */
 .pasta-bloco-flashcards .sub-item,
 .pasta-bloco-questoes .sub-item {
   color: var(--texto);
+}
+
+/* Hover apenas em dispositivos com ponteiro real (evita estado preso no iPad/celular) */
+@media (hover: hover) {
+  .agenda-cta:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #FFFFFF;
+  }
+
+  .agenda-cta:hover .agenda-cta-seta {
+    transform: translateX(2px);
+  }
+
+  .pasta-bloco:hover {
+    border-color: var(--borda-forte);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  a.pasta-header:hover {
+    background: var(--verde-soft);
+    color: var(--verde);
+  }
+
+  a.pasta-header:hover .pasta-icone-wrap {
+    background: var(--surface);
+    border-color: var(--verde-borda);
+    color: var(--verde);
+  }
+
+  a.pasta-header:hover .pasta-seta {
+    color: var(--verde);
+    transform: translateX(3px);
+  }
+
+  .sub-item:hover {
+    background: var(--verde-soft);
+    color: var(--verde);
+  }
+
+  .sub-item:hover .sub-marcador {
+    transform: scale(1.25);
+    background: var(--verde);
+  }
+
+  .sub-item:hover .sub-seta {
+    opacity: 1;
+    color: var(--verde);
+    transform: translateX(3px);
+  }
 }
 
 /* ==========================================================================
@@ -506,8 +621,8 @@ a.pasta-header:hover .pasta-seta {
    ========================================================================== */
 
 .portal-footer {
-  margin-top: 40px;
-  padding-top: 16px;
+  margin-top: var(--space-10);
+  padding-top: var(--space-4);
   border-top: 1px solid var(--borda);
   font-size: 0.8rem;
   color: var(--texto-sec);
@@ -515,64 +630,62 @@ a.pasta-header:hover .pasta-seta {
 }
 
 /* ==========================================================================
-   RESPONSIVO (CELULAR)
+   RESPONSIVO (CELULAR <= 680px)
    ========================================================================== */
 
 @media (max-width: 680px) {
   .portal {
-    padding: 20px 14px 32px;
+    padding: 22px 14px 36px;
   }
 
   .portal-header {
+    padding-bottom: 16px;
     margin-bottom: 18px;
   }
 
-  .portal-header-top {
-    padding-bottom: 10px;
-    margin-bottom: 8px;
+  .portal-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
   }
 
   .portal-titulo {
-    font-size: 1.45rem;
-  }
-
-  .modulo-badge {
-    font-size: 0.8rem;
-    padding: 4px 11px;
+    font-size: 1.62rem;
   }
 
   .portal-instrucoes {
-    font-size: 0.88rem;
+    font-size: 0.89rem;
+    margin-top: 8px;
   }
 
   .agenda-semana {
-    margin-bottom: 16px;
+    margin-bottom: 18px;
   }
 
   .agenda-semana-topo {
-    padding: 12px 14px;
+    padding: 8px;
   }
 
   .agenda-semana-titulo {
-    font-size: 1.04rem;
+    font-size: 1.05rem;
   }
 
   .agenda-cta {
-    padding: 6px 11px;
-    font-size: 0.8rem;
+    padding: 8px 10px 8px 12px;
+    font-size: 0.81rem;
   }
 
   .agenda-semana-eventos {
-    padding: 4px 14px;
+    padding: 6px;
   }
 
   .semana-item {
     gap: 8px;
+    padding: 9px 10px;
     font-size: 0.88rem;
   }
 
   .semana-data {
-    min-width: 58px;
+    min-width: 56px;
     font-size: 0.78rem;
   }
 
@@ -591,24 +704,28 @@ a.pasta-header:hover .pasta-seta {
     gap: 14px;
   }
 
-  .pasta-bloco:hover {
-    transform: none;
+  .pasta-header {
+    min-height: 52px;
+    padding: 8px 14px 8px 8px;
   }
 
-  .pasta-header {
-    padding: 14px 16px;
+  .pasta-icone-wrap {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-sm);
   }
 
   .pasta-nome {
-    font-size: 1.06rem;
+    font-size: 1.08rem;
   }
 
   .sub-item {
-    padding: 12px 16px;
-    font-size: 0.9rem;
+    min-height: 48px;
+    padding: 12px 14px 12px 16px;
+    font-size: 0.92rem;
   }
 
   .portal-footer {
-    margin-top: 26px;
+    margin-top: 28px;
   }
 }

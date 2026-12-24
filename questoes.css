@@ -1,15 +1,29 @@
 /* ==========================================================================
-   MEDHELP QUESTÕES — ESTILOS ESPECÍFICOS DO SIMULADO (BASE EM study-base.css)
+   MEDHELP QUESTÕES — CONFORTO DE LEITURA CLÍNICA E ESTADOS NÍTIDOS
+   (BASE EM study-base.css)
    ========================================================================== */
 
 :root {
-  --correto-txt: #2F5720;
-  --correto-bg: #EFF5EA;
-  --correto-borda: #8DB07B;
+  --correto-txt: #2B541D;
+  --correto-texto-corpo: #1D3A13;
+  --correto-bg: #EEF5EA;
+  --correto-borda: #78A165;
 
   --erro-txt: #8E2B20;
-  --erro-bg: #FCF1EF;
-  --erro-borda: #DFA097;
+  --erro-texto-corpo: #4F1913;
+  --erro-bg: #FDF2F0;
+  --erro-borda: #D58B80;
+}
+
+@keyframes questaoFeedbackReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .page-questoes {
@@ -19,22 +33,26 @@
 .card {
   background: var(--surface);
   border: 1px solid var(--borda);
-  border-radius: 16px;
-  padding: 32px 36px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 34px 38px;
 }
 
 .question-topic-subtle {
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   color: var(--verde);
-  letter-spacing: 0.01em;
   margin-bottom: 14px;
 }
 
 .question-stem {
+  max-width: 66ch;
   font-size: 1.04rem;
-  line-height: 1.68;
+  line-height: 1.7;
   color: var(--texto);
+  text-wrap: pretty;
 }
 
 .question-stem p {
@@ -64,22 +82,24 @@
 .options-list code,
 .feedback-justification code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.9em;
+  font-size: 0.88em;
   font-weight: 600;
   color: var(--verde-hover);
   background: var(--verde-soft);
+  border: 1px solid rgba(85, 107, 47, 0.14);
   padding: 1px 6px;
-  border-radius: 5px;
+  border-radius: var(--radius-xs);
 }
 
-/* Lista de Proposições Romanas (I, II, III, IV) */
+/* Lista de Proposições Romanas (I, II, III, IV) — borda integral limpa */
 .roman-list {
   list-style: none;
+  max-width: 64ch;
   margin: 16px 0;
   padding: 14px 18px;
   background: var(--bg);
-  border-left: 3px solid var(--verde-borda);
-  border-radius: 0 10px 10px 0;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   gap: 11px;
@@ -90,7 +110,7 @@
   align-items: baseline;
   gap: 10px;
   font-size: 0.98rem;
-  line-height: 1.58;
+  line-height: 1.6;
 }
 
 .roman-num {
@@ -98,6 +118,7 @@
   color: var(--verde);
   min-width: 24px;
   flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 .roman-text {
@@ -105,7 +126,7 @@
 }
 
 /* ==========================================================================
-   ALTERNATIVAS (A–D)
+   ALTERNATIVAS (A–D) — Concêntrico (outer 14px = inner 6px + 8px) e >= 50px
    ========================================================================== */
 
 .options-list {
@@ -118,23 +139,24 @@
 .option-btn {
   appearance: none;
   width: 100%;
+  min-height: 50px;
   text-align: left;
   font-family: inherit;
   background: var(--surface);
   border: 1.5px solid var(--borda);
-  border-radius: 12px;
-  padding: 14px 16px;
+  border-radius: 14px;
+  padding: 8px 16px 8px 8px;
   display: flex;
   align-items: flex-start;
-  gap: 13px;
+  gap: 12px;
   cursor: pointer;
   color: var(--texto);
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
 }
 
-.option-btn:hover:not(:disabled) {
+.option-btn:active:not(:disabled) {
+  background: var(--verde-soft);
   border-color: var(--verde-borda);
-  background: rgba(248, 249, 246, 0.9);
 }
 
 .option-btn:focus-visible {
@@ -142,33 +164,44 @@
   outline-offset: 2px;
 }
 
+@media (hover: hover) {
+  .option-btn:hover:not(:disabled):not(.is-selected) {
+    border-color: var(--verde-borda);
+    background: var(--surface-muted);
+  }
+}
+
 .option-letter {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-xs);
   border: 1.5px solid var(--borda-forte);
   background: var(--bg);
   color: var(--texto-sec);
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   margin-top: 1px;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
 }
 
 .option-text {
   flex: 1 1 0;
+  max-width: 64ch;
   font-size: 0.98rem;
-  line-height: 1.56;
-  padding-top: 2px;
+  line-height: 1.58;
+  padding-top: 3px;
+  text-wrap: pretty;
 }
 
+/* Estado Selecionado */
 .option-btn.is-selected {
   border-color: var(--verde);
   background: var(--verde-soft);
+  box-shadow: 0 1px 2px rgba(85, 107, 47, 0.08);
 }
 
 .option-btn.is-selected .option-letter {
@@ -177,12 +210,18 @@
   color: #FFFFFF;
 }
 
+.option-btn.is-selected .option-text {
+  font-weight: 500;
+}
+
 .option-btn:disabled {
   cursor: default;
 }
 
+/* Estados Pós-Resposta: Correta, Incorreta e Neutras */
 .option-btn.is-muted {
-  opacity: 0.64;
+  opacity: 0.56;
+  background: var(--surface-muted);
 }
 
 .option-btn.is-correct {
@@ -197,6 +236,11 @@
   color: #FFFFFF;
 }
 
+.option-btn.is-correct .option-text {
+  color: var(--correto-texto-corpo);
+  font-weight: 500;
+}
+
 .option-btn.is-wrong {
   border-color: var(--erro-borda);
   background: var(--erro-bg);
@@ -209,6 +253,10 @@
   color: #FFFFFF;
 }
 
+.option-btn.is-wrong .option-text {
+  color: var(--erro-texto-corpo);
+}
+
 /* ==========================================================================
    GABARITO DIRETO & MINI JUSTIFICATIVA
    ========================================================================== */
@@ -216,19 +264,29 @@
 .feedback-box {
   margin-top: 20px;
   padding: 16px 18px;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--borda);
   background: var(--bg);
 }
 
+.feedback-box:not(.hidden) {
+  animation: questaoFeedbackReveal 180ms var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feedback-box:not(.hidden) {
+    animation: none;
+  }
+}
+
 .feedback-box.is-correct {
   background: var(--correto-bg);
-  border-color: rgba(141, 176, 123, 0.55);
+  border-color: rgba(120, 161, 101, 0.55);
 }
 
 .feedback-box.is-wrong {
-  background: #FAF6F4;
-  border-color: rgba(223, 160, 151, 0.65);
+  background: #FAF5F3;
+  border-color: rgba(213, 139, 128, 0.6);
 }
 
 .feedback-status {
@@ -248,9 +306,11 @@
 
 .feedback-justification {
   margin: 0;
+  max-width: 66ch;
   font-size: 0.95rem;
-  line-height: 1.6;
+  line-height: 1.66;
   color: var(--texto);
+  text-wrap: pretty;
 }
 
 .complete-score {
@@ -261,7 +321,7 @@
   background: var(--verde-soft);
   border: 1px solid var(--verde-borda);
   padding: 5px 13px;
-  border-radius: 99px;
+  border-radius: var(--radius-pill);
   margin-bottom: 12px;
   font-variant-numeric: tabular-nums;
 }
@@ -273,7 +333,7 @@
 
   .question-stem {
     font-size: 0.98rem;
-    line-height: 1.62;
+    line-height: 1.64;
   }
 
   .roman-list {
@@ -285,8 +345,8 @@
   }
 
   .option-btn {
-    padding: 12px 13px;
-    gap: 11px;
+    padding: 8px 13px 8px 8px;
+    gap: 10px;
   }
 
   .option-text {

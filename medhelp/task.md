@@ -1,6 +1,20 @@
 # Tarefas do Projeto - Medhelp
 
-## FASE ATUAL: Catálogo Espelhado do Drive no Portal (`medhelp-catalogo-drive` + `materiais.html` — Item 32) — Concluído & Validado
+## FASE ATUAL: Refinamento Visual Editorial do Portal Medhelp (`applying-brand-guidelines` + `impeccable` + `better-ui` — Item 34) — Concluído & Validado
+- [x] Inspecionar as 3 skills de design (`applying-brand-guidelines`, `impeccable` + playbooks/craft-floor, `better-ui` + `surfaces.md`/`icons.md`) e os arquivos HTML/CSS/JS das 5 páginas do portal, documentando na Seção 34 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Unificar tokens visuais (`--verde-soft`, `--verde-borda`, bordas, escala de espaçamento, sombras estilo papel e `stroke-width` único nos SVGs) entre [`styles.css`](file:///home/vvgfilhos/styles.css), [`study-base.css`](file:///home/vvgfilhos/study-base.css) e [`agenda.css`](file:///home/vvgfilhos/agenda.css).
+- [x] Refinar a Home ([`index.html`](file:///home/vvgfilhos/index.html) + [`styles.css`](file:///home/vvgfilhos/styles.css) + destaque apresentacional na faixa semanal em [`agenda.js`](file:///home/vvgfilhos/agenda.js)): eyebrow editorial `MEDHELP · 2026.2 · MÓDULO DE DOR`, remoção de `border-top: 3px` nos cards mantendo o grid unificado de 6 blocos e destaque sutil ao evento de hoje / próximo compromisso.
+- [x] Aplicar `better-ui`, conforto de leitura e ergonomia touch (`>= 44px`, raios concêntricos, alinhamento óptico, `@media (hover: hover)`, estados `:active`/`:focus-visible`) em [`materiais.css`](file:///home/vvgfilhos/materiais.css), [`flashcards.css`](file:///home/vvgfilhos/flashcards.css), [`questoes.css`](file:///home/vvgfilhos/questoes.css) e [`agenda.css`](file:///home/vvgfilhos/agenda.css).
+- [x] Validar visualmente todas as 5 páginas renderizadas (desktop, iPad e mobile) e registrar os testes em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Higienização e Otimização de Tokens de Customizações (`Skills`, `Plugins`, `Rules` e `MCP` — Item 33) — Concluído & Validado
+- [x] Auditoria forense do consumo de tokens (`14.571 / 20.000` em Customizations e `5.464 / 20.000` em Rules) documentada na Seção 33 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md) e alinhada com o usuário.
+- [x] Remover 7 skills externas sem uso (`social-proof-and-testimonials`, `copywriting`, `creating-landing-pages`, `canvas-design`, `scientific-slides`, `skill-creator`, `frontend-design`), mantendo as 15 skills ativas (13 Medhelp/Medicina + `refactor` + `pdf`), e atualizar [`skills-lock.json`](file:///home/vvgfilhos/medhelp/skills-lock.json) e [`README.md`](file:///home/vvgfilhos/medhelp/README.md).
+- [x] Deduplicar [`.agents/AGENTS.md`](file:///home/vvgfilhos/medhelp/.agents/AGENTS.md) em relação ao `~/.gemini/GEMINI.md` global (redução de ~64% do arquivo sem perda de regras locais).
+- [x] Limpar entradas MCP quebradas/inativas (`brave-search` com chave placeholder, `pubmed` e `consensus`) em `~/.gemini/config/mcp_config.json` e [`.agents/mcp.json`](file:///home/vvgfilhos/medhelp/.agents/mcp.json).
+- [x] Validar JSONs, frontmatter YAML das 15 skills e inventário `GetAllPlugins`, fornecendo links diretos `customization://<dir>` para desativação/desinstalação dos 6 plugins globais (~74 skills).
+
+## FASE ANTERIOR: Catálogo Espelhado do Drive no Portal (`medhelp-catalogo-drive` + `materiais.html` — Item 32) — Concluído & Validado
 - [x] Brainstorming estruturado (`/medhelp-brainstorming`) com Understanding Lock e Decision Log (D1–D6, Opção A) aprovados pelo usuário.
 - [x] Especificação técnica e ciclo V.L.A.E.G. documentados na Seção 32 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
 - [x] Criar módulo Apps Script [`scripts/apps-script/medhelp-catalogo-drive/`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-catalogo-drive) (`appsscript.json`, `Config.js`, `DriveScanner.js`, `GitHubPublisher.js`, `Main.js`, `README.md`).

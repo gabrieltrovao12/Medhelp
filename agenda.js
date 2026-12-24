@@ -435,6 +435,55 @@
     return chip;
   }
 
+  function resolveWeeklyFocus(events, todayKey) {
+    let dateKey = null;
+    let kind = null;
+    for (let i = 0; i < events.length; i++) {
+      if (events[i].data === todayKey) {
+        return { dateKey: todayKey, kind: 'hoje' };
+      }
+      if (!dateKey && events[i].data > todayKey) {
+        dateKey = events[i].data;
+        kind = 'proximo';
+      }
+    }
+    return { dateKey: dateKey, kind: kind };
+  }
+
+  function buildWeeklyEventItem(ev, summaryMode, todayKey, focus, isFirstFocusItem) {
+    let itemClass = 'semana-item';
+    if (ev.data < todayKey) {
+      itemClass += ' is-passado';
+    } else if (focus.dateKey && ev.data === focus.dateKey) {
+      itemClass += ' is-destaque is-' + focus.kind;
+    }
+
+    const li = el('li', itemClass);
+    const dataLabel =
+      summaryMode === 'proximos' ? formatDayCompact(ev.date) : formatDayShort(ev.date);
+
+    li.appendChild(el('span', 'semana-data', dataLabel));
+    li.appendChild(el('span', 'semana-dot ev-dot-' + ev.tipo));
+
+    const textoWrap = el('span', 'semana-texto');
+    textoWrap.appendChild(el('span', 'semana-titulo', ev.titulo));
+    if (ev.nota) {
+      textoWrap.appendChild(document.createTextNode(' '));
+      textoWrap.appendChild(el('span', 'semana-nota', ev.nota));
+    }
+    li.appendChild(textoWrap);
+
+    if (isFirstFocusItem) {
+      li.appendChild(
+        el('span', 'semana-foco-badge', focus.kind === 'hoje' ? 'Hoje' : 'Próximo')
+      );
+    }
+
+    const tipoMeta = TIPOS_META[ev.tipo] || TIPOS_META.geral;
+    li.appendChild(el('span', 'semana-tag ev-tag-' + ev.tipo, tipoMeta.label));
+    return li;
+  }
+
   // ----------------------------------------------------------------------------
   // RENDERIZAÇÃO 1: FAIXA SEMANAL NO index.html (COM LEMBRETES OPCIONAIS)
   // ----------------------------------------------------------------------------
@@ -457,6 +506,7 @@
     const events = normalizeEvents(data && data.eventos);
     const reminders = normalizeReminders(data && data.lembretes);
     const summary = getWeeklySummary(events, referenceDate);
+    const todayKey = formatDateKey(normalizeReferenceDate(referenceDate));
 
     if (headingEl) headingEl.textContent = summary.heading;
     if (periodEl) {
@@ -472,31 +522,19 @@
           el('p', 'agenda-semana-vazio', 'Sem marcos programados para esta semana.')
         );
       } else {
+        const focus = resolveWeeklyFocus(summary.events, todayKey);
+        let focusBadgeRendered = false;
         const list = el('ul', 'semana-lista');
+
         for (let i = 0; i < summary.events.length; i++) {
           const ev = summary.events[i];
-          const li = el('li', 'semana-item');
+          const isFocus = Boolean(focus.dateKey && ev.data === focus.dateKey);
+          const showFocusBadge = isFocus && !focusBadgeRendered;
+          if (showFocusBadge) focusBadgeRendered = true;
 
-          const dataLabel =
-            summary.mode === 'proximos'
-              ? formatDayCompact(ev.date)
-              : formatDayShort(ev.date);
-
-          li.appendChild(el('span', 'semana-data', dataLabel));
-          li.appendChild(el('span', 'semana-dot ev-dot-' + ev.tipo));
-
-          const textoWrap = el('span', 'semana-texto');
-          textoWrap.appendChild(el('span', 'semana-titulo', ev.titulo));
-          if (ev.nota) {
-            textoWrap.appendChild(document.createTextNode(' '));
-            textoWrap.appendChild(el('span', 'semana-nota', ev.nota));
-          }
-          li.appendChild(textoWrap);
-
-          const tipoMeta = TIPOS_META[ev.tipo] || TIPOS_META.geral;
-          li.appendChild(el('span', 'semana-tag ev-tag-' + ev.tipo, tipoMeta.label));
-
-          list.appendChild(li);
+          list.appendChild(
+            buildWeeklyEventItem(ev, summary.mode, todayKey, focus, showFocusBadge)
+          );
         }
         eventsEl.appendChild(list);
       }

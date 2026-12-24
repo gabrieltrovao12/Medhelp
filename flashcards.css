@@ -1,18 +1,35 @@
 /* ==========================================================================
-   MEDHELP FLASHCARDS — ESTILOS ESPECÍFICOS DO CARTÃO (BASE EM study-base.css)
+   MEDHELP FLASHCARDS — LEITURA EDITORIAL E REVELAÇÃO SUAVE SEM 3D
+   (BASE EM study-base.css)
    ========================================================================== */
+
+@keyframes flashcardAnswerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .card {
   background: var(--surface);
   border: 1px solid var(--borda);
-  border-radius: 16px;
-  padding: 38px 40px;
-  min-height: 240px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 40px 44px;
+  min-height: 248px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   cursor: pointer;
-  transition: border-color 0.15s ease;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 150ms ease;
+}
+
+.card:not(.revealed):active {
+  background: var(--surface-muted);
 }
 
 .card.revealed {
@@ -25,18 +42,30 @@
   outline-offset: 2px;
 }
 
+@media (hover: hover) {
+  .card:not(.revealed):hover {
+    border-color: var(--borda-forte);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
 .card-topic-subtle {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--texto-sec);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--verde);
   margin-bottom: 14px;
 }
 
 .card-question {
-  font-size: 1.38rem;
+  max-width: 58ch;
+  font-size: 1.34rem;
   font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.48;
+  letter-spacing: -0.01em;
   color: var(--texto);
+  text-wrap: pretty;
 }
 
 .card-question strong {
@@ -44,16 +73,28 @@
   font-weight: 700;
 }
 
+.card-answer-wrap:not(.hidden) {
+  animation: flashcardAnswerReveal 180ms var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-answer-wrap:not(.hidden) {
+    animation: none;
+  }
+}
+
 .card-rule {
   border: 0;
-  border-top: 1px solid var(--borda);
+  border-top: 1px solid var(--borda-suave);
   margin: 26px 0 24px;
 }
 
 .card-answer {
-  font-size: 1.05rem;
-  line-height: 1.7;
+  max-width: 65ch;
+  font-size: 1.04rem;
+  line-height: 1.72;
   color: var(--texto);
+  text-wrap: pretty;
 }
 
 .card-answer p {
@@ -84,7 +125,7 @@
   content: '';
   position: absolute;
   left: -15px;
-  top: 0.68em;
+  top: 0.72em;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -100,17 +141,18 @@
   position: relative;
   margin-bottom: 6px;
   color: var(--texto-sec);
-  font-size: 0.98rem;
+  font-size: 0.97rem;
+  line-height: 1.62;
 }
 
 .card-answer ul ul li::before {
   content: '';
   position: absolute;
   left: -12px;
-  top: 0.72em;
+  top: 0.75em;
   width: 5px;
   height: 1.5px;
-  background: #9AA88A;
+  background: var(--verde-claro);
 }
 
 .card-answer strong {
@@ -125,25 +167,32 @@
 .card-question code,
 .card-answer code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.9em;
+  font-size: 0.88em;
   font-weight: 600;
   color: var(--verde-hover);
   background: var(--verde-soft);
+  border: 1px solid rgba(85, 107, 47, 0.14);
   padding: 1px 6px;
-  border-radius: 5px;
+  border-radius: var(--radius-xs);
 }
 
 @media (max-width: 600px) {
   .card {
     padding: 24px 20px;
-    min-height: 190px;
+    min-height: 196px;
   }
 
   .card-question {
     font-size: 1.15rem;
+    line-height: 1.46;
+  }
+
+  .card-rule {
+    margin: 20px 0 18px;
   }
 
   .card-answer {
     font-size: 0.97rem;
+    line-height: 1.66;
   }
 }
