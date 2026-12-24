@@ -50,12 +50,17 @@
 }
 
 .card-topic-subtle {
-  font-size: 0.76rem;
-  font-weight: 600;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--verde);
-  margin-bottom: 14px;
+  background: var(--verde-soft);
+  border: 1px solid var(--verde-borda);
+  border-radius: var(--radius-pill);
+  padding: 4px 11px;
+  margin-bottom: 18px;
 }
 
 .card-question {

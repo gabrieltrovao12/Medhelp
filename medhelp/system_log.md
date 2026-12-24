@@ -13,6 +13,7 @@
   1. *Desalinhamento de 4px em `.topics-label` (`study-base.css`):* `impeccable measure align` detectou `padding-left: 4px` deslocando `#topics-label`/`#folders-label` em relação à 1ª `.topic-pill`. Corrigido para `padding: 2px 0 0` -> **0 findings** nas 5 páginas.
   2. *Contraste de placeholder em `.search-input` (`materiais.css`):* `impeccable detect` apontou `3.5:1` causado por `opacity: 0.8` sobre `--texto-sec`. Ajustado para `opacity: 1` (`#5F6E7B` sobre `#FFFFFF` = `5.31:1`, WCAG AA aprovado).
 - **Validação Final:** `impeccable shot` (desktop `1440x900`, iPad `1024x1100` e mobile `390x844`) + `impeccable measure align` (**0 findings** nas 5 páginas), auditoria Puppeteer de bounding boxes (**0 controles `< 44px`** nas 5 páginas), `node --check` em todos os `.js`, preservação integral dos 20 links/IDs/seletores GA4 e 20 symlinks íntegros.
+- **Ajuste Final Aprovado pelo Usuário (Destaques em Verde):** incorporado sobre a base limpa `8676b2a` exclusivamente o cabeçalho em verde musgo (`#556B2F` com CTA branco) da faixa `"Esta semana"` em [`styles.css`](file:///home/vvgfilhos/styles.css) e o destaque verde nos blocos de prática ativa (`Flashcards` e `Questões e Simulados`) e nas pílulas de assunto de [`flashcards.css`](file:///home/vvgfilhos/flashcards.css) e [`questoes.css`](file:///home/vvgfilhos/questoes.css).
 
 ## 2026-12-23 — Higienização e Otimização de Tokens de Customizações (`Skills`, `Rules`, `MCP` e `Plugins` — Item 33)
 - **Causa-raiz diagnosticada (Seção 33 de `research.md`):**
