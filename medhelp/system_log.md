@@ -2,6 +2,19 @@
 
 > **Histórico arquivado:** Entradas anteriores a 31/10/2026 foram preservadas integralmente em [`docs/historico/system_log_archive_2026.md`](file:///home/vvgfilhos/medhelp/docs/historico/system_log_archive_2026.md).
 
+## 2026-12-24 — Ajustes Pós-Teste de UX na Home e no Catálogo (`index` + `materiais`)
+- **Arquivos atualizados:** [`index.html`](file:///home/vvgfilhos/index.html) (`styles.css?v=9`, `home.js?v=2`), [`styles.css`](file:///home/vvgfilhos/styles.css), [`home.js`](file:///home/vvgfilhos/home.js), [`materiais.html`](file:///home/vvgfilhos/materiais.html) (`materiais.css?v=5`, `materiais.js?v=5`), [`materiais.css`](file:///home/vvgfilhos/materiais.css) e [`materiais.js`](file:///home/vvgfilhos/materiais.js).
+- **Alterações aplicadas conforme feedback do usuário:**
+  1. Removida a exibição de quantidade de arquivos (`13 arq.`, `4 arq.`, `17 arquivos`, badges numéricos da árvore/pílulas) na Home e no Catálogo, mantendo apenas contadores de cards/questões na Prática Ativa.
+  2. Removidos os links `"Ver todos os arquivos de [Disciplina]"` dos acordeões da Home.
+  3. Removida a barra de busca/filtro por nome (`#search-wrap`) de `materiais.html`, `materiais.css` e `materiais.js`.
+  4. Renomeado o bloco `"Questões e Simulados"` para `"Questões"` na Home.
+  5. Convertidos `Flashcards` e `Questões` em `<details>` na Home: permanecem sempre abertos lado a lado no desktop/iPad (`> 620px`) e funcionam como acordeões recolhidos por padrão no celular (`<= 620px`).
+  6. Reposicionado o cartão `"Esta semana"` no topo no celular/telas estreitas (`<= 860px`, via `order: -1`).
+  7. Alteradas todas as subpastas em acordeão no celular (`materiais.js`) para iniciar fechadas por padrão, abrindo apenas sob clique do usuário.
+  8. Adicionado botão `"Baixar todos"` nos painéis com `>= 2` arquivos diretos (downloads sequenciais escalonados via `iframe` com feedback em toast e evento GA4 `materiais_click_baixar_todos`).
+- **Validação:** `node --check`, `impeccable measure align` (**0 findings** em `index.html` e `materiais.html`) e suíte Playwright aprovada em desktop (`1440×900`, `1024×768`) e mobile (`390×844`) com 0 falhas de contraste WCAG AA e 0 alvos `< 44px`.
+
 ## 2026-12-24 — Reestruturação Editorial 2 Colunas da Home & Catálogo Híbrido Inteligente (`index` + `materiais` — Item 35)
 - **Novos arquivos criados:** [`home.js`](file:///home/vvgfilhos/home.js) (+ symlink [`medhelp/home.js`](file:///home/vvgfilhos/medhelp/home.js) e liberação em [`.gitignore`](file:///home/vvgfilhos/.gitignore)).
 - **Arquivos atualizados:** [`index.html`](file:///home/vvgfilhos/index.html) (`styles.css?v=8`, `home.js?v=1`), [`styles.css`](file:///home/vvgfilhos/styles.css), [`materiais.html`](file:///home/vvgfilhos/materiais.html) (`materiais.css?v=4`, `materiais.js?v=4`), [`materiais.css`](file:///home/vvgfilhos/materiais.css), [`materiais.js`](file:///home/vvgfilhos/materiais.js), [`publicar_flashcards_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_flashcards_site.py), [`publicar_questoes_site.py`](file:///home/vvgfilhos/medhelp/scripts/python/publicar_questoes_site.py), [`research.md`](file:///home/vvgfilhos/medhelp/research.md) e [`task.md`](file:///home/vvgfilhos/medhelp/task.md).

@@ -1,12 +1,11 @@
 // ==============================================================================
-// MEDHELP HOME — HIDRATAÇÃO DE CONTADORES REAIS (FLASHCARDS, QUESTÕES & DRIVE)
+// MEDHELP HOME — CONTADORES DE PRÁTICA ATIVA & ACORDEÃO MOBILE (FLASHCARDS/QUESTÕES)
 // ==============================================================================
 
 (function () {
   'use strict';
 
-  const CACHE_STORAGE_KEY = 'medhelp_materiais_cache_v1';
-  const DATA_JSON_URL = 'materiais-data.json';
+  const MOBILE_PRACTICE_QUERY = '(max-width: 620px)';
 
   function formatUnit(count, singular, plural) {
     return count === 1 ? '1 ' + singular : count + ' ' + plural;
@@ -81,119 +80,45 @@
     }
   }
 
-  function countNodeFiles(node) {
-    if (!node) return 0;
-    let count = Array.isArray(node.arquivos) ? node.arquivos.length : 0;
-    const subs = Array.isArray(node.subpastas) ? node.subpastas : [];
-    for (let i = 0; i < subs.length; i++) {
-      count += countNodeFiles(subs[i]);
-    }
-    return count;
-  }
+  function setupPracticeAccordions() {
+    const practiceDetails = document.querySelectorAll('details.pasta-pratica');
+    if (practiceDetails.length === 0 || typeof window.matchMedia !== 'function') return;
 
-  function countBlocoFiles(bloco) {
-    if (!bloco) return 0;
-    let total = Array.isArray(bloco.arquivosRaiz) ? bloco.arquivosRaiz.length : 0;
-    const pastas = Array.isArray(bloco.pastas) ? bloco.pastas : [];
-    for (let i = 0; i < pastas.length; i++) {
-      total += countNodeFiles(pastas[i]);
-    }
-    return total;
-  }
+    const mq = window.matchMedia(MOBILE_PRACTICE_QUERY);
 
-  function isValidSyncedCatalog(data) {
-    return Boolean(data && data.sincronizado && Array.isArray(data.blocos) && data.blocos.length > 0);
-  }
-
-  function applyCatalogCounts(catalogo) {
-    if (!isValidSyncedCatalog(catalogo)) return;
-
-    const blocoTotals = {};
-    const pastaTotals = {};
-
-    for (let b = 0; b < catalogo.blocos.length; b++) {
-      const bloco = catalogo.blocos[b];
-      if (!bloco || !bloco.id) continue;
-      blocoTotals[bloco.id] = countBlocoFiles(bloco);
-
-      const pastas = Array.isArray(bloco.pastas) ? bloco.pastas : [];
-      for (let p = 0; p < pastas.length; p++) {
-        const pasta = pastas[p];
-        if (!pasta || !pasta.id) continue;
-        pastaTotals[bloco.id + '/' + pasta.id] = countNodeFiles(pasta);
+    function syncOpenState(isMobile) {
+      for (let i = 0; i < practiceDetails.length; i++) {
+        practiceDetails[i].open = !isMobile;
       }
     }
 
-    const blocoBadges = document.querySelectorAll('[data-bloco-count]');
-    for (let i = 0; i < blocoBadges.length; i++) {
-      const el = blocoBadges[i];
-      const blocoId = el.getAttribute('data-bloco-count');
-      const baseLabel = el.getAttribute('data-pastas-label') || '';
-      if (Object.prototype.hasOwnProperty.call(blocoTotals, blocoId)) {
-        const arqCount = blocoTotals[blocoId];
-        el.textContent = baseLabel
-          ? baseLabel + ' · ' + arqCount + ' arq.'
-          : arqCount + ' arq.';
-      }
-    }
-
-    const pastaBadges = document.querySelectorAll('[data-pasta-count]');
-    for (let j = 0; j < pastaBadges.length; j++) {
-      const el = pastaBadges[j];
-      const key = el.getAttribute('data-pasta-count');
-      if (Object.prototype.hasOwnProperty.call(pastaTotals, key)) {
-        el.textContent = pastaTotals[key] + ' arq.';
-      }
-    }
-  }
-
-  function readCachedCatalog() {
-    try {
-      const raw = window.localStorage.getItem(CACHE_STORAGE_KEY);
-      return raw ? JSON.parse(raw) : null;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function writeCachedCatalog(data) {
-    try {
-      window.localStorage.setItem(CACHE_STORAGE_KEY, JSON.stringify(data));
-    } catch (_) {
-      // Silencioso em modo privado restritivo
-    }
-  }
-
-  function hydrateMateriaisCountsSWR() {
-    const cached = readCachedCatalog();
-    if (isValidSyncedCatalog(cached)) {
-      applyCatalogCounts(cached);
-    }
-
-    if (typeof window.fetch !== 'function') return;
-
-    const bucket5Min = Math.floor(Date.now() / 300000);
-    window
-      .fetch(DATA_JSON_URL + '?t=' + bucket5Min, { cache: 'no-cache' })
-      .then(function (resp) {
-        if (!resp.ok) throw new Error('HTTP ' + resp.status);
-        return resp.json();
-      })
-      .then(function (fresh) {
-        if (!fresh || !Array.isArray(fresh.blocos)) return;
-        writeCachedCatalog(fresh);
-        if (isValidSyncedCatalog(fresh)) {
-          applyCatalogCounts(fresh);
+    // Desktop (> 620px): mantém sempre aberto; Celular (<= 620px): abre/fecha como acordeão
+    for (let i = 0; i < practiceDetails.length; i++) {
+      const summary = practiceDetails[i].querySelector('summary');
+      if (!summary) continue;
+      summary.addEventListener('click', function (ev) {
+        if (!mq.matches) {
+          ev.preventDefault();
         }
-      })
-      .catch(function () {
-        // Silencioso em file:// ou offline sem cache: mantém rótulo limpo "N pastas"
       });
+    }
+
+    syncOpenState(mq.matches);
+
+    const onViewportChange = function (ev) {
+      syncOpenState(Boolean(ev.matches));
+    };
+
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', onViewportChange);
+    } else if (typeof mq.addListener === 'function') {
+      mq.addListener(onViewportChange);
+    }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
     hydrateFlashcardsCounts();
     hydrateQuestoesCounts();
-    hydrateMateriaisCountsSWR();
+    setupPracticeAccordions();
   });
 })();

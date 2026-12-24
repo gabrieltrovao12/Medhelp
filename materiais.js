@@ -9,7 +9,7 @@
   const CACHE_STORAGE_KEY = 'medhelp_materiais_cache_v1';
   const DATA_JSON_URL = 'materiais-data.json';
   const NEW_FILE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
-  const SEARCH_MIN_FILES = 5;
+  const DOWNLOAD_ALL_STAGGER_MS = 450;
   const MOBILE_MAX_WIDTH_QUERY = '(max-width: 820px)';
   const ARCHIVED_FOLDER_RE = /\b(antig[oa]s?|arquivad[oa]s?|anteriores|legad[oa]s?)\b/i;
   const CHAINED_EXT_CLEAN_RE = /(?:\.(?:pdf|pptx|ppt|docx|doc|xlsx|xls|csv|png|jpe?g|webp|gif|svg|apkg|zip|txt|md))+$/i;
@@ -89,11 +89,11 @@
     activeBlocoId: null,
     activeNodeId: 'TODOS',
     lockedBloco: false,
-    searchQuery: '',
     isMobileViewport: false
   };
 
   const els = {};
+  let showToast = function () {};
 
   // ----------------------------------------------------------------------------
   // UTILITÁRIOS PUROS DE TEXTO, ÍCONES E HIERARQUIA DE NÓS
@@ -143,14 +143,6 @@
     if (Number.isNaN(ts)) return false;
     const diff = Date.now() - ts;
     return diff >= -60000 && diff <= NEW_FILE_WINDOW_MS;
-  }
-
-  function normalizeSearchText(str) {
-    return String(str || '')
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .trim();
   }
 
   function isValidCatalog(data) {
@@ -317,35 +309,53 @@
   }
 
   // ----------------------------------------------------------------------------
-  // BUSCA TRANSVERSAL COM TRILHA DA PASTA DE ORIGEM
+  // DOWNLOAD EM LOTE ("BAIXAR TODOS")
   // ----------------------------------------------------------------------------
-  function collectMatchingFilesRecursive(node, pathLabels, normQuery, bucket) {
-    const folderMatches = normalizeSearchText(node.nome).indexOf(normQuery) !== -1;
-    const files = Array.isArray(node.arquivos) ? node.arquivos : [];
+  function triggerSequentialDownloads(files, folderLabel, buttonEl) {
+    if (!Array.isArray(files) || files.length === 0) return;
 
-    for (let i = 0; i < files.length; i++) {
-      const arq = files[i];
-      const fileMatches =
-        folderMatches ||
-        normalizeSearchText(arq.nome).indexOf(normQuery) !== -1 ||
-        normalizeSearchText(arq.ext).indexOf(normQuery) !== -1;
-      if (fileMatches) {
-        bucket.push({
-          arquivo: arq,
-          originLabel: pathLabels.join(' › ')
-        });
-      }
-    }
+    Core.trackEvent('materiais_click_baixar_todos', {
+      item_name: folderLabel,
+      file_count: files.length
+    });
 
-    const subs = orderSubfolders(node.subpastas);
-    for (let j = 0; j < subs.length; j++) {
-      collectMatchingFilesRecursive(
-        subs[j],
-        pathLabels.concat([cleanDisplayTitle(subs[j].nome)]),
-        normQuery,
-        bucket
-      );
-    }
+    if (buttonEl) buttonEl.disabled = true;
+    showToast('Iniciando download de ' + files.length + ' arquivos...');
+
+    files.forEach(function (arq, idx) {
+      window.setTimeout(function () {
+        if (!arq || !arq.urlBaixar) return;
+        const iframe = document.createElement('iframe');
+        iframe.style.display = 'none';
+        iframe.setAttribute('aria-hidden', 'true');
+        iframe.src = arq.urlBaixar;
+        document.body.appendChild(iframe);
+        window.setTimeout(function () {
+          if (iframe.parentNode) iframe.parentNode.removeChild(iframe);
+        }, 20000);
+      }, idx * DOWNLOAD_ALL_STAGGER_MS);
+    });
+
+    window.setTimeout(function () {
+      if (buttonEl) buttonEl.disabled = false;
+    }, files.length * DOWNLOAD_ALL_STAGGER_MS + 600);
+  }
+
+  function createDownloadAllButton(files, folderLabel) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn-download-all';
+    btn.setAttribute('aria-label', 'Baixar todos os arquivos de ' + folderLabel);
+    btn.appendChild(createSvgIcon(ICON_PATHS.DOWNLOAD));
+
+    const txt = document.createElement('span');
+    txt.textContent = 'Baixar todos';
+    btn.appendChild(txt);
+
+    btn.addEventListener('click', function () {
+      triggerSequentialDownloads(files, folderLabel, btn);
+    });
+    return btn;
   }
 
   // ----------------------------------------------------------------------------
@@ -365,7 +375,7 @@
     });
   }
 
-  function createFileInfoLink(arq, folderLabel, displayTitle, originPathText) {
+  function createFileInfoLink(arq, folderLabel, displayTitle) {
     const infoLink = document.createElement('a');
     infoLink.className = 'file-info-link';
     infoLink.href = arq.urlAbrir;
@@ -399,13 +409,6 @@
     }
     textCol.appendChild(nameLine);
 
-    if (originPathText) {
-      const originEl = document.createElement('span');
-      originEl.className = 'file-origin-path';
-      originEl.textContent = originPathText;
-      textCol.appendChild(originEl);
-    }
-
     infoLink.appendChild(textCol);
     return infoLink;
   }
@@ -426,12 +429,12 @@
     return btn;
   }
 
-  function createFileRow(arq, folderLabel, originPathText) {
+  function createFileRow(arq, folderLabel) {
     const displayTitle = cleanDisplayTitle(arq.nome);
     const li = document.createElement('li');
     li.className = 'file-row';
 
-    li.appendChild(createFileInfoLink(arq, folderLabel, displayTitle, originPathText));
+    li.appendChild(createFileInfoLink(arq, folderLabel, displayTitle));
 
     const actions = document.createElement('div');
     actions.className = 'file-actions';
@@ -469,7 +472,7 @@
   // ----------------------------------------------------------------------------
   // DESKTOP (> 820px): SIDEBAR DE ÁRVORE HIERÁRQUICA EM VERDE SÁLVIA
   // ----------------------------------------------------------------------------
-  function createTreeButton(id, label, count, depth, isArchived, isSynced) {
+  function createTreeButton(id, label, depth, isArchived) {
     const isActive = state.activeNodeId === id;
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -497,27 +500,18 @@
     nameSpan.textContent = label;
     btn.appendChild(nameSpan);
 
-    if (isSynced) {
-      const countSpan = document.createElement('span');
-      countSpan.className = 'tree-node-count';
-      countSpan.textContent = String(count);
-      btn.appendChild(countSpan);
-    }
-
     btn.addEventListener('click', function () {
       selectNode(id, label);
     });
     return btn;
   }
 
-  function appendTreeNodesRecursive(container, node, depth, activeTrailIds, isSynced) {
+  function appendTreeNodesRecursive(container, node, depth, activeTrailIds) {
     const nodeId = getNodeId(node);
     const archived = isArchivedFolder(node);
     const label = cleanDisplayTitle(node.nome);
 
-    container.appendChild(
-      createTreeButton(nodeId, label, countNodeFiles(node), depth, archived, isSynced)
-    );
+    container.appendChild(createTreeButton(nodeId, label, depth, archived));
 
     const subs = orderSubfolders(node.subpastas);
     if (subs.length === 0) return;
@@ -527,11 +521,11 @@
     if (archived && !isOnActiveBranch) return;
 
     for (let i = 0; i < subs.length; i++) {
-      appendTreeNodesRecursive(container, subs[i], depth + 1, activeTrailIds, isSynced);
+      appendTreeNodesRecursive(container, subs[i], depth + 1, activeTrailIds);
     }
   }
 
-  function renderExplorerTree(bloco, activePath, isSynced) {
+  function renderExplorerTree(bloco, activePath) {
     if (!els.explorerTree) return;
     els.explorerTree.textContent = '';
 
@@ -543,9 +537,7 @@
       : [];
 
     if (pastas.length > 1) {
-      els.explorerTree.appendChild(
-        createTreeButton('TODOS', 'Todos os arquivos', countBlocoFiles(bloco), 0, false, isSynced)
-      );
+      els.explorerTree.appendChild(createTreeButton('TODOS', 'Todos os arquivos', 0, false));
       const div = document.createElement('div');
       div.className = 'tree-divider';
       div.setAttribute('aria-hidden', 'true');
@@ -553,7 +545,7 @@
     }
 
     for (let i = 0; i < pastas.length; i++) {
-      appendTreeNodesRecursive(els.explorerTree, pastas[i], 0, activeTrailIds, isSynced);
+      appendTreeNodesRecursive(els.explorerTree, pastas[i], 0, activeTrailIds);
     }
   }
 
@@ -636,7 +628,6 @@
       const sub = ordered[i];
       const archived = isArchivedFolder(sub);
       const label = cleanDisplayTitle(sub.nome);
-      const total = countNodeFiles(sub);
 
       const card = document.createElement('button');
       card.type = 'button';
@@ -652,11 +643,12 @@
       nameEl.textContent = label;
       body.appendChild(nameEl);
 
-      const metaEl = document.createElement('span');
-      metaEl.className = 'subfolder-card-meta';
-      const countTxt = total === 1 ? '1 arquivo' : total + ' arquivos';
-      metaEl.textContent = archived ? countTxt + ' · histórico' : countTxt;
-      body.appendChild(metaEl);
+      if (archived) {
+        const metaEl = document.createElement('span');
+        metaEl.className = 'subfolder-card-meta';
+        metaEl.textContent = 'Histórico';
+        body.appendChild(metaEl);
+      }
 
       card.appendChild(body);
       card.appendChild(createSvgIcon(ICON_PATHS.ARROW_RIGHT, 'subfolder-card-arrow'));
@@ -702,14 +694,13 @@
     }
     head.appendChild(titleWrap);
 
+    const files = Array.isArray(node.arquivos) ? node.arquivos : [];
     const headRight = document.createElement('div');
     headRight.className = 'folder-panel-head-right';
 
-    const total = countNodeFiles(node);
-    const countSpan = document.createElement('span');
-    countSpan.className = 'folder-panel-count';
-    countSpan.textContent = total === 1 ? '1 arquivo' : total + ' arquivos';
-    headRight.appendChild(countSpan);
+    if (files.length >= 2) {
+      headRight.appendChild(createDownloadAllButton(files, cleanDisplayTitle(node.nome)));
+    }
 
     const driveBtn = createDriveButtonEl(node);
     if (driveBtn) headRight.appendChild(driveBtn);
@@ -718,7 +709,6 @@
     section.appendChild(head);
 
     const subs = Array.isArray(node.subpastas) ? node.subpastas : [];
-    const files = Array.isArray(node.arquivos) ? node.arquivos : [];
 
     if (subs.length > 0) {
       section.appendChild(createSubfoldersStrip(subs));
@@ -731,7 +721,7 @@
         ? trail.map(function (t) { return t.nome; }).join(' / ')
         : node.nome;
       for (let i = 0; i < files.length; i++) {
-        ul.appendChild(createFileRow(files[i], scopedLabel, ''));
+        ul.appendChild(createFileRow(files[i], scopedLabel));
       }
       section.appendChild(ul);
     } else if (subs.length === 0) {
@@ -745,13 +735,10 @@
   }
 
   // ----------------------------------------------------------------------------
-  // MOBILE (<= 820px): PÍLULAS + ÁRVORE MONOCROMÁTICA OLIVA / PEDRA QUENTE
+  // MOBILE (<= 820px): PÍLULAS + ÁRVORE MONOCROMÁTICA (FECHADA POR PADRÃO)
   // ----------------------------------------------------------------------------
-  function shouldExpandMobileSubfolder(subNode, depth, activeTrailIds) {
-    const id = getNodeId(subNode);
-    if (activeTrailIds.indexOf(id) !== -1) return true;
-    if (isArchivedFolder(subNode)) return false;
-    return depth === 1;
+  function shouldExpandMobileSubfolder(subNode, activeTrailIds) {
+    return activeTrailIds.indexOf(getNodeId(subNode)) !== -1;
   }
 
   function createMobileSubfolderSummary(subNode) {
@@ -767,11 +754,6 @@
     nameEl.textContent = cleanDisplayTitle(subNode.nome);
     left.appendChild(nameEl);
 
-    const countEl = document.createElement('span');
-    countEl.className = 'subfolder-count';
-    countEl.textContent = String(countNodeFiles(subNode));
-    left.appendChild(countEl);
-
     summary.appendChild(left);
     summary.appendChild(createSvgIcon(ICON_PATHS.CHEVRON, 'subfolder-chevron'));
     return summary;
@@ -782,7 +764,7 @@
     let cls = 'subfolder-block ' + (depth === 1 ? 'depth-1' : 'depth-deep');
     if (isArchivedFolder(subNode)) cls += ' is-archived';
     details.className = cls;
-    details.open = shouldExpandMobileSubfolder(subNode, depth, activeTrailIds);
+    details.open = shouldExpandMobileSubfolder(subNode, activeTrailIds);
     details.appendChild(createMobileSubfolderSummary(subNode));
 
     const scopedLabel = parentLabel + ' / ' + subNode.nome;
@@ -797,11 +779,18 @@
       return details;
     }
 
+    if (files.length >= 2) {
+      const bar = document.createElement('div');
+      bar.className = 'mobile-download-all-bar';
+      bar.appendChild(createDownloadAllButton(files, scopedLabel));
+      details.appendChild(bar);
+    }
+
     if (files.length > 0) {
       const ul = document.createElement('ul');
       ul.className = 'file-list';
       for (let i = 0; i < files.length; i++) {
-        ul.appendChild(createFileRow(files[i], scopedLabel, ''));
+        ul.appendChild(createFileRow(files[i], scopedLabel));
       }
       details.appendChild(ul);
     }
@@ -823,6 +812,7 @@
   function createMobileFolderPanel(node, showPanelHeader, activeTrailIds) {
     const section = document.createElement('section');
     section.className = 'folder-panel';
+    const files = Array.isArray(node.arquivos) ? node.arquivos : [];
 
     if (showPanelHeader) {
       const head = document.createElement('div');
@@ -834,25 +824,29 @@
       h2.className = 'folder-panel-title';
       h2.textContent = cleanDisplayTitle(node.nome);
       titleWrap.appendChild(h2);
-
-      const total = countNodeFiles(node);
-      const countSpan = document.createElement('span');
-      countSpan.className = 'folder-panel-count';
-      countSpan.textContent = total === 1 ? '1 arquivo' : total + ' arquivos';
-      titleWrap.appendChild(countSpan);
       head.appendChild(titleWrap);
 
+      const headRight = document.createElement('div');
+      headRight.className = 'folder-panel-head-right';
+      if (files.length >= 2) {
+        headRight.appendChild(createDownloadAllButton(files, cleanDisplayTitle(node.nome)));
+      }
       const driveBtn = createDriveButtonEl(node);
-      if (driveBtn) head.appendChild(driveBtn);
+      if (driveBtn) headRight.appendChild(driveBtn);
+      head.appendChild(headRight);
       section.appendChild(head);
+    } else if (files.length >= 2) {
+      const bar = document.createElement('div');
+      bar.className = 'mobile-download-all-bar';
+      bar.appendChild(createDownloadAllButton(files, cleanDisplayTitle(node.nome)));
+      section.appendChild(bar);
     }
 
-    const files = Array.isArray(node.arquivos) ? node.arquivos : [];
     if (files.length > 0) {
       const ul = document.createElement('ul');
       ul.className = 'file-list';
       for (let i = 0; i < files.length; i++) {
-        ul.appendChild(createFileRow(files[i], node.nome, ''));
+        ul.appendChild(createFileRow(files[i], node.nome));
       }
       section.appendChild(ul);
     }
@@ -870,7 +864,7 @@
     return section;
   }
 
-  function renderMobileFolderPills(bloco, activePath, isSynced) {
+  function renderMobileFolderPills(bloco, activePath) {
     const pastas = (bloco && bloco.pastas) || [];
     if (pastas.length <= 1) {
       els.foldersSection.classList.add('hidden');
@@ -881,13 +875,12 @@
     els.folderFilters.textContent = '';
 
     const activeTopId = activePath ? getNodeId(activePath.topPasta) : 'TODOS';
-    const items = [{ id: 'TODOS', nome: 'Todos', count: countBlocoFiles(bloco) }];
+    const items = [{ id: 'TODOS', nome: 'Todos' }];
 
     for (let i = 0; i < pastas.length; i++) {
       items.push({
         id: getNodeId(pastas[i]),
-        nome: pastas[i].nome,
-        count: countNodeFiles(pastas[i])
+        nome: pastas[i].nome
       });
     }
 
@@ -898,14 +891,7 @@
       btn.type = 'button';
       btn.className = 'topic-pill' + (isActive ? ' ativo' : '');
       btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-      btn.appendChild(document.createTextNode(item.nome));
-
-      if (isSynced) {
-        const countSpan = document.createElement('span');
-        countSpan.className = 'pill-count';
-        countSpan.textContent = String(item.count);
-        btn.appendChild(countSpan);
-      }
+      btn.textContent = item.nome;
 
       btn.addEventListener('click', function () {
         selectNode(item.id, item.nome);
@@ -915,18 +901,11 @@
   }
 
   // ----------------------------------------------------------------------------
-  // ORQUESTRAÇÃO DA VIEW (HEADER, BUSCA, DESKTOP EXPLORER & MOBILE TREE)
+  // ORQUESTRAÇÃO DA VIEW (HEADER, DESKTOP EXPLORER & MOBILE TREE)
   // ----------------------------------------------------------------------------
-  function updateHeaderAndDriveLink(bloco, focusNode, totalScopeFiles, isSynced) {
+  function updateHeaderAndDriveLink(bloco, focusNode) {
     els.groupTitle.textContent = bloco.nome;
     document.title = (focusNode ? focusNode.nome + ' — ' : bloco.nome + ' — ') + 'Medhelp';
-
-    if (isSynced && totalScopeFiles > 0) {
-      els.filesCounter.textContent =
-        totalScopeFiles === 1 ? '1 arquivo' : totalScopeFiles + ' arquivos';
-    } else {
-      els.filesCounter.textContent = '';
-    }
 
     const targetDriveUrl =
       (focusNode && focusNode.driveUrl) ||
@@ -949,7 +928,6 @@
 
   function renderEmptyOrUnsyncedState(isSynced, label, driveUrl) {
     els.explorerLayout.classList.add('hidden');
-    els.searchWrap.classList.add('hidden');
     els.emptyState.classList.remove('hidden');
 
     if (!isSynced) {
@@ -969,89 +947,6 @@
     } else {
       els.btnEmptyDrive.classList.add('hidden');
     }
-  }
-
-  function renderSearchResultsStage(bloco, activePath, normQuery) {
-    els.catalogStage.textContent = '';
-    const matches = [];
-    const scopeLabel = activePath
-      ? activePath.trail.map(function (t) { return cleanDisplayTitle(t.nome); }).join(' › ')
-      : bloco.nome;
-
-    if (activePath) {
-      const baseLabels = activePath.trail.map(function (t) { return cleanDisplayTitle(t.nome); });
-      collectMatchingFilesRecursive(activePath.node, baseLabels, normQuery, matches);
-    } else {
-      if (Array.isArray(bloco.arquivosRaiz) && bloco.arquivosRaiz.length > 0) {
-        collectMatchingFilesRecursive(
-          { nome: 'Arquivos Gerais', arquivos: bloco.arquivosRaiz, subpastas: [] },
-          ['Arquivos Gerais'],
-          normQuery,
-          matches
-        );
-      }
-      const pastas = bloco.pastas || [];
-      for (let i = 0; i < pastas.length; i++) {
-        collectMatchingFilesRecursive(
-          pastas[i],
-          [cleanDisplayTitle(pastas[i].nome)],
-          normQuery,
-          matches
-        );
-      }
-    }
-
-    if (matches.length === 0) {
-      const emptySearch = document.createElement('div');
-      emptySearch.className = 'search-empty-box';
-      const msg = document.createElement('span');
-      msg.textContent =
-        'Nenhum arquivo encontrado para "' + state.searchQuery.trim() + '" em ' + scopeLabel + '.';
-      emptySearch.appendChild(msg);
-
-      if (activePath && (bloco.pastas || []).length > 1) {
-        const widenBtn = document.createElement('button');
-        widenBtn.type = 'button';
-        widenBtn.className = 'btn-search-widen';
-        widenBtn.textContent = 'Buscar em todas as pastas de ' + (bloco.nomeCurto || bloco.nome);
-        widenBtn.addEventListener('click', function () {
-          selectNode('TODOS', 'Todos');
-        });
-        emptySearch.appendChild(widenBtn);
-      }
-      els.catalogStage.appendChild(emptySearch);
-      return;
-    }
-
-    const panel = document.createElement('section');
-    panel.className = 'folder-panel';
-
-    const head = document.createElement('div');
-    head.className = 'folder-panel-head';
-    const titleWrap = document.createElement('div');
-    titleWrap.className = 'folder-panel-title-wrap';
-    const h2 = document.createElement('h2');
-    h2.className = 'folder-panel-title';
-    h2.textContent = 'Resultados em ' + scopeLabel;
-    titleWrap.appendChild(h2);
-
-    const countSpan = document.createElement('span');
-    countSpan.className = 'folder-panel-count';
-    countSpan.textContent =
-      matches.length === 1 ? '1 arquivo encontrado' : matches.length + ' arquivos encontrados';
-    titleWrap.appendChild(countSpan);
-    head.appendChild(titleWrap);
-    panel.appendChild(head);
-
-    const ul = document.createElement('ul');
-    ul.className = 'file-list';
-    for (let m = 0; m < matches.length; m++) {
-      ul.appendChild(
-        createFileRow(matches[m].arquivo, matches[m].originLabel, matches[m].originLabel)
-      );
-    }
-    panel.appendChild(ul);
-    els.catalogStage.appendChild(panel);
   }
 
   function renderDesktopStage(bloco, activePath) {
@@ -1141,23 +1036,19 @@
     Core.renderGroupTabs(els.groupTabs, blocosTabs, bloco.id, state.lockedBloco, function (novoBlocoId) {
       state.activeBlocoId = novoBlocoId;
       state.activeNodeId = 'TODOS';
-      state.searchQuery = '';
-      els.searchInput.value = '';
-      els.btnClearSearch.classList.add('hidden');
       syncUrlParams();
       renderView();
     });
 
-    renderMobileFolderPills(bloco, activePath, isSynced);
-    renderExplorerTree(bloco, activePath, isSynced);
+    renderMobileFolderPills(bloco, activePath);
+    renderExplorerTree(bloco, activePath);
 
     const focusNode = state.isMobileViewport
       ? activePath && activePath.topPasta
       : activePath && activePath.node;
     const totalBloco = countBlocoFiles(bloco);
-    const totalScope = focusNode ? countNodeFiles(focusNode) : totalBloco;
 
-    const driveTarget = updateHeaderAndDriveLink(bloco, focusNode, totalScope, isSynced);
+    const driveTarget = updateHeaderAndDriveLink(bloco, focusNode);
     if (!isSynced || totalBloco === 0) {
       renderEmptyOrUnsyncedState(isSynced, driveTarget.label, driveTarget.driveUrl);
       return;
@@ -1166,16 +1057,7 @@
     els.emptyState.classList.add('hidden');
     els.explorerLayout.classList.remove('hidden');
 
-    if (totalBloco >= SEARCH_MIN_FILES || Boolean(state.searchQuery)) {
-      els.searchWrap.classList.remove('hidden');
-    } else {
-      els.searchWrap.classList.add('hidden');
-    }
-
-    const normQuery = normalizeSearchText(state.searchQuery);
-    if (normQuery) {
-      renderSearchResultsStage(bloco, state.isMobileViewport && activePath ? { node: activePath.topPasta, trail: [activePath.topPasta] } : activePath, normQuery);
-    } else if (state.isMobileViewport) {
+    if (state.isMobileViewport) {
       renderMobileStage(bloco, activePath);
     } else {
       renderDesktopStage(bloco, activePath);
@@ -1248,24 +1130,6 @@
       }
     }
 
-    els.searchInput.addEventListener('input', function () {
-      state.searchQuery = els.searchInput.value || '';
-      if (state.searchQuery.length > 0) {
-        els.btnClearSearch.classList.remove('hidden');
-      } else {
-        els.btnClearSearch.classList.add('hidden');
-      }
-      renderView();
-    });
-
-    els.btnClearSearch.addEventListener('click', function () {
-      state.searchQuery = '';
-      els.searchInput.value = '';
-      els.btnClearSearch.classList.add('hidden');
-      els.searchInput.focus();
-      renderView();
-    });
-
     els.btnDriveFolder.addEventListener('click', function () {
       Core.trackEvent('materiais_click_drive_folder', {
         item_name: els.btnDriveFolder.dataset.folderName || 'Drive',
@@ -1283,14 +1147,10 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     els.groupTitle = document.getElementById('group-title');
-    els.filesCounter = document.getElementById('files-counter');
     els.btnDriveFolder = document.getElementById('btn-drive-folder');
     els.groupTabs = document.getElementById('group-tabs');
     els.foldersSection = document.getElementById('folders-section');
     els.folderFilters = document.getElementById('folder-filters');
-    els.searchWrap = document.getElementById('search-wrap');
-    els.searchInput = document.getElementById('search-input');
-    els.btnClearSearch = document.getElementById('btn-clear-search');
     els.explorerLayout = document.getElementById('explorer-layout');
     els.explorerSidebar = document.getElementById('explorer-sidebar');
     els.explorerTree = document.getElementById('explorer-tree');
@@ -1299,6 +1159,7 @@
     els.emptyTitle = document.getElementById('empty-title');
     els.emptyMsg = document.getElementById('empty-msg');
     els.btnEmptyDrive = document.getElementById('btn-empty-drive');
+    showToast = Core.createToast(document.getElementById('toast'));
 
     Core.initGA('Materiais — Medhelp');
     bindEvents();

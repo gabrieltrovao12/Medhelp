@@ -212,8 +212,37 @@ html, body {
 }
 
 .pasta-pratica .pasta-header {
+  list-style: none;
   background: var(--surface-practice);
-  border-bottom-color: rgba(85, 107, 47, 0.18);
+  border-bottom: none;
+  cursor: default;
+  user-select: none;
+}
+
+.pasta-pratica[open] > .pasta-header {
+  border-bottom: 1px solid rgba(85, 107, 47, 0.18);
+}
+
+.pasta-pratica-summary::-webkit-details-marker {
+  display: none;
+}
+
+.pasta-pratica-summary::marker {
+  content: '';
+}
+
+.pasta-pratica-summary:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: -2px;
+}
+
+.pratica-chevron {
+  display: none;
+  color: var(--verde-tinta-forte);
+}
+
+.pasta-pratica[open] > .pasta-pratica-summary .pratica-chevron {
+  transform: rotate(180deg);
 }
 
 .pasta-icone-wrap {
@@ -843,6 +872,7 @@ html, body {
 
   .portal-sidebar {
     position: static;
+    order: -1;
   }
 }
 
@@ -880,9 +910,16 @@ html, body {
   }
 
   .pasta-pratica {
-    display: flex;
-    flex-direction: column;
+    display: block;
     grid-row: auto;
+  }
+
+  .pasta-pratica .pasta-header {
+    cursor: pointer;
+  }
+
+  .pratica-chevron {
+    display: block;
   }
 
   .pasta-header,

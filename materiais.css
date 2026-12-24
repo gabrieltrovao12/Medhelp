@@ -400,9 +400,61 @@
 .folder-panel-head-right {
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
   flex-shrink: 0;
   margin-left: auto;
+}
+
+/* Botão "Baixar todos": alinhamento óptico 11px esq (ícone) / 13px dir + alvo >= 44px */
+.btn-download-all {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: var(--verde);
+  border: 1px solid var(--verde);
+  padding: 8px 13px 8px 11px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 100ms ease;
+}
+
+.btn-download-all .icon {
+  width: 15px;
+  height: 15px;
+}
+
+.btn-download-all:active {
+  background: var(--verde-hover);
+  border-color: var(--verde-hover);
+  transform: scale(0.98);
+}
+
+.btn-download-all:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.btn-download-all:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* Barra compacta de "Baixar todos" no mobile quando o cabeçalho do painel não é exibido */
+.mobile-download-all-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 14px;
+  background: var(--surface-head);
+  border-bottom: 1px solid var(--borda-suave);
 }
 
 .folder-panel-count {
@@ -951,6 +1003,11 @@
     color: #FFFFFF;
   }
 
+  .btn-download-all:hover:not(:disabled) {
+    background: var(--verde-hover);
+    border-color: var(--verde-hover);
+  }
+
   .subfolder-card:hover {
     border-color: var(--verde);
     background: #EAF0E2;
@@ -1039,6 +1096,10 @@
     flex-wrap: wrap;
     overflow-x: visible;
     padding-bottom: 0;
+  }
+
+  .mobile-download-all-bar .btn-download-all {
+    width: 100%;
   }
 
   .folder-panel-head {
