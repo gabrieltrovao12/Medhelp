@@ -10,11 +10,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=11">
 
   <!-- Google Analytics 4 (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
-  <script src="analytics.js?v=2" defer></script>
+  <script src="analytics.js?v=3" defer></script>
 </head>
 <body>
 
@@ -280,7 +280,7 @@
       </main>
 
       <!-- COLUNA LATERAL STICKY (DIREITA NO DESKTOP / TOPO NO CELULAR) -->
-      <aside class="portal-sidebar" aria-label="Agenda acadêmica semanal">
+      <aside class="portal-sidebar" aria-label="Agenda acadêmica semanal e utilitários">
         <section id="agenda-semana" class="agenda-semana" aria-labelledby="agenda-semana-titulo">
           <div class="agenda-semana-topo">
             <span class="agenda-icone-wrap" aria-hidden="true">
@@ -297,6 +297,7 @@
             </div>
           </div>
 
+          <div id="agenda-semana-contagem" class="agenda-semana-contagem" aria-live="polite" hidden></div>
           <div id="agenda-semana-eventos" class="agenda-semana-eventos"></div>
           <div id="agenda-semana-lembretes" class="agenda-semana-lembretes" hidden></div>
 
@@ -309,6 +310,27 @@
             </a>
           </div>
         </section>
+
+        <a href="calculadora.html" id="cta-calculadora-home" class="calculadora-atalho" aria-label="Abrir Calculadora de Notas">
+          <span class="calculadora-atalho-icone" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <line x1="8" y1="6" x2="16" y2="6" />
+              <line x1="8" y1="11" x2="10" y2="11" />
+              <line x1="14" y1="11" x2="16" y2="11" />
+              <line x1="8" y1="15" x2="10" y2="15" />
+              <line x1="14" y1="15" x2="16" y2="15" />
+              <line x1="8" y1="19" x2="16" y2="19" />
+            </svg>
+          </span>
+          <span class="calculadora-atalho-corpo">
+            <span class="calculadora-atalho-titulo">Calculadora de Notas</span>
+            <span class="calculadora-atalho-desc">Quanto precisa tirar na prova</span>
+          </span>
+          <svg class="icon calculadora-atalho-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
       </aside>
 
     </div>
@@ -321,8 +343,8 @@
 
   <script src="flashcards-data.js?v=60684f01" defer></script>
   <script src="questoes-data.js?v=9728c84d" defer></script>
-  <script src="agenda-data.js?v=8bbcb8a1" defer></script>
-  <script src="agenda.js?v=3" defer></script>
+  <script src="agenda-data.js?v=c36a02" defer></script>
+  <script src="agenda.js?v=5" defer></script>
   <script src="home.js?v=2" defer></script>
 </body>
 </html>

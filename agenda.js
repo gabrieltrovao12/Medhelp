@@ -38,7 +38,7 @@
   ];
 
   const DIAS_SEMANA_CURTOS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
-  const COLUNAS_GRADE = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  const COLUNAS_GRADE = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex'];
 
   const TIPOS_META = {
     tutoria: { label: 'Tutoria', ordem: 1 },
@@ -101,6 +101,12 @@
     return new Date(date.getFullYear(), date.getMonth(), date.getDate() + days, 12, 0, 0, 0);
   }
 
+  function diffDaysLocal(fromDate, toDate) {
+    const start = normalizeReferenceDate(fromDate);
+    const end = normalizeReferenceDate(toDate);
+    return Math.round((end.getTime() - start.getTime()) / 86400000);
+  }
+
   function formatShortRange(startDate, endDate) {
     const startDay = pad2(startDate.getDate());
     const endDay = pad2(endDate.getDate());
@@ -157,6 +163,10 @@
       const titulo = typeof item.titulo === 'string' ? item.titulo.trim() : '';
       if (!date || !titulo) continue;
 
+      const tipo = normalizeTipo(item.tipo);
+      const contagem =
+        typeof item.contagem === 'boolean' ? item.contagem : tipo === 'prova';
+
       list.push({
         data: formatDateKey(date),
         date: date,
@@ -166,7 +176,8 @@
         dow: date.getDay(),
         monthKey: formatMonthKey(date.getFullYear(), date.getMonth()),
         titulo: titulo,
-        tipo: normalizeTipo(item.tipo),
+        tipo: tipo,
+        contagem: contagem,
         nota: formatNote(item.nota),
         _idx: i,
       });
@@ -190,7 +201,54 @@
     return out;
   }
 
-  // Semana Segunda a Sábado; no domingo já antecipa a semana seguinte
+  function getNextExamCountdown(normalizedEvents, referenceDate) {
+    if (!Array.isArray(normalizedEvents) || normalizedEvents.length === 0) {
+      return null;
+    }
+
+    const ref = normalizeReferenceDate(referenceDate);
+    const todayKey = formatDateKey(ref);
+
+    let nextExam = null;
+    for (let i = 0; i < normalizedEvents.length; i++) {
+      const ev = normalizedEvents[i];
+      if (ev && ev.contagem && ev.data >= todayKey) {
+        nextExam = ev;
+        break;
+      }
+    }
+
+    if (!nextExam) return null;
+
+    const daysLeft = diffDaysLocal(ref, nextExam.date);
+    let countdownLabel;
+    let urgency;
+
+    if (daysLeft === 0) {
+      countdownLabel = 'É hoje';
+      urgency = 'hoje';
+    } else if (daysLeft === 1) {
+      countdownLabel = 'Amanhã';
+      urgency = 'amanha';
+    } else {
+      countdownLabel = 'em ' + daysLeft + ' dias';
+      urgency = daysLeft <= 7 ? 'proxima' : 'futura';
+    }
+
+    return {
+      event: nextExam,
+      titulo: nextExam.titulo,
+      tipo: nextExam.tipo,
+      nota: nextExam.nota,
+      data: nextExam.data,
+      dateLabel: formatDayCompact(nextExam.date),
+      daysLeft: daysLeft,
+      countdownLabel: countdownLabel,
+      urgency: urgency,
+    };
+  }
+
+  // Semana Segunda a Sexta; no sábado/domingo já antecipa a semana seguinte
   function getWeekRange(referenceDate) {
     const ref = normalizeReferenceDate(referenceDate);
     const dow = ref.getDay();
@@ -201,18 +259,21 @@
     if (dow === 0) {
       monday = addDaysLocal(ref, 1);
       isAnticipated = true;
+    } else if (dow === 6) {
+      monday = addDaysLocal(ref, 2);
+      isAnticipated = true;
     } else {
       monday = addDaysLocal(ref, -(dow - 1));
     }
 
-    const saturday = addDaysLocal(monday, 5);
+    const friday = addDaysLocal(monday, 4);
     return {
       start: monday,
-      end: saturday,
+      end: friday,
       startKey: formatDateKey(monday),
-      endKey: formatDateKey(saturday),
+      endKey: formatDateKey(friday),
       isAnticipated: isAnticipated,
-      periodLabel: formatShortRange(monday, saturday),
+      periodLabel: formatShortRange(monday, friday),
     };
   }
 
@@ -260,7 +321,7 @@
     };
   }
 
-  // Grade mensal Segunda a Sábado (6 colunas: 0=Seg .. 5=Sáb)
+  // Grade mensal Segunda a Sexta (5 colunas: 0=Seg .. 4=Sex)
   function buildMonthMatrix(year, monthIndex, eventsForMonth) {
     const byDate = {};
     const list = Array.isArray(eventsForMonth) ? eventsForMonth : [];
@@ -274,7 +335,7 @@
     const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
     const rows = [];
     const daysWithEvents = [];
-    const sundayEvents = [];
+    const weekendEvents = [];
     let currentRow = null;
 
     for (let day = 1; day <= daysInMonth; day++) {
@@ -293,10 +354,10 @@
         });
       }
 
-      if (dow === 0) {
+      if (dow === 0 || dow === 6) {
         if (dayEvents.length > 0) {
           for (let j = 0; j < dayEvents.length; j++) {
-            sundayEvents.push(dayEvents[j]);
+            weekendEvents.push(dayEvents[j]);
           }
         }
         continue;
@@ -304,7 +365,7 @@
 
       const col = dow - 1;
       if (!currentRow || col === 0) {
-        currentRow = [null, null, null, null, null, null];
+        currentRow = [null, null, null, null, null];
         rows.push(currentRow);
       }
 
@@ -313,7 +374,6 @@
         date: date,
         dateKey: key,
         dow: dow,
-        isSaturday: dow === 6,
         events: dayEvents,
       };
     }
@@ -325,7 +385,8 @@
       label: MESES[monthIndex] + ' ' + year,
       rows: rows,
       daysWithEvents: daysWithEvents,
-      sundayEvents: sundayEvents,
+      weekendEvents: weekendEvents,
+      sundayEvents: weekendEvents,
     };
   }
 
@@ -426,6 +487,61 @@
     return node;
   }
 
+  function createClockSvg() {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', 'icon contagem-icone');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+
+    const circle = document.createElementNS(ns, 'circle');
+    circle.setAttribute('cx', '12');
+    circle.setAttribute('cy', '12');
+    circle.setAttribute('r', '9');
+    svg.appendChild(circle);
+
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', 'M12 7v5l3 2');
+    svg.appendChild(path);
+
+    return svg;
+  }
+
+  function renderCountdownBanner(container, countdown) {
+    if (!container) return;
+    container.textContent = '';
+
+    if (!countdown) {
+      container.hidden = true;
+      return;
+    }
+
+    container.hidden = false;
+    const card = el(
+      'div',
+      'contagem-card is-' + countdown.urgency + ' is-tipo-' + countdown.tipo
+    );
+
+    const mainRow = el('div', 'contagem-principal');
+    mainRow.appendChild(createClockSvg());
+
+    const textCol = el('div', 'contagem-corpo');
+    textCol.appendChild(el('span', 'contagem-titulo', countdown.titulo));
+
+    const metaRow = el('span', 'contagem-meta');
+    metaRow.appendChild(el('span', 'contagem-data', countdown.dateLabel));
+    if (countdown.nota) {
+      metaRow.appendChild(document.createTextNode(' '));
+      metaRow.appendChild(el('span', 'contagem-nota', countdown.nota));
+    }
+    textCol.appendChild(metaRow);
+    mainRow.appendChild(textCol);
+
+    card.appendChild(mainRow);
+    card.appendChild(el('span', 'contagem-pill', countdown.countdownLabel));
+    container.appendChild(card);
+  }
+
   function buildEventChip(ev) {
     const chip = el('div', 'ev-chip ev-' + ev.tipo);
     chip.appendChild(el('span', 'ev-titulo', ev.titulo));
@@ -490,6 +606,7 @@
   function renderWeeklyStrip(root, data, referenceDate) {
     const headingEl = root.querySelector('#agenda-semana-titulo');
     const periodEl = root.querySelector('#agenda-semana-periodo');
+    const countdownEl = root.querySelector('#agenda-semana-contagem');
     const eventsEl = root.querySelector('#agenda-semana-eventos');
     const remindersWrap = root.querySelector('#agenda-semana-lembretes');
     const ctaEl = root.querySelector('.agenda-cta');
@@ -505,8 +622,11 @@
 
     const events = normalizeEvents(data && data.eventos);
     const reminders = normalizeReminders(data && data.lembretes);
+    const countdown = getNextExamCountdown(events, referenceDate);
     const summary = getWeeklySummary(events, referenceDate);
     const todayKey = formatDateKey(normalizeReferenceDate(referenceDate));
+
+    renderCountdownBanner(countdownEl, countdown);
 
     if (headingEl) headingEl.textContent = summary.heading;
     if (periodEl) {
@@ -581,25 +701,35 @@
     return head;
   }
 
-  function renderMonthSundayFooter(sundayEvents) {
-    const sunBox = el('div', 'mes-domingos');
-    sunBox.appendChild(el('span', 'mes-domingos-label', 'Domingo'));
-    const sunList = el('div', 'mes-domingos-itens');
+  function renderMonthWeekendFooter(weekendEvents) {
+    const box = el('div', 'mes-domingos');
+    box.appendChild(el('span', 'mes-domingos-label', 'Fim de semana'));
+    const list = el('div', 'mes-domingos-itens');
 
-    for (let s = 0; s < sundayEvents.length; s++) {
-      const ev = sundayEvents[s];
+    for (let s = 0; s < weekendEvents.length; s++) {
+      const ev = weekendEvents[s];
       const item = el('span', 'ev-chip ev-' + ev.tipo);
       item.appendChild(
-        el('span', 'ev-titulo', pad2(ev.day) + '/' + pad2(ev.monthIndex + 1) + ' — ' + ev.titulo)
+        el(
+          'span',
+          'ev-titulo',
+          DIAS_SEMANA_CURTOS[ev.dow] +
+            ' ' +
+            pad2(ev.day) +
+            '/' +
+            pad2(ev.monthIndex + 1) +
+            ' — ' +
+            ev.titulo
+        )
       );
       if (ev.nota) {
         item.appendChild(el('span', 'ev-nota', ev.nota));
       }
-      sunList.appendChild(item);
+      list.appendChild(item);
     }
 
-    sunBox.appendChild(sunList);
-    return sunBox;
+    box.appendChild(list);
+    return box;
   }
 
   function renderMonthDesktopGrid(month) {
@@ -608,8 +738,7 @@
     weekdaysRow.setAttribute('aria-hidden', 'true');
 
     for (let c = 0; c < COLUNAS_GRADE.length; c++) {
-      const colClass = c === 5 ? 'grade-dia-semana is-sabado' : 'grade-dia-semana';
-      weekdaysRow.appendChild(el('div', colClass, COLUNAS_GRADE[c]));
+      weekdaysRow.appendChild(el('div', 'grade-dia-semana', COLUNAS_GRADE[c]));
     }
     gridWrap.appendChild(weekdaysRow);
 
@@ -618,21 +747,16 @@
       const row = month.rows[r];
       const rowEl = el('div', 'grade-linha');
 
-      for (let c = 0; c < 6; c++) {
+      for (let c = 0; c < 5; c++) {
         const cellData = row[c];
-        const isSat = c === 5;
 
         if (!cellData) {
-          rowEl.appendChild(
-            el('div', 'grade-celula is-vazia' + (isSat ? ' is-sabado' : ''))
-          );
+          rowEl.appendChild(el('div', 'grade-celula is-vazia'));
           continue;
         }
 
         const cellClass =
-          'grade-celula' +
-          (isSat ? ' is-sabado' : '') +
-          (cellData.events.length > 0 ? ' tem-evento' : '');
+          'grade-celula' + (cellData.events.length > 0 ? ' tem-evento' : '');
         const cell = el('div', cellClass);
         cell.appendChild(el('span', 'celula-numero', String(cellData.day)));
 
@@ -650,8 +774,8 @@
     }
 
     gridWrap.appendChild(body);
-    if (month.sundayEvents.length > 0) {
-      gridWrap.appendChild(renderMonthSundayFooter(month.sundayEvents));
+    if (month.weekendEvents.length > 0) {
+      gridWrap.appendChild(renderMonthWeekendFooter(month.weekendEvents));
     }
     return gridWrap;
   }
@@ -727,6 +851,7 @@
   function renderAgendaPage(data, referenceDate) {
     const titleEl = document.getElementById('agenda-titulo');
     const subEl = document.getElementById('agenda-subtitulo');
+    const countdownEl = document.getElementById('agenda-contagem');
     const legendEl = document.getElementById('agenda-legenda');
     const monthsContainer = document.getElementById('agenda-meses');
 
@@ -745,6 +870,8 @@
     }
 
     const events = normalizeEvents(data && data.eventos);
+    const countdown = getNextExamCountdown(events, referenceDate);
+    renderCountdownBanner(countdownEl, countdown);
     const active = getActiveMonths(events, referenceDate);
 
     const visibleEvents = events.filter(function (ev) {
@@ -822,6 +949,7 @@
 
   const api = {
     parseLocalDate: parseLocalDate,
+    diffDaysLocal: diffDaysLocal,
     formatDateKey: formatDateKey,
     formatMonthKey: formatMonthKey,
     formatShortRange: formatShortRange,
@@ -829,6 +957,7 @@
     normalizeTipo: normalizeTipo,
     normalizeEvents: normalizeEvents,
     normalizeReminders: normalizeReminders,
+    getNextExamCountdown: getNextExamCountdown,
     getWeekRange: getWeekRange,
     getWeeklySummary: getWeeklySummary,
     buildMonthMatrix: buildMonthMatrix,

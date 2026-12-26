@@ -448,3 +448,34 @@ Inspeção completa das 5 páginas do portal (`index.html`, `materiais.html`, `f
    - Raios concêntricos (`outerRadius = innerRadius + padding`), alinhamento óptico de `2px` no lado de ícones, `stroke-width: 1.5px` com `vector-effect: non-scaling-stroke`, alvos de toque `>= 44px` em 100% dos controles interativos, `:hover` isolado em `@media (hover: hover)` e contraste WCAG AA `>= 4.5:1`.
 5. **Gatilho (G):**
    - Validação sintática (`node --check`), testes automatizados de contratos DOM/GA4/SWR/rotas, `impeccable detect`, `impeccable measure align` (`0 findings`) e inspeção visual renderizada em `1440×900`, `1024×768`, `768×1024` e `390×844`.
+
+
+---
+
+## 36. Calculadora de Notas do 6º Período & Contagem Regressiva Automática de Provas (`calculadora` + `agenda` — Item 36)
+
+### 36.1 Diagnóstico & Brainstorming Validado (`/medhelp-brainstorming`)
+- **Dor 1 — Calculadora de Notas (`calculadora.html`):** Todo semestre o grupo da sala repete *"quanto preciso tirar na próxima prova para passar?"*. Os estudantes do **6º período de Medicina UNDB (2026.2)** precisam de uma página limpa, pré-configurada com os pesos oficiais do Regimento (arts. 9º e 16), que salve as notas apenas no dispositivo (`localStorage`) e calcule instantaneamente quanto falta tirar na(s) avaliação(ões) pendente(s) para atingir $\text{MF} = \frac{N_1 + N_2 + N_3}{3} \ge 7{,}0$ ($N_1 + N_2 + N_3 \ge 21{,}0$), **sem** calculadora de faltas e **sem** pesos editáveis.
+- **Dor 2 — Contagem Regressiva Automática de Provas (`agenda-data.js` + `agenda.js`):** Como a agenda já possui datas estruturadas, o portal deve calcular automaticamente quantos dias restam para a **próxima Prova ou OSCE** (ignorando aulas comuns de habilidades e simulados) e exibir apenas o próximo marco em destaque no topo do card `"Esta semana"` (`index.html`) e no topo de `agenda.html`.
+- **Decision Log Aprovado (D1–D6, Opção 1):**
+  - **D1:** Escopo fixo nas 3 disciplinas do 6º período (`Módulo [Modular + TFC]`, `LHM` e `IESC`), sem faltas.
+  - **D2:** Média simples $(N_1 + N_2 + N_3)/3 \ge 7{,}0$ para todas; em `Módulo`, $N_1 = 100\%$ Tutoria, $N_2 = 50\%$ Prova Cognitiva $+ 50\%$ Prova TFC, $N_3 = 40\%$ Lacuna Zero $+ 40\%$ Mentoria $+ 10\%$ Conferência $+ 10\%$ TBL; em `LHM`, $N_1 = 100\%$ OSCE, $N_2 = 100\%$ Prova Cognitiva, $N_3 = 25\%$ Prática Simulada $+ 25\%$ READ $+ 50\%$ Práticas Monitoradas; em `IESC`, $N_1 = 100\%$ RCO, $N_2 = 100\%$ Prova Institucional, $N_3 = 100\%$ Dossiê de Problematização + Banner.
+  - **D3:** Página dedicada `calculadora.html` acessada por um card/atalho compacto na sidebar (`portal-sidebar`) do `index.html`.
+  - **D4:** Contagem regressiva restrita a `tipo: 'prova'` (salvo `contagem: false`) e eventos explicitamente marcados com `contagem: true` (como o `OSCE — Estações Práticas`, mantendo `tipo: 'habilidades'` para preservar a paleta e a legenda mensal).
+  - **D5:** Persistência 100% privada em `localStorage` com `try/catch` (fallback em memória no Safari Privado) e zero transmissão de notas ao GA4.
+  - **D6:** Interface com controle segmentado por disciplina (`Módulo` · `LHM` · `IESC`), motor declarativo isolado em `calculadora-config.js` e solver linear algébrico em `calculadora.js`.
+
+### 36.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - Entradas: Notas de `0` a `10` (aceitando `,` ou `.`) digitadas pelo aluno em `calculadora.html` + marcos de `agenda-data.js`.
+   - Saídas: Veredito instantâneo da nota necessária na(s) avaliação(ões) em branco (ou média final fechada) persistido em `localStorage` (`medhelp_calculadora_6p_v1`) + faixa automática da próxima Prova/OSCE (`É hoje!`, `Amanhã`, `em X dias`) em `index.html` e `agenda.html`.
+2. **Link (L):**
+   - Zero chamadas de rede para cálculo; GA4 (`G-ZRZ8CP11KF`) registra apenas navegação e troca de aba (`click_calculadora_home`, `calculadora_trocar_disciplina`, `calculadora_limpar`), jamais valores numéricos das notas.
+3. **Arquitetura (A):**
+   - **Separação de Camadas:** `calculadora-config.js` (pesos e metadados das 3 disciplinas) separado de `calculadora.js` (solver linear algébrico, `safeStorage`, formatação `pt-BR` e construção DOM pura sem `innerHTML`).
+   - **Agenda (`agenda-data.js` + `agenda.js`):** campo opcional `contagem: true | false` normalizado em `normalizeEvents` (`incluirContagem = item.contagem === true || (tipo === 'prova' && item.contagem !== false)`) + helper puro `getNextExamCountdown(normalizedEvents, referenceDate)` exportado em `MedhelpAgenda`.
+   - **Raiz GitHub Pages & Espelhamento:** arquivos físicos em `/home/vvgfilhos/` (`calculadora.html`, `calculadora.css`, `calculadora-config.js`, `calculadora.js`), symlinks em `/home/vvgfilhos/medhelp/` e liberação em `/home/vvgfilhos/.gitignore`.
+4. **Estilo (E) — `applying-brand-guidelines` + `impeccable` + `better-ui`:**
+   - Modo claro orgânico (`#F8F9F6`, `#FFFFFF`, `#F3F6EE`, `#556B2F`), `Playfair Display` + `Inter` com `font-variant-numeric: tabular-nums`, raios concêntricos (`outer = inner + padding`), zero barras unilaterais em caixas arredondadas, zero eyebrows proibidos na nova superfície, ícones SVG `stroke-width: 1.5px` (`currentColor`), alvos de toque `>= 44px`, `:hover` sob `@media (hover: hover)` e contraste WCAG AA `>= 4.5:1`.
+5. **Gatilho (G):**
+   - Validação sintática (`node --check`), suíte unitária exaustiva do solver algébrico e da contagem regressiva em datas-limite, auditoria `impeccable measure align` e inspeção visual renderizada desktop/mobile, documentadas em `system_log.md`.

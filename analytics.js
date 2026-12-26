@@ -90,5 +90,22 @@
         logGAEvent('click_sub_item', payload);
       });
     });
+
+    // 3. Clique no atalho da Calculadora de Notas na sidebar
+    const calcCta = document.getElementById('cta-calculadora-home');
+    if (calcCta) {
+      calcCta.addEventListener('click', function () {
+        const url = calcCta.getAttribute('href') || 'calculadora.html';
+        const payload = {
+          item_name: 'Calculadora de Notas',
+          link_url: url,
+          content_type: 'utilitario_academico',
+          url_destino: url,
+          transport_type: 'beacon',
+        };
+        gtag('event', 'click_calculadora_home', payload);
+        logGAEvent('click_calculadora_home', payload);
+      });
+    }
   });
 })();

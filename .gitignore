@@ -36,6 +36,10 @@
 !/agenda.css
 !/agenda.js
 !/agenda-data.js
+!/calculadora.html
+!/calculadora.css
+!/calculadora-config.js
+!/calculadora.js
 
 # ==============================================================================
 # Exclusões gerais dentro dos diretórios rastreados

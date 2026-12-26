@@ -5,6 +5,8 @@
 //   - Datas sempre no formato 'YYYY-MM-DD' (parseadas em horário local).
 //   - Tipos suportados: 'tutoria', 'prova', 'habilidades', 'simulado', 'iesc', 'feriado', 'geral'.
 //   - Campo opcional 'nota': texto curto complementar (ex.: 'provável data').
+//   - Campo opcional 'contagem': true para incluir na contagem regressiva de provas (ex.: OSCE),
+//     ou false para ocultar uma prova específica. Todo tipo 'prova' já entra por padrão.
 //   - 'lembretes': manter vazio [] por padrão; preencher apenas em avisos pontuais
 //     (ex.: ['Levar jaleco e estetoscópio para Habilidades na quinta.']) — aparece só na faixa do index.html.
 
@@ -95,6 +97,7 @@
         data: '2027-01-15',
         titulo: 'OSCE — Estações Práticas',
         tipo: 'habilidades',
+        contagem: true,
       },
       {
         data: '2027-01-19',

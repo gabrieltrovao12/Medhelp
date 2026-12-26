@@ -13,7 +13,7 @@
   --verde-borda: rgba(85, 107, 47, 0.24);
 
   /* Superfícies ("Papel sobre mesa") e Tipografia */
-  --bg: #F8F9F6;
+  --bg: #FAFAFA;
   --surface: #FFFFFF;
   --surface-muted: #FAFBF9;
   --surface-head: #FAFBF8;
@@ -164,6 +164,9 @@ html, body {
   position: sticky;
   top: var(--space-6);
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
 }
 
 /* ==========================================================================
@@ -554,6 +557,86 @@ html, body {
   font-variant-numeric: tabular-nums;
 }
 
+/* Contagem regressiva automática da próxima Prova / OSCE (outer 16px = inner 8px + 8px) */
+.agenda-semana-contagem {
+  padding: 8px 8px 0;
+}
+
+.contagem-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: #FBF0EE;
+  border: 1px solid rgba(168, 59, 46, 0.24);
+  color: #8B2E24;
+}
+
+.contagem-card.is-tipo-habilidades {
+  background: #EDF3F7;
+  border-color: rgba(53, 104, 143, 0.22);
+  color: #234B69;
+}
+
+.contagem-principal {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.contagem-icone {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.contagem-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.contagem-titulo {
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.contagem-meta {
+  font-size: 0.76rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.contagem-nota {
+  font-weight: 400;
+}
+
+.contagem-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: #A83B2E;
+  color: #FFFFFF;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.contagem-card.is-tipo-habilidades .contagem-pill {
+  background: #35688F;
+}
+
 /* Linha do tempo vertical limpa: outer 16px = inner 8px + 8px padding */
 .agenda-semana-eventos {
   padding: 8px;
@@ -793,6 +876,76 @@ html, body {
   transition: transform 180ms var(--ease);
 }
 
+/* Atalho compacto da Calculadora de Notas na sidebar: outer 16px = inner 6px + 10px */
+.calculadora-atalho {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 60px;
+  padding: 10px 14px 10px 10px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--verde-borda);
+  box-shadow: var(--shadow-card);
+  color: var(--texto);
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease, transform 120ms ease;
+}
+
+.calculadora-atalho:active {
+  background: var(--surface-practice);
+  transform: scale(0.99);
+}
+
+.calculadora-atalho:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.calculadora-atalho-icone {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-xs);
+  background: var(--surface-practice);
+  border: 1px solid var(--verde-borda);
+  color: var(--verde-tinta-forte);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.calculadora-atalho-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.calculadora-atalho-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--texto);
+  line-height: 1.22;
+}
+
+.calculadora-atalho-desc {
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: var(--texto-sec);
+  line-height: 1.32;
+}
+
+.calculadora-atalho-seta {
+  width: 16px;
+  height: 16px;
+  color: var(--verde-tinta-forte);
+  transition: transform 180ms var(--ease);
+}
+
 /* ==========================================================================
    HOVER ISOLADO APENAS PARA PONTEIROS REAIS
    ========================================================================== */
@@ -843,6 +996,22 @@ html, body {
   }
 
   .agenda-cta:hover .agenda-cta-seta {
+    transform: translateX(2px);
+  }
+
+  .calculadora-atalho:hover {
+    background: var(--surface-practice);
+    border-color: var(--verde);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .calculadora-atalho:hover .calculadora-atalho-icone {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #FFFFFF;
+  }
+
+  .calculadora-atalho:hover .calculadora-atalho-seta {
     transform: translateX(2px);
   }
 }

@@ -1,0 +1,746 @@
+/* ==========================================================================
+   MEDHELP CALCULADORA DE NOTAS — ESTÉTICA EDITORIAL, CLARA E TÁTIL
+   ========================================================================== */
+
+:root {
+  /* Paleta Institucional Medhelp */
+  --verde: #556B2F;
+  --verde-hover: #455825;
+  --verde-tinta-forte: #3B4D1E;
+  --verde-claro: #A3B18A;
+  --verde-soft: rgba(85, 107, 47, 0.08);
+  --verde-soft-hover: rgba(85, 107, 47, 0.13);
+  --verde-borda: rgba(85, 107, 47, 0.24);
+
+  /* Superfícies ("Papel sobre mesa") e Tipografia */
+  --bg: #FAFAFA;
+  --surface: #FFFFFF;
+  --surface-muted: #FAFBF9;
+  --surface-head: #FAFBF8;
+  --surface-practice: #F3F6EE;
+  --texto: #1F2D3A;
+  --texto-sec: #5F6E7B;
+  --borda: #E3E7DF;
+  --borda-suave: #ECEFE9;
+  --borda-forte: #CFD6C9;
+  --borda-input: #7D8B78; /* Contraste não-textual >= 3.5:1 sobre #FFFFFF */
+
+  /* Estados Semânticos (Contraste WCAG AA >= 4.5:1) */
+  --alerta-bg: #FBF0EE;
+  --alerta-txt: #8B2E24;
+  --alerta-accent: #A83B2E;
+  --alerta-borda: rgba(168, 59, 46, 0.26);
+
+  --foco-bg: #F3F6EE;
+  --foco-txt: #2F4016;
+  --foco-borda: rgba(85, 107, 47, 0.28);
+
+  --aprovado-bg: #EAF2E3;
+  --aprovado-txt: #283B12;
+  --aprovado-borda: rgba(85, 107, 47, 0.34);
+
+  /* Escala de Espaçamento (Base 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Raios Concêntricos (outer = inner + padding) */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-card:
+    0 1px 2px rgba(31, 45, 58, 0.04),
+    0 2px 6px -1px rgba(31, 45, 58, 0.025);
+  --icon-stroke: 1.5px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(85, 107, 47, 0.16);
+  color: var(--texto);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--texto);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.icon * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* ==========================================================================
+   CONTAINER E CABEÇALHO
+   ========================================================================== */
+
+.calc-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-6) 52px;
+}
+
+.calc-header {
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--borda);
+}
+
+.calc-header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-2);
+}
+
+/* Alinhamento óptico: 2px menor no lado da seta + alvo >= 44px */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin-left: -10px;
+  padding: 8px 12px 8px 10px;
+  color: var(--texto-sec);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.back-link:active {
+  color: var(--verde);
+  background: var(--verde-soft-hover);
+}
+
+.back-link:focus-visible {
+  color: var(--verde);
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.periodo-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--verde-tinta-forte);
+  background: var(--verde-soft);
+  border: 1px solid var(--verde-borda);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.calc-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.95rem;
+  font-weight: 700;
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.calc-subtitulo {
+  margin: 8px 0 0;
+  font-size: 0.92rem;
+  color: var(--texto-sec);
+  line-height: 1.5;
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   CONTROLE SEGMENTADO DE DISCIPLINAS (outer 12px = inner 8px + 4px padding)
+   ========================================================================== */
+
+.calc-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: var(--space-5);
+  background: #ECEFE8;
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-md);
+}
+
+.calc-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--texto-sec);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.calc-tab:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.calc-tab.is-active {
+  background: var(--surface);
+  color: var(--verde-tinta-forte);
+  border-color: var(--borda);
+  box-shadow: 0 1px 2px rgba(31, 45, 58, 0.06);
+}
+
+.calc-tab-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(85, 107, 47, 0.12);
+  color: var(--verde-tinta-forte);
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+
+/* ==========================================================================
+   CARD DE VEREDITO DINÂMICO (outer 16px = inner 8px + 8px/14px)
+   ========================================================================== */
+
+.veredito-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: 16px 18px;
+  margin-bottom: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  box-shadow: var(--shadow-card);
+}
+
+.veredito-card.tom-foco {
+  background: var(--foco-bg);
+  border-color: var(--foco-borda);
+}
+
+.veredito-card.tom-aprovado {
+  background: var(--aprovado-bg);
+  border-color: var(--aprovado-borda);
+}
+
+.veredito-card.tom-alerta {
+  background: var(--alerta-bg);
+  border-color: var(--alerta-borda);
+}
+
+.veredito-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.veredito-titulo {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--texto);
+  text-wrap: balance;
+}
+
+.veredito-card.tom-foco .veredito-titulo {
+  color: var(--foco-txt);
+}
+
+.veredito-card.tom-aprovado .veredito-titulo {
+  color: var(--aprovado-txt);
+}
+
+.veredito-card.tom-alerta .veredito-titulo {
+  color: var(--alerta-txt);
+}
+
+.veredito-detalhe {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.45;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+  max-width: 56ch;
+  text-wrap: pretty;
+}
+
+.veredito-card.tom-foco .veredito-detalhe {
+  color: #3D4F22;
+}
+
+.veredito-card.tom-aprovado .veredito-detalhe {
+  color: #33481A;
+}
+
+.veredito-card.tom-alerta .veredito-detalhe {
+  color: #7A2920;
+}
+
+.veredito-selo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 96px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-practice);
+  border: 1px solid var(--verde-borda);
+  color: var(--verde-tinta-forte);
+  text-align: center;
+}
+
+.veredito-selo .veredito-selo-legenda {
+  color: var(--verde-tinta-forte);
+}
+
+.veredito-card.tom-foco .veredito-selo .veredito-selo-legenda,
+.veredito-card.tom-aprovado .veredito-selo .veredito-selo-legenda,
+.veredito-card.tom-alerta .veredito-selo .veredito-selo-legenda {
+  color: #F4F7EF;
+}
+
+.veredito-card.tom-foco .veredito-selo {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #FFFFFF;
+}
+
+.veredito-card.tom-aprovado .veredito-selo {
+  background: var(--verde-tinta-forte);
+  border-color: var(--verde-tinta-forte);
+  color: #FFFFFF;
+}
+
+.veredito-card.tom-alerta .veredito-selo {
+  background: var(--alerta-accent);
+  border-color: var(--alerta-accent);
+  color: #FFFFFF;
+}
+
+.veredito-selo-valor {
+  font-size: 1.32rem;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.veredito-selo-legenda {
+  margin-top: 2px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #F4F7EF;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   CABEÇALHO DA DISCIPLINA ATIVA + AÇÃO LIMPAR
+   ========================================================================== */
+
+.disciplina-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.disciplina-titulos {
+  min-width: 0;
+}
+
+.disciplina-nome {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--texto);
+  line-height: 1.25;
+}
+
+.btn-limpar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 14px 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--borda-forte);
+  background: var(--surface);
+  color: var(--texto-sec);
+  font-family: inherit;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.btn-limpar:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.btn-limpar:active:not(:disabled) {
+  background: var(--alerta-bg);
+  border-color: var(--alerta-borda);
+  color: var(--alerta-txt);
+}
+
+.btn-limpar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   BLOCOS N1, N2 E N3
+   ========================================================================== */
+
+.blocos-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.bloco-card {
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.bloco-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px 11px 12px;
+  background: var(--surface-head);
+  border-bottom: 1px solid var(--borda);
+}
+
+.bloco-titulo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* outer 16px - 11px/12px -> inner 6px */
+.bloco-sigla {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: var(--radius-xs);
+  background: var(--verde-soft);
+  border: 1px solid var(--verde-borda);
+  color: var(--verde-tinta-forte);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.bloco-nome {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--texto);
+  line-height: 1.3;
+}
+
+.bloco-parcial {
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.bloco-parcial.is-vazio {
+  color: var(--texto-sec);
+  background: var(--bg);
+}
+
+.bloco-parcial.is-parcial {
+  color: var(--verde-tinta-forte);
+  background: var(--verde-soft);
+}
+
+.bloco-parcial.is-fechado {
+  color: #FFFFFF;
+  background: var(--verde);
+}
+
+.campos-lista {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--borda-suave);
+}
+
+.campo-linha:last-child {
+  border-bottom: none;
+}
+
+.campo-linha.is-prova {
+  background: #FCFDFB;
+}
+
+.campo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.campo-label {
+  font-size: 0.93rem;
+  font-weight: 500;
+  color: var(--texto);
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.campo-linha.is-prova .campo-label {
+  font-weight: 600;
+}
+
+.campo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.campo-peso {
+  font-size: 0.77rem;
+  font-weight: 500;
+  color: var(--texto-sec);
+  font-variant-numeric: tabular-nums;
+}
+
+.campo-tag-prova {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--alerta-bg);
+  border: 1px solid var(--alerta-borda);
+  color: var(--alerta-txt);
+  font-size: 0.71rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.campo-erro {
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: var(--alerta-txt);
+  line-height: 1.3;
+}
+
+.campo-controle {
+  flex-shrink: 0;
+}
+
+.campo-input {
+  width: 92px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--borda-input);
+  background: var(--surface);
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  caret-color: var(--verde);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.campo-input::placeholder {
+  color: var(--texto-sec);
+  opacity: 1;
+  font-weight: 500;
+}
+
+.campo-input:focus {
+  outline: none;
+  border-color: var(--verde);
+  box-shadow: 0 0 0 3px rgba(85, 107, 47, 0.18);
+}
+
+.campo-input.is-invalido {
+  border-color: var(--alerta-accent);
+  background: var(--alerta-bg);
+  color: var(--alerta-txt);
+}
+
+.campo-input.is-invalido:focus {
+  box-shadow: 0 0 0 3px rgba(168, 59, 46, 0.18);
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+
+.calc-footer {
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--borda);
+  font-size: 0.8rem;
+  color: var(--texto-sec);
+  text-align: center;
+}
+
+/* ==========================================================================
+   HOVER APENAS EM PONTEIROS REAIS
+   ========================================================================== */
+
+@media (hover: hover) {
+  .back-link:hover {
+    color: var(--verde);
+    background: var(--verde-soft);
+  }
+
+  .calc-tab:not(.is-active):hover {
+    color: var(--texto);
+    background: rgba(255, 255, 255, 0.55);
+  }
+
+  .btn-limpar:hover:not(:disabled) {
+    background: var(--alerta-bg);
+    border-color: var(--alerta-borda);
+    color: var(--alerta-txt);
+  }
+
+  .campo-input:hover:not(:focus):not(.is-invalido) {
+    border-color: var(--verde);
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVO: CELULAR (<= 600px)
+   ========================================================================== */
+
+@media (max-width: 600px) {
+  .calc-page {
+    padding: 18px 14px 36px;
+  }
+
+  .back-link {
+    margin-left: -8px;
+    padding: 8px 10px 8px 8px;
+  }
+
+  .calc-titulo {
+    font-size: 1.62rem;
+  }
+
+  .veredito-card {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .veredito-selo {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 9px 14px;
+  }
+
+  .veredito-selo-legenda {
+    margin-top: 0;
+    font-size: 0.76rem;
+  }
+
+  .veredito-titulo {
+    font-size: 1.12rem;
+  }
+
+  .disciplina-topo {
+    align-items: center;
+  }
+
+  .campo-linha {
+    padding: 11px 14px;
+    gap: 12px;
+  }
+
+  .campo-input {
+    width: 84px;
+  }
+}

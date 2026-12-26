@@ -12,7 +12,7 @@
   --verde-borda: rgba(85, 107, 47, 0.24);
 
   /* Superfícies ("Papel sobre mesa") e Tipografia */
-  --bg: #F8F9F6;
+  --bg: #FAFAFA;
   --surface: #FFFFFF;
   --surface-muted: #FAFBF9;
   --surface-head: #FAFBF8;
@@ -213,6 +213,89 @@ html, body {
 }
 
 /* ==========================================================================
+   CONTAGEM REGRESSIVA AUTOMÁTICA (PRÓXIMA PROVA / OSCE)
+   ========================================================================== */
+
+.agenda-contagem-topo {
+  margin-bottom: var(--space-4);
+}
+
+.contagem-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  background: var(--cat-prova-bg);
+  border: 1px solid var(--cat-prova-borda);
+  color: var(--cat-prova-txt);
+}
+
+.contagem-card.is-tipo-habilidades {
+  background: var(--cat-habilidades-bg);
+  border-color: var(--cat-habilidades-borda);
+  color: var(--cat-habilidades-txt);
+}
+
+.contagem-principal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.contagem-icone {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.contagem-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.contagem-titulo {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.contagem-meta {
+  font-size: 0.8rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.contagem-nota {
+  font-weight: 400;
+}
+
+.contagem-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--cat-prova-accent);
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.contagem-card.is-tipo-habilidades .contagem-pill {
+  background: var(--cat-habilidades-accent);
+}
+
+/* ==========================================================================
    LEGENDA DISCRETA DE CATEGORIAS
    ========================================================================== */
 
@@ -360,13 +443,13 @@ html, body {
 }
 
 /* ==========================================================================
-   GRADE SEGUNDA A SÁBADO (SÁBADO COMPACTO)
+   GRADE SEGUNDA A SEXTA (5 COLUNAS)
    ========================================================================== */
 
 .grade-cabecalho,
 .grade-linha {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(108px, 0.72fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .grade-cabecalho {
@@ -589,7 +672,7 @@ html, body {
 
   .grade-cabecalho,
   .grade-linha {
-    grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(88px, 0.72fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
   .grade-celula {

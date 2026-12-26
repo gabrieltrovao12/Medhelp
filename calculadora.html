@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculadora de Notas Medhelp — simule quanto precisa tirar na próxima prova em Módulo (Modular + TFC), LHM e IESC.">
+  <meta name="theme-color" content="#556B2F">
+  <title>Calculadora de Notas — Medhelp</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="calculadora.css?v=2">
+
+  <!-- Google Analytics 4 (GA4) — Registra apenas navegação, nunca valores de notas -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRZ8CP11KF"></script>
+</head>
+<body>
+
+  <div class="calc-page">
+
+    <header class="calc-header">
+      <div class="calc-header-nav">
+        <a href="index.html" class="back-link" aria-label="Voltar ao portal Medhelp">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar ao portal</span>
+        </a>
+        <span id="calc-periodo-badge" class="periodo-badge">6º período &middot; 2026.2</span>
+      </div>
+
+      <h1 class="calc-titulo">Calculadora de Notas</h1>
+      <p class="calc-subtitulo">
+        Digite as notas que já possui e veja na hora quanto precisa tirar na prova para passar direto com média 7,0.
+      </p>
+    </header>
+
+    <!-- Abas por disciplina (Módulo · LHM · IESC) -->
+    <div id="calc-tabs" class="calc-tabs" role="tablist" aria-label="Disciplinas do semestre"></div>
+
+    <main id="calc-painel" aria-live="polite">
+      <!-- Veredito instantâneo -->
+      <section id="calc-veredito" class="veredito-card tom-neutro" aria-label="Resultado da simulação"></section>
+
+      <!-- Cabeçalho da disciplina ativa + limpar -->
+      <div class="disciplina-topo">
+        <div class="disciplina-titulos">
+          <h2 id="calc-disciplina-titulo" class="disciplina-nome">Módulo (Modular + TFC)</h2>
+        </div>
+
+        <button type="button" id="btn-limpar-disciplina" class="btn-limpar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18" />
+            <path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2" />
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+          </svg>
+          <span>Limpar</span>
+        </button>
+      </div>
+
+      <!-- Cartões N1, N2 e N3 -->
+      <div id="calc-blocos" class="blocos-stack"></div>
+    </main>
+
+    <footer class="calc-footer">
+      Desenvolvido por Gabriel Trovão &copy; 2026
+    </footer>
+
+  </div>
+
+  <script src="calculadora-config.js?v=1" defer></script>
+  <script src="calculadora.js?v=2" defer></script>
+</body>
+</html>
