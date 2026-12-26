@@ -88,17 +88,28 @@ def clean_section_title(raw: str) -> str:
     return cleaned or raw.strip()
 
 
+def resolve_site_data_dir(out_dir: Path) -> Path:
+    """
+    Resolve o subdiretório de dados estáticos (`assets/data`) a partir da raiz do portal.
+    Se o usuário já apontar `--out-dir` diretamente para `.../assets/data`, evita aninhamento duplo.
+    """
+    if out_dir.name == "data" and out_dir.parent.name == "assets":
+        return out_dir
+    return out_dir / "assets" / "data"
+
+
 def atomic_write_text(dest: Path, content: str, mode: int = 0o644) -> None:
-    """Grava arquivo no disco de forma atômica via tempfile + fsync + chmod + os.replace."""
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_path = tempfile.mkstemp(prefix=f".{dest.name}.", dir=str(dest.parent))
+    """Grava arquivo no disco de forma atômica via tempfile + fsync + chmod + os.replace, preservando symlinks."""
+    target = dest.resolve() if dest.is_symlink() else dest
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=f".{target.name}.", dir=str(target.parent))
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(content)
             fh.flush()
             os.fsync(fh.fileno())
         os.chmod(tmp_path, mode)
-        os.replace(tmp_path, dest)
+        os.replace(tmp_path, target)
     except Exception:
         try:
             os.unlink(tmp_path)
@@ -114,17 +125,17 @@ def compute_content_version(content: str) -> str:
 
 def stamp_html_asset_version(html_path: Path, asset_filename: str, version: str) -> bool:
     """
-    Atualiza `src="<asset_filename>"` ou `src="<asset_filename>?v=..."` no HTML alvo
-    com `?v=<version>` de forma atômica, evitando cache stale no Safari/iPad.
-    Retorna True se o HTML existia e foi atualizado/verificado.
+    Atualiza `src="[prefix/]asset_filename"` ou `src="[prefix/]asset_filename?v=..."` no HTML alvo
+    com `?v=<version>` de forma atômica, preservando subpastas (ex: `assets/data/`).
+    Retorna True se o HTML existia e continha a referência.
     """
     if not html_path.is_file():
         return False
 
     original = html_path.read_text(encoding="utf-8")
-    escaped_asset = re.escape(asset_filename)
-    pattern = re.compile(rf'((?:src|href)="){escaped_asset}(?:\?v=[^"]*)?(")')
-    updated, count = pattern.subn(rf"\g<1>{asset_filename}?v={version}\g<2>", original)
+    escaped_asset = re.escape(Path(asset_filename).name)
+    pattern = re.compile(rf'((?:src|href)="(?:[^"?#]+/)?){escaped_asset}(?:\?v=[^"]*)?(")')
+    updated, count = pattern.subn(rf"\g<1>{Path(asset_filename).name}?v={version}\g<2>", original)
 
     if count > 0 and updated != original:
         atomic_write_text(html_path, updated)

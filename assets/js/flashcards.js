@@ -137,7 +137,7 @@
     if (window.MEDHELP_FLASHCARDS_DATA && Array.isArray(window.MEDHELP_FLASHCARDS_DATA.grupos)) {
       return window.MEDHELP_FLASHCARDS_DATA;
     }
-    const resp = await fetch('flashcards-data.json', { cache: 'no-cache' });
+    const resp = await fetch('assets/data/flashcards-data.json', { cache: 'no-cache' });
     if (!resp.ok) {
       throw new Error('Erro HTTP ' + resp.status);
     }

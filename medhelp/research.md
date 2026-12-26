@@ -479,3 +479,37 @@ Inspeção completa das 5 páginas do portal (`index.html`, `materiais.html`, `f
    - Modo claro orgânico (`#F8F9F6`, `#FFFFFF`, `#F3F6EE`, `#556B2F`), `Playfair Display` + `Inter` com `font-variant-numeric: tabular-nums`, raios concêntricos (`outer = inner + padding`), zero barras unilaterais em caixas arredondadas, zero eyebrows proibidos na nova superfície, ícones SVG `stroke-width: 1.5px` (`currentColor`), alvos de toque `>= 44px`, `:hover` sob `@media (hover: hover)` e contraste WCAG AA `>= 4.5:1`.
 5. **Gatilho (G):**
    - Validação sintática (`node --check`), suíte unitária exaustiva do solver algébrico e da contagem regressiva em datas-limite, auditoria `impeccable measure align` e inspeção visual renderizada desktop/mobile, documentadas em `system_log.md`.
+
+---
+
+## 37. Reorganização Estrutural dos Arquivos do Portal Web (`assets/{css,js,data}` + `medhelp/portal/` — Item 37)
+
+### 37.1 Diagnóstico & Decision Log Validado (`/medhelp-brainstorming`)
+- **Problema Observado:** O crescimento do Portal Medhelp para 6 páginas interativas resultou em **28 arquivos soltos** na raiz de `$HOME` (`/home/vvgfilhos/`, raiz do GitHub Pages) e **28 symlinks soltos** poluindo a raiz do workspace VS Code (`/home/vvgfilhos/medhelp/`).
+- **Decisões Aprovadas com o Usuário:**
+  - **D1 — Preservação de URLs Públicas e Deploy Nativo do GitHub Pages:** Manter apenas as **6 páginas `.html`** (`index.html`, `flashcards.html`, `questoes.html`, `materiais.html`, `agenda.html`, `calculadora.html`) na raiz do repositório Git (`/home/vvgfilhos/*.html`), garantindo zero quebra de favoritos/links compartilhados pelos alunos, preservação integral de `localStorage` e funcionamento contínuo do modo `Deploy from a branch (main / root)` sem intervenção manual no painel do GitHub.
+  - **D2 — Hierarquia Modular Única (`assets/{css,js,data}`):** Concentrar todos os **22 arquivos não-HTML** da raiz sob um único diretório `/home/vvgfilhos/assets/` subdividido por responsabilidade:
+    - `assets/css/`: `styles.css`, `study-base.css`, `flashcards.css`, `questoes.css`, `materiais.css`, `agenda.css`, `calculadora.css` (7 arquivos).
+    - `assets/js/`: `home.js`, `analytics.js`, `study-core.js`, `flashcards.js`, `questoes.js`, `materiais.js`, `agenda.js`, `calculadora.js` (8 motores).
+    - `assets/data/`: `flashcards-data.js`, `flashcards-data.json`, `questoes-data.js`, `questoes-data.json`, `materiais-data.json`, `agenda-data.js`, `calculadora-config.js` (7 payloads de dados/configuração).
+  - **D3 — Limpeza Total da Raiz do Workspace (`medhelp/portal/`):** Remover os 28 symlinks soltos da raiz de `/home/vvgfilhos/medhelp/` e substituí-los por um único diretório [`medhelp/portal/`](file:///home/vvgfilhos/medhelp/portal) contendo os symlinks das 6 páginas `.html` (`-> ../../<pagina>.html`) e o symlink de diretório `assets -> ../../assets`, garantindo paridade relativa `1:1` entre `https://gabrieltrovao12.github.io/Medhelp/`, `file:///home/vvgfilhos/index.html` e `file:///home/vvgfilhos/medhelp/portal/index.html`.
+  - **D4 — Sincronização Coordenada do Bot `medhelp-catalogo-drive` e Compiladores Python:** Atualizar `CATALOGO_CONFIG.GITHUB.FILE_PATH` para `'assets/data/materiais-data.json'` com deploy coordenado via `clasp push` + `git push` (isolando apenas os arquivos do portal/governança sem tocar em modificações locais pendentes de `.agents/`), evitando recriação de `materiais-data.json` na raiz pelo trigger de 15 minutos.
+
+### 37.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - Entradas: 28 arquivos atuais do portal + scripts publicadores Python + projeto GAS `medhelp-catalogo-drive`.
+   - Saídas: Raiz `medhelp/` 100% limpa (apenas `medhelp/portal/`), raiz Git com apenas os 6 `.html` + `assets/{css,js,data}` e pipelines de publicação apontando para `assets/data/`.
+2. **Link (L):**
+   - Atualização de `/.gitignore` (substituindo as 22 entradas soltas por `!/assets/` e `!/assets/**`).
+   - Sincronização de `scripts/apps-script/medhelp-catalogo-drive/Config.js` via `clasp push` no `scriptId` de produção (`1BdGtGvrIKeLB29LMxXB80OBo0DZL-hV_0gBeypiiQ3WmU_oeF4YYFNU5`).
+3. **Arquitetura (A):**
+   - **HTMLs (`6` páginas):** `<link rel="stylesheet" href="assets/css/...">`, `<script src="assets/js/...">` e `<script src="assets/data/...">` (mantendo links internos `<a href="*.html">` intactos).
+   - **Motores JS (`flashcards.js`, `questoes.js`, `materiais.js`):** atualização das constantes/chamadas `fetch()` para `'assets/data/flashcards-data.json'`, `'assets/data/questoes-data.json'` e `'assets/data/materiais-data.json'`.
+   - **Compiladores Python (`_site_publish_utils.py`, `publicar_flashcards_site.py`, `publicar_questoes_site.py`):**
+     - `atomic_write_text`: resolver `dest = dest.resolve()` quando o alvo já existir como symlink, impedindo substituição acidental de symlinks por arquivos regulares caso `--out-dir` aponte para `medhelp/portal`.
+     - `stamp_html_asset_version`: suportar caminhos com ou sem prefixo de subpasta (`(?:assets/data/)?<asset_filename>`), preservando o prefixo existente no HTML.
+     - `write_bundle_outputs`: gravar `*-data.json` e `*-data.js` em `out_dir / "assets" / "data"` quando `out_dir` contiver a estrutura do portal (ou criar `assets/data` por padrão no diretório de saída do site).
+4. **Estilo (E):**
+   - Zero alteração visual nas 6 páginas; atualização limpa da documentação em `medhelp/README.md` e `scripts/apps-script/medhelp-catalogo-drive/README.md`.
+5. **Gatilho (G):**
+   - Validação sintática (`node --check`, `py_compile`), suíte automatizada verificando resolução física de 100% dos `<link>`, `<script>`, `<a>` e `fetch()` tanto a partir de `/home/vvgfilhos/` quanto de `/home/vvgfilhos/medhelp/portal/`, testes unitários dos compiladores Python e VM do `medhelp-catalogo-drive`, seguidos de `clasp push` e `git push`.

@@ -13,33 +13,12 @@
 !/.nojekyll
 !/_config.yml
 !/index.html
-!/styles.css
-!/home.js
-!/analytics.js
-!/study-base.css
-!/study-core.js
 !/flashcards.html
-!/flashcards.css
-!/flashcards.js
-!/flashcards-data.js
-!/flashcards-data.json
 !/questoes.html
-!/questoes.css
-!/questoes.js
-!/questoes-data.js
-!/questoes-data.json
 !/materiais.html
-!/materiais.css
-!/materiais.js
-!/materiais-data.json
 !/agenda.html
-!/agenda.css
-!/agenda.js
-!/agenda-data.js
 !/calculadora.html
-!/calculadora.css
-!/calculadora-config.js
-!/calculadora.js
+!/assets/
 
 # ==============================================================================
 # Exclusões gerais dentro dos diretórios rastreados

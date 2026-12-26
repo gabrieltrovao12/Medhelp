@@ -7,7 +7,7 @@
 
   const Core = window.MedhelpStudyCore;
   const CACHE_STORAGE_KEY = 'medhelp_materiais_cache_v1';
-  const DATA_JSON_URL = 'materiais-data.json';
+  const DATA_JSON_URL = 'assets/data/materiais-data.json';
   const NEW_FILE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
   const DOWNLOAD_ALL_STAGGER_MS = 450;
   const MOBILE_MAX_WIDTH_QUERY = '(max-width: 820px)';

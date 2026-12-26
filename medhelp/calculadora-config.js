@@ -1,1 +1,0 @@
-../calculadora-config.js

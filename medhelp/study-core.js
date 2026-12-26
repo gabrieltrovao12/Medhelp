@@ -1,1 +1,0 @@
-../study-core.js

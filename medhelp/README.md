@@ -13,6 +13,7 @@ Repositório operacional das automações do Medhelp (Apps Script, Google Colab,
   - [`_legado/`](file:///home/vvgfilhos/medhelp/scripts/_legado) — Projetos e scripts arquivados (`ambulatorio-soap`, `Roteiro_Tutoria.ipynb`, `Trigger_Colab.py`, `generate_hybrid_notebook.py`, orquestradores/utilitários antigos).
 - **[`docs/`](file:///home/vvgfilhos/medhelp/docs)** — Documentação de negócio (`Modelo-de-Negocio.md`), arquitetura (`Arquitetura-Bi-Turma.md`), guia operacional (`Guia-Monitor-Parceiro.md`) e [`historico/`](file:///home/vvgfilhos/medhelp/docs/historico) (arquivos históricos de logs e especificações).
 - **[`config/`](file:///home/vvgfilhos/medhelp/config)** — Credenciais OAuth (`gcp-oauth.keys.json`, ignorado no Git) e configuração `inotify` para Overgrive/Obsidian.
+- **[`portal/`](file:///home/vvgfilhos/medhelp/portal)** — Portal Web estático (GitHub Pages): páginas de entrada (`index.html`, `flashcards.html`, `questoes.html`, `materiais.html`, `agenda.html`, `calculadora.html`) e subpastas modulares em `portal/assets/` (`css/`, `js/` e `data/`).
 - **[`pessoal/`](file:///home/vvgfilhos/medhelp/pessoal)** — Estudos médicos, pesquisa DATASUS em R e documentação de infraestrutura do PC (ver [`pessoal/README.md`](file:///home/vvgfilhos/medhelp/pessoal/README.md)).
 
 ## Documentos de Governança (Protocolo Zero)
@@ -22,4 +23,4 @@ Repositório operacional das automações do Medhelp (Apps Script, Google Colab,
 - [`task.md`](file:///home/vvgfilhos/medhelp/task.md) — Checklist e rastreamento de entregas.
 - [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md) — Log ativo de erros, correções e mudanças arquiteturais (histórico em `docs/historico/`).
 
-> **Nota sobre o Portal Web:** Os arquivos `index.html`, `styles.css` e `analytics.js` na raiz de `medhelp/` são *symlinks* para o diretório pai (`/home/vvgfilhos/`), raiz do repositório Git publicado no GitHub Pages.
+> **Nota sobre o Portal Web:** Para preservar as URLs públicas dos alunos no GitHub Pages (`Deploy from a branch: main /`), os 6 arquivos `.html` e o diretório `assets/{css,js,data}` residem na raiz do repositório Git (`/home/vvgfilhos/`) e são espelhados de forma centralizada em [`medhelp/portal/`](file:///home/vvgfilhos/medhelp/portal).

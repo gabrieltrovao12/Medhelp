@@ -1,6 +1,13 @@
 # Tarefas do Projeto - Medhelp
 
-## FASE ATUAL: Calculadora de Notas do 6º Período & Contagem Regressiva Automática de Provas (`calculadora` + `agenda` — Item 36) — Concluído & Validado
+## FASE ATUAL: Reorganização Estrutural dos Arquivos do Portal Web (`assets/{css,js,data}` + `medhelp/portal/` — Item 37) — Concluído & Validado
+- [x] Mapear acoplamentos dos 28 arquivos do site, alinhar arquitetura com o usuário (`/medhelp-brainstorming` D1–D4) e documentar especificação V.L.A.E.G. na Seção 37 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
+- [x] Estruturar `/home/vvgfilhos/assets/{css,js,data}` e [`medhelp/portal/`](file:///home/vvgfilhos/medhelp/portal) (removendo os 28 symlinks soltos da raiz de `medhelp/`) e atualizar [`/.gitignore`](file:///home/vvgfilhos/.gitignore), [`medhelp/.gitignore`](file:///home/vvgfilhos/medhelp/.gitignore) e [`README.md`](file:///home/vvgfilhos/medhelp/README.md).
+- [x] Atualizar referências nos 6 arquivos `.html`, nos 3 `fetch()` JS (`flashcards.js`, `questoes.js`, `materiais.js`), nos compiladores Python (`_site_publish_utils.py`, `publicar_flashcards_site.py`, `publicar_questoes_site.py`) e em [`medhelp-catalogo-drive`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-catalogo-drive/Config.js).
+- [x] Executar validação de laboratório completa (`node --check`, `py_compile`, resolução de links/assets via `~/` e `~/medhelp/portal/`, proteção de symlinks nos compiladores Python, VM GAS e `git check-ignore`).
+- [x] Sincronizar produção (`clasp push` + `git commit` seletivo do portal + `git push`) e registrar em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+## FASE ANTERIOR: Calculadora de Notas do 6º Período & Contagem Regressiva Automática de Provas (`calculadora` + `agenda` — Item 36) — Concluído & Validado
 - [x] Concluir `/medhelp-brainstorming` (Understanding Lock + Decision Log D1–D6 + Opção 1 aprovada) e documentar especificação V.L.A.E.G. na Seção 36 de [`research.md`](file:///home/vvgfilhos/medhelp/research.md).
 - [x] Implementar Contagem Regressiva Automática de Provas e OSCE em [`agenda-data.js`](file:///home/vvgfilhos/agenda-data.js), [`agenda.js`](file:///home/vvgfilhos/agenda.js), [`index.html`](file:///home/vvgfilhos/index.html), [`styles.css`](file:///home/vvgfilhos/styles.css), [`agenda.html`](file:///home/vvgfilhos/agenda.html) e [`agenda.css`](file:///home/vvgfilhos/agenda.css).
 - [x] Construir Calculadora de Notas ([`calculadora-config.js`](file:///home/vvgfilhos/calculadora-config.js), [`calculadora.js`](file:///home/vvgfilhos/calculadora.js), [`calculadora.css`](file:///home/vvgfilhos/calculadora.css), [`calculadora.html`](file:///home/vvgfilhos/calculadora.html)) + card compacto de acesso na sidebar do [`index.html`](file:///home/vvgfilhos/index.html).

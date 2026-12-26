@@ -30,7 +30,7 @@ const CATALOGO_CONFIG = {
     OWNER: 'gabrieltrovao12',
     REPO: 'Medhelp',
     BRANCH: 'main',
-    FILE_PATH: 'materiais-data.json',
+    FILE_PATH: 'assets/data/materiais-data.json',
     COMMIT_MESSAGE: 'chore(catalogo): sincroniza catalogo espelhado do Google Drive',
     COMMITTER_NAME: 'Medhelp Sync Bot',
     COMMITTER_EMAIL: 'noreply@medhelp.local'

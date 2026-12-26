@@ -56,7 +56,7 @@ function _notificarErroComCooldown(erro) {
             ${mensagemSegura}
           </div>
           <p style="margin:0;font-size:13px;color:#5F6E7B;">
-            O catálogo anterior em <code>materiais-data.json</code> permaneceu intacto no ar. Verifique o <code>GITHUB_TOKEN</code> em Propriedades do Script ou execute <code>diagnosticarConexao()</code>.
+            O catálogo anterior em <code>${CATALOGO_CONFIG.GITHUB.FILE_PATH}</code> permaneceu intacto no ar. Verifique o <code>GITHUB_TOKEN</code> em Propriedades do Script ou execute <code>diagnosticarConexao()</code>.
           </p>
         </div>
       </div>`;

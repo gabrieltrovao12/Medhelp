@@ -1,6 +1,6 @@
 # Medhelp — Catálogo Espelhado do Google Drive (`medhelp-catalogo-drive`)
 
-Projeto Google Apps Script responsável por espelhar automaticamente os metadados das pastas do Google Drive para o arquivo estático `materiais-data.json` no GitHub Pages (`gabrieltrovao12/Medhelp`), mantendo **100% da proteção de acesso no Google Drive** e **0 ms de carregamento** para os alunos.
+Projeto Google Apps Script responsável por espelhar automaticamente os metadados das pastas do Google Drive para o arquivo estático `assets/data/materiais-data.json` no GitHub Pages (`gabrieltrovao12/Medhelp`), mantendo **100% da proteção de acesso no Google Drive** e **0 ms de carregamento** para os alunos.
 
 ## Arquitetura dos Arquivos
 

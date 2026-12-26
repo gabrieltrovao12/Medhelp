@@ -29,6 +29,7 @@ from _site_publish_utils import (
     compute_content_version,
     expand_source_paths,
     parse_group_cli_spec,
+    resolve_site_data_dir,
     slugify,
     stamp_html_asset_version,
 )
@@ -541,9 +542,10 @@ def compile_questoes_bundle(
 
 
 def write_bundle_outputs(bundle: dict[str, Any], out_dir: Path) -> tuple[Path, Path]:
-    """Grava questoes-data.json/.js de forma atômica (0644) e carimba ?v= no questoes.html."""
-    json_path = out_dir / "questoes-data.json"
-    js_path = out_dir / "questoes-data.js"
+    """Grava assets/data/questoes-data.json/.js de forma atômica (0644) e carimba ?v= nos HTMLs."""
+    data_dir = resolve_site_data_dir(out_dir)
+    json_path = data_dir / "questoes-data.json"
+    js_path = data_dir / "questoes-data.js"
 
     json_str = json.dumps(bundle, ensure_ascii=False, indent=2) + "\n"
     js_str = (

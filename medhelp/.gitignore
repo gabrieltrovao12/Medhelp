@@ -7,6 +7,3 @@ __pycache__/
 *.pyc
 *.pyo
 *.bak
-index.html
-styles.css
-analytics.js
