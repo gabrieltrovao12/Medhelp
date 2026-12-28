@@ -513,3 +513,236 @@ Inspeção completa das 5 páginas do portal (`index.html`, `materiais.html`, `f
    - Zero alteração visual nas 6 páginas; atualização limpa da documentação em `medhelp/README.md` e `scripts/apps-script/medhelp-catalogo-drive/README.md`.
 5. **Gatilho (G):**
    - Validação sintática (`node --check`, `py_compile`), suíte automatizada verificando resolução física de 100% dos `<link>`, `<script>`, `<a>` e `fetch()` tanto a partir de `/home/vvgfilhos/` quanto de `/home/vvgfilhos/medhelp/portal/`, testes unitários dos compiladores Python e VM do `medhelp-catalogo-drive`, seguidos de `clasp push` e `git push`.
+
+---
+
+## 38. Redesign Editorial dos PDFs de Tutoria no Colab — Variação C: Faixa Assimétrica + Clássico Serifado (`Orquestrador_Hibrido.ipynb` — Item 38)
+
+### 38.1 Diagnóstico & Decision Log Validado com o Usuário
+- **Problema Observado:** As capas e separadores gerados pelo [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb) usavam layout simples em `Helvetica` pura, pouca ênfase visual no número do objetivo e na pergunta norteadora, emojis Unicode (`🎥`, `📋`, `⚠`) incompatíveis com fontes Type1 padrão do ReportLab (gerando glifos `.notdef` em leitores de PDF), separadores excessivamente vazios sem vínculo visual com a capa, ausência de sumário clicável para as fontes e perda do nome do canal do YouTube (`channelTitle`) durante a curadoria na Célula 5.
+- **Decisões Aprovadas (Prototipação Interativa v1 → v2 → Variação C Definitiva):**
+  - **D1 — Modelo Visual Definitivo (Variação C — Faixa Assimétrica + Clássico Serifado):**
+    - **Capa:** Cabeçalho superior *full-bleed* bipartido com bloco esquerdo em verde oliva escuro (`#3F5022`) destacando o número monumental do objetivo em serifa (`OBJETIVO` + `01` + `{FACULDADE}`) e bloco direito em verde musgo (`#556B2F`) com `{MODULO_NOME} • {PROBLEMA_NOME}` e o título em serifa branca; logo abaixo, faixa dedicada de largura total em verde-sálvia suave (`#F4F6F1`) dando protagonismo à **Pergunta Norteadora** em serifa itálica com aspas editoriais (`#A3B18A`); corpo branco limpo no estilo Clássico Serifado.
+    - **Separador Interno:** Faixa superior bipartida (`#3F5022` com `OBJETIVO XX` | `#556B2F` com `{MODULO_NOME}` e `{PROBLEMA_NOME}`) + estrutura assimétrica `28/72` com coluna lateral esquerda em `#F4F6F1` (`MEDHELP / {FACULDADE}`, contador monumental `02/03` em serifa e link clicável `↑ Voltar à Capa`) e área principal branca à direita com título do livro em serifa grande, filete verde musgo, capítulo e seção.
+  - **D2 — Sem Contracapa e Sem Metadados Poluentes:** Descartada a criação de contracapa final; removidos completamente o badge/coluna de nível (`CONCEITO`/`MECANISMO`/`CLÍNICA`), o cabeçalho `"Obra"`, a expressão `"Roteiro de Tutoria PBL"` e a linha de contagem/páginas originais no separador.
+  - **D3 — Nomenclatura e Canal nas Videoaulas:** Renomeada a seção de checklist para **`Tópicos Importantes`** e a de vídeos para **`Videoaulas Complementares`**, preservando `channelTitle` da YouTube Data API v3 no campo `canal` de `config.json` para exibir o selo do canal referência (ex.: `Estratégia MED`, `SanarFlix`).
+  - **D4 — Controle Explícito na Célula 2 (`MODULO_NOME`, `PROBLEMA_NOME`, `INCLUIR_INDICE_FONTES`):** Flag booleana `INCLUIR_INDICE_FONTES = True/False` para ligar ou desligar a seção **`Fontes Incluídas`** (com linha pontilhada e número da página no PDF final `p. X` clicável via anotação PDF nativa `/Link`), além de campos opcionais `MODULO_NOME` e `PROBLEMA_NOME` com *graceful fallback* quando vazios.
+
+### 38.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - Entradas: `config.json` calibrado + parâmetros da Célula 2 (`FACULDADE`, `MODULO_NOME`, `PROBLEMA_NOME`, `INCLUIR_INDICE_FONTES`).
+   - Saídas: PDFs por objetivo (`Objetivo XX.pdf`) diagramados em A4 com Capa Variação C, Separadores Variação C, anotações internas `/Link` bidirecionais (`Capa ↔ Separadores`), links externos do YouTube e bookmarks digitais (`outline`).
+2. **Link (L):**
+   - Zero custo adicional de API: `canal` é extraído diretamente do payload `snippet.channelTitle` já retornado por `buscar_youtube` na Célula 5, mantendo retrocompatibilidade total com `config.json` antigos sem a chave `canal`.
+3. **Arquitetura (A):**
+   - **Tipografia UTF-8 Embarcada com Self-Healing (`_registrar_fontes_editoriais`):** Registro automático de famílias TrueType (`NotoSerif` + `NotoSans` → fallback `LiberationSerif` + `LiberationSans` → `DejaVuSerif` + `DejaVuSans` → fallback Type1 `Times-Roman` + `Helvetica`), garantindo suporte nativo a acentuação, travessões, letras gregas médicas (`α`, `β`) e subscritos (`PaO₂`), substituindo todos os emojis por primitivos vetoriais nítidos no ReportLab.
+   - **Flowables Full-Bleed de Altura Dinâmica na Capa:** `BaseDocTemplate` com `Frame` de largura total (`0..W`) combinado a `CoverBipartiteHeaderFlowable`, `GuidingQuestionBandFlowable`, `Indenter(43, 43)`, `TopicChecklistItemFlowable`, `SourceIndexRowFlowable` e `VideoRowFlowable`, impedindo sobreposição ou corte em títulos/perguntas longas e paginando automaticamente capas extensas.
+   - **Navegação Clicável Exata (`pypdf.annotations.Link`):** Pré-cálculo determinístico da página exata de cada separador (com recalibração automática em memória caso uma capa ocupe `> 1` página) e injeção de anotações `/Link` sem borda tanto nas linhas de `Fontes Incluídas` (`Capa → Separador`) quanto no botão `↑ Voltar à Capa` (`Separador → Capa pág. 1`).
+4. **Estilo (E) — `applying-brand-guidelines` + `impeccable`:**
+   - Paleta orgânica Medhelp com contraste verificado WCAG AA (`>= 4.5:1` em todas as superfícies): `#3F5022` e `#556B2F` com textos `#FFFFFF` e `#EBF2E1`; superfície sálvia `#F4F6F1` com borda `#DCE3D3`; texto primário `#243342`/`#2C3E50` e secundário `#5A6872` sobre `#FFFFFF`.
+5. **Gatilho (G):**
+   - Atualização de `VERSAO_LOCAL` no Guardião de Versão, validação JSON/AST do `.ipynb`, suíte laboratorial cobrindo todos os cenários (com/sem fontes, com/sem módulo e problema, com/sem fusão, títulos longos, capa multipágina, links internos `/Link` e externos `/URI`) e inspeção visual das páginas A4 renderizadas via `pdftoppm`.
+
+---
+
+## 39. Sincronização OCANES `# Prompt Corte` (NotebookLM) ↔ `Orquestrador_Hibrido.ipynb` (Item 39)
+
+### 39.1 Diagnóstico & Decisões Alinhadas com o Usuário
+Auditoria cruzada entre o `# Prompt Corte` (usado no NotebookLM) e o motor de conversão/offsets do [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb) pós-Variação C identificou 5 ajustes cirúrgicos de sincronização:
+1. **Vazamento de limitadores manuais para a capa:** comandos como `-> APENAS Capítulo 14` permaneciam em `🎯 OBJETIVO:` e eram copiados para `pergunta_completa` na faixa **Pergunta Norteadora** entregue ao aluno.
+2. **Preservação de numeração dos objetivos:** ausência de `[NN]` na linha `🎯 OBJETIVO` permitia renumeração involuntária pela Célula 6 quando um objetivo anterior caía em `⚠️ [SEM COBERTURA]` ou em rodadas parciais.
+3. **Respeito determinístico à flag `do leitor`:** `# Prompt Corte` sinalizava `pp. [XX–YY do leitor]`, mas a Célula 6 descartava a flag ao extrair apenas `list[int]`, permitindo deslocamento silencioso indevido quando o livro possuía `offset != 0` em `offsets.json` e `página + offset` ainda cabia no total de páginas do PDF.
+4. **Remoção do campo morto `"nivel"` + padronização visual:** `"nivel"` (`conceito`/`mecanismo`/`clinica`) deixou de existir visualmente na Variação C; padronizar `Capítulo X:` nos exemplos e explicitar ordem didática dos blocos `📚` melhora a consistência de **Fontes Incluídas**, separadores e merge exato de capítulos.
+5. **Decisões de escopo confirmadas pelo usuário:**
+   - Atualizar `# Prompt Corte` (versionado em [`docs/Prompt-Corte-NotebookLM.md`](file:///home/vvgfilhos/medhelp/docs/Prompt-Corte-NotebookLM.md)) + sincronizar Células 0, 5 e 6 de `Orquestrador_Hibrido.ipynb`.
+   - Manter teto enxuto de **1 a 2 blocos `📚`** por objetivo (Norma N2).
+   - Manter preenchimento manual de `MODULO_NOME` e `PROBLEMA_NOME` na Célula 2.
+
+### 39.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):** Entrada = roteiro emitido pelo `# Prompt Corte` no NotebookLM; Saída = `config.json` enxuto (sem `"nivel"`, com `pagina_do_leitor: bool`, numeração preservada e `pergunta_completa` higienizada) pronto para o motor PDF Variação C.
+2. **Link (L):** 100% retrocompatível com `config.json` legados (via `corte.get('pagina_do_leitor')` default `False` e ausência opcional de `"nivel"`).
+3. **Arquitetura (A):**
+   - [`docs/Prompt-Corte-NotebookLM.md`](file:///home/vvgfilhos/medhelp/docs/Prompt-Corte-NotebookLM.md): versão canônica OCANES do `# Prompt Corte` (numeração `🎯 OBJETIVO NN:`, higienização de limitadores em `[A].3`/`N4`/`[E]`/`[S]`, typo `CARDINALIDADE`, ordem didática de blocos `📚`, `Capítulo X:` uniforme, template `[S]` com 1 linha `📂` + bloco explícito `⚠️ [SEM COBERTURA]`).
+   - [`scripts/colab/Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb):
+     - Célula 0: bump de `VERSAO_LOCAL`.
+     - Célula 5: substituir `nivel: str` por `pagina_do_leitor: bool = False` em `CorteJSON`; pular aplicação de offset em `aplicar_offsets_deterministicos` quando `corte.get('pagina_do_leitor')` for verdadeiro; preservar integridade de `paginas_originais` em `consolidar_cortes_contiguos` apenas quando os cortes compartilham o mesmo modo `pagina_do_leitor`.
+     - Célula 6 (`SYSTEM_PROMPT_CONVERSAO`): remover `"nivel"`, instruir preservação estrita da numeração de objetivos (mesmo após `SEM COBERTURA`), higienizar comandos operacionais de `pergunta_completa`/`titulo` (defesa em profundidade) e preencher `pagina_do_leitor` com base em `"do leitor"` / `"sem numeração impressa"`.
+4. **Estilo (E):** Capa e separadores Variação C mais limpos (zero vazamento de comandos internos na Pergunta Norteadora e nomenclatura capitular uniforme em Fontes Incluídas).
+5. **Gatilho (G):** Validação JSON/AST do notebook, suíte unitária em Python (offsets com `pagina_do_leitor=True/False`, recalibração idempotente, consolidação contígua e retrocompatibilidade) e **Teste de Laboratório** simulado do `# Prompt Corte` + Célula 6 (conforme `medhelp-prompt-engineering`).
+
+### 39.3 Segunda Passada Forense (Prevenção de Falhas Silenciosas)
+Auditoria adicional de casos de borda adicionou 6 salvaguardas preventivas sem alterar o fluxo do usuário:
+1. **Fim da contagem manual de inteiros pelo LLM (`IntervaloPaginas` → expansão Python):** `CorteJSON` passa a receber `intervalos: list[IntervaloPaginas]` (`{inicio, fim}`) e `normalizar_objetivos_extraidos` expande deterministicamente para `paginas: list[int]` no `config.json` (eliminando salto de página em seções longas, corte acidental apenas das pontas `[inicio, fim]` e desperdício de tokens, além de capturar intervalos invertidos `fim < inicio`).
+2. **Escrita atômica anti-`0 bytes` no Google Drive FUSE (`_salvar_pdf_atomico` / `_salvar_json_atomico`):** gravação prévia em `/tmp` com `flush()` + `os.fsync()`, validação `>= 1024 bytes` para PDFs e cópia com retry para o Drive FUSE (prevenindo o caso real de arquivo `0 B` detectado no Problema 01).
+3. **Desduplicação automática de páginas de fronteira (`consolidar_cortes_contiguos`):** quando dois capítulos/seções distintos do mesmo arquivo compartilham página de transição (ex.: `Cap. 5 pp. 141–160` e `Cap. 6 pp. 160–175`), a página repetida é removida do 2º corte (sincronizando `paginas_originais`), evitando bloqueio fatal em `validar_config` e folha duplicada no PDF.
+4. **Sanitização determinística pós-LLM (`normalizar_objetivos_extraidos` & `validar_config`):** normalização de IDs (`"Objetivo 1"` → `"01"`), remoção por regex de limitadores residuais (`-> APENAS...`), descarte de objetivos com `cortes: []`, roteamento de `pagina_do_leitor=True` quando `p > total_paginas` em partes fatiadas (`_parte2.pdf`) e aviso não-bloqueante na Célula 7 para cortes `> 80` páginas.
+5. **Idempotência na Célula 8 e Alerta de Sobras na Célula 9:** `adicionar_videos` reinicia `obj['videos'] = []` a cada execução (evitando duplicar vídeos ao re-rodar) e envia `titulo + pergunta_completa` para `planejar_videos`; Célula 9 alerta caso existam PDFs antigos em `saida/` fora do lote atual.
+6. **Blindagens extras no `# Prompt Corte`:** fallback explícito para diretrizes/protocolos/artigos sem numeração capitular (evitando `"Capítulo 1"` inventado), anti-redundância entre livros equivalentes (proibindo repetir o mesmo eixo em 2 livros), suporte a capítulos curtos/monotemáticos (ex.: Harrison), suporte a página única (`p. XX`) e proibição de asteriscos Markdown (`**`) nas linhas `🎯/📚/📂`.
+
+### 39.4 Diretiva de Fontes Externas em PDF (`USAR PDF:` / `ADICIONAR PDF:` + `[COMPLETO]`)
+Para cobrir objetivos em que o livro-texto não tem referência satisfatória e o aluno/monitor baixa artigos ou salva sites em PDF diretamente na pasta do Drive (sem precisar subir esses PDFs no NotebookLM nem contar páginas):
+1. **No `# Prompt Corte` (`docs/Prompt-Corte-NotebookLM.md`):**
+   - Adicionadas duas diretivas pass-through opcionais na frente do objetivo:
+     - `-> USAR PDF: Arquivo.pdf` (opcionalmente `+ Arquivo2.pdf`, `| Título da Referência` ou `| pp. X–Y`): substitui a busca nos livros anexados (sem retornar `⚠️ [SEM COBERTURA]`), higieniza o comando da linha `🎯 OBJETIVO` e emite o bloco `📚` / `📂` com `📄 [COMPLETO]` (ou `📄 pp. [X–Y do leitor]` se páginas forem informadas).
+     - `-> ADICIONAR PDF: Arquivo.pdf`: realiza a busca normal no livro-texto (1 bloco `📚`) e anexa o PDF externo informado como 2º bloco `📚` complementar (respeitando o teto N2 de 2 blocos).
+2. **No `Orquestrador_Hibrido.ipynb` (Células 0, 3, 5 e 6):**
+   - `CorteJSON` ganha `documento_completo: bool` (`intervalos: []` quando `[COMPLETO]`).
+   - `normalizar_objetivos_extraidos` preserva cortes com `documento_completo=True` e amplia `_limpar_limitadores_busca` para remover `-> USAR PDF:` / `-> ADICIONAR PDF:` residuais.
+   - `aplicar_offsets_deterministicos` resolve o nome do arquivo no Drive (com fuzzy match) e, quando `documento_completo=True`, expande automaticamente `1..total_paginas` via `PdfReader` (marcando `pagina_do_leitor=True`, imune a offsets).
+   - Célula 3 explicita que artigos/sites salvos em PDF usam `offset = 0`.
+
+---
+
+## 40. Evolução Integrada do `Orquestrador_Hibrido.ipynb` — Fusão em Memória, Verificador de Texto, Duração no Selo, Rodapé Discreto e PDF Consolidado (Item 40)
+
+### 40.1 Diagnóstico & Escopo
+Evolução cirúrgica sobre a base Variação C (`2026-12-27T14:35:00Z`) do [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb), adicionando 5 capacidades integradas de curadoria, verificação e distribuição sem custo adicional de API e com 100% de retrocompatibilidade com `config.json` anteriores:
+1. **Controles declarativos na Célula 2:** `FUSOES = []`, `GERAR_PDF_COMPLETO = False` e `INCLUIR_RODAPE_PAGINAS = True`.
+2. **Fusão determinística em memória (`aplicar_fusoes`):** permite fundir pares ou trios de objetivos (ex.: `[("03", "04")]` ou `[("01", "02", "03")]`) nas Células 7, 8 e 9 sem sobrescrever nem destruir os objetivos separados em `config.json` (permitindo alterar `FUSOES` e re-rodar com custo zero de Gemini).
+3. **Verificador de offset por texto na Célula 7 (`extrair_preview_primeira_pagina`):** extrai as 2 primeiras linhas não-vazias da 1ª página física de cada corte para auditoria visual imediata do recorte antes de gerar os PDFs, tratando páginas escaneadas sem OCR com fallback explícito.
+4. **Duração da videoaula no selo da capa (`Estratégia MED · 28 min`):** persiste `duracao_min` (já retornado por `buscar_youtube`) em `video_entry` e exibe `canal · XX min` (com *graceful fallback* e truncamento apenas do nome do canal para nunca cortar os minutos) na capa Variação C, na Célula 7 e na Célula 8.
+5. **Rodapé discreto nas páginas recortadas (`_aplicar_rodape_pagina_recortada`):** carimbo vetorial discreto `Obj. XX · k/N` no canto inferior direito apenas das páginas recortadas dos livros (respeitando `mediabox`/`cropbox` deslocados e `/Rotate` `0/90/180/270` sem mutar o `PdfReader` em cache).
+6. **PDF único consolidado do problema (`gerar_pdf_completo`):** gera `{PROBLEMA_NOME} — Completo.pdf` (fallback `Tutoria — Completo.pdf`) com bookmarks hierárquicos de 2 níveis (`Objetivo XX — [Título]` → fontes) e links internos `/Link` recalibrados por deslocamento real (`IndirectObject`, ISO 32000-1).
+
+### 40.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - **Entradas:** `config.json` (objetivos separados preservados em disco) + controles da Célula 2 (`FUSOES`, `GERAR_PDF_COMPLETO`, `INCLUIR_RODAPE_PAGINAS`, `MODULO_NOME`, `PROBLEMA_NOME`, `INCLUIR_INDICE_FONTES`).
+   - **Saídas:** `Objetivo XX.pdf` individuais (ex.: `Objetivo 01.pdf`, `Objetivo 03+04.pdf`) e, opcionalmente, `{PROBLEMA_NOME} — Completo.pdf` gravados via `_salvar_pdf_atomico`.
+2. **Link (L):**
+   - Custo zero de novas chamadas de rede: `duracao_min` reaproveita `contentDetails.duration` já consultado em `buscar_youtube`; `sincronizar_videos_config_base` persiste vídeos curados na Célula 8 de volta aos objetivos originais do `config.json` sem colapsar objetivos separados em disco.
+3. **Arquitetura (A):**
+   - **`aplicar_fusoes(config, fusoes)` (Célula 5):** função pura e idempotente (`copy.deepcopy`, reconhece IDs compostos já fundidos como `"03+04"` sem re-alertar), normaliza IDs (`"3"` → `"03"`), alerta IDs inexistentes sem interromper a execução, preenche `fusao` (`["Objetivo 03: ...", "Objetivo 04: ..."]` para o `FusionBannerFlowable`), combina `titulo` concisamente, distribui e desduplica `subtopicos` (máximo 6 itens equilibrados entre os objetivos fundidos), intercala vídeos sem duplicatas e executa `consolidar_cortes_contiguos` para fundir trechos contíguos e eliminar páginas repetidas/de fronteira.
+   - **`extrair_preview_primeira_pagina` (Célula 5 → Célula 7):** reaproveita `readers_cache`, higieniza quebras/espaços de controle das 2 primeiras linhas não-vazias (~100 caracteres) e retorna `"[página escaneada / sem texto selecionável]"` quando não há camada textual.
+   - **`_formatar_selo_video` & `VideoComplementarItemFlowable` (Célula 5):** compõe `canal · XX min` | `canal` | `XX min` | `""`; quando o canal é muito extenso, trunca apenas o prefixo do canal preservando integralmente o sufixo ` · XX min` (largura máxima do texto do selo ampliada para `178 pt`).
+   - **`_aplicar_rodape_pagina_recortada` (Célula 5):** calcula a caixa visível (`mediabox ∩ cropbox`) e aplica matriz exata para `/Rotate` (`0`, `90`, `180`, `270`) em ReportLab, mesclando o overlay apenas na cópia `PageObject` já inserida no `PdfWriter` (`writer.add_page(...)`), preservando 100% da integridade do `PdfReader` em cache.
+   - **`_montar_objetivo_no_writer` & `gerar_pdf_completo` (Célula 5 → Célula 9):** motor unificado DRY de montagem de objetivo com `base_page_idx = len(writer.pages)`, garantindo numeração `p. X` real, bookmarks de 1 ou 2 níveis (`parent=outline_obj`) e destinos `/Link` (`IndirectObject`) exatos para a capa de cada objetivo (`base_page_idx`, nunca `0` global por engano).
+4. **Estilo (E) — Variação C (`applying-brand-guidelines` + `better-ui`):**
+   - Pílula de rodapé ultradiscreta no canto inferior direito (`Obj. 01 · 4/18` em `MedSans` `7.2 pt` escalável `#5A6872`, fundo branco semi-opaco `alpha=0.88` e borda fina `#DCE3D3` `0.55 pt`, raio `3 pt`), nunca aplicada a capas nem separadores.
+   - Na fusão automática, `FusionBannerFlowable` assume as perguntas originais numeradas sem duplicação textual na faixa superior.
+5. **Gatilho (G):**
+   - Bump de `VERSAO_LOCAL` (`2026-12-27T15:00:00Z`), validação JSON `nbformat v4` + AST de todas as células de código, suíte automatizada dos 5 eixos e inspeção visual via `pdftoppm`.
+
+---
+
+## 41. Refinamento da Curadoria de Videoaulas do YouTube em 2 Camadas (`YouTubeCurator.js` + `Orquestrador_Hibrido.ipynb` — Item 41)
+
+### 41.1 Diagnóstico & Decision Log (`/medhelp-brainstorming`)
+- **Problema Observado:** Tanto [`YouTubeCurator.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/automacao-transcricoes/YouTubeCurator.js) quanto [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb) faziam apenas uma busca simples (`maxResults=10`), sem classificação estruturada de autoridade de canal, com limiares de duração divergentes (`10 min` no GAS vs. `6 min` no Colab), sem teto preferencial para evitar lives extensas de 3h+ e sem reforço direcionado quando nenhum canal consolidado vinha nos top 10.
+- **Decisões travadas (Opção 1 aprovada):**
+  1. **Critério de canal famoso (Tier 1):** 100% via **Whitelist curada** com padrões normalizados (sem acentos + fronteiras de palavra `\b...\b` contra falsos positivos em siglas curtas): *Estratégia MED, Medway, SanarFlix/Sanar, Medcel, Jaleko, MedCof, EuMédicoResidente, Afya/Medcurso/Medgrupo, Aristo, Revisamed* + universidades/hospitais de referência (*USP/FMUSP, UNIFESP, UFMG, UFRJ, Einstein, Sírio-Libanês*).
+  2. **Busca em 2 Camadas na YouTube Data API v3:**
+     - **Busca 1 (Ampla):** `maxResults=25`, `relevanceLanguage=pt`, `regionCode=BR`, query `{tema} medicina aula`. Classifica candidatos válidos em `Tier 1 (Whitelist)` e `Tier 2 (Fallback)`.
+     - **Busca 2 (Reforço Condicional):** dispara **somente** se `Tier 1` vier vazio na Busca 1 (e, no GAS, se houver folga no orçamento de tempo `tempoInicio`). Query enxuta com operador OR dos principais cursinhos (`maxResults=10`), custando `100` unidades adicionais apenas quando necessário.
+  3. **Arbitragem OCANES (1 chamada Gemini):** Pool de até 8 candidatos (até 5 `TIER 1` + até 3 `TIER 2`) explicitamente rotulados `[TIER 1 - PRIORITÁRIO]` e `[TIER 2 - FALLBACK]` (além de flag de duração `> 90 min`). Prioridade forte para Tier 1 quando aderente ao núcleo do tema; válvula de escape para Tier 2 caso Tier 1 seja tangencial/genérico ou ausente.
+  4. **Duração e filtros unificados:** mínimo rígido **8 min** (`480s`), teto preferencial **90 min** (`5400s` — ordenação prioriza `8–90 min` antes de `> 90 min` dentro de cada tier), filtro de termos proibidos e detecção de títulos em inglês presentes em ambos os scripts.
+
+### 41.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - **Entradas:** `tema` + `YOUTUBE_API_KEY` + `GEMINI_API_KEY` (e `tempoInicio` no GAS; `ids_usados` em ambos).
+   - **Saídas:** Mantém 100% os contratos atuais — `> 🎥 **Aula Sugerida:** [Título](url)` (ou `null`) no GAS; `video_entry` (`termo_busca`, `video_id`, `titulo_formatado`, `canal`, `duracao_min`) no Colab.
+2. **Link (L):**
+   - Reutiliza `YOUTUBE_API_KEY` e `GEMINI_API_KEY`. Nenhuma chamada extra a `channels.list` ou `statistics`. Consumo de cota controlado em `101` a `202` unidades/tema (folga sobre o limite gratuito de `10.000` u/dia).
+3. **Arquitetura (A):**
+   - [`YouTubeCurator.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/automacao-transcricoes/YouTubeCurator.js): constantes centralizadas no topo (`DURACAO_MIN_SEG = 480`, `DURACAO_PREF_MAX_SEG = 5400`, `WHITELIST_CANAL_REGEX`, `QUERY_REFORCO_CANAIS`, `TERMOS_PROIBIDOS`, `ENGLISH_TERMS`, `PT_INDICATORS`); helpers `_normalizarTexto`, `_ehCanalWhitelist`, `_ehTituloEmIngles`, `_executarBuscaYouTube`, `_selecionarPoolCuradoria`; `buscarVideosNoYouTube(tema, apiKey, tempoInicio)` orquestrando Busca 1 + Busca 2 condicional; prompt OCANES atualizado com árvore de decisão Tier 1 → Tier 2 → NENHUM e logs de tier.
+   - [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb) (Células 0 e 5): bump `VERSAO_LOCAL`, constantes espelhadas `WHITELIST_CANAL_REGEX`, `QUERY_REFORCO_CANAIS`, `DURACAO_MIN_SEG = 480`, `DURACAO_PREF_MAX_SEG = 5400`; `buscar_youtube` com `regionCode=BR`, `maxResults=25`, Busca 2 condicional e retorno de pool rotulado com `tier` (`1` ou `2`) e `acima_teto_pref`; `avaliar_com_llm` e logs de `adicionar_videos` atualizados.
+4. **Estilo (E):**
+   - Saídas finais inalteradas (preserva Variação C nos PDFs e blockquote limpo nos Resumos). Logs de execução passam a exibir `[Tier 1 - Whitelist]` ou `[Tier 2 - Fallback]` para auditoria rápida.
+5. **Gatilho (G):**
+   - No GAS, Busca 2 só dispara se `tempoInicio` ainda tiver `>= 30s` de folga frente a `CONFIG.TEMPO_LIMITE_MS`; HTTP 403/429 respeitam Exponential Backoff / aborto gracioso sem quebrar lotes. Validação em laboratório com suíte de testes unitários JS (Node VM) + Python (AST/unitários com mocks HTTP).
+
+---
+
+## 42. Evolução Estrutural dos Resumos e Roteiros de Transcrição Pós-Benchmark (`automacao-transcricoes` + `colab_gerador_pdf_premium.ipynb` + `medhelp-flashcards` — Item 42)
+
+### 42.1 Diagnóstico & Decision Log (Benchmark de 10 Plataformas)
+Após benchmark estruturado em 5 dimensões (Arquitetura, Rastreabilidade, Camada Visual, Active Recall e Portabilidade) de 10 plataformas (*Learnco AI, Neural Consult, ARIA AI Tutor, RemNote, Turbo AI, StudyFetch, YouLearn AI, Coconote, Mindgrasp* e *Penseum*) cruzado com auditoria do pipeline local (`Transcribe.ipynb` → `automacao-transcricoes` → `colab_gerador_pdf_premium.ipynb` & `medhelp-flashcards`), foram travadas as seguintes decisões de produto:
+1. **Rastreabilidade por Slides (SEM timestamps de áudio):**
+   - `Transcribe.ipynb` já injeta `--- Slide N ---` no `.txt`, mas `Prompt.js` descartava essa informação.
+   - Adotada citação `(Slide X)` / `(Slides X–Y)` na Seção 1 (*Assuntos que vão cair na prova*) e indicação geral `(Slides X–Y)` ao lado dos títulos de subtópicos no resumo teórico (com **Omissão Dinâmica** rigorosa quando o `.txt` não possuir conteúdo de slides). Timestamps de minuto da aula foram descartados.
+   - **Descontinuação de Roteiros OSCE no `automacao-transcricoes`:** removido `SYSTEM_INSTRUCTION_OSCE` de `Prompt.js` e o desvio condicional `ehPratica` de `Main.js`; o pipeline passa a operar exclusivamente com `SYSTEM_INSTRUCTION_TEORIA`.
+2. **Fala Curta do Docente na Seção 1:**
+   - Quando o docente verbalizar alerta explícito de cobrança ou ênfase marcante, incluir citação curta fiel entre aspas e em itálico (higienizada de disfluências orais) acompanhada do contexto objetivo.
+3. **Destravamento dos Chips Visuais de Cascata (`.fluxo`) no Modo Teoria:**
+   - `colab_gerador_pdf_premium.ipynb` já possuía o motor `estilizar_fluxos_html()`, mas ele só converte parágrafos isolados `<p>A -&gt; B -&gt; C</p>`, enquanto a Norma 2 antiga de `Prompt.js` proibia parágrafos fora de tabelas.
+   - `SYSTEM_INSTRUCTION_TEORIA` passa a permitir **1 linha isolada de cascata fisiopatológica/mecanismo** (`Etapa 1 -> Etapa 2 -> Etapa 3`, 2 a 7 passos curtos `<= 75` caracteres, sem bullet `-` nem `>`) logo abaixo do *Conceito-chave* nos subtópicos que contenham sequência causal/fisiopatológica.
+4. **Tabelas Comparativas + Box Editorial de Conduta (`blockquote`):**
+   - Reforço explícito de tabelas comparativas lado a lado (patologias, diagnósticos diferenciais, classes farmacológicas, marcadores) e conversão de `**Conduta Geral:**` para `> **Conduta Geral:**` a fim de ativar o CSS `blockquote` já existente no PDF Premium.
+5. **Checklist de Domínio (Autoavaliação) + Lembrete Determinístico de Flashcards (SEM Active Recall interno e SEM Mermaid):**
+   - Perguntas/respostas de *Active Recall / Deep Think* dentro do resumo foram descartadas para manter a revisão ativa centralizada nos Flashcards/Questões do ecossistema; fluxogramas Mermaid também foram descartados pela fragilidade prática.
+   - Adicionada a **Seção 4 (`## 4. Checklist de Domínio (Autoavaliação)`)** nos resumos teóricos com 3 a 5 itens `- [ ]` em 1ª pessoa ancorados na aula, seguida por um rodapé determinístico em `Main.js` lembrando o aluno de revisar nos **Flashcards da plataforma** (com link clicável configurável por turma em `TurmaRouter.js`).
+
+### 42.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - **Entradas:** Arquivos `.txt` gerados pelo `Transcribe.ipynb` (contendo transcrição bruta e, opcionalmente, `--- Slide N ---`).
+   - **Saídas:** Resumos `.md` teóricos em 4 seções enxutas + rodapé determinístico de revisão, roteiros OSCE `.md` com indicação geral de slides nos títulos dos blocos, PDFs A4 no Colab com chips `.fluxo` ativos e checkboxes vetoriais `.checklist` sem bullets duplicados, e flashcards `.md` limpos sem vazamento de `(Slide X)`.
+2. **Link (L):**
+   - Custo zero de novas chamadas de API; o rodapé de revisão nos Flashcards é injetado deterministicamente em `Main.js` via `TurmaRouter.js` (`URL_FLASHCARDS` preenchida na `UNDB` e `null` na `CEUMA`, evitando vazamento de URL entre turmas).
+3. **Arquitetura (A):**
+   - [`scripts/apps-script/automacao-transcricoes/Prompt.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/automacao-transcricoes/Prompt.js):
+     - `SYSTEM_INSTRUCTION_TEORIA`: rastreabilidade `(Slide X)` / `(Slides X–Y)` com omissão dinâmica; fala curta higienizada na Seção 1; regra de linha isolada `->` para ativar `.fluxo`; reforço de tabelas comparativas; `> **Conduta Geral:**`; e `## 4. Checklist de Domínio (Autoavaliação)` (3–5 itens `- [ ]`).
+     - Remoção definitiva de `SYSTEM_INSTRUCTION_OSCE` (e do desvio `ehPratica` em `Main.js`).
+   - [`scripts/apps-script/automacao-transcricoes/TurmaRouter.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/automacao-transcricoes/TurmaRouter.js) & [`Main.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/automacao-transcricoes/Main.js): adicionar `URL_FLASHCARDS` por turma e helper `construirLembreteFlashcards(configEfetiva)` anexado ao `resumoFinal`.
+   - [`scripts/colab/colab_gerador_pdf_premium.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/colab_gerador_pdf_premium.ipynb): bump `VERSAO_LOCAL`, CSS vetorial `.checklist` / `.checkbox-box` (quadrado `8.5pt` em `#556B2F` sem glifos Unicode frágeis) e pós-processador `estilizar_checklists_html(html_str)` convertendo `<li>[ ] ...</li>` e `<li>[x] ...</li>`.
+   - [`scripts/apps-script/medhelp-flashcards/Config.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Config.js): atualizar `[C]` e `[N]` de `buildSystemPromptResumos` para ignorar o rodapé institucional `"Revisão Ativa"` e jamais copiar marcadores `(Slide X)` para o texto dos cartões.
+4. **Estilo (E):**
+   - Conformidade estrita com `applying-brand-guidelines` (`#556B2F`, `#A3B18A`, `#f8faf7`, zero emojis no corpo técnico gerado pelo LLM, checkboxes vetoriais alinhados opticamente no PDF A4).
+5. **Gatilho (G):**
+   - Validação sintática (`node --check`), testes unitários em Node VM (GAS) + Python (AST/nbformat + renderização real HTML/WeasyPrint dos chips `.fluxo`, `blockquote` e `.checklist`), e registro em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md).
+
+---
+
+## 43. Brainstorming & Especificação: Migração dos 3 Notebooks Colab para GitHub Actions + Groq Whisper + Python Workers (Abordagem 01 — Item 43)
+
+### 43.1 Diagnóstico & Decision Log Validado (`/medhelp-brainstorming`)
+- **Problema Observado:** O fluxo semanal depende de abrir, montar Drive, instalar pacotes (`apt-get`, CUDA, WeasyPrint) e vigiar manualmente 3 notebooks no Google Colab ([`Transcribe.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Transcribe.ipynb), [`colab_gerador_pdf_premium.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/colab_gerador_pdf_premium.ipynb) e [`Orquestrador_Hibrido.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/Orquestrador_Hibrido.ipynb)), além da limitação de hardware fora de casa (notebook secundário com apenas **4 GB de RAM**, inviabilizando manipulação local de livros-texto médicos pesados).
+- **Insight Arquitetural Central:** A dependência do Colab existia primariamente pela GPU do `faster-whisper` e por binários Linux (`WeasyPrint`/`ffmpeg`). Substituindo o Whisper local pela **Groq API (`whisper-large-v3-turbo` em LPU)** e o OCR pesado por `pypdf` + **Gemini Flash Vision**, os 3 pipelines tornam-se workers Python leves executáveis em segundos no **GitHub Actions** com custo **R$ 0/mês**.
+- **Decision Log (D1–D9 — Understanding Lock Aprovado em 28/12/2026):**
+  - **D1 (Foco Estratégico):** Priorizar redução de trabalho manual operacional antes de novas features de portal.
+  - **D2 (Alvo):** Aposentar gradualmente os 3 notebooks do Google Colab em **3 fases independentes**.
+  - **D3 (Orçamento):** Custo zero ou quase zero (até ~R$ 20/mês), aproveitando *free tiers* (GitHub Actions + Groq + Gemini já existente).
+  - **D4 (Abordagem Escolhida — Abordagem 01):** **GitHub Actions + Groq Whisper + Python Workers** (descartados Cloud Run e Modal.com neste momento para evitar cartão obrigatório no GCP e manter deploy unificado via `git push`; código Python permanece 100% portável para Cloud Run no futuro se houver escala para 5+ turmas).
+  - **D5 (Operação do `Orquestrador_Hibrido` na Nuvem — Fase 3):** Executar também no GitHub Actions (7 GB de RAM + rede gigabit, protegendo o notebook de 4 GB). O usuário cola o roteiro do NotebookLM em um arquivo/Google Doc na pasta da sessão no Drive e aciona `Actions -> Tutoria PBL -> Run workflow` escolhendo `modo: preview` (gera `config.json` e salva `PREVIEW.md` com as 2 primeiras linhas reais de cada corte na pasta privada do Drive e/ou e-mail) ou `modo: gerar` (gera PDFs por objetivo + consolidado direto no Drive).
+  - **D6 (Substituição da Célula 3 Manual do `Transcribe.ipynb` — Fase 2):** Convenção **híbrida nas pastas de entrada por turma** (`Entrada UNDB` / `Entrada CEUMA` no Drive):
+    - *Aula simples (1 áudio sem slide):* jogar o `.m4a` solto já nomeado (ex.: `TFC Clínico - Asma.m4a`).
+    - *Aula composta (2+ partes de áudio e/ou PDF de slides):* criar uma subpasta com o nome da aula (ex.: `LHM - Drogas de Abuso/`) e jogar partes de áudio e PDF lá dentro sem precisar renomear cada arquivo individualmente.
+    - *Priming automático:* `prompt_whisper` (~35 termos médicos) passa a ser gerado automaticamente pelo **Gemini Flash** a partir do título da aula e do texto extraído dos slides antes da chamada à Groq.
+  - **D7 (Prevenção de Condição de Corrida no Arquivamento de `.md`):** Como tanto `medhelp-flashcards` (`Trigger_Resumos.js`) quanto o gerador de PDF Premium consomem `Resumos_Prontos` e o PDF Premium move o `.md` para `Arquivados`, o encadeamento deve ser **estritamente sequencial**:
+    `transcribe_worker.py` → webhook `automacao-transcricoes` (gera `.md`) → webhook `medhelp-flashcards` (gera flashcards) → `repository_dispatch` (`gerar_pdf_premium`) ao final do `medhelp-flashcards` → `pdf_worker.py` (gera `(resumo).pdf` e só então arquiva o `.md`).
+  - **D8 (Autenticação Google Drive Pessoal):** Utilizar **OAuth2 com `GDRIVE_REFRESH_TOKEN` do próprio usuário** (app GCP em modo *Production* para não expirar em 7 dias), evitando Service Account (que possui cota `0 bytes` e falha com `storageQuotaExceeded` ao criar arquivos novos em Google Drive pessoal).
+  - **D9 (Repositório Público & Blindagem de Logs):** Rodar no próprio repositório `gabrieltrovao12/Medhelp` (minutos ilimitados no GitHub Actions + sinergia com o Portal), aplicando **higienização rigorosa de `stdout`** (`::add-mask::` + logs exclusivamente estatísticos sem transcrições, nomes sensíveis, trechos de livros, IDs de pastas ou URLs do Drive). Relatórios detalhados e `PREVIEW.md` ficam restritos ao Google Drive privado / Sheets / E-mail.
+
+### 43.2 Especificação Técnica (Ciclo V.L.A.E.G.)
+1. **Visão (V):**
+   - **Fase 1 (`pdf_worker.py` — Piloto):** Lê `.md` pendentes em `Resumos_Prontos` (`UNDB` e `CEUMA`) via Google Drive API v3, renderiza `(resumo).pdf` com WeasyPrint (preservando 100% o CSS editorial, chips `.fluxo`, `blockquote` e `.checklist`), faz upload validado (`> 1024 bytes`) para `PDFs_Premium` e move o `.md` para `Arquivados`.
+   - **Fase 2 (`transcribe_worker.py`):** Varre `Entrada UNDB` e `Entrada CEUMA` respeitando **janela de estabilização de ≥ 5 minutos** desde o último upload (evitando processar subpasta com upload em andamento no 4G). Extrai texto de slides (`pypdf` + **Gemini Flash Vision** apenas em páginas escaneadas `< 50` chars), gera `prompt_whisper` via Gemini Flash, converte áudio em `.mp3` mono 64 kbps e fatia com `ffmpeg` (blocos `<= 20 min` com overlap de `5s`), transcreve via **Groq (`whisper-large-v3-turbo`, `temperature=0.0`)** com fallback automático para **Gemini Audio** em caso de `HTTP 429`/indisponibilidade, grava o `.txt` padronizado (incluindo `--- Slide N ---` e `**AUDIOS_ORIGEM:**`) e aciona o webhook de `automacao-transcricoes`.
+   - **Fase 3 (`tutoria_worker.py`):** Porta o motor Variação C do `Orquestrador_Hibrido.ipynb` (offsets determinísticos, `pagina_do_leitor`, `[COMPLETO]`, `aplicar_fusoes`, curadoria YouTube em 2 camadas, rodapé discreto e PDF consolidado) para execução via `workflow_dispatch` (`modo: preview | gerar`), lendo roteiro/parâmetros da pasta da sessão no Drive e gravando `PREVIEW.md` e PDFs finais no Drive.
+2. **Link (L):**
+   - **GitHub Secrets necessários:** `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN`, `GEMINI_API_KEY`, `GROQ_API_KEY` (Fase 2), `YOUTUBE_API_KEY` (Fase 3), `GAS_WEBHOOK_TRANSCRICOES_URL` (Fase 2), `WEBHOOK_SECRET` (Fase 2) e JSON/variável privada de mapeamento de IDs de pastas (`MEDHELP_FOLDERS_JSON`, mantendo IDs fora de logs públicos).
+   - **Apps Script (`ScriptProperties`):** Reaproveitar `GITHUB_TOKEN` (já utilizado em [`GitHubPublisher.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-catalogo-drive/GitHubPublisher.js)) para disparar `POST /repos/gabrieltrovao12/Medhelp/dispatches` (`event_type: "gerar_pdf_premium"` no fim do `medhelp-flashcards`, e `event_type: "transcribe_aulas"` no vigia de entrada do Drive).
+3. **Arquitetura (A):**
+   - `scripts/workers/`:
+     - `Dockerfile` (publicado em `ghcr.io/gabrieltrovao12/medhelp-worker:latest` com `weasyprint`, `ffmpeg`, `pypdf`, `reportlab`, `google-api-python-client`, `google-genai`, `httpx` e fontes `Inter` + `Playfair Display` + `Noto` pré-instaladas para *cold start* de ~10s).
+     - `common/` (`drive_client.py` com retry/backoff e escrita atômica; `log_guard.py` com mascaramento e logs estatísticos seguros para repo público; `setup_oauth_refresh_token.py` utilitário local one-shot para gerar o `GDRIVE_REFRESH_TOKEN`).
+     - `pdf_worker.py` (Fase 1), `transcribe_worker.py` (Fase 2) e `tutoria_worker.py` (Fase 3).
+   - `.github/workflows/`:
+     - `build_worker_image.yml` (reconstrói imagem `ghcr.io` apenas quando `Dockerfile` ou `requirements` mudam).
+     - `pdf_premium.yml` (`repository_dispatch: [gerar_pdf_premium]` + `workflow_dispatch` manual).
+     - `transcribe_aulas.yml` (`repository_dispatch: [transcribe_aulas]` + `workflow_dispatch` manual).
+     - `tutoria_pbl.yml` (`workflow_dispatch` com inputs `turma`, `modo: preview|gerar`, `pasta_sessao`).
+4. **Estilo (E):**
+   - Preservação 100% idêntica da diagramação editorial aprovada nos PDFs Premium (Item 23/42) e nos PDFs de Tutoria Variação C (Item 38/40), além de `PREVIEW.md` limpo e escaneável salvo no Drive.
+5. **Gatilho (G) & Roteiro de Execução Gradual:**
+   - **Executar estritamente 1 fase por vez**, validando em laboratório (testes unitários com mocks de Drive/Groq/Gemini + execução piloto real em 1 arquivo de teste no GitHub Actions) e registrando em [`system_log.md`](file:///home/vvgfilhos/medhelp/system_log.md) e [`task.md`](file:///home/vvgfilhos/medhelp/task.md) antes de avançar para a próxima fase ou arquivar o respectivo notebook `.ipynb` em `scripts/_legado/colab/`.
+
+### 43.3 Detalhamento de Implementação — Fase 1 (Base Compartilhada + Piloto PDF Premium)
+1. **Topologia Física do Repositório Git (`/home/vvgfilhos` ↔ `/home/vvgfilhos/medhelp`):**
+   - A raiz Git do repositório `gabrieltrovao12/Medhelp` reside em `/home/vvgfilhos` (com whitelist explícita em [`/.gitignore`](file:///home/vvgfilhos/.gitignore)), enquanto o workspace operacional reside em `/home/vvgfilhos/medhelp` (prefixo `medhelp/` na árvore Git remota).
+   - Para que o GitHub Actions reconheça nativamente os workflows, os arquivos YAML residem em [`/.github/workflows/`](file:///home/vvgfilhos/.github/workflows) (liberados via `!/.github/` em [`/.gitignore`](file:///home/vvgfilhos/.gitignore)) e são espelhados no workspace via symlink [`medhelp/.github`](file:///home/vvgfilhos/medhelp/.github) (`-> ../.github`), seguindo o mesmo padrão de `medhelp/portal/`.
+   - Os paths internos dos workflows referenciam `medhelp/scripts/workers/...`.
+2. **Módulos da Base Compartilhada (`scripts/workers/common/`):**
+   - [`log_guard.py`](file:///home/vvgfilhos/medhelp/scripts/workers/common/log_guard.py): registro automático de segredos (`::add-mask::` por linha e por valor JSON extraído), filtro/formatter `logging` que redige tokens OAuth/API (`ya29.*`, `1//*`, `AIza*`, `gsk_*`, `ghp_*`, `github_pat_*`), URLs e IDs do Google Drive, além de logs estritamente estatísticos/anonimizados (`item#<hash6>`) para segurança em repositório público (D9).
+   - [`drive_client.py`](file:///home/vvgfilhos/medhelp/scripts/workers/common/drive_client.py): autenticação OAuth2 pessoal (`GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN`, `supportsAllDrives=True` para compatibilidade com pastas compartilhadas da `CEUMA`), *Exponential Backoff* com *Full Jitter* (`HTTP 429/5xx` e `403 rateLimitExceeded`), upload atômico *Create-Verify-Then-Swap* (`size >= min_bytes` + validação `md5Checksum` remoto antes de remover versão antiga) e movimentação atômica entre pastas (`move_file_atomic`).
+   - [`setup_oauth_refresh_token.py`](file:///home/vvgfilhos/medhelp/scripts/workers/common/setup_oauth_refresh_token.py): utilitário CLI local one-shot (`access_type="offline"`, `prompt="consent"`, aproveitando `config/gcp-oauth.keys.json` por padrão) com smoke test na Drive API e descoberta opcional automática (`--discover-folders`) dos IDs de pastas `UNDB`/`CEUMA` para montar o `MEDHELP_FOLDERS_JSON`.
+3. **Motor PDF Premium (`scripts/workers/pdf_worker.py`) & Encadeamento Sequencial D7 (`medhelp-flashcards`):**
+   - [`pdf_worker.py`](file:///home/vvgfilhos/medhelp/scripts/workers/pdf_worker.py) preserva 100% do `CSS_PREMIUM_TEMPLATE`, normalizadores Markdown, chips `.fluxo`, `blockquote` e `.checklist` vetoriais do [`colab_gerador_pdf_premium.ipynb`](file:///home/vvgfilhos/medhelp/scripts/colab/colab_gerador_pdf_premium.ipynb), operando de forma bi-turma (`UNDB` e `CEUMA`) com `url_fetcher` defensivo (timeout de 5s com fallback para fontes locais embarcadas na imagem Docker).
+   - [`GitHubDispatch.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/GitHubDispatch.js) + [`Trigger_Resumos.js`](file:///home/vvgfilhos/medhelp/scripts/apps-script/medhelp-flashcards/Trigger_Resumos.js): dispara `repository_dispatch` (`event_type: "gerar_pdf_premium"`) **somente** quando `!atingiuTimeout` (evitando corrida com o Daisy-Chain de 60s) e apenas para turmas com `(sucessoTurma + puladosTurma) > 0 && falhasTurma === 0` (garantindo que nenhum `.md` com falha transitória de flashcard seja arquivado prematuramente e permitindo auto-recuperação no ciclo seguinte).

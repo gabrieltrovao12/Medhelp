@@ -1,0 +1,66 @@
+name: PDF Premium (WeasyPrint)
+
+on:
+  repository_dispatch:
+    types:
+      - gerar_pdf_premium
+  workflow_dispatch:
+    inputs:
+      turma:
+        description: 'Turma alvo (TODAS processa UNDB e CEUMA)'
+        required: false
+        default: 'TODAS'
+        type: choice
+        options:
+          - TODAS
+          - UNDB
+          - CEUMA
+      dry_run:
+        description: 'Modo simulação (renderiza e valida PDFs localmente sem gravar/arquivar no Drive)'
+        required: false
+        default: false
+        type: boolean
+      force:
+        description: 'Regerar PDF mesmo se já existir versão íntegra em PDFs_Premium'
+        required: false
+        default: false
+        type: boolean
+
+# Serializa execuções para evitar corrida de escrita/arquivamento na mesma pasta do Drive
+concurrency:
+  group: medhelp-pdf-premium
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  gerar-pdfs:
+    name: Gerar PDFs Premium no Google Drive
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container:
+      image: ghcr.io/gabrieltrovao12/medhelp-worker:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Executar pdf_worker.py (logs blindados D9)
+        working-directory: medhelp/scripts/workers
+        env:
+          PUBLIC_LOG_SAFE: 'true'
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          MEDHELP_FOLDERS_JSON: ${{ secrets.MEDHELP_FOLDERS_JSON }}
+          INPUT_TURMA: ${{ inputs.turma || 'TODAS' }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
+          INPUT_FORCE: ${{ inputs.force || false }}
+          DISPATCH_TURMAS_JSON: ${{ toJSON(github.event.client_payload.turmas) }}
+        run: |
+          python3 -m pdf_worker

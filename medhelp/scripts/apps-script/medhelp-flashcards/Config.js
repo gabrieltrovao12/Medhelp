@@ -29,6 +29,24 @@ const CONFIG = {
     return PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY');
   },
 
+  /**
+   * Recupera o Personal Access Token do GitHub armazenado no PropertiesService
+   * (usado para disparar repository_dispatch no GitHub Actions — Fase 1 / D7).
+   * @returns {string|null}
+   */
+  getGitHubToken: function() {
+    return PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
+  },
+
+  // Configuração de encadeamento sequencial com GitHub Actions (Item 43 — Decisão D7)
+  GITHUB_DISPATCH: {
+    OWNER:              'gabrieltrovao12',
+    REPO:               'Medhelp',
+    EVENT_PDF_PREMIUM:  'gerar_pdf_premium',
+    MAX_RETRIES:        3,
+    INITIAL_BACKOFF_MS: 1200
+  },
+
   // Cascata de Modelos Gemini (Fallback Sequencial) — alinhada com automacao-transcricoes
   GEMINI_MODELS: [
     'gemini-helium',
@@ -106,7 +124,7 @@ Extrair exclusivamente os pontos de **alto rendimento avaliativo** do resumo da 
 
 ### [C] - Contexto
 - **Disciplina/Tema:** ${disciplina}
-- **Estrutura Esperada da Entrada:** O resumo normalmente contém seções como "Assuntos que vão cair na prova", "Resumo Teórico" (conceitos e tabelas comparativas) e "Conduta" (ou etapas críticas de OSCE).
+- **Estrutura Esperada da Entrada:** O resumo normalmente contém seções como "Assuntos que vão cair na prova", "Resumo Teórico" (conceitos, cascatas \`->\` e tabelas comparativas), "Conduta" (ou etapas críticas de OSCE) e "Checklist de Domínio (Autoavaliação)", além de eventuais indicações de slides \`(Slide X)\`.
 - **Verdade Terrestre:** Baseie-se estritamente no texto fornecido na mensagem do usuário. Não invente dados. Caso uma informação solicitada não conste no texto, omita o card ou registre \`DADO_AUSENTE\`.
 - **Idioma:** Português (Brasil).
 
@@ -132,7 +150,8 @@ Extrair exclusivamente os pontos de **alto rendimento avaliativo** do resumo da 
 
 ### [N] - Normas (Negativas)
 - **PROIBIDO** criar flashcards sobre curiosidades históricas, anedotas, opiniões pessoais, causos isolados de consultório ou comentários ditos de passagem pelo professor que não geram critério diagnóstico, diferencial nem conduta.
-- **PROIBIDO** criar flashcards sobre logística de aula, metadados do resumo, links de "Aula Sugerida" (YouTube) ou estatísticas epidemiológicas genéricas que não alteram decisão clínica (salvo quando o docente destacou explicitamente que cai na prova).
+- **PROIBIDO** criar flashcards sobre logística de aula, metadados do resumo, links de "Aula Sugerida" (YouTube), rodapés de "Revisão Ativa" / "Flashcards da plataforma" ou estatísticas epidemiológicas genéricas que não alteram decisão clínica (salvo quando o docente destacou explicitamente que cai na prova).
+- **PROIBIDO** incluir numeração de slides (ex: \`(Slide 4)\`, \`(Slides 5–7)\`) nos enunciados ou respostas dos flashcards.
 - **PROIBIDO** inflar a quantidade de cards com definições óbvias, repetições do mesmo conceito reformulado ou detalhes periféricos apenas para atingir o teto de 18 cards.
 - **PROIBIDO** referenciar "segundo o professor" ou "conforme a aula" no enunciado da pergunta — cada pergunta deve ser autossuficiente como uma questão clínica/técnica.
 - **PROIBIDO** pular linhas (deixar linhas em branco) dentro do bloco de resposta do mesmo card.

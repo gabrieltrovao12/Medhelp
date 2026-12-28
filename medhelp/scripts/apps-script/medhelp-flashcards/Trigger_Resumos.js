@@ -43,6 +43,7 @@ function _executarCicloFlashcardsResumos() {
   let quarentena = 0;
   let atingiuTimeout = false;
   const turmasAfetadas = new Set();
+  const turmasProntasParaPdf = [];
 
   for (const turmaId of turmasAtivas) {
     if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
@@ -62,24 +63,33 @@ function _executarCicloFlashcardsResumos() {
 
     console.log(`[${turmaId}] ${arquivos.length} resumo(s) encontrado(s). Processando lote...`);
 
+    let sucessoTurma = 0;
+    let puladosTurma = 0;
+    let falhasTurma = 0;
+    let abortouTurmaPorTimeout = false;
+
     for (let i = 0; i < arquivos.length; i++) {
       if (Date.now() - tempoInicio > CONFIG.TEMPO_LIMITE_MS) {
         console.warn(`[AVISO] Tempo limite atingido durante o lote de ${turmaId}.`);
         atingiuTimeout = true;
+        abortouTurmaPorTimeout = true;
         break;
       }
 
       const resItem = _processarResumoUnico(arquivos[i], apiKey, tempoInicio, turmaId);
       if (resItem.status === 'SUCESSO') {
         sucesso++;
+        sucessoTurma++;
         totalCardsGerados += resItem.cards;
         turmasAfetadas.add(turmaId);
       } else if (resItem.status === 'PULADO') {
         pulados++;
+        puladosTurma++;
       } else if (resItem.status === 'QUARENTENA') {
         quarentena++;
       } else {
         falhas++;
+        falhasTurma++;
         turmasAfetadas.add(turmaId);
       }
 
@@ -89,6 +99,17 @@ function _executarCicloFlashcardsResumos() {
           (Date.now() - tempoInicio + CONFIG.DELAY_ENTRE_ARQUIVOS_MS) < CONFIG.TEMPO_LIMITE_MS) {
         Utilities.sleep(CONFIG.DELAY_ENTRE_ARQUIVOS_MS);
       }
+    }
+
+    // Ordem sequencial D7: só libera geração de PDF + arquivamento do .md quando todos os
+    // resumos válidos da turma já possuem flashcards gerados (zero falhas pendentes no lote)
+    if (!abortouTurmaPorTimeout && falhasTurma === 0 && (sucessoTurma + puladosTurma) > 0) {
+      turmasProntasParaPdf.push(turmaId);
+    } else if (falhasTurma > 0) {
+      console.warn(
+        `[DISPATCH ADIADO][${turmaId}] ${falhasTurma} falha(s) na geração de flashcards. ` +
+        'Disparo do PDF Premium adiado nesta turma para não arquivar .md pendente.'
+      );
     }
 
     if (atingiuTimeout) break;
@@ -102,7 +123,13 @@ function _executarCicloFlashcardsResumos() {
   console.log(`============================================================\n`);
 
   if (atingiuTimeout) {
+    console.warn(
+      '[DISPATCH ADIADO] Ciclo interrompido preventivamente aos 4.5 min (Daisy-Chain agendado). ' +
+      'O disparo de gerar_pdf_premium ocorrerá ao concluir o lote residual.'
+    );
     _agendarTriggerFlashcards(_TRIGGER_CONTINUACAO_RESUMOS, CONFIG.DAISY_CHAIN_DELAY_MS || 60000);
+  } else if (turmasProntasParaPdf.length > 0 && typeof GitHubDispatch !== 'undefined') {
+    GitHubDispatch.dispararPdfPremium(turmasProntasParaPdf, { tempoInicio: tempoInicio });
   }
 
   NotificationUtils.sendExecutionReport({

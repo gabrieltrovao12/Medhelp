@@ -5,8 +5,10 @@
 # ==============================================================================
 /*
 
-# Projeto principal
+# Projeto principal e workflows GitHub Actions
 !/medhelp/
+!/.github/
+!/.github/**
 
 # Arquivos raiz do Portal Medhelp (GitHub Pages)
 !/.gitignore
