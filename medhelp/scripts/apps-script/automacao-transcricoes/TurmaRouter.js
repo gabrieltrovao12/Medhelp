@@ -17,27 +17,33 @@ const TURMAS = {
   // TURMA: UNDB (operador técnico — conta principal)
   // ----------------------------------------------------------
   'UNDB': {
-    /** Pasta onde o Colab deposita os .txt de transcrição */
+    /** Pasta híbrida de entrada de áudios/subpastas para o transcribe_worker (opcional: auto-descoberta se vazio) */
+    ID_PASTA_ENTRADA_AUDIOS: '',
+    /** Pasta onde o worker deposita os .txt de transcrição */
     ID_PASTA_ENTRADA:    '1qRBLRtpsNRUDiOn99mg2wA5qhwLvRJIh',
     /** Pasta de saída final — resumos .md prontos */
     ID_PASTA_RESUMOS:    '1QnAfngespsRRQfEHouqcXq1x2MTxgPa6',
     /** Pasta de arquivamento dos .txt já processados */
     ID_PASTA_ARQUIVADOS: '1R58WOeO0p3U51T05g-d-N9svziLSf9fL',
-    /** Pasta onde ficam os áudios .m4a para deleção pós-processamento */
+    /** Pasta legada onde ficavam os áudios .m4a para deleção pós-processamento */
     ID_PASTA_AUDIOS:     '1rXV-eovjzQvAQxVNWQtROIh7L_1oNAEC',
     /** Nome do monitor — usado em logs e notificações */
     MONITOR:             'João Gabriel R. Trovão',
+    /** Link direto dos flashcards da plataforma (opcional por turma) */
+    URL_FLASHCARDS:      'https://gabrieltrovao12.github.io/Medhelp/flashcards.html',
   },
 
   // ----------------------------------------------------------
   // TURMA: CEUMA (operador técnico — pastas separadas no mesmo Drive)
   // ----------------------------------------------------------
   'CEUMA': {
+    ID_PASTA_ENTRADA_AUDIOS: '',
     ID_PASTA_ENTRADA:    '1M8aiwpKDCvdsf5Sfo-QqiQ_XfmqbjJBF',
     ID_PASTA_RESUMOS:    '1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT',
     ID_PASTA_ARQUIVADOS: '181of4x0woQd4HsivzS1ecaOZnQm5GJhp',
     ID_PASTA_AUDIOS:     '1rXV-eovjzQvAQxVNWQtROIh7L_1oNAEC', // Compartilhada com UNDB
     MONITOR:             'Gabriel Torquato',
+    URL_FLASHCARDS:      null,
   },
 
 };

@@ -35,18 +35,20 @@ from common.drive_client import DRIVE_SCOPES, DriveClient, TOKEN_URI  # noqa: E4
 
 DEFAULT_CLIENT_SECRETS_PATH = _MEDHELP_ROOT / "config" / "gcp-oauth.keys.json"
 
-# IDs âncora já existentes em TurmaRouter.js (`Resumos_Prontos`) usados apenas localmente
-# para descobrir automaticamente as pastas irmãs `PDFs_Premium` e `Arquivados`.
+# IDs âncora já existentes em TurmaRouter.js (`Resumos_Prontos` e `Transcricoes_Medicina`)
+# usados apenas localmente para descobrir automaticamente as pastas irmãs de Fase 1 e Fase 2.
 KNOWN_ANCHOR_FOLDERS: dict[str, dict[str, str]] = {
     "UNDB": {
         "monitor": "João Gabriel R. Trovão",
         "sufixo": " - UNDB",
         "resumos_prontos_id": "1QnAfngespsRRQfEHouqcXq1x2MTxgPa6",
+        "transcricoes_txt_id": "1qRBLRtpsNRUDiOn99mg2wA5qhwLvRJIh",
     },
     "CEUMA": {
         "monitor": "Gabriel Torquato",
         "sufixo": " - CEUMA",
         "resumos_prontos_id": "1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT",
+        "transcricoes_txt_id": "1M8aiwpKDCvdsf5Sfo-QqiQ_XfmqbjJBF",
     },
 }
 
@@ -120,9 +122,12 @@ def discover_turma_folders(
 
     for sigla, info in KNOWN_ANCHOR_FOLDERS.items():
         resumos_id = info["resumos_prontos_id"]
+        txt_anchor_id = info.get("transcricoes_txt_id", "")
         sufixo = info["sufixo"]
         entry: dict[str, Any] = {
             "monitor": info["monitor"],
+            "entrada_audios_id": "",
+            "transcricoes_txt_id": txt_anchor_id,
             "resumos_prontos_id": resumos_id,
             "pdfs_premium_id": "",
             "resumos_arquivados_id": "",
@@ -139,6 +144,29 @@ def discover_turma_folders(
             if parents:
                 parent_id = str(parents[0])
                 entry["transcricoes_base_id"] = parent_id
+
+                entrada_id: str | None = None
+                for cand_name in (f"Entrada{sufixo}", f"Entrada {sigla}", f"{sigla} - Entrada"):
+                    found = drive_client.find_files_by_name(
+                        parent_id,
+                        cand_name,
+                        mime_type="application/vnd.google-apps.folder",
+                    )
+                    if found:
+                        entrada_id = str(found[0]["id"])
+                        break
+                if not entrada_id and create_missing:
+                    entrada_id = drive_client.ensure_subfolder(
+                        parent_id,
+                        f"Entrada{sufixo}",
+                        create_if_missing=True,
+                    )
+
+                txt_id = txt_anchor_id or drive_client.ensure_subfolder(
+                    parent_id,
+                    f"Transcricoes_Medicina{sufixo}",
+                    create_if_missing=create_missing,
+                )
                 pdfs_id = drive_client.ensure_subfolder(
                     parent_id,
                     f"PDFs_Premium{sufixo}",
@@ -149,9 +177,13 @@ def discover_turma_folders(
                     f"Arquivados{sufixo}",
                     create_if_missing=create_missing,
                 )
+                entry["entrada_audios_id"] = entrada_id or f"PREENCHER_ID_ENTRADA_AUDIOS_{sigla}"
+                entry["transcricoes_txt_id"] = txt_id or f"PREENCHER_ID_TRANSCRICOES_TXT_{sigla}"
                 entry["pdfs_premium_id"] = pdfs_id or f"PREENCHER_ID_PDFS_PREMIUM_{sigla}"
                 entry["resumos_arquivados_id"] = arq_id or f"PREENCHER_ID_ARQUIVADOS_MD_{sigla}"
             else:
+                entry["entrada_audios_id"] = f"PREENCHER_ID_ENTRADA_AUDIOS_{sigla}"
+                entry["transcricoes_txt_id"] = txt_anchor_id or f"PREENCHER_ID_TRANSCRICOES_TXT_{sigla}"
                 entry["pdfs_premium_id"] = f"PREENCHER_ID_PDFS_PREMIUM_{sigla}"
                 entry["resumos_arquivados_id"] = f"PREENCHER_ID_ARQUIVADOS_MD_{sigla}"
         except Exception as err:
@@ -159,6 +191,8 @@ def discover_turma_folders(
                 f"⚠️  Não foi possível inspecionar automaticamente as pastas de {sigla}: {err}",
                 file=sys.stderr,
             )
+            entry["entrada_audios_id"] = f"PREENCHER_ID_ENTRADA_AUDIOS_{sigla}"
+            entry["transcricoes_txt_id"] = txt_anchor_id or f"PREENCHER_ID_TRANSCRICOES_TXT_{sigla}"
             entry["pdfs_premium_id"] = f"PREENCHER_ID_PDFS_PREMIUM_{sigla}"
             entry["resumos_arquivados_id"] = f"PREENCHER_ID_ARQUIVADOS_MD_{sigla}"
 

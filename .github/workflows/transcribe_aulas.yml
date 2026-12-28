@@ -1,0 +1,76 @@
+name: Transcricao de Aulas (Groq Whisper + Gemini Flash)
+
+on:
+  repository_dispatch:
+    types:
+      - transcribe_aulas
+  workflow_dispatch:
+    inputs:
+      turma:
+        description: 'Turma alvo (TODAS varre Entrada UNDB e Entrada CEUMA)'
+        required: false
+        default: 'TODAS'
+        type: choice
+        options:
+          - TODAS
+          - UNDB
+          - CEUMA
+      dry_run:
+        description: 'Modo simulacao (transcreve/valida localmente sem gravar .txt, sem limpar entrada e sem webhook)'
+        required: false
+        default: false
+        type: boolean
+      force:
+        description: 'Reprocessar aula mesmo se ja existir .txt homonimo pendente na fila de resumos'
+        required: false
+        default: false
+        type: boolean
+      min_age_seconds:
+        description: 'Janela minima de estabilizacao em segundos (padrao 300 = 5 min; use 0 apenas para teste imediato)'
+        required: false
+        default: '300'
+        type: string
+
+# Serializa execucoes para evitar transcricao/arquivamento concorrente da mesma aula no Drive
+concurrency:
+  group: medhelp-transcribe-aulas
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  transcrever-aulas:
+    name: Transcrever Aulas Medicas no Google Drive
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    container:
+      image: ghcr.io/gabrieltrovao12/medhelp-worker:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Executar transcribe_worker.py (logs blindados D9)
+        working-directory: medhelp/scripts/workers
+        env:
+          PUBLIC_LOG_SAFE: 'true'
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          MEDHELP_FOLDERS_JSON: ${{ secrets.MEDHELP_FOLDERS_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GAS_WEBHOOK_TRANSCRICOES_URL: ${{ secrets.GAS_WEBHOOK_TRANSCRICOES_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          INPUT_TURMA: ${{ inputs.turma || 'TODAS' }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
+          INPUT_FORCE: ${{ inputs.force || false }}
+          INPUT_MIN_AGE_SECONDS: ${{ inputs.min_age_seconds || '300' }}
+          DISPATCH_TURMAS_JSON: ${{ toJSON(github.event.client_payload.turmas) }}
+        run: |
+          python3 -m transcribe_worker

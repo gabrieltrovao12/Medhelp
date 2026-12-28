@@ -38,4 +38,22 @@ const CONFIG = {
 
   // Tempo máximo de espera para adquirir o LockService contra execuções concorrentes
   LOCK_TIMEOUT_MS:      10000,
+
+  // Configuração de disparo do transcribe_worker.py no GitHub Actions (Fase 2 — Item 43)
+  GITHUB_DISPATCH: {
+    OWNER:              'gabrieltrovao12',
+    REPO:               'Medhelp',
+    EVENT_TRANSCRIBE:   'transcribe_aulas',
+    MAX_RETRIES:        3,
+    INITIAL_BACKOFF_MS: 1200,
+  },
+
+  // Vigia das pastas híbridas de entrada (Entrada - UNDB / Entrada - CEUMA)
+  VIGIA_ENTRADA: {
+    JANELA_ESTABILIZACAO_MS: 5 * 60 * 1000,   // >= 5 min desde último upload/modificação (proteção 4G)
+    DISPATCH_COOLDOWN_MS:    20 * 60 * 1000,  // 20 min de anti-duplicação sobre o mesmo snapshot estabilizado
+    LOCK_TIMEOUT_MS:         4000,
+    PROP_LAST_HASH:          'VIGIA_LAST_DISPATCH_HASH',
+    PROP_LAST_TS:            'VIGIA_LAST_DISPATCH_TS',
+  },
 };

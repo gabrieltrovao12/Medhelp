@@ -75,6 +75,10 @@ _REDACTION_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         "[OAUTH_URL_REDACTED]",
     ),
     (
+        re.compile(r"https?://script\.google(?:usercontent)?\.com/[^\s\"'<>)\]]+"),
+        "[GAS_WEBHOOK_URL_REDACTED]",
+    ),
+    (
         re.compile(r"'([A-Za-z0-9_-]{16,})'\s+in\s+parents"),
         "'[FOLDER_ID_REDACTED]' in parents",
     ),
