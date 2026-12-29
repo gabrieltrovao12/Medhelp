@@ -3970,9 +3970,42 @@ def resolve_turma_tutoria_config(
         ),
     )
 
-    # Auto-descoberta 1: via âncora conhecida de TurmaRouter.js (`ID_PASTA_ENTRADA_TUTORIA`)
+    # Auto-descoberta 1 (Prioridade Máxima — topologia real do Orquestrador_Hibrido):
+    # Sobe de `transcricoes_base_id` (ou do pai de `resumos_prontos_id`) até `Logística - {TURMA}`
+    # e localiza a pasta irmã `Tutoria - {TURMA}` / `Tutoria`.
+    transc_base_id = _pick_first_id(entry, ("transcricoes_base_id", "base_folder_id"))
+    if not livros_id and not transc_base_id:
+        resumos_id = _pick_first_id(entry, ("resumos_prontos_id", "ID_PASTA_ENTRADA_RESUMOS"))
+        if resumos_id:
+            try:
+                r_meta = drive_client.get_file_metadata(resumos_id, fields="id, name, parents")
+                r_parents = [str(p) for p in (r_meta.get("parents") or []) if p]
+                if r_parents:
+                    transc_base_id = r_parents[0]
+            except Exception:
+                pass
+
+    if not livros_id and transc_base_id:
+        try:
+            tr_meta = drive_client.get_file_metadata(
+                transc_base_id,
+                fields="id, name, parents",
+            )
+            log_parents = [str(p) for p in (tr_meta.get("parents") or []) if p]
+            if log_parents:
+                logistica_id = log_parents[0]
+                for cand in (f"Tutoria{sufixo}", f"Tutoria - {sigla}", "Tutoria"):
+                    found_tut = _find_child_folder_case_insensitive(drive_client, logistica_id, cand)
+                    if found_tut:
+                        livros_id = found_tut
+                        base_id = base_id or livros_id
+                        break
+        except Exception:
+            pass
+
+    # Auto-descoberta 2 (Fallback via âncora `ID_PASTA_ENTRADA_TUTORIA`, apenas se for `saida/`)
     anchor_id = saida_id or defaults.get("tutoria_saida_anchor_id", "")
-    if (not livros_id or not saida_id) and anchor_id:
+    if not livros_id and anchor_id:
         try:
             meta = drive_client.get_file_metadata(
                 anchor_id,
@@ -3988,30 +4021,6 @@ def resolve_turma_tutoria_config(
                 else:
                     livros_id = livros_id or anchor_id
                     base_id = base_id or livros_id
-        except Exception:
-            pass
-
-    # Auto-descoberta 2: via pasta-irmã de `transcricoes_base_id` (`Logística - {TURMA}`)
-    transc_base_id = _pick_first_id(entry, ("transcricoes_base_id", "base_folder_id"))
-    if not livros_id and transc_base_id:
-        try:
-            tr_meta = drive_client.get_file_metadata(
-                transc_base_id,
-                fields="id, name, parents",
-            )
-            log_parents = [str(p) for p in (tr_meta.get("parents") or []) if p]
-            if log_parents:
-                logistica_id = log_parents[0]
-                for cand in (f"Tutoria{sufixo}", f"Tutoria - {sigla}", "Tutoria"):
-                    matches = drive_client.find_files_by_name(
-                        logistica_id,
-                        cand,
-                        mime_type=FOLDER_MIME_TYPE,
-                    )
-                    if matches:
-                        livros_id = str(matches[0]["id"])
-                        base_id = base_id or livros_id
-                        break
         except Exception:
             pass
 
@@ -4069,6 +4078,15 @@ def _find_child_folder_case_insensitive(
             found_id = str(folder["id"])
             register_mask(found_id)
             return found_id
+
+    target_clean = _limpar_para_busca(target_nfc)
+    if target_clean:
+        for folder in subfolders:
+            f_name = normalizar_nfc(str(folder.get("name") or "").strip())
+            if _limpar_para_busca(f_name) == target_clean:
+                found_id = str(folder["id"])
+                register_mask(found_id)
+                return found_id
     return None
 
 

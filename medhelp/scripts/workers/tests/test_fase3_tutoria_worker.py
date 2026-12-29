@@ -1249,6 +1249,75 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
         self.assertIn("ERROS DE VALIDAÇÃO ENCONTRADOS", preview_txt)
         self.assertIn("página física 50 inválida", preview_txt)
 
+    def test_auto_discovery_prioritizes_logistica_sibling_over_flashcards_anchor_and_ignores_accents(self) -> None:
+        svc = FakeDriveServicePhase3()
+        log_undb = svc.add_item(
+            name="Logística - UNDB",
+            parent_id="",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1LogisticaUNDBReal000000",
+        )
+        tr_undb = svc.add_item(
+            name="Transcrições - UNDB",
+            parent_id=log_undb,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TranscBaseUNDBReal00000",
+        )
+        svc.add_item(
+            name="Resumos_Prontos - UNDB",
+            parent_id=tr_undb,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1QnAfngespsRRQfEHouqcXq1x2MTxgPa6",
+        )
+        # Âncora de Flashcards NÃO tem nome "saida" e está em outro ramo do Drive
+        svc.add_item(
+            name="Tutoria Flashcards Entrada",
+            parent_id="1FlashcardsRoot000000000",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1woWImU-UQFDEEFPUBrOu9S1s7LJU16TB",
+        )
+        # Pasta real de Tutoria em Logística - UNDB
+        tut_real = svc.add_item(
+            name="Tutoria - UNDB",
+            parent_id=log_undb,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TutoriaRealUNDB00000000",
+        )
+        sess_real = svc.add_item(
+            name="Módulo de Dor",
+            parent_id=tut_real,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1ModuloDorReal0000000000",
+        )
+        prob_real = svc.add_item(
+            name="Problema 04",
+            parent_id=sess_real,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1Problema04Real000000000",
+        )
+
+        legacy_json = json.dumps(
+            {
+                "UNDB": {
+                    "monitor": "João Gabriel R. Trovão",
+                    "resumos_prontos_id": "1QnAfngespsRRQfEHouqcXq1x2MTxgPa6",
+                    "transcricoes_base_id": tr_undb,
+                }
+            }
+        )
+        client = dc_mod.DriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None)
+        cfg = tw.resolve_turma_tutoria_config(legacy_json, "UNDB", client)
+        self.assertEqual(cfg.tutoria_livros_id, tut_real)
+
+        # Resolve `Modulo de Dor/Problema 04` mesmo sem acento em `Módulo`
+        resolved_sess = tw.resolve_drive_folder_spec(
+            client,
+            "Modulo de Dor/Problema 04",
+            default_folder_id=cfg.tutoria_base_id,
+            root_candidates=[cfg.tutoria_base_id],
+        )
+        self.assertEqual(resolved_sess, prob_real)
+
 
 if __name__ == "__main__":
     unittest.main()

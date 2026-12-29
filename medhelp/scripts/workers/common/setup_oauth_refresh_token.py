@@ -122,40 +122,14 @@ def _discover_tutoria_for_turma(
 ) -> tuple[str, str]:
     """
     Descobre `(tutoria_livros_id, tutoria_saida_id)` para a Fase 3:
-      1. Tenta inspecionar `tutoria_anchor_id` (`ID_PASTA_ENTRADA_TUTORIA`):
-         - Se o nome iniciar por `saida`/`saída`, o pai é `Tutoria - {TURMA}` (`tutoria_livros_id`).
-         - Caso contrário, a própria pasta é `tutoria_livros_id` e `saida` é subpasta dela.
-      2. Fallback: sobe ao pai de `transcricoes_base_id` (`Logística - {TURMA}`) e procura
-         `Tutoria - {TURMA}` / `Tutoria`.
+      1. Prioridade máxima: sobe ao pai de `transcricoes_base_id` (`Logística - {TURMA}`)
+         e procura a pasta irmã `Tutoria - {TURMA}` / `Tutoria` e sua subpasta `saida`.
+      2. Fallback: inspeciona `tutoria_anchor_id` (`ID_PASTA_ENTRADA_TUTORIA`).
     """
     livros_id = ""
     saida_id = ""
 
-    if tutoria_anchor_id:
-        try:
-            tut_meta = drive_client.execute_with_retry(
-                raw_service.files()
-                .get(fileId=tutoria_anchor_id, fields="id, name, parents", supportsAllDrives=True)
-                .execute,
-                f"discover_tutoria_anchor_{sigla}",
-            )
-            tut_name = str(tut_meta.get("name") or "").strip().lower()
-            tut_parents = tut_meta.get("parents") or []
-            if tut_name.startswith(("saida", "saída")) and tut_parents:
-                saida_id = tutoria_anchor_id
-                livros_id = str(tut_parents[0])
-            else:
-                livros_id = tutoria_anchor_id
-                found_saida = drive_client.ensure_subfolder(
-                    livros_id,
-                    "saida",
-                    create_if_missing=create_missing,
-                )
-                saida_id = found_saida or ""
-        except Exception:
-            pass
-
-    if not livros_id and transcricoes_base_id:
+    if transcricoes_base_id:
         try:
             tr_meta = drive_client.execute_with_retry(
                 raw_service.files()
@@ -175,7 +149,7 @@ def _discover_tutoria_for_turma(
                     if matches:
                         livros_id = str(matches[0]["id"])
                         break
-                if livros_id and not saida_id:
+                if livros_id:
                     saida_id = (
                         drive_client.ensure_subfolder(
                             livros_id,
@@ -184,6 +158,30 @@ def _discover_tutoria_for_turma(
                         )
                         or ""
                     )
+        except Exception:
+            pass
+
+    if not livros_id and tutoria_anchor_id:
+        try:
+            tut_meta = drive_client.execute_with_retry(
+                raw_service.files()
+                .get(fileId=tutoria_anchor_id, fields="id, name, parents", supportsAllDrives=True)
+                .execute,
+                f"discover_tutoria_anchor_{sigla}",
+            )
+            tut_name = str(tut_meta.get("name") or "").strip().lower()
+            tut_parents = tut_meta.get("parents") or []
+            if tut_name.startswith(("saida", "saída")) and tut_parents:
+                saida_id = saida_id or tutoria_anchor_id
+                livros_id = str(tut_parents[0])
+            else:
+                livros_id = tutoria_anchor_id
+                found_saida = drive_client.ensure_subfolder(
+                    livros_id,
+                    "saida",
+                    create_if_missing=create_missing,
+                )
+                saida_id = saida_id or found_saida or ""
         except Exception:
             pass
 
