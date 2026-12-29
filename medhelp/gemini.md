@@ -25,4 +25,4 @@ Este documento é a **Constituição** do ecossistema Medhelp. Ele contém os pr
 - Manter conformidade absoluta com o plugin **Obsidian Spaced Repetition** (linha `?` como delimitador, pergunta na linha superior, resposta em tópicos nas linhas seguintes, sem linhas em branco no corpo de um mesmo card e um pulo de linha simples entre cards).
 
 ### 4. Estrutura de Diretórios e Versionamento
-- **Projetos Pessoais**: Todos os scripts, estudos e projetos pessoais (análises em R/DATASUS, faculdade, infraestrutura local) estão unificados e versionados dentro de `~/medhelp/pessoal`. Esta decisão arquitetural evita conflitos de sincronização do Overgrive, centralizando backup e versionamento diretamente no GitHub do Medhelp.
+- **Projetos Pessoais**: Todos os scripts, estudos e projetos pessoais (análises em R/DATASUS, faculdade, infraestrutura local) vivem agora no projeto separado `~/pessoal` (repositório Git próprio), fora do Medhelp, para uso no Antigravity App.

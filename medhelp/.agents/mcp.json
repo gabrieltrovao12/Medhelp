@@ -23,34 +23,6 @@
         "GDRIVE_OAUTH_PATH": "./config/gcp-oauth.keys.json"
       }
     },
-    "pubmed": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@smithery/cli",
-        "run",
-        "@jackkuo666/pubmed-mcp-server"
-      ]
-    },
-    "consensus": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@smithery/cli",
-        "run",
-        "consensus"
-      ]
-    },
-    "brave-search": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-brave-search"
-      ],
-      "env": {
-        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
-      }
-    },
     "context7": {
       "url": "https://mcp.context7.com/mcp"
     },

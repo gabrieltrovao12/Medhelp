@@ -301,14 +301,14 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
         dc_mod.MediaIoBaseDownload = self._orig_downloader
         lg_mod.clear_registered_masks()
 
-    def test_ocanes_prompt_parity_with_colab_and_normalization(self) -> None:
-        nb_path = MEDHELP_ROOT / "scripts" / "colab" / "Orquestrador_Hibrido.ipynb"
-        nb = json.loads(nb_path.read_text(encoding="utf-8"))
-        cell15_src = "".join(nb["cells"][15]["source"])
-        m = re.search(r'SYSTEM_PROMPT_CONVERSAO\s*=\s*"""(.*?)"""', cell15_src, flags=re.DOTALL)
-        self.assertIsNotNone(m, "SYSTEM_PROMPT_CONVERSAO deve existir na Célula 15 do notebook")
-        assert m is not None
-        self.assertEqual(tw.SYSTEM_PROMPT_CONVERSAO, m.group(1))
+    def test_ocanes_prompt_contract_and_normalization(self) -> None:
+        prompt = tw.SYSTEM_PROMPT_CONVERSAO
+        for section_tag in ("[O] OBJETIVO", "[C] CONTEXTO", "[A] AÇÕES", "[N] NORMAS", "[E] EXEMPLO", "[S] SAÍDA"):
+            self.assertIn(section_tag, prompt, f"Tag OCANES '{section_tag}' ausente em SYSTEM_PROMPT_CONVERSAO")
+        self.assertIn("{lista_arquivos}", prompt)
+        self.assertNotIn("Aja como", prompt)
+        self.assertIn("documento_completo", prompt)
+        self.assertIn("pagina_do_leitor", prompt)
 
         # Verifica sanitização de diretivas, preservação de numeração após SEM COBERTURA e [COMPLETO]
         raw_llm = [
@@ -761,10 +761,10 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
             mime_type=dc_mod.FOLDER_MIME_TYPE,
             file_id="1SessaoSaidaProb04UNDB999",
         )
-        # Semeia um PDF antigo em saida/ para validar alerta de sobras
+        # Semeia um PDF antigo na saída global (ID_PASTA_ENTRADA_TUTORIA) para validar alerta de sobras
         svc.add_item(
             name="Objetivo 99.pdf",
-            parent_id=sess_saida_id,
+            parent_id=saida_global_id,
             mime_type="application/pdf",
             content=_make_synthetic_book_pdf(1, book_label="Antigo"),
         )
@@ -1035,8 +1035,9 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
                 )
                 self.assertEqual(res_gerar.sobras_saida, ["Objetivo 99.pdf"])
 
-                # Confirma presença física dos 3 PDFs íntegros na pasta `saida/` da sessão no Drive
-                out_files = drive_client.list_files(sess_saida_id, name_suffix=".pdf")
+                # Confirma presença física dos 3 PDFs íntegros na pasta global `saida/` (ID_PASTA_ENTRADA_TUTORIA),
+                # alinhada automaticamente com Trigger_Tutoria.js mesmo com `pasta_sessao` dedicada (Passo 44.5)
+                out_files = drive_client.list_files(saida_global_id, name_suffix=".pdf")
                 out_names = {f["name"] for f in out_files}
                 self.assertTrue(
                     {
@@ -1046,8 +1047,11 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
                         "Objetivo 99.pdf",
                     }.issubset(out_names)
                 )
-                # E a saida global permaneceu intocada pois a sessão rodou em subpasta dedicada
-                self.assertEqual(drive_client.list_files(saida_global_id, name_suffix=".pdf"), [])
+                # E os artefatos de sessão (config.json, sessao.json, PREVIEW.md) ficam na subpasta da sessão,
+                # sem duplicar PDFs em `Problema 04/saida/` quando `pasta_saida` não pede modo `local`
+                self.assertEqual(drive_client.list_files(sess_saida_id, name_suffix=".pdf"), [])
+                self.assertEqual(len(drive_client.find_files_by_name(sess_id, "PREVIEW.md")), 1)
+                self.assertEqual(len(drive_client.find_files_by_name(sess_id, "config.json")), 1)
 
             # 4. Auditoria rigorosa de blindagem D9 nos logs públicos do runner
             # Filtra linhas `::add-mask::` (que o próprio runner do GitHub Actions consome e oculta)
@@ -1156,7 +1160,11 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
         self.assertTrue(wf_path.is_file())
         self.assertTrue(wf_symlink.is_file())
         wf_text = wf_path.read_text(encoding="utf-8")
-        self.assertIn("ghcr.io/gabrieltrovao12/medhelp-worker:latest", wf_text)
+        self.assertIn("image: ${{ needs.prepare.outputs.worker_image }}", wf_text)
+        self.assertIn(
+            "group: medhelp-tutoria-pbl-${{ inputs.turma || 'UNDB' }}-${{ needs.prepare.outputs.sessao_key }}",
+            wf_text,
+        )
         self.assertIn("python3 -m tutoria_worker", wf_text)
         self.assertIn("PUBLIC_LOG_SAFE: 'true'", wf_text)
         self.assertIn("YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}", wf_text)
@@ -1317,6 +1325,594 @@ class Fase3TutoriaWorkerTests(unittest.TestCase):
             root_candidates=[cfg.tutoria_base_id],
         )
         self.assertEqual(resolved_sess, prob_real)
+
+    def test_frontmatter_default_gerar_pdf_completo_false_and_bool_precedence(self) -> None:
+        # 1. Default de `gerar_pdf_completo` em extract_roteiro_frontmatter deve ser False (não True)
+        raw_empty_and_invalid = (
+            "---\n"
+            "modulo: Módulo Cardiopulmonar\n"
+            "pdf_completo:\n"
+            "curar_videos:\n"
+            "indice_fontes: valor_invalido\n"
+            "rodape: \n"
+            "---\n"
+            "🎯 OBJETIVO 01: Teste\n"
+        )
+        meta, body = tw.extract_roteiro_frontmatter(raw_empty_and_invalid)
+        self.assertIs(meta["gerar_pdf_completo"], False)
+        self.assertIs(meta["curar_videos"], True)
+        self.assertIs(meta["incluir_indice_fontes"], True)
+        self.assertIs(meta["incluir_rodape_paginas"], True)
+        self.assertIn("OBJETIVO 01", body)
+
+        meta_invalid, _ = tw.extract_roteiro_frontmatter(
+            "---\npdf_completo: talvez\n---\n🎯 OBJETIVO 01: Teste\n"
+        )
+        self.assertIs(meta_invalid["gerar_pdf_completo"], False)
+
+        meta_true, _ = tw.extract_roteiro_frontmatter(
+            "---\npdf_completo: sim\n---\n🎯 OBJETIVO 01: Teste\n"
+        )
+        self.assertIs(meta_true["gerar_pdf_completo"], True)
+
+        # 2. Precedência booleana: workflow_dispatch default NÃO pode sufocar sessao.json
+        wf_default_env = {
+            "INPUT_TURMA": "UNDB",
+            "INPUT_MODO": "gerar",
+            "INPUT_CURAR_VIDEOS": "true",
+            "INPUT_GERAR_PDF_COMPLETO": "false",
+            "INPUT_INCLUIR_INDICE_FONTES": "true",
+            "INPUT_INCLUIR_RODAPE_PAGINAS": "true",
+        }
+        sj_saved = {
+            "curar_videos": False,
+            "gerar_pdf_completo": True,
+            "incluir_indice_fontes": False,
+            "incluir_rodape_paginas": False,
+        }
+        params_wf, ov_wf = tw.build_session_params_from_cli_and_env([], env=wf_default_env)
+        merged_from_sj = tw._merge_session_parameters(
+            params_wf, sj_saved, {}, explicit_overrides=ov_wf
+        )
+        self.assertIs(merged_from_sj.curar_videos, False)
+        self.assertIs(merged_from_sj.gerar_pdf_completo, True)
+        self.assertIs(merged_from_sj.incluir_indice_fontes, False)
+        self.assertIs(merged_from_sj.incluir_rodape_paginas, False)
+
+        # 3. Checkbox alterado (diferente do default) no workflow_dispatch vence frontmatter e sessao.json
+        wf_toggled_env = dict(wf_default_env)
+        wf_toggled_env["INPUT_GERAR_PDF_COMPLETO"] = "true"
+        wf_toggled_env["INPUT_INCLUIR_RODAPE_PAGINAS"] = "false"
+        params_tog, ov_tog = tw.build_session_params_from_cli_and_env([], env=wf_toggled_env)
+        merged_tog = tw._merge_session_parameters(
+            params_tog,
+            {"gerar_pdf_completo": False, "incluir_rodape_paginas": True},
+            {"gerar_pdf_completo": False, "incluir_rodape_paginas": True},
+            explicit_overrides=ov_tog,
+        )
+        self.assertIs(merged_tog.gerar_pdf_completo, True)
+        self.assertIs(merged_tog.incluir_rodape_paginas, False)
+
+        # 4. Frontmatter explícito vence sessao.json quando workflow_dispatch fica no default
+        merged_fm = tw._merge_session_parameters(
+            params_wf,
+            {"gerar_pdf_completo": True},
+            {"gerar_pdf_completo": False},
+            explicit_overrides=ov_wf,
+        )
+        self.assertIs(merged_fm.gerar_pdf_completo, False)
+
+        # 5. CLI direto (--gerar-pdf-completo false) vence tudo, mesmo coincidindo com default
+        params_cli, ov_cli = tw.build_session_params_from_cli_and_env(
+            ["--gerar-pdf-completo", "false", "--incluir-rodape-paginas", "true"],
+            env=wf_default_env,
+        )
+        merged_cli = tw._merge_session_parameters(
+            params_cli,
+            {"gerar_pdf_completo": True, "incluir_rodape_paginas": False},
+            {"gerar_pdf_completo": True, "incluir_rodape_paginas": False},
+            explicit_overrides=ov_cli,
+        )
+        self.assertIs(merged_cli.gerar_pdf_completo, False)
+        self.assertIs(merged_cli.incluir_rodape_paginas, True)
+
+    def test_modo_gerar_reconverts_when_roteiro_changed_and_persists_roteiro_arquivo(self) -> None:
+        svc = FakeDriveServicePhase3()
+        lib_id = svc.add_item(
+            name="Tutoria - UNDB",
+            parent_id="",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TutoriaLibCache443000001",
+        )
+        sess_id = svc.add_item(
+            name="Problema 05",
+            parent_id=lib_id,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1SessaoProb05Cache4430002",
+        )
+        sess_saida_id = svc.add_item(
+            name="saida",
+            parent_id=sess_id,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1SaidaProb05Cache44300003",
+        )
+        svc.add_item(
+            name="Guyton_14ed.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(10, book_label="Guyton 14ed"),
+        )
+        roteiro_v1 = (
+            "🎯 OBJETIVO 01: Mecanismo inicial da dor aguda\n"
+            "📚 Guyton_14ed.pdf | Capítulo 49\n"
+            "📂 Nociceptores | 📄 pp. 1–2\n"
+        ).encode("utf-8")
+        roteiro_id = svc.add_item(
+            name="roteiro_custom.md",
+            parent_id=sess_id,
+            mime_type="text/markdown",
+            content=roteiro_v1,
+            modified_time="2026-12-29T10:00:00Z",
+        )
+
+        folders_json = json.dumps(
+            {
+                "UNDB": {
+                    "monitor": "João Gabriel R. Trovão",
+                    "tutoria_livros_id": lib_id,
+                    "tutoria_saida_id": sess_saida_id,
+                }
+            }
+        )
+        drive_client = dc_mod.DriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None)
+
+        payload_v1 = [
+            tw.ObjetivoJSON(
+                objetivo="01",
+                titulo="Versao 1 Dor Aguda",
+                pergunta_completa="Mecanismo inicial da dor aguda",
+                subtopicos=["Nociceptores", "Fibras A-delta", "Corno Dorsal"],
+                cortes=[
+                    tw.CorteJSON(
+                        arquivo="Guyton_14ed.pdf",
+                        capitulo="Capítulo 49",
+                        secao="Nociceptores",
+                        intervalos=[tw.IntervaloPaginas(inicio=1, fim=2)],
+                        pagina_do_leitor=True,
+                        documento_completo=False,
+                    )
+                ],
+            )
+        ]
+        payload_v2 = [
+            tw.ObjetivoJSON(
+                objetivo="01",
+                titulo="Versao 2 Dor Cronica Atualizada",
+                pergunta_completa="Como ocorre a cronificação da dor?",
+                subtopicos=["Sensibilização Central", "Plasticidade Sináptica", "Modulação"],
+                cortes=[
+                    tw.CorteJSON(
+                        arquivo="Guyton_14ed.pdf",
+                        capitulo="Capítulo 49",
+                        secao="Sensibilização Central",
+                        intervalos=[tw.IntervaloPaginas(inicio=5, fim=7)],
+                        pagina_do_leitor=True,
+                        documento_completo=False,
+                    )
+                ],
+            )
+        ]
+        fake_gem_raw = FakeGeminiClientPhase3(conversion_payload=payload_v1)
+        gem_client = tw.TutoriaGeminiClient(
+            "AIzaFakeGeminiCache44300000000000",
+            genai_client=fake_gem_raw,
+            base_delay=0.0,
+            sleep_fn=lambda _: None,
+        )
+
+        # 1. MODO PREVIEW: marca gerar_pdf_completo=true e incluir_rodape_paginas=false (sem frontmatter)
+        params_prev, ov_prev = tw.build_session_params_from_cli_and_env(
+            [],
+            env={
+                "INPUT_TURMA": "UNDB",
+                "INPUT_MODO": "preview",
+                "INPUT_PASTA_SESSAO": "Problema 05",
+                "INPUT_PROBLEMA_NOME": "Problema 05",
+                "INPUT_CURAR_VIDEOS": "false",
+                "INPUT_GERAR_PDF_COMPLETO": "true",
+                "INPUT_INCLUIR_INDICE_FONTES": "true",
+                "INPUT_INCLUIR_RODAPE_PAGINAS": "false",
+            },
+        )
+        res_prev = tw.run_tutoria_session(
+            params_prev,
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            explicit_overrides=ov_prev,
+            sleep_fn=lambda _: None,
+        )
+        self.assertTrue(res_prev.roteiro_convertido)
+        self.assertEqual(fake_gem_raw.conversion_calls, 1)
+
+        sj_files = drive_client.find_files_by_name(sess_id, tw.SESSAO_FILENAME)
+        self.assertEqual(len(sj_files), 1)
+        sj_after_prev = json.loads(drive_client.read_text_file(sj_files[0]["id"]))
+        self.assertEqual(sj_after_prev.get("roteiro_arquivo"), "roteiro_custom.md")
+        self.assertIs(sj_after_prev.get("gerar_pdf_completo"), True)
+        self.assertIs(sj_after_prev.get("incluir_rodape_paginas"), False)
+        sha_v1 = sj_after_prev["roteiro_sha256"]
+
+        # 2. Edita roteiro_custom.md (v2) e adiciona outro .md mais recente para provar fidelidade a `roteiro_arquivo`
+        roteiro_v2 = (
+            "🎯 OBJETIVO 01: Como ocorre a cronificação da dor?\n"
+            "📚 Guyton_14ed.pdf | Capítulo 49\n"
+            "📂 Sensibilização Central | 📄 pp. 5–7\n"
+        ).encode("utf-8")
+        svc.store[roteiro_id]["content"] = roteiro_v2
+        svc.store[roteiro_id]["size"] = str(len(roteiro_v2))
+        svc.store[roteiro_id]["md5Checksum"] = hashlib.md5(roteiro_v2).hexdigest().lower()
+        svc.add_item(
+            name="roteiro.md",
+            parent_id=sess_id,
+            mime_type="text/markdown",
+            content=b"Outro arquivo mais recente que NAO deve sobrescrever roteiro_arquivo salvo!",
+            modified_time="2026-12-29T15:00:00Z",
+        )
+        fake_gem_raw.conversion_payload = payload_v2
+
+        # 3. Dispara MODO GERAR direto deixando checkboxes no default do workflow_dispatch
+        params_gerar, ov_gerar = tw.build_session_params_from_cli_and_env(
+            [],
+            env={
+                "INPUT_TURMA": "UNDB",
+                "INPUT_MODO": "gerar",
+                "INPUT_PASTA_SESSAO": "Problema 05",
+                "INPUT_CURAR_VIDEOS": "true",
+                "INPUT_GERAR_PDF_COMPLETO": "false",
+                "INPUT_INCLUIR_INDICE_FONTES": "true",
+                "INPUT_INCLUIR_RODAPE_PAGINAS": "true",
+            },
+        )
+        res_gerar = tw.run_tutoria_session(
+            params_gerar,
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            explicit_overrides=ov_gerar,
+            sleep_fn=lambda _: None,
+        )
+        # Reconverteu v2 mesmo em modo=gerar (zero envenenamento de cache)!
+        self.assertTrue(res_gerar.roteiro_convertido)
+        self.assertEqual(fake_gem_raw.conversion_calls, 2)
+        # Honrou `gerar_pdf_completo: true` de sessao.json mesmo com INPUT_GERAR_PDF_COMPLETO="false"!
+        self.assertEqual(
+            res_gerar.pdfs_gerados,
+            ["Objetivo 01.pdf", "Problema 05 — Completo.pdf"],
+        )
+
+        # Valida que config.json e sessao.json refletem v2, roteiro_arquivo e rodape=False
+        cfg_files = drive_client.find_files_by_name(sess_id, tw.CONFIG_FILENAME)
+        cfg_after_gerar = json.loads(drive_client.read_text_file(cfg_files[0]["id"]))
+        self.assertEqual(cfg_after_gerar[0]["titulo"], "Versao 2 Dor Cronica Atualizada")
+        self.assertEqual(cfg_after_gerar[0]["cortes"][0]["paginas"], [5, 6, 7])
+
+        sj_files_after = drive_client.find_files_by_name(sess_id, tw.SESSAO_FILENAME)
+        sj_after_gerar = json.loads(drive_client.read_text_file(sj_files_after[0]["id"]))
+        self.assertNotEqual(sj_after_gerar["roteiro_sha256"], sha_v1)
+        self.assertEqual(sj_after_gerar["roteiro_arquivo"], "roteiro_custom.md")
+        self.assertIs(sj_after_gerar["gerar_pdf_completo"], True)
+        self.assertIs(sj_after_gerar["incluir_rodape_paginas"], False)
+
+        # Confirma que o PDF gerado realmente respeitou incluir_rodape_paginas=False (sem carimbo Obj. 01 ·)
+        out_obj1 = drive_client.find_files_by_name(sess_saida_id, "Objetivo 01.pdf")
+        self.assertEqual(len(out_obj1), 1)
+        pdf_reader = PdfReader(io.BytesIO(svc.store[out_obj1[0]["id"]]["content"]))
+        self.assertEqual(len(pdf_reader.pages), 5)  # 1 capa + 1 separador + 3 páginas (5, 6, 7)
+        self.assertNotIn("Obj. 01 ·", pdf_reader.pages[2].extract_text() or "")
+
+        # 4. Re-executa sem alterar o roteiro -> NÃO reconverte (cache íntegro)
+        res_prev_again = tw.run_tutoria_session(
+            params_prev,
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            explicit_overrides=ov_prev,
+            sleep_fn=lambda _: None,
+        )
+        self.assertFalse(res_prev_again.roteiro_convertido)
+        self.assertEqual(fake_gem_raw.conversion_calls, 2)
+
+    def test_lazy_book_cache_sanitizes_slashes_collisions_and_routes_parts_end_to_end(self) -> None:
+        # 1. Testes diretos de sanitize_local_book_filename
+        self.assertEqual(
+            tw.sanitize_local_book_filename("Diretriz SBC 2025/2026.pdf"),
+            "Diretriz SBC 2025-2026.pdf",
+        )
+        trav = tw.sanitize_local_book_filename("../../etc/passwd.pdf")
+        self.assertNotIn("/", trav)
+        self.assertNotIn("\\", trav)
+        self.assertNotIn("..", trav)
+        self.assertTrue(trav.endswith(".pdf"))
+        slash_only = tw.sanitize_local_book_filename("///.pdf", file_id="id123")
+        self.assertTrue(slash_only.startswith("livro_") and slash_only.endswith(".pdf"))
+
+        # 2. Cenário E2E no Drive com `/` nos nomes, roteamento de partes e colisão de nomes sanitizados
+        svc = FakeDriveServicePhase3()
+        lib_id = svc.add_item(
+            name="Tutoria - UNDB",
+            parent_id="",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TutoriaLibSlash443000001",
+        )
+        saida_id = svc.add_item(
+            name="saida",
+            parent_id=lib_id,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TutoriaSaidaSlash4430002",
+        )
+        svc.add_item(
+            name="Robbins A/B_parte1.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(6, book_label="RobbinsAB_P1", first_printed_page=1),
+        )
+        svc.add_item(
+            name="Robbins A/B_parte2.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(8, book_label="RobbinsAB_P2", first_printed_page=7),
+        )
+        # Colisão real: existe tanto `Diretriz SBC 2025-2026.pdf` (2 págs) quanto `Diretriz SBC 2025/2026.pdf` (4 págs)!
+        svc.add_item(
+            name="Diretriz SBC 2025-2026.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(2, book_label="DiretrizHifen2Pags"),
+        )
+        svc.add_item(
+            name="Diretriz SBC 2025/2026.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(4, book_label="DiretrizBarra4Pags"),
+        )
+        offsets_json = json.dumps(
+            {
+                "Robbins A/B_parte1.pdf": {"offset": 0, "total_paginas": 6},
+                "Robbins A/B_parte2.pdf": {"offset": -6, "total_paginas": 8},
+            }
+        ).encode("utf-8")
+        svc.add_item(
+            name="offsets.json",
+            parent_id=lib_id,
+            mime_type="application/json",
+            content=offsets_json,
+        )
+        svc.add_item(
+            name="roteiro.md",
+            parent_id=lib_id,
+            mime_type="text/markdown",
+            content=(
+                "🎯 OBJETIVO 01: Integração com livros contendo barra no nome\n"
+                "📚 Robbins A/B_parte1.pdf | Capítulo 1 | 📄 pp. 8–9\n"
+                "📚 Diretriz SBC 2025/2026.pdf | Diretriz Barra | 📄 [COMPLETO]\n"
+                "📚 Diretriz SBC 2025-2026.pdf | Diretriz Hífen | 📄 [COMPLETO]\n"
+            ).encode("utf-8"),
+        )
+
+        # Valida catálogo sem colisão de local_name
+        lib_items = dc_mod.DriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None).list_files(lib_id)
+        catalog = tw.build_combined_book_catalog(lib_items, lib_items, same_folder=True)
+        self.assertEqual(catalog["Diretriz SBC 2025-2026.pdf"].local_name, "Diretriz SBC 2025-2026.pdf")
+        self.assertNotEqual(
+            catalog["Diretriz SBC 2025/2026.pdf"].local_name,
+            catalog["Diretriz SBC 2025-2026.pdf"].local_name,
+        )
+        for entry in catalog.values():
+            self.assertNotIn("/", entry.local_name)
+            self.assertNotIn("\\", entry.local_name)
+
+        fake_gem_raw = FakeGeminiClientPhase3(
+            conversion_payload=[
+                tw.ObjetivoJSON(
+                    objetivo="01",
+                    titulo="Livros com Barra no Nome",
+                    pergunta_completa="Como lidar com / no nome do PDF no Drive?",
+                    subtopicos=["Roteamento Partes", "Diretriz Barra", "Diretriz Hífen"],
+                    cortes=[
+                        tw.CorteJSON(
+                            arquivo="Robbins A/B_parte1.pdf",  # pp. 8–9 -> re-roteado para parte2 (físico 2–3)
+                            capitulo="Capítulo 1",
+                            secao="Patologia",
+                            intervalos=[tw.IntervaloPaginas(inicio=8, fim=9)],
+                            pagina_do_leitor=False,
+                            documento_completo=False,
+                        ),
+                        tw.CorteJSON(
+                            arquivo="Diretriz SBC 2025/2026.pdf",  # 4 páginas!
+                            capitulo="Diretriz Barra",
+                            secao="Documento Completo",
+                            intervalos=[],
+                            pagina_do_leitor=True,
+                            documento_completo=True,
+                        ),
+                        tw.CorteJSON(
+                            arquivo="Diretriz SBC 2025-2026.pdf",  # 2 páginas!
+                            capitulo="Diretriz Hífen",
+                            secao="Documento Completo",
+                            intervalos=[],
+                            pagina_do_leitor=True,
+                            documento_completo=True,
+                        ),
+                    ],
+                )
+            ]
+        )
+        folders_json = json.dumps(
+            {
+                "UNDB": {
+                    "monitor": "João Gabriel R. Trovão",
+                    "tutoria_livros_id": lib_id,
+                    "tutoria_saida_id": saida_id,
+                }
+            }
+        )
+        drive_client = dc_mod.DriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None)
+        gem_client = tw.TutoriaGeminiClient(
+            "AIzaFakeGeminiSlash4430000000000",
+            genai_client=fake_gem_raw,
+            base_delay=0.0,
+            sleep_fn=lambda _: None,
+        )
+
+        # 1. Preview -> baixa sem criar subdiretórios, roteia Robbins parte1->parte2, resolve colisão 4p vs 2p
+        res_prev = tw.run_tutoria_session(
+            tw.SessionParameters(turma="UNDB", modo="preview", curar_videos=False),
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            sleep_fn=lambda _: None,
+        )
+        self.assertEqual(res_prev.erros_validacao, 0)
+        self.assertIn("RobbinsAB_P2 - Pagina Impressa 8", res_prev.preview_markdown)
+        self.assertIn("DiretrizBarra4Pags", res_prev.preview_markdown)
+        self.assertIn("DiretrizHifen2Pags", res_prev.preview_markdown)
+
+        # 2. Gerar (lendo config.json salvo com local_names disambiguados) -> PDF íntegro com contagem exata!
+        res_gerar = tw.run_tutoria_session(
+            tw.SessionParameters(turma="UNDB", modo="gerar", curar_videos=False),
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            sleep_fn=lambda _: None,
+        )
+        self.assertFalse(res_gerar.roteiro_convertido)
+        self.assertEqual(res_gerar.pdfs_gerados, ["Objetivo 01.pdf"])
+        out_pdf = drive_client.find_files_by_name(saida_id, "Objetivo 01.pdf")
+        self.assertEqual(len(out_pdf), 1)
+        reader = PdfReader(io.BytesIO(svc.store[out_pdf[0]["id"]]["content"]))
+        # 1 capa + 3 separadores + (2 págs Robbins P2 + 4 págs Diretriz Barra + 2 págs Diretriz Hífen) = 12 páginas
+        self.assertEqual(len(reader.pages), 12)
+
+    def test_output_folder_policy_automatic_global_and_local_opt_in(self) -> None:
+        svc = FakeDriveServicePhase3()
+        lib_id = svc.add_item(
+            name="Tutoria - UNDB",
+            parent_id="",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1TutoriaLibOutPolicy44501",
+        )
+        global_saida_id = svc.add_item(
+            name="saida",
+            parent_id=lib_id,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1woWImU-UQFDEEFPUBrOu9S1s7LJU16TB",
+        )
+        sess_id = svc.add_item(
+            name="Problema 06",
+            parent_id=lib_id,
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            file_id="1SessaoProb06OutPolicy445",
+        )
+        svc.add_item(
+            name="Guyton_14ed.pdf",
+            parent_id=lib_id,
+            mime_type="application/pdf",
+            content=_make_synthetic_book_pdf(5, book_label="GuytonOutPolicy"),
+        )
+        # Frontmatter com opt-in `pasta_saida: local` -> grava em `Problema 06/saida/` sem tocar na raiz global
+        roteiro_local = (
+            "---\n"
+            "problema: Problema 06\n"
+            "pasta_saida: local\n"
+            "---\n"
+            "🎯 OBJETIVO 01: Dor visceral\n"
+            "📚 Guyton_14ed.pdf | Capítulo 49\n"
+            "📂 Dor Visceral | 📄 pp. 1–2\n"
+        ).encode("utf-8")
+        svc.add_item(
+            name="roteiro.md",
+            parent_id=sess_id,
+            mime_type="text/markdown",
+            content=roteiro_local,
+        )
+
+        folders_json = json.dumps(
+            {
+                "UNDB": {
+                    "monitor": "João Gabriel R. Trovão",
+                    "tutoria_livros_id": lib_id,
+                    "tutoria_saida_id": global_saida_id,
+                }
+            }
+        )
+        drive_client = dc_mod.DriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None)
+        fake_gem_raw = FakeGeminiClientPhase3(
+            conversion_payload=[
+                tw.ObjetivoJSON(
+                    objetivo="01",
+                    titulo="Dor visceral",
+                    pergunta_completa="Como ocorre a dor visceral?",
+                    subtopicos=["Vias aferentes", "Dor referida"],
+                    cortes=[
+                        tw.CorteJSON(
+                            arquivo="Guyton_14ed.pdf",
+                            capitulo="Capítulo 49",
+                            secao="Dor Visceral",
+                            intervalos=[tw.IntervaloPaginas(inicio=1, fim=2)],
+                            pagina_do_leitor=True,
+                            documento_completo=False,
+                        )
+                    ],
+                )
+            ]
+        )
+        gem_client = tw.TutoriaGeminiClient(
+            "AIzaFakeGeminiOutPolicy445000000",
+            genai_client=fake_gem_raw,
+            base_delay=0.0,
+            sleep_fn=lambda _: None,
+        )
+
+        # 1. Opt-in `pasta_saida: local` via frontmatter -> isola em `Problema 06/saida/`
+        res_local = tw.run_tutoria_session(
+            tw.SessionParameters(
+                turma="UNDB",
+                modo="gerar",
+                pasta_sessao="Problema 06",
+                curar_videos=False,
+            ),
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            sleep_fn=lambda _: None,
+        )
+        self.assertEqual(res_local.pdfs_gerados, ["Objetivo 01.pdf"])
+        self.assertEqual(drive_client.list_files(global_saida_id, name_suffix=".pdf"), [])
+        local_saida_folders = drive_client.find_files_by_name(
+            sess_id, "saida", mime_type=dc_mod.FOLDER_MIME_TYPE
+        )
+        self.assertEqual(len(local_saida_folders), 1)
+        local_pdfs = drive_client.list_files(local_saida_folders[0]["id"], name_suffix=".pdf")
+        self.assertEqual([f["name"] for f in local_pdfs], ["Objetivo 01.pdf"])
+
+        # 2. Override CLI `pasta_saida="global"` -> grava diretamente em `tutoria_saida_id` (ID_PASTA_ENTRADA_TUTORIA)
+        res_global = tw.run_tutoria_session(
+            tw.SessionParameters(
+                turma="UNDB",
+                modo="gerar",
+                pasta_sessao="Problema 06",
+                pasta_saida="global",
+                curar_videos=False,
+            ),
+            drive_client=drive_client,
+            raw_folders_json=folders_json,
+            gemini_client=gem_client,
+            sleep_fn=lambda _: None,
+        )
+        self.assertEqual(res_global.pdfs_gerados, ["Objetivo 01.pdf"])
+        global_pdfs = drive_client.list_files(global_saida_id, name_suffix=".pdf")
+        self.assertEqual([f["name"] for f in global_pdfs], ["Objetivo 01.pdf"])
 
 
 if __name__ == "__main__":

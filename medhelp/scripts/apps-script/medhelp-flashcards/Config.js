@@ -47,12 +47,11 @@ const CONFIG = {
     INITIAL_BACKOFF_MS: 1200
   },
 
-  // Cascata de Modelos Gemini (Fallback Sequencial) — alinhada com automacao-transcricoes
+  // Cascata de Modelos Gemini (Fallback Sequencial) — alinhada com workers Python e automacao-transcricoes
   GEMINI_MODELS: [
-    'gemini-helium',
-    'gemini-3.8-flash',
-    'gemini-3.6-flash',
-    'gemini-3.5-flash-lite'
+    'gemini-2.5-flash',
+    'gemini-3-flash-preview',
+    'gemini-2.5-flash-lite'
   ],
 
   // Alias de compatibilidade (usado pelo SheetsLogger como fallback)

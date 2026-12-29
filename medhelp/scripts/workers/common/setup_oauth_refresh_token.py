@@ -32,27 +32,12 @@ from google_auth_oauthlib.flow import InstalledAppFlow  # noqa: E402
 from googleapiclient.discovery import build  # noqa: E402
 
 from common.drive_client import DRIVE_SCOPES, DriveClient, TOKEN_URI  # noqa: E402
+from common.folders_config import KNOWN_TURMA_DEFAULTS  # noqa: E402
 
 DEFAULT_CLIENT_SECRETS_PATH = _MEDHELP_ROOT / "config" / "gcp-oauth.keys.json"
 
-# IDs âncora já existentes em TurmaRouter.js (`Resumos_Prontos`, `Transcricoes_Medicina` e `Tutoria/saida`)
-# usados apenas localmente para descobrir automaticamente as pastas irmãs de Fases 1, 2 e 3.
-KNOWN_ANCHOR_FOLDERS: dict[str, dict[str, str]] = {
-    "UNDB": {
-        "monitor": "João Gabriel R. Trovão",
-        "sufixo": " - UNDB",
-        "resumos_prontos_id": "1QnAfngespsRRQfEHouqcXq1x2MTxgPa6",
-        "transcricoes_txt_id": "1qRBLRtpsNRUDiOn99mg2wA5qhwLvRJIh",
-        "tutoria_saida_anchor_id": "1woWImU-UQFDEEFPUBrOu9S1s7LJU16TB",
-    },
-    "CEUMA": {
-        "monitor": "Gabriel Torquato",
-        "sufixo": " - CEUMA",
-        "resumos_prontos_id": "1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT",
-        "transcricoes_txt_id": "1M8aiwpKDCvdsf5Sfo-QqiQ_XfmqbjJBF",
-        "tutoria_saida_anchor_id": "1f6yaGoYPaBVgUsw5db08H79yu3ptPJkj",
-    },
-}
+# Fonte única em common/folders_config.py (IDs âncora de TurmaRouter.js para Fases 1, 2 e 3)
+KNOWN_ANCHOR_FOLDERS: dict[str, dict[str, str]] = KNOWN_TURMA_DEFAULTS
 
 
 def load_oauth_client_credentials(
@@ -211,6 +196,7 @@ def discover_turma_folders(
         entry: dict[str, Any] = {
             "monitor": info["monitor"],
             "entrada_audios_id": "",
+            "audios_arquivados_id": "",
             "transcricoes_txt_id": txt_anchor_id,
             "resumos_prontos_id": resumos_id,
             "pdfs_premium_id": "",
@@ -249,6 +235,28 @@ def discover_turma_folders(
                         create_if_missing=True,
                     )
 
+                arq_audios_id: str | None = None
+                for cand_name in (
+                    f"Audios_Arquivados{sufixo}",
+                    f"Audios_Arquivados - {sigla}",
+                    f"Audios Arquivados{sufixo}",
+                    f"Audios Arquivados - {sigla}",
+                ):
+                    found_arq = drive_client.find_files_by_name(
+                        parent_id,
+                        cand_name,
+                        mime_type="application/vnd.google-apps.folder",
+                    )
+                    if found_arq:
+                        arq_audios_id = str(found_arq[0]["id"])
+                        break
+                if not arq_audios_id and create_missing:
+                    arq_audios_id = drive_client.ensure_subfolder(
+                        parent_id,
+                        f"Audios_Arquivados{sufixo}",
+                        create_if_missing=True,
+                    )
+
                 txt_id = txt_anchor_id or drive_client.ensure_subfolder(
                     parent_id,
                     f"Transcricoes_Medicina{sufixo}",
@@ -265,6 +273,7 @@ def discover_turma_folders(
                     create_if_missing=create_missing,
                 )
                 entry["entrada_audios_id"] = entrada_id or f"PREENCHER_ID_ENTRADA_AUDIOS_{sigla}"
+                entry["audios_arquivados_id"] = arq_audios_id or ""
                 entry["transcricoes_txt_id"] = txt_id or f"PREENCHER_ID_TRANSCRICOES_TXT_{sigla}"
                 entry["pdfs_premium_id"] = pdfs_id or f"PREENCHER_ID_PDFS_PREMIUM_{sigla}"
                 entry["resumos_arquivados_id"] = arq_id or f"PREENCHER_ID_ARQUIVADOS_MD_{sigla}"

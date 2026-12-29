@@ -3,6 +3,29 @@
 // ============================================================
 
 const _TRIGGER_CONTINUACAO_TUTORIA = 'continuarFlashcardsDeTutoria';
+const _REGEX_PDF_CONSOLIDADO_TUTORIA = /(?:—|–|-)\s*completo\.pdf$/i;
+const _REGEX_PREFIXO_OCULTO_TUTORIA = /^(?:\.|_|~\$)/;
+
+/**
+ * Avalia se um PDF encontrado na pasta de Tutoria deve ser ignorado pelo pipeline
+ * de flashcards (arquivos consolidados `* — Completo.pdf` ou nomes ocultos/temporários).
+ *
+ * @param {string} nomeArquivo
+ * @returns {{ignorar: boolean, motivo: string}}
+ */
+function _deveIgnorarPdfTutoria(nomeArquivo) {
+  const nome = String(nomeArquivo || '').normalize('NFC').trim();
+  if (!nome) {
+    return { ignorar: true, motivo: 'nome vazio' };
+  }
+  if (_REGEX_PREFIXO_OCULTO_TUTORIA.test(nome)) {
+    return { ignorar: true, motivo: 'arquivo oculto ou temporário' };
+  }
+  if (_REGEX_PDF_CONSOLIDADO_TUTORIA.test(nome)) {
+    return { ignorar: true, motivo: 'PDF consolidado (* — Completo.pdf)' };
+  }
+  return { ignorar: false, motivo: '' };
+}
 
 /**
  * Entry point protegido por LockService para geração de flashcards de Tutoria (bi-turma).
@@ -124,7 +147,9 @@ function _executarCicloFlashcardsTutoria() {
 }
 
 /**
- * Lê a pasta de tutoria de uma turma e retorna os PDFs deduplicados e o total de objetivos.
+ * Lê a pasta de tutoria de uma turma e retorna os PDFs válidos (ignorando
+ * consolidados `* — Completo.pdf` e arquivos ocultos/temporários), deduplicados
+ * e ordenados de forma determinística, junto ao total de objetivos.
  *
  * @param {string} turmaId
  * @returns {{arquivos: GoogleAppsScript.Drive.File[], totalObjetivosGeral: number}|null}
@@ -143,19 +168,52 @@ function _getTutoriaPdfs(turmaId) {
 
   const iter = folder.getFilesByType('application/pdf');
   const arquivosUnicosMap = new Map();
-  let totalObjetivosGeral = 0;
 
   while (iter.hasNext()) {
     const f = iter.next();
     if (f.isTrashed()) continue;
-    if (!arquivosUnicosMap.has(f.getName())) {
-      arquivosUnicosMap.set(f.getName(), f);
-      totalObjetivosGeral += NamingUtils.contarObjetivosNoNome(f.getName());
+
+    const nomeNormalizado = String(f.getName() || '').normalize('NFC').trim();
+    const filtro = _deveIgnorarPdfTutoria(nomeNormalizado);
+    if (filtro.ignorar) {
+      console.log(`[IGNORADO][${turmaId}] "${nomeNormalizado || '(sem nome)'}" (${filtro.motivo}).`);
+      continue;
+    }
+
+    const chave = nomeNormalizado.toLowerCase();
+    const atualizadoMs = (typeof f.getLastUpdated === 'function' && f.getLastUpdated())
+      ? f.getLastUpdated().getTime()
+      : 0;
+    const idAtual = typeof f.getId === 'function' ? String(f.getId() || '') : '';
+
+    if (!arquivosUnicosMap.has(chave)) {
+      arquivosUnicosMap.set(chave, { arquivo: f, nome: nomeNormalizado, atualizadoMs: atualizadoMs, id: idAtual });
+    } else {
+      const existente = arquivosUnicosMap.get(chave);
+      const maisRecente = atualizadoMs > existente.atualizadoMs ||
+        (atualizadoMs === existente.atualizadoMs && idAtual > existente.id);
+      if (maisRecente) {
+        arquivosUnicosMap.set(chave, { arquivo: f, nome: nomeNormalizado, atualizadoMs: atualizadoMs, id: idAtual });
+      }
     }
   }
 
+  const entradasOrdenadas = Array.from(arquivosUnicosMap.values()).sort((a, b) => {
+    const cmp = a.nome.localeCompare(b.nome, 'pt-BR', { numeric: true, sensitivity: 'base' });
+    if (cmp !== 0) return cmp;
+    if (a.nome !== b.nome) return a.nome < b.nome ? -1 : 1;
+    return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
+  });
+
+  const arquivos = [];
+  let totalObjetivosGeral = 0;
+  for (const entrada of entradasOrdenadas) {
+    arquivos.push(entrada.arquivo);
+    totalObjetivosGeral += NamingUtils.contarObjetivosNoNome(entrada.nome);
+  }
+
   return {
-    arquivos: Array.from(arquivosUnicosMap.values()),
+    arquivos: arquivos,
     totalObjetivosGeral: totalObjetivosGeral
   };
 }

@@ -717,7 +717,8 @@ class TranscribeWorkerUnitTests(unittest.TestCase):
         for expected in (
             "transcribe_aulas",
             "workflow_dispatch:",
-            "ghcr.io/gabrieltrovao12/medhelp-worker:latest",
+            "group: medhelp-transcribe-aulas-${{ matrix.turma }}",
+            "image: ${{ needs.prepare.outputs.worker_image }}",
             "PUBLIC_LOG_SAFE: 'true'",
             "GROQ_API_KEY:",
             "GEMINI_API_KEY:",
@@ -725,6 +726,242 @@ class TranscribeWorkerUnitTests(unittest.TestCase):
             "python3 -m transcribe_worker",
         ):
             self.assertIn(expected, content)
+
+    def test_collision_with_pending_txt_preserves_new_audio_in_entrada(self) -> None:
+        svc = FakeDriveServicePhase2()
+        drive = PatchedDriveClient(svc, base_delay=0.0, sleep_fn=lambda _: None)
+
+        entrada_id = svc.add_item(
+            name="Entrada - UNDB",
+            parent_id="root",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            item_id="1EntradaColisao444000001",
+        )
+        txt_id = svc.add_item(
+            name="Transcricoes_Medicina - UNDB",
+            parent_id="root",
+            mime_type=dc_mod.FOLDER_MIME_TYPE,
+            item_id="1TxtColisao4440000000002",
+        )
+        # .txt homonimo ja pendente na fila de resumos
+        pending_txt_id = svc.add_item(
+            name="TFC - Asma Aguda (Resumo).txt",
+            parent_id=txt_id,
+            mime_type="text/plain",
+            content=("Transcricao anterior pendente ainda nao lida pelo GAS. " * 3).encode("utf-8"),
+        )
+        # Audio novo recem-estabilizado com o mesmo nome base
+        audio_id = svc.add_item(
+            name="TFC - Asma Aguda.m4a",
+            parent_id=entrada_id,
+            content=self.sample_m4a_short,
+            modified_time="2026-12-28T14:00:00Z",
+        )
+        now_epoch = tw.parse_drive_rfc3339("2026-12-28T15:00:00Z")
+        assert now_epoch is not None
+
+        cfg = tw.TurmaTranscribeConfig(
+            sigla="UNDB",
+            monitor="João Gabriel R. Trovão",
+            entrada_audios_id=entrada_id,
+            transcricoes_txt_id=txt_id,
+        )
+
+        groq_calls = 0
+
+        def groq_handler(_req: httpx.Request) -> httpx.Response:
+            nonlocal groq_calls
+            groq_calls += 1
+            return httpx.Response(200, json={"text": "Nova gravacao transcrita com force."})
+
+        groq_http = httpx.Client(transport=httpx.MockTransport(groq_handler))
+        groq = tw.GroqWhisperClient(
+            "gsk_FakeColisao444Key123456789012345",
+            http_client=groq_http,
+            chunk_throttle_sec=0.0,
+            sleep_fn=lambda _: None,
+        )
+        gemini = tw.GeminiFlashClient(
+            "AIzaSyFakeColisao444Key12345678901",
+            genai_client=SimpleNamespace(models=FakeGenAIModels()),
+            sleep_fn=lambda _: None,
+        )
+
+        try:
+            # 1. Sem --force: colisao detectada -> audio NOVO mantido intacto na pasta de entrada!
+            st_no_force = tw.processar_turma_drive(
+                cfg,
+                drive,
+                groq,
+                gemini,
+                force=False,
+                now_epoch=now_epoch,
+                min_age_seconds=300,
+            )
+            self.assertEqual(st_no_force.processados, 0)
+            self.assertEqual(st_no_force.ignorados, 1)
+            self.assertEqual(st_no_force.falhas, 0)
+            self.assertEqual(groq_calls, 0)
+            self.assertFalse(
+                svc.store[audio_id]["trashed"],
+                "Audio novo NUNCA pode ser enviado a Lixeira em colisao de .txt!",
+            )
+            self.assertEqual(svc.store[audio_id]["parents"], [entrada_id])
+            self.assertFalse(svc.store[pending_txt_id]["trashed"])
+
+            # 2. Com --force: transcreve, substitui .txt atomicamente e so entao limpa entrada
+            st_force = tw.processar_turma_drive(
+                cfg,
+                drive,
+                groq,
+                gemini,
+                force=True,
+                now_epoch=now_epoch,
+                min_age_seconds=300,
+            )
+            self.assertEqual(st_force.processados, 1)
+            self.assertEqual(st_force.falhas, 0)
+            self.assertEqual(groq_calls, 1)
+            self.assertTrue(svc.store[audio_id]["trashed"])
+            self.assertTrue(svc.store[pending_txt_id]["trashed"])
+        finally:
+            groq_http.close()
+
+    def test_gemini_flash_client_uses_type_adapter_and_http_timeout(self) -> None:
+        from unittest import mock
+        from pydantic import BaseModel
+
+        # 1. Verifica http_options={"timeout": ...} ao instanciar genai.Client real
+        with mock.patch.object(tw.genai, "Client") as mock_client_cls:
+            tw.GeminiFlashClient("AIzaSyFakeTimeoutKey12345678901234")
+            mock_client_cls.assert_called_once_with(
+                api_key="AIzaSyFakeTimeoutKey12345678901234",
+                http_options={"timeout": tw.GEMINI_HTTP_TIMEOUT_MS},
+            )
+
+        with mock.patch.object(tw.genai, "Client") as mock_client_cls:
+            tw.GeminiFlashClient("AIzaSyFakeTimeoutKey12345678901234", http_timeout_ms=90_000)
+            mock_client_cls.assert_called_once_with(
+                api_key="AIzaSyFakeTimeoutKey12345678901234",
+                http_options={"timeout": 90_000},
+            )
+
+        # 2. Verifica TypeAdapter(response_schema) com schema arbitrario (nao-SlideVisionItem) quando resp.parsed=None
+        class CustomTopic(BaseModel):
+            tema: str
+            prioridade: int
+
+        class _RawJsonModels:
+            def __init__(self, raw_text: str) -> None:
+                self._raw_text = raw_text
+
+            def generate_content(self, *, model: str, contents: list, config):
+                return SimpleNamespace(parsed=None, text=self._raw_text)
+
+        gem_single = tw.GeminiFlashClient(
+            "AIzaSyFakeAdapterKey12345678901234",
+            genai_client=SimpleNamespace(
+                models=_RawJsonModels('```json\n{"tema": "Choque Septico", "prioridade": 1}\n```')
+            ),
+            sleep_fn=lambda _: None,
+        )
+        res_single = gem_single._generate_with_cascade(
+            ["teste"],
+            system_instruction="sys",
+            op_label="custom_single",
+            response_schema=CustomTopic,
+        )
+        self.assertIsInstance(res_single, CustomTopic)
+        self.assertEqual(res_single.tema, "Choque Septico")
+        self.assertEqual(res_single.prioridade, 1)
+
+        gem_list = tw.GeminiFlashClient(
+            "AIzaSyFakeAdapterKey12345678901234",
+            genai_client=SimpleNamespace(
+                models=_RawJsonModels('[{"tema": "Asma", "prioridade": 2}, {"tema": "DPOC", "prioridade": 3}]')
+            ),
+            sleep_fn=lambda _: None,
+        )
+        res_list = gem_list._generate_with_cascade(
+            ["teste"],
+            system_instruction="sys",
+            op_label="custom_list",
+            response_schema=list[CustomTopic],
+        )
+        self.assertEqual(len(res_list), 2)
+        self.assertEqual([x.tema for x in res_list], ["Asma", "DPOC"])
+
+    def test_ffmpeg_seek_after_input_prevents_vbr_drift(self) -> None:
+        from unittest import mock
+
+        captured_cmds: list[list[str]] = []
+
+        def _fake_run(cmd, **kwargs):
+            captured_cmds.append(list(cmd))
+            Path(cmd[-1]).write_bytes(b"ID3_FAKE_MP3_BYTES")
+            return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+        with tempfile.TemporaryDirectory() as td:
+            out_mp3 = os.path.join(td, "chunk.mp3")
+            with mock.patch.object(tw.subprocess, "run", side_effect=_fake_run):
+                tw._executar_ffmpeg_conversao(
+                    "/tmp/vbr_recording.m4a",
+                    out_mp3,
+                    start_sec=1195.0,
+                    duration_sec=1200.0,
+                )
+
+        self.assertEqual(len(captured_cmds), 1)
+        cmd = captured_cmds[0]
+        self.assertIn("-i", cmd)
+        self.assertIn("-ss", cmd)
+        self.assertLess(
+            cmd.index("-i"),
+            cmd.index("-ss"),
+            "`-ss` DEVE vir apos `-i` para seek preciso sem drift em audios VBR!",
+        )
+        self.assertEqual(cmd[cmd.index("-ss") + 1], "1195.000")
+        self.assertEqual(cmd[cmd.index("-t") + 1], "1200.000")
+
+        # Validacao real com FFmpeg sobre um MP3 VBR (-q:a 4) de 9s fatiado em blocos de 4s com overlap de 1s
+        with tempfile.TemporaryDirectory() as td:
+            vbr_mp3 = os.path.join(td, "vbr_source.mp3")
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-nostdin",
+                    "-hide_banner",
+                    "-loglevel",
+                    "error",
+                    "-y",
+                    "-f",
+                    "lavfi",
+                    "-i",
+                    "sine=frequency=440:duration=9.0",
+                    "-c:a",
+                    "libmp3lame",
+                    "-q:a",
+                    "4",
+                    vbr_mp3,
+                ],
+                check=True,
+                timeout=30,
+            )
+            dur, slices = tw.preparar_fatias_audio_ffmpeg(
+                vbr_mp3,
+                os.path.join(td, "vbr_slices"),
+                max_chunk_sec=4.0,
+                overlap_sec=1.0,
+            )
+            self.assertAlmostEqual(dur, 9.0, delta=0.25)
+            self.assertEqual(len(slices), 3)
+            # Bloco 0: ~4.0s, Bloco 1: ~4.0s, Bloco 2 (inicio 6.0s ate 9.0s): ~3.0s
+            d0 = tw.obter_duracao_audio_segundos(slices[0])
+            d1 = tw.obter_duracao_audio_segundos(slices[1])
+            d2 = tw.obter_duracao_audio_segundos(slices[2])
+            self.assertAlmostEqual(d0, 4.0, delta=0.25)
+            self.assertAlmostEqual(d1, 4.0, delta=0.25)
+            self.assertAlmostEqual(d2, 3.0, delta=0.25)
 
 
 if __name__ == "__main__":

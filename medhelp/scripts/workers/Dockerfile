@@ -1,6 +1,6 @@
 # ==============================================================================
 # Medhelp Cloud Worker Base Image (ghcr.io/gabrieltrovao12/medhelp-worker:latest)
-# Pré-empacota WeasyPrint (Pango/Cairo/HarfBuzz), FFmpeg, ReportLab, PyPDF,
+# Pré-empacota WeasyPrint (Pango/Cairo/HarfBuzz), FFmpeg, PyMuPDF, ReportLab, PyPDF,
 # Google Drive/GenAI SDKs e tipografias editoriais (Playfair Display, Inter, Noto)
 # para cold start de ~10s no GitHub Actions.
 # ==============================================================================
@@ -61,5 +61,7 @@ RUN mkdir -p /usr/local/share/fonts/medhelp \
 COPY requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt && rm -f /tmp/requirements.txt
 
-# 4. Smoke test em tempo de build: impede publicação de imagem com Pango/WeasyPrint quebrados
-RUN python3 -c "import markdown, pypdf, reportlab, googleapiclient, httpx; from google import genai; from weasyprint import HTML, CSS; pdf = HTML(string='<h1 style=\"font-family: Playfair Display\">Medhelp</h1><p style=\"font-family: Inter\">OK</p>').write_pdf(); assert pdf.startswith(b'%PDF-') and len(pdf) > 1024, 'Smoke test WeasyPrint falhou'"
+# 4. Smoke test em tempo de build: impede publicação de imagem com WeasyPrint, PyMuPDF, Pydantic v2 ou FFmpeg/FFprobe quebrados
+RUN ffmpeg -version >/dev/null \
+    && ffprobe -version >/dev/null \
+    && python3 -c "import shutil, fitz, markdown, pydantic, pypdf, reportlab, googleapiclient, httpx; from pydantic import BaseModel, TypeAdapter; from google import genai; from weasyprint import HTML, CSS; assert shutil.which('ffmpeg') and shutil.which('ffprobe'), 'FFmpeg/FFprobe ausentes'; assert pydantic.__version__.startswith('2.'), f'Pydantic inesperado: {pydantic.__version__}'; d = fitz.open(); d.new_page(); assert d.page_count == 1; d.close(); pdf = HTML(string='<h1 style=\"font-family: Playfair Display\">Medhelp</h1><p style=\"font-family: Inter\">OK</p>').write_pdf(); assert pdf.startswith(b'%PDF-') and len(pdf) > 1024, 'Smoke test WeasyPrint falhou'"

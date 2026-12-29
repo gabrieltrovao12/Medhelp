@@ -21,8 +21,10 @@ import re
 import sys
 import tempfile
 import time
+import unicodedata
 import urllib.parse
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable, Sequence
 
@@ -33,12 +35,19 @@ if str(_WORKERS_DIR) not in sys.path:
     sys.path.insert(0, str(_WORKERS_DIR))
 
 from common.drive_client import DriveClient, DriveError, DriveIntegrityError  # noqa: E402
+from common.folders_config import (  # noqa: E402
+    build_default_router,
+    parse_bool_flag,
+    parse_drive_rfc3339,
+    parse_folders_json_dict,
+    pick_first_id,
+    resolve_target_turmas as _resolve_target_turmas_common,
+)
 from common.log_guard import (  # noqa: E402
     SafeDiagnosticError,
     anonymize_item,
     configure_safe_logging,
     register_filename_masks,
-    register_json_masks,
     register_mask,
     sanitize_exception,
 )
@@ -49,16 +58,7 @@ from common.log_guard import (  # noqa: E402
 
 TAMANHO_MINIMO_PDF_BYTES: int = 1024
 
-DEFAULT_ROUTER: dict[str, dict[str, str]] = {
-    "UNDB": {
-        "monitor": "João Gabriel R. Trovão",
-        "sufixo": " - UNDB",
-    },
-    "CEUMA": {
-        "monitor": "Gabriel Torquato",
-        "sufixo": " - CEUMA",
-    },
-}
+DEFAULT_ROUTER: dict[str, dict[str, str]] = build_default_router()
 
 CSS_PREMIUM_TEMPLATE: str = """
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap');
@@ -351,10 +351,17 @@ def build_css_for_monitor(monitor_nome: str) -> str:
 
 
 def normalizar_nome_pdf(filename: str) -> str:
-    """Normalização determinística: garante sempre o sufixo único `(resumo).pdf`."""
-    nome_base = re.sub(r"(\.[Pp][Dd][Ff])?\.[Mm][Dd]$", "", filename).strip()
+    """Normalização determinística (Unicode NFC): garante sempre o sufixo único `(resumo).pdf`."""
+    nfc = unicodedata.normalize("NFC", (filename or "").strip())
+    nome_base = re.sub(r"(\.[Pp][Dd][Ff])?\.[Mm][Dd]$", "", nfc).strip()
     nome_limpo = re.sub(r"\s*\([Rr]esumo\)$", "", nome_base, flags=re.IGNORECASE).strip()
     return f"{nome_limpo} (resumo).pdf"
+
+
+def _parse_drive_modified_ts(ts_str: str | None) -> float:
+    """Converte `modifiedTime` RFC 3339 da Drive API para epoch UTC (0.0 se ausente/inválido)."""
+    parsed = parse_drive_rfc3339(ts_str)
+    return parsed if parsed is not None else 0.0
 
 
 def normalizar_indentacao_listas(md_texto: str) -> str:
@@ -622,13 +629,7 @@ class BatchStats:
     falhas: int = 0
 
 
-def _pick_first_id(mapping: dict[str, Any], keys: Sequence[str]) -> str:
-    for k in keys:
-        val = str(mapping.get(k) or "").strip()
-        if val and not val.startswith("PREENCHER_"):
-            register_mask(val)
-            return val
-    return ""
+_pick_first_id = pick_first_id
 
 
 def parse_turmas_from_folders_json(
@@ -641,18 +642,7 @@ def parse_turmas_from_folders_json(
     Carrega configurações de pastas por turma a partir de `MEDHELP_FOLDERS_JSON`.
     Suporta IDs explícitos ou resolução automática via `transcricoes_base_id`.
     """
-    cleaned = (raw_folders_json or "").strip()
-    if not cleaned:
-        raise ValueError("Variável MEDHELP_FOLDERS_JSON ausente ou vazia.")
-
-    register_json_masks(cleaned)
-    try:
-        parsed = json.loads(cleaned)
-    except ValueError as err:
-        raise ValueError("MEDHELP_FOLDERS_JSON não contém um JSON válido.") from err
-
-    if not isinstance(parsed, dict):
-        raise ValueError("MEDHELP_FOLDERS_JSON deve ser um objeto JSON mapeando siglas de turma.")
+    parsed = parse_folders_json_dict(raw_folders_json, error_cls=ValueError)
 
     wanted = [t.strip().upper() for t in (target_turmas or list(DEFAULT_ROUTER.keys())) if t.strip()]
     configs: list[TurmaPdfConfig] = []
@@ -720,29 +710,12 @@ def resolve_target_turmas(
       3. `DISPATCH_TURMAS_JSON` do `repository_dispatch` (`client_payload.turmas`)
       4. Padrão: todas (`['UNDB', 'CEUMA']`)
     """
-    source = env if env is not None else os.environ
-    known = tuple(DEFAULT_ROUTER.keys())
-
-    for candidate in (cli_turma, source.get("INPUT_TURMA")):
-        val = (candidate or "").strip().upper()
-        if val and val != "TODAS":
-            if val not in known:
-                raise ValueError(f"Turma '{val}' inválida. Use TODAS ou uma de: {list(known)}")
-            return [val]
-
-    dispatch_raw = (source.get("DISPATCH_TURMAS_JSON") or "").strip()
-    if dispatch_raw and dispatch_raw.lower() != "null":
-        try:
-            parsed = json.loads(dispatch_raw)
-            if isinstance(parsed, list):
-                valid = [str(t).strip().upper() for t in parsed if str(t).strip().upper() in known]
-                if valid:
-                    # Preserva ordem sem duplicatas
-                    return list(dict.fromkeys(valid))
-        except ValueError:
-            pass
-
-    return list(known)
+    return _resolve_target_turmas_common(
+        cli_turma,
+        env=env,
+        known_turmas=tuple(DEFAULT_ROUTER.keys()),
+        error_cls=ValueError,
+    )
 
 
 def processar_turma_drive(
@@ -766,11 +739,23 @@ def processar_turma_drive(
 
     md_candidates = drive_client.list_files(turma_cfg.resumos_prontos_id, name_suffix=".md")
 
-    # Deduplica por nome exato e ignora arquivos ocultos/temporários iniciados por '.' ou '_'
+    # Ordena mais recentes primeiro (`modifiedTime desc`) para que, havendo duplicatas homônimas
+    # em `Resumos_Prontos` (incluindo equivalentes NFD/NFC), a revisão mais nova sempre prevaleça.
+    md_candidates_ordered = sorted(
+        md_candidates,
+        key=lambda item: (
+            _parse_drive_modified_ts(item.get("modifiedTime")),
+            str(item.get("id") or ""),
+        ),
+        reverse=True,
+    )
+
+    # Deduplica por nome Unicode NFC e ignora arquivos ocultos/temporários iniciados por '.' ou '_'
     unique_mds: list[dict[str, Any]] = []
     seen_names: set[str] = set()
-    for item in md_candidates:
-        name = str(item.get("name") or "").strip()
+    for item in md_candidates_ordered:
+        raw_name = str(item.get("name") or "").strip()
+        name = unicodedata.normalize("NFC", raw_name)
         if not name or name.startswith(".") or name.startswith("_"):
             continue
         if not name.lower().endswith(".md"):
@@ -787,7 +772,7 @@ def processar_turma_drive(
     existing_pdfs = drive_client.list_files(turma_cfg.pdfs_premium_id, name_suffix=".pdf")
     existing_pdf_sizes: dict[str, int] = {}
     for pdf_item in existing_pdfs:
-        pname = str(pdf_item.get("name") or "").strip()
+        pname = unicodedata.normalize("NFC", str(pdf_item.get("name") or "").strip())
         psize = int(pdf_item.get("size") or 0)
         if pname:
             existing_pdf_sizes[pname] = max(psize, existing_pdf_sizes.get(pname, 0))
@@ -797,7 +782,9 @@ def processar_turma_drive(
     for md_item in unique_mds:
         t0 = time.monotonic()
         file_id = str(md_item["id"])
-        filename = str(md_item["name"])
+        raw_filename = str(md_item["name"])
+        filename = unicodedata.normalize("NFC", raw_filename.strip())
+        register_filename_masks(raw_filename)
         register_filename_masks(filename)
         anon_tag = anonymize_item(filename)
         pdf_filename = normalizar_nome_pdf(filename)
@@ -904,7 +891,7 @@ def processar_turma_drive(
 
 
 def _parse_bool_env(value: str | None) -> bool:
-    return (value or "").strip().lower() in ("1", "true", "yes", "on")
+    return parse_bool_flag(value, default=False)
 
 
 def build_arg_parser() -> argparse.ArgumentParser:

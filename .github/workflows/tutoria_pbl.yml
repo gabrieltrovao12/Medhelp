@@ -60,22 +60,64 @@ on:
         default: true
         type: boolean
 
-# Serializa execucoes da mesma turma para evitar corrida em config.json / PREVIEW.md / saida/
-concurrency:
-  group: medhelp-tutoria-pbl-${{ inputs.turma || 'UNDB' }}
-  cancel-in-progress: false
-
 permissions:
   contents: read
   packages: read
 
 jobs:
+  prepare:
+    name: Resolver sessao e imagem GHCR
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      sessao_key: ${{ steps.resolve.outputs.sessao_key }}
+      worker_image: ${{ steps.resolve.outputs.worker_image }}
+    steps:
+      - name: Normalizar pasta_sessao (D9) e calcular referencia GHCR padronizada
+        id: resolve
+        env:
+          INPUT_PASTA_SESSAO: ${{ inputs.pasta_sessao }}
+          VAR_WORKER_IMAGE: ${{ vars.MEDHELP_WORKER_IMAGE }}
+          VAR_WORKER_IMAGE_TAG: ${{ vars.MEDHELP_WORKER_IMAGE_TAG }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import os
+          import re
+          import unicodedata
+
+          raw_sessao = os.environ.get("INPUT_PASTA_SESSAO", "")
+          norm_sessao = unicodedata.normalize("NFC", raw_sessao).strip().strip("/").lower()
+          norm_sessao = re.sub(r"\s+", " ", norm_sessao)
+          if not norm_sessao:
+              sessao_key = "raiz"
+          else:
+              digest = hashlib.sha256(norm_sessao.encode("utf-8")).hexdigest()[:10]
+              sessao_key = f"sessao-{digest}"
+
+          owner_lower = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip().lower()
+          image_override = os.environ.get("VAR_WORKER_IMAGE", "").strip()
+          tag_override = os.environ.get("VAR_WORKER_IMAGE_TAG", "").strip() or "latest"
+          worker_image = image_override or f"ghcr.io/{owner_lower}/medhelp-worker:{tag_override}"
+          if "\n" in worker_image or "\r" in worker_image:
+              raise SystemExit("Referencia de imagem GHCR invalida.")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"sessao_key={sessao_key}\n")
+              out.write(f"worker_image={worker_image}\n")
+          PY
+
   orquestrar-tutoria:
     name: Orquestrar Tutoria PBL (${{ inputs.turma }} - ${{ inputs.modo }})
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # Serializa execucoes da mesma turma + pasta_sessao (hash anonimizado D9) sem bloquear sessoes distintas
+    concurrency:
+      group: medhelp-tutoria-pbl-${{ inputs.turma || 'UNDB' }}-${{ needs.prepare.outputs.sessao_key }}
+      cancel-in-progress: false
     container:
-      image: ghcr.io/gabrieltrovao12/medhelp-worker:latest
+      image: ${{ needs.prepare.outputs.worker_image }}
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}

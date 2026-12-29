@@ -58,15 +58,50 @@ const NamingUtils = {
 
   /**
    * Conta quantos objetivos estão representados no nome do PDF de tutoria
-   * (separados por "/"), ignorando padrões de data como DD/MM ou DD/MM/AAAA.
+   * (separados por "/" ou "+"), preservando imunidade a datas (DD/MM e DD/MM/AAAA)
+   * e evitando falsos positivos fora de números/objetivos (ex.: "Gram+", "Na+/K+",
+   * "Diabetes Tipo 1 + Complicações").
    *
    * @param {string} nomeArquivo
    * @returns {number}
    */
   contarObjetivosNoNome: function(nomeArquivo) {
-    const semDatas = (nomeArquivo || '').replace(/\b\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\b/g, '');
-    const barras = (semDatas.match(/\//g) || []).length;
-    return barras + 1;
+    const semExtensao = String(nomeArquivo || '')
+      .normalize('NFC')
+      .replace(/\.(pdf|md|txt)$/i, '')
+      .trim();
+    if (!semExtensao) return 1;
+
+    // 1. Remove datas completas (DD/MM/AAAA e AAAA-MM-DD) antes de qualquer inspeção
+    const semDatasCompletas = semExtensao
+      .replace(/\b\d{1,2}\/\d{1,2}\/\d{4}\b/g, ' ')
+      .replace(/\b\d{4}-\d{1,2}-\d{1,2}\b/g, ' ');
+
+    // 2. Prioridade: blocos explícitos com prefixo "Objetivo(s)" / "Obj."
+    //    (ex.: "Objetivo 03+04", "Objetivo 01+02+03", "Objetivo 1/2", "Objetivo 01 + Objetivo 02").
+    //    Garante que "Objetivo 1/2" conte 2 mesmo sem confundir com data DD/MM,
+    //    enquanto "Objetivo 01 - 12/05" permanece contando 1.
+    const regexObjetivos = /(?:\bobjetivos?|\bobj\.?)\s*(\d{1,2}(?:\s*[+/]\s*\d{1,2})*)/gi;
+    let totalExplicito = 0;
+    let match;
+    while ((match = regexObjetivos.exec(semDatasCompletas)) !== null) {
+      const nums = match[1].split(/\s*[+/]\s*/).filter(Boolean);
+      totalExplicito += nums.length;
+    }
+    if (totalExplicito > 0) {
+      return totalExplicito;
+    }
+
+    // 3. Fallback sem prefixo "Objetivo"/"Obj.": remove datas curtas DD/MM e DD/MM/AA
+    //    e contabiliza apenas cadeias estritamente numéricas separadas por "+" ou "/".
+    const semDatasCurtas = semDatasCompletas.replace(/\b\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\b/g, ' ');
+    const regexCadeiaNumerica = /\b\d{1,2}(?:\s*[+/]\s*\d{1,2})+\b/g;
+    let totalCadeia = 0;
+    while ((match = regexCadeiaNumerica.exec(semDatasCurtas)) !== null) {
+      const nums = match[0].split(/\s*[+/]\s*/).filter(Boolean);
+      totalCadeia += nums.length;
+    }
+    return totalCadeia > 0 ? totalCadeia : 1;
   },
 
   /**

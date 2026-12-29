@@ -26,22 +26,92 @@ on:
         default: false
         type: boolean
 
-# Serializa execuções para evitar corrida de escrita/arquivamento na mesma pasta do Drive
-concurrency:
-  group: medhelp-pdf-premium
-  cancel-in-progress: false
-
 permissions:
   contents: read
   packages: read
 
 jobs:
+  prepare:
+    name: Resolver turmas e imagem GHCR
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      turmas: ${{ steps.resolve.outputs.turmas }}
+      has_turmas: ${{ steps.resolve.outputs.has_turmas }}
+      worker_image: ${{ steps.resolve.outputs.worker_image }}
+    steps:
+      - name: Calcular matriz de turmas e referencia GHCR padronizada
+        id: resolve
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TURMA: ${{ inputs.turma || '' }}
+          DISPATCH_TURMAS_JSON: ${{ toJSON(github.event.client_payload.turmas) }}
+          VAR_WORKER_IMAGE: ${{ vars.MEDHELP_WORKER_IMAGE }}
+          VAR_WORKER_IMAGE_TAG: ${{ vars.MEDHELP_WORKER_IMAGE_TAG }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          KNOWN = ("UNDB", "CEUMA")
+          event_name = os.environ.get("EVENT_NAME", "").strip()
+          input_turma = os.environ.get("INPUT_TURMA", "").strip().upper()
+          dispatch_raw = os.environ.get("DISPATCH_TURMAS_JSON", "").strip()
+
+          turmas = []
+          if event_name == "workflow_dispatch" and input_turma:
+              if input_turma == "TODAS":
+                  turmas = list(KNOWN)
+              elif input_turma in KNOWN:
+                  turmas = [input_turma]
+          elif dispatch_raw and dispatch_raw not in ("null", "''", '""'):
+              try:
+                  parsed = json.loads(dispatch_raw)
+                  if isinstance(parsed, str):
+                      parsed = [parsed]
+                  if isinstance(parsed, list):
+                      for item in parsed:
+                          sigla = str(item).strip().upper()
+                          if sigla == "TODAS":
+                              turmas = list(KNOWN)
+                              break
+                          if sigla in KNOWN and sigla not in turmas:
+                              turmas.append(sigla)
+              except Exception:
+                  turmas = list(KNOWN)
+
+          if not turmas:
+              turmas = list(KNOWN)
+
+          owner_lower = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip().lower()
+          image_override = os.environ.get("VAR_WORKER_IMAGE", "").strip()
+          tag_override = os.environ.get("VAR_WORKER_IMAGE_TAG", "").strip() or "latest"
+          worker_image = image_override or f"ghcr.io/{owner_lower}/medhelp-worker:{tag_override}"
+          if "\n" in worker_image or "\r" in worker_image:
+              raise SystemExit("Referencia de imagem GHCR invalida.")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"turmas={json.dumps(turmas)}\n")
+              out.write(f"has_turmas={'true' if turmas else 'false'}\n")
+              out.write(f"worker_image={worker_image}\n")
+          PY
+
   gerar-pdfs:
-    name: Gerar PDFs Premium no Google Drive
+    name: Gerar PDFs Premium (${{ matrix.turma }})
+    needs: prepare
+    if: ${{ needs.prepare.outputs.has_turmas == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        turma: ${{ fromJSON(needs.prepare.outputs.turmas) }}
+    # Serializa por turma: impede corrida na mesma pasta e evita que um dispatch de outra turma cancele a fila pendente
+    concurrency:
+      group: medhelp-pdf-premium-${{ matrix.turma }}
+      cancel-in-progress: false
     container:
-      image: ghcr.io/gabrieltrovao12/medhelp-worker:latest
+      image: ${{ needs.prepare.outputs.worker_image }}
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -58,9 +128,8 @@ jobs:
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
           MEDHELP_FOLDERS_JSON: ${{ secrets.MEDHELP_FOLDERS_JSON }}
-          INPUT_TURMA: ${{ inputs.turma || 'TODAS' }}
+          INPUT_TURMA: ${{ matrix.turma }}
           INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
           INPUT_FORCE: ${{ inputs.force || false }}
-          DISPATCH_TURMAS_JSON: ${{ toJSON(github.event.client_payload.turmas) }}
         run: |
           python3 -m pdf_worker

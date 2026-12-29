@@ -11,6 +11,7 @@ Por que OAuth2 com `GDRIVE_REFRESH_TOKEN` (Decisão D8):
 
 from __future__ import annotations
 
+import errno
 import hashlib
 import http.client
 import io
@@ -47,11 +48,35 @@ _RETRYABLE_403_REASONS: frozenset[str] = frozenset(
         "sharingRateLimitExceeded",
     }
 )
+_DETACH_FALLBACK_403_REASONS: frozenset[str] = frozenset(
+    {
+        "insufficientFilePermissions",
+        "cannotTrashFile",
+    }
+)
 _LOCAL_FS_ERRORS = (
     FileNotFoundError,
     PermissionError,
     IsADirectoryError,
     NotADirectoryError,
+)
+_NON_RETRYABLE_OS_ERRNOS: frozenset[int] = frozenset(
+    code
+    for code in (
+        errno.ENOSPC,
+        getattr(errno, "EDQUOT", None),
+        errno.EROFS,
+        errno.ENAMETOOLONG,
+        errno.EACCES,
+        errno.EPERM,
+        errno.ENOENT,
+        errno.EISDIR,
+        errno.ENOTDIR,
+        errno.EMFILE,
+        errno.ENFILE,
+        errno.EBADF,
+    )
+    if code is not None
 )
 
 
@@ -124,6 +149,8 @@ def is_retryable_drive_exception(exc: BaseException) -> bool:
         return True
 
     if isinstance(exc, OSError):
+        if exc.errno in _NON_RETRYABLE_OS_ERRNOS:
+            return False
         return True
 
     return False
@@ -372,7 +399,7 @@ class DriveClient:
         *,
         mime_type: str | None = None,
     ) -> list[dict[str, Any]]:
-        """Busca arquivos com nome exato dentro de `folder_id` (mais recentes primeiro)."""
+        """Busca todos os arquivos com nome exato em `folder_id` com paginação completa."""
         register_mask(folder_id)
         escaped_folder = _escape_drive_query_literal(folder_id)
         escaped_name = _escape_drive_query_literal(filename)
@@ -383,20 +410,33 @@ class DriveClient:
         ]
         if mime_type:
             clauses.append(f"mimeType = '{_escape_drive_query_literal(mime_type)}'")
+        query = " and ".join(clauses)
 
-        req = self._service.files().list(
-            q=" and ".join(clauses),
-            pageSize=20,
-            orderBy="modifiedTime desc",
-            fields="files(id, name, mimeType, size, md5Checksum, modifiedTime, parents)",
-            supportsAllDrives=True,
-            includeItemsFromAllDrives=True,
-        )
-        resp = self.execute_with_retry(req.execute, "files.find_by_name")
-        items = resp.get("files", [])
-        for f in items:
-            if f.get("id"):
-                register_mask(str(f["id"]))
+        items: list[dict[str, Any]] = []
+        page_token: str | None = None
+
+        while True:
+            req = self._service.files().list(
+                q=query,
+                pageSize=100,
+                pageToken=page_token,
+                orderBy="modifiedTime desc",
+                fields="nextPageToken, files(id, name, mimeType, size, md5Checksum, modifiedTime, parents)",
+                supportsAllDrives=True,
+                includeItemsFromAllDrives=True,
+            )
+            resp = self.execute_with_retry(req.execute, "files.find_by_name")
+            for f in resp.get("files", []):
+                if f.get("id"):
+                    register_mask(str(f["id"]))
+                if f.get("name"):
+                    register_filename_masks(str(f["name"]))
+                items.append(f)
+
+            page_token = resp.get("nextPageToken")
+            if not page_token:
+                break
+
         return items
 
     def ensure_subfolder(
@@ -578,9 +618,28 @@ class DriveClient:
 
         return self.execute_with_retry(_download_to_disk_once, "files.download_to_path")
 
-    def trash_file(self, file_id: str) -> None:
-        """Move um arquivo para a lixeira do Drive (ignorando HTTP 404 se já removido)."""
+    def trash_file(
+        self,
+        file_id: str,
+        *,
+        source_folder_id: str | None = None,
+        allow_detach_fallback: bool = True,
+    ) -> str:
+        """
+        Move um arquivo para a lixeira do Drive (ignorando HTTP 404 se já removido).
+
+        Em pastas compartilhadas (ex.: `CEUMA`), o editor (`writer`) frequentemente não
+        possui permissão `canTrash` sobre arquivos criados por outro monitor e recebe
+        `HTTP 403 insufficientFilePermissions`. Nesses casos, realiza fallback seguro
+        desanexando o item via `removeParents` (restrito a `source_folder_id` quando
+        informado, ou aos `parents` atuais lidos via `files().get`).
+
+        Retorna: `"trashed"`, `"detached"` ou `"not_found"`.
+        """
         register_mask(file_id)
+        if source_folder_id:
+            register_mask(source_folder_id)
+
         try:
             req = self._service.files().update(
                 fileId=file_id,
@@ -589,10 +648,64 @@ class DriveClient:
                 supportsAllDrives=True,
             )
             self.execute_with_retry(req.execute, "files.trash")
+            return "trashed"
         except HttpError as err:
-            if getattr(getattr(err, "resp", None), "status", None) == 404:
-                return
-            raise
+            status = getattr(getattr(err, "resp", None), "status", None)
+            if status == 404:
+                return "not_found"
+
+            reasons = _extract_http_error_reasons(err)
+            can_detach = (
+                status == 403
+                and allow_detach_fallback
+                and bool(reasons & _DETACH_FALLBACK_403_REASONS)
+            )
+            if not can_detach:
+                raise
+
+            parents_to_remove: list[str]
+            if source_folder_id:
+                parents_to_remove = [source_folder_id]
+            else:
+                try:
+                    meta = self.get_file_metadata(file_id, fields="id, parents")
+                except HttpError as meta_err:
+                    if getattr(getattr(meta_err, "resp", None), "status", None) == 404:
+                        return "not_found"
+                    raise
+                parents_to_remove = [str(p) for p in (meta.get("parents") or []) if p]
+
+            if not parents_to_remove:
+                raise
+
+            try:
+                detach_req = self._service.files().update(
+                    fileId=file_id,
+                    removeParents=",".join(parents_to_remove),
+                    fields="id, parents",
+                    supportsAllDrives=True,
+                )
+                updated = self.execute_with_retry(detach_req.execute, "files.detach_parent")
+            except HttpError as detach_err:
+                if getattr(getattr(detach_err, "resp", None), "status", None) == 404:
+                    return "not_found"
+                raise
+
+            remaining_parents = [
+                str(p)
+                for p in (updated.get("parents") or [])
+                if p and str(p) in parents_to_remove
+            ]
+            if remaining_parents:
+                raise DriveIntegrityError(
+                    "Falha ao desanexar item da pasta apos HTTP 403 na lixeira."
+                )
+
+            self._logger.warning(
+                "[DRIVE] Sem permissao de lixeira (403 %s); item desanexado da pasta via removeParents.",
+                ",".join(sorted(reasons & _DETACH_FALLBACK_403_REASONS)),
+            )
+            return "detached"
 
     def upload_file_atomic(
         self,
@@ -666,7 +779,7 @@ class DriveClient:
 
         if size_mismatch or md5_mismatch:
             try:
-                self.trash_file(new_id)
+                self.trash_file(new_id, source_folder_id=folder_id)
             except Exception:
                 pass
             raise DriveIntegrityError(
@@ -676,7 +789,7 @@ class DriveClient:
 
         for old_id in existing_ids:
             if old_id != new_id:
-                self.trash_file(old_id)
+                self.trash_file(old_id, source_folder_id=folder_id)
 
         return created
 
@@ -715,7 +828,7 @@ class DriveClient:
             for dup in duplicates:
                 dup_id = str(dup.get("id") or "")
                 if dup_id and dup_id != file_id:
-                    self.trash_file(dup_id)
+                    self.trash_file(dup_id, source_folder_id=dest_folder_id)
 
         parents_to_remove = [p for p in current_parents if p != dest_folder_id]
         if not parents_to_remove and source_folder_id and source_folder_id != dest_folder_id:

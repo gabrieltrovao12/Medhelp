@@ -7,12 +7,12 @@
  */
 
 const CONFIG = {
-  // Modelo primário do LLM (pinado em versão estável mais atual — NÃO usar aliases "-latest")
-  MODELO_GEMINI:        'gemini-helium',
+  // Modelo primário do LLM (ID real da API REST v1beta — alinhado com workers Python e medhelp-flashcards)
+  MODELO_GEMINI:        'gemini-2.5-flash',
 
   // Cadeia de fallback ordenada: ativada sequencialmente quando o modelo anterior
   // retorna 429/5xx após esgotar MAX_RETRIES, erro de rede ou falha com 404.
-  MODELOS_FALLBACK:     ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'],
+  MODELOS_FALLBACK:     ['gemini-3-flash-preview', 'gemini-2.5-flash-lite'],
 
   // Trava de segurança: GAS mata scripts após 6 min. Usamos 4.5 min no orquestrador.
   TEMPO_LIMITE_MS:      4.5 * 60 * 1000,

@@ -166,10 +166,8 @@ function processarArquivoIndividual(arquivo, contexto) {
     return false;
   }
 
-  const ehPratica = /osce|prática|pratica/i.test(nomeOriginal);
-  const promptAplicado = ehPratica ? SYSTEM_INSTRUCTION_OSCE : SYSTEM_INSTRUCTION_TEORIA;
   const promptUsuario = construirPromptTranscricao(textoBruto, nomeOriginal);
-  const respostaGemini = chamarGemini(promptUsuario, apiKey, promptAplicado, {
+  const respostaGemini = chamarGemini(promptUsuario, apiKey, SYSTEM_INSTRUCTION_TEORIA, {
     tempoInicio: tempoInicio,
     incluirMetadados: true
   });
@@ -178,7 +176,7 @@ function processarArquivoIndividual(arquivo, contexto) {
     console.error(`[FALHA][${turmaEfetiva}] API não retornou texto válido para "${nomeOriginal}". ` +
                   'O arquivo .txt permanece na pasta de entrada para próxima tentativa.');
     const duracaoFalha = Math.round((Date.now() - inicioArquivo) / 1000);
-    SheetsLogger.registrar({ script: 'ResumosTranscricao', arquivo: nomeOriginal, disciplina: ehPratica ? 'OSCE' : 'Resumo', status: `ERRO_API [${turmaEfetiva}]`, duracao: duracaoFalha });
+    SheetsLogger.registrar({ script: 'ResumosTranscricao', arquivo: nomeOriginal, disciplina: 'Resumo', status: `ERRO_API [${turmaEfetiva}]`, duracao: duracaoFalha });
     return false;
   }
 
@@ -187,13 +185,18 @@ function processarArquivoIndividual(arquivo, contexto) {
 
   try {
     const tituloLimpo = nomeLimpo.replace(/\s*\(Resumo\)\s*/gi, '').trim();
-    let resumoFinal = `# ${tituloLimpo}\n\n${resumoGerado}`;
+    const rodapeRevisao = construirLembreteFlashcards(configEfetiva);
+    let corpoResumo = resumoGerado.trim();
+    if (rodapeRevisao) {
+      corpoResumo = `${corpoResumo}\n\n${rodapeRevisao}`;
+    }
+    let resumoFinal = `# ${tituloLimpo}\n\n${corpoResumo}`;
 
     // Só executa curadoria de vídeo se ainda houver margem segura no orçamento de tempo
     if (Date.now() - tempoInicio < CONFIG.TEMPO_LIMITE_MS) {
       const videoMd = YouTubeCurator.obterRecomendacaoDeVideo(tituloLimpo, apiKey, apiKeyYoutube, tempoInicio);
       if (videoMd) {
-        resumoFinal = `# ${tituloLimpo}\n\n${videoMd}\n\n${resumoGerado}`;
+        resumoFinal = `# ${tituloLimpo}\n\n${videoMd}\n\n${corpoResumo}`;
       }
     } else {
       console.warn(`[YouTubeCurator] Tempo próximo do teto. Pulando curadoria de vídeo para "${tituloLimpo}".`);
@@ -208,7 +211,7 @@ function processarArquivoIndividual(arquivo, contexto) {
     SheetsLogger.registrar({
       script: 'ResumosTranscricao',
       arquivo: nomeOriginal,
-      disciplina: ehPratica ? 'OSCE' : 'Resumo',
+      disciplina: 'Resumo',
       status: `SUCESSO [${turmaEfetiva}]`,
       duracao: duracaoArquivo,
       modelo: modeloUtilizado
@@ -222,13 +225,28 @@ function processarArquivoIndividual(arquivo, contexto) {
     SheetsLogger.registrar({
       script: 'ResumosTranscricao',
       arquivo: nomeOriginal,
-      disciplina: ehPratica ? 'OSCE' : 'Resumo',
+      disciplina: 'Resumo',
       status: `ERRO_IO [${turmaEfetiva}]`,
       duracao: duracaoErro,
       modelo: modeloUtilizado
     });
     return false;
   }
+}
+
+/**
+ * Constrói o lembrete discreto e determinístico de revisão ativa nos Flashcards
+ * da plataforma (custo zero de tokens LLM; link clicável apenas se configurado na turma).
+ *
+ * @param {Object|null} turmaConfig
+ * @returns {string}
+ */
+function construirLembreteFlashcards(turmaConfig) {
+  const url = turmaConfig && turmaConfig.URL_FLASHCARDS ? String(turmaConfig.URL_FLASHCARDS).trim() : '';
+  if (url) {
+    return `> **Revisão Ativa:** Consolide a memorização deste tema praticando nos [Flashcards da plataforma](${url}).`;
+  }
+  return '> **Revisão Ativa:** Consolide a memorização deste tema praticando nos **Flashcards da plataforma**.';
 }
 
 /**

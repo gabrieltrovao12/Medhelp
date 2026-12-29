@@ -77,6 +77,22 @@ _REDACTION_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         "[YOUTUBE_API_URL_REDACTED]",
     ),
     (
+        re.compile(r"https?://generativelanguage\.googleapis\.com/[^\s\"'<>)\]]+"),
+        "[GEMINI_API_URL_REDACTED]",
+    ),
+    (
+        re.compile(r"https?://files\.googleapis\.com/[^\s\"'<>)\]]+"),
+        "[FILES_API_URL_REDACTED]",
+    ),
+    (
+        re.compile(r"https?://api\.groq\.com/[^\s\"'<>)\]]+"),
+        "[GROQ_API_URL_REDACTED]",
+    ),
+    (
+        re.compile(r"(?i)(x-goog-api-key[\"']?\s*[:=]\s*[\"']?)[^\s\"',;]+"),
+        r"\1[API_KEY_REDACTED]",
+    ),
+    (
         re.compile(r"([?&]key=)[^&\s\"'<>)\]]+"),
         r"\1[API_KEY_REDACTED]",
     ),
@@ -209,17 +225,24 @@ def register_json_masks(
     mask_stream: TextIO | None = None,
 ) -> None:
     """
-    Registra para mascaramento tanto o JSON bruto quanto todos os IDs/tokens internos
-    extraídos da árvore JSON (ex.: `MEDHELP_FOLDERS_JSON`), preservando siglas públicas.
+    Registra para mascaramento o payload JSON completo em memória e emite `::add-mask::`
+    exclusivamente para os valores sensíveis extraídos (IDs/tokens/URLs/segredos),
+    evitando spam de linhas estruturais de JSON indentado (ex.: `"UNDB": {`) no runner.
     """
     if not raw_json or not isinstance(raw_json, str):
         return
 
-    register_mask(raw_json, emit_github_mask=emit_github_mask, mask_stream=mask_stream)
     try:
         parsed = json.loads(raw_json)
     except ValueError:
+        register_mask(raw_json, emit_github_mask=emit_github_mask, mask_stream=mask_stream)
         return
+
+    whole = raw_json.strip()
+    if len(whole) >= 6 and whole.upper() not in _PUBLIC_SAFE_TOKENS:
+        if whole not in _registered_secrets:
+            _registered_secrets.add(whole)
+            _rebuild_cache()
 
     for extracted in _extract_sensitive_json_values(parsed):
         register_mask(extracted, emit_github_mask=emit_github_mask, mask_stream=mask_stream)

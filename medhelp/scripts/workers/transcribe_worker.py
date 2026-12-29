@@ -41,7 +41,7 @@ from typing import Any, Callable, Sequence
 import httpx
 from google import genai
 from google.genai import types as genai_types
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, TypeAdapter
 from pypdf import PdfReader, PdfWriter
 
 _WORKERS_DIR = Path(__file__).resolve().parent
@@ -49,12 +49,27 @@ if str(_WORKERS_DIR) not in sys.path:
     sys.path.insert(0, str(_WORKERS_DIR))
 
 from common.drive_client import FOLDER_MIME_TYPE, DriveClient, DriveError  # noqa: E402
+from common.folders_config import (  # noqa: E402
+    build_default_router,
+    parse_bool_flag,
+    parse_drive_rfc3339,
+    parse_folders_json_dict,
+    pick_first_id as _pick_first_id,
+    resolve_target_turmas as _resolve_target_turmas_common,
+)
+from common.gemini_client import (  # noqa: E402
+    DEFAULT_GEMINI_FLASH_MODELS,
+    GEMINI_HTTP_TIMEOUT_MS,
+    BaseGeminiFlashClient,
+    GeminiApiFatalError,
+    build_medical_safety_settings as _build_medical_safety_settings,
+    extract_gemini_status_code as _extract_gemini_status_code,
+)
 from common.log_guard import (  # noqa: E402
     SafeDiagnosticError,
     anonymize_item,
     configure_safe_logging,
     register_filename_masks,
-    register_json_masks,
     register_mask,
     sanitize_exception,
 )
@@ -66,16 +81,7 @@ logging.getLogger("pypdf").setLevel(logging.ERROR)
 # CONFIGURAÇÕES E CONSTANTES OPERACIONAIS (TOPO CENTRALIZADO — V.L.A.E.G.)
 # ==============================================================================
 
-DEFAULT_ROUTER: dict[str, dict[str, str]] = {
-    "UNDB": {
-        "monitor": "João Gabriel R. Trovão",
-        "sufixo": " - UNDB",
-    },
-    "CEUMA": {
-        "monitor": "Gabriel Torquato",
-        "sufixo": " - CEUMA",
-    },
-}
+DEFAULT_ROUTER: dict[str, dict[str, str]] = build_default_router()
 
 SUPPORTED_AUDIO_EXTENSIONS: frozenset[str] = frozenset(
     {
@@ -115,15 +121,6 @@ SEPARADOR_PARTES: str = "\n\n[--- PAUSA NA GRAVAÇÃO / CONTINUAÇÃO DA AULA --
 TEXTO_SEM_SLIDES: str = "Nenhum slide fornecido para esta aula."
 MARCADOR_SLIDE_VAZIO: str = "SLIDE_SEM_TEXTO"
 MARCADOR_AUDIO_VAZIO: str = "AUDIO_SEM_FALA"
-
-DEFAULT_GEMINI_FLASH_MODELS: tuple[str, ...] = (
-    "gemini-2.5-flash",
-    "gemini-3-flash-preview",
-    "gemini-2.5-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-3.5-flash-lite",
-)
 
 DRIVE_LIST_FIELDS: str = (
     "id, name, mimeType, size, md5Checksum, createdTime, modifiedTime, parents"
@@ -240,10 +237,6 @@ class GroqQuotaOrUnavailableError(TranscribeWorkerError):
     """Sinaliza HTTP 429, 5xx, timeout ou chave ausente na Groq para acionar fallback Gemini Audio."""
 
 
-class GeminiApiFatalError(TranscribeWorkerError):
-    """Falha definitiva após esgotar a cascata de modelos Gemini Flash."""
-
-
 @dataclass(frozen=True)
 class TurmaTranscribeConfig:
     sigla: str
@@ -330,22 +323,6 @@ def limpar_titulo_para_priming(nome_saida: str) -> str:
     base = re.sub(r"\s*\([Rr]esumo\)\s*$", "", (nome_saida or "").strip(), flags=re.IGNORECASE)
     base = re.sub(r"^(UNDB|CEUMA)\s*-\s*", "", base, flags=re.IGNORECASE).strip()
     return unicodedata.normalize("NFC", re.sub(r"\s+", " ", base)) or "Medicina Clínica"
-
-
-def parse_drive_rfc3339(ts_str: str | None) -> float | None:
-    """Converte timestamp RFC 3339 da Drive API (`2026-12-28T18:30:00.123Z`) para epoch UTC."""
-    raw = (ts_str or "").strip()
-    if not raw:
-        return None
-    if raw.endswith("Z"):
-        raw = raw[:-1] + "+00:00"
-    try:
-        dt = datetime.fromisoformat(raw)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.timestamp()
-    except ValueError:
-        return None
 
 
 def extract_item_latest_timestamp(item: dict[str, Any]) -> float | None:
@@ -588,6 +565,8 @@ def _executar_ffmpeg_conversao(
     ffmpeg_bin: str = "ffmpeg",
     timeout_sec: int = 600,
 ) -> int:
+    # `-ss` estritamente APOS `-i` (output/accurate seek): elimina drift de seek em containers VBR
+    # (.m4a/.mp3/.opus mobile), preservando a exatidao do overlap de 5s entre fatias consecutivas.
     cmd: list[str] = [
         ffmpeg_bin,
         "-nostdin",
@@ -595,10 +574,11 @@ def _executar_ffmpeg_conversao(
         "-loglevel",
         "error",
         "-y",
+        "-i",
+        input_path,
     ]
     if start_sec > 0.0:
         cmd.extend(["-ss", f"{start_sec:.3f}"])
-    cmd.extend(["-i", input_path])
     if duration_sec is not None and duration_sec > 0.0:
         cmd.extend(["-t", f"{duration_sec:.3f}"])
     cmd.extend(
@@ -703,197 +683,13 @@ def preparar_fatias_audio_ffmpeg(
 # ==============================================================================
 
 
-def _build_medical_safety_settings() -> list[genai_types.SafetySetting]:
-    """Desativa bloqueios falsos em terminologia médica (toxicologia, trauma, ginecologia, psiquiatria)."""
-    return [
-        genai_types.SafetySetting(
-            category="HARM_CATEGORY_HARASSMENT",
-            threshold="BLOCK_NONE",
-        ),
-        genai_types.SafetySetting(
-            category="HARM_CATEGORY_HATE_SPEECH",
-            threshold="BLOCK_NONE",
-        ),
-        genai_types.SafetySetting(
-            category="HARM_CATEGORY_SEXUALLY_EXPLICIT",
-            threshold="BLOCK_NONE",
-        ),
-        genai_types.SafetySetting(
-            category="HARM_CATEGORY_DANGEROUS_CONTENT",
-            threshold="BLOCK_NONE",
-        ),
-    ]
-
-
-def _extract_gemini_status_code(exc: BaseException) -> int | None:
-    for attr in ("code", "status_code", "http_status"):
-        val = getattr(exc, attr, None)
-        if isinstance(val, int) and 100 <= val <= 599:
-            return val
-    msg = str(exc)
-    m = re.search(r"\b(400|401|403|404|408|429|500|502|503|504)\b", msg)
-    return int(m.group(1)) if m else None
-
-
-class GeminiFlashClient:
+class GeminiFlashClient(BaseGeminiFlashClient):
     """
-    Cliente unificado Google Gemini Flash para a Fase 2:
+    Cliente especializado Google Gemini Flash para a Fase 2 (estende `BaseGeminiFlashClient`):
       1. Vision OCR estruturado em páginas de slides escaneadas (`< 50` chars)
       2. Geração de priming lexical médico (`~35 termos`)
       3. Fallback de transcrição de áudio (`audio/mpeg`) quando a Groq sofrer 429/indisponibilidade
     """
-
-    def __init__(
-        self,
-        api_key: str,
-        *,
-        models: Sequence[str] | None = None,
-        genai_client: Any | None = None,
-        max_retries_per_model: int = 3,
-        base_delay: float = 1.2,
-        sleep_fn: Callable[[float], None] = time.sleep,
-        logger: logging.Logger | None = None,
-    ) -> None:
-        cleaned_key = (api_key or "").strip()
-        if not cleaned_key and genai_client is None:
-            raise GeminiApiFatalError("GEMINI_API_KEY ausente no ambiente.")
-        if cleaned_key:
-            register_mask(cleaned_key)
-
-        self._client = genai_client if genai_client is not None else genai.Client(api_key=cleaned_key)
-        self._models = tuple(models) if models else DEFAULT_GEMINI_FLASH_MODELS
-        self._max_retries = max(1, int(max_retries_per_model))
-        self._base_delay = max(0.0, float(base_delay))
-        self._sleep = sleep_fn
-        self._logger = logger or logging.getLogger("medhelp.worker")
-        self._unavailable_models: set[str] = set()
-        self._safety_settings = _build_medical_safety_settings()
-
-    @classmethod
-    def from_env(
-        cls,
-        *,
-        env: dict[str, str] | None = None,
-        sleep_fn: Callable[[float], None] = time.sleep,
-        logger: logging.Logger | None = None,
-    ) -> "GeminiFlashClient":
-        source = env if env is not None else os.environ
-        raw_models = (source.get("GEMINI_FLASH_MODELS") or "").strip()
-        models = (
-            [m.strip() for m in raw_models.split(",") if m.strip()]
-            if raw_models
-            else list(DEFAULT_GEMINI_FLASH_MODELS)
-        )
-        return cls(
-            source.get("GEMINI_API_KEY", ""),
-            models=models,
-            sleep_fn=sleep_fn,
-            logger=logger,
-        )
-
-    def _backoff(self, attempt: int) -> None:
-        if self._base_delay <= 0:
-            self._sleep(0.0)
-            return
-        ceiling = min(30.0, self._base_delay * (2**attempt))
-        self._sleep(random.uniform(ceiling * 0.25, ceiling))
-
-    def _generate_with_cascade(
-        self,
-        contents: list[Any],
-        *,
-        system_instruction: str,
-        op_label: str,
-        temperature: float = 0.0,
-        response_schema: Any | None = None,
-    ) -> Any:
-        active_models = [m for m in self._models if m not in self._unavailable_models]
-        if not active_models:
-            active_models = list(self._models)
-
-        last_status: int | None = None
-
-        for model_name in active_models:
-            for attempt in range(self._max_retries):
-                try:
-                    cfg_kwargs: dict[str, Any] = {
-                        "system_instruction": system_instruction,
-                        "temperature": temperature,
-                        "safety_settings": self._safety_settings,
-                    }
-                    if response_schema is not None:
-                        cfg_kwargs["response_mime_type"] = "application/json"
-                        cfg_kwargs["response_schema"] = response_schema
-
-                    resp = self._client.models.generate_content(
-                        model=model_name,
-                        contents=contents,
-                        config=genai_types.GenerateContentConfig(**cfg_kwargs),
-                    )
-
-                    if response_schema is not None:
-                        parsed = getattr(resp, "parsed", None)
-                        if parsed is not None:
-                            return parsed
-                        raw_txt = (getattr(resp, "text", None) or "").strip()
-                        if not raw_txt:
-                            raise ValueError("Resposta JSON vazia do Gemini.")
-                        raw_txt = re.sub(r"^```(?:json)?\s*", "", raw_txt)
-                        raw_txt = re.sub(r"\s*```$", "", raw_txt)
-                        data = json.loads(raw_txt)
-                        return [SlideVisionItem.model_validate(item) for item in data]
-
-                    text_out = (getattr(resp, "text", None) or "").strip()
-                    if not text_out:
-                        raise ValueError("Resposta textual vazia do Gemini.")
-                    return text_out
-
-                except Exception as exc:
-                    status = _extract_gemini_status_code(exc)
-                    last_status = status
-                    msg_upper = str(exc).upper()
-
-                    if status in (401, 403) or "API_KEY_INVALID" in msg_upper:
-                        raise GeminiApiFatalError(
-                            f"Credencial GEMINI_API_KEY recusada (HTTP {status or 'AUTH'})."
-                        ) from exc
-
-                    if status == 404 or "NOT_FOUND" in msg_upper:
-                        self._unavailable_models.add(model_name)
-                        self._logger.info(
-                            "[GEMINI] Modelo %s indisponivel (404) em %s -> escalando cascata.",
-                            model_name,
-                            op_label,
-                        )
-                        break
-
-                    if status == 400 and "INVALID_ARGUMENT" in msg_upper and response_schema is None:
-                        raise GeminiApiFatalError(
-                            f"Requisicao recusada pelo Gemini em {op_label} (HTTP 400)."
-                        ) from exc
-
-                    if attempt + 1 < self._max_retries:
-                        self._logger.warning(
-                            "[GEMINI RETRY] %s falhou em %s (tentativa %d/%d, status=%s): %s",
-                            op_label,
-                            model_name,
-                            attempt + 1,
-                            self._max_retries,
-                            status or "net",
-                            sanitize_exception(exc),
-                        )
-                        self._backoff(attempt)
-                    else:
-                        self._logger.warning(
-                            "[GEMINI FALLBACK] Esgotadas %d tentativas em %s (%s) -> proximo modelo.",
-                            self._max_retries,
-                            model_name,
-                            op_label,
-                        )
-
-        raise GeminiApiFatalError(
-            f"Todos os modelos Gemini Flash falharam em {op_label} (ultimo_status={last_status or 'n/a'})."
-        )
 
     def extract_slides_vision_batch(
         self,
@@ -1322,20 +1118,6 @@ def extrair_texto_slides_pdfs(
 # ==============================================================================
 
 
-def _pick_first_id(mapping: dict[str, Any], candidate_keys: Sequence[str]) -> str:
-    for key in candidate_keys:
-        val = mapping.get(key)
-        if isinstance(val, str):
-            cleaned = val.strip()
-            if (
-                cleaned
-                and not cleaned.startswith("PREENCHER_")
-                and "[PENDENTE]" not in cleaned
-            ):
-                return cleaned
-    return ""
-
-
 def _resolve_existing_or_create_entrada_folder(
     drive_client: DriveClient,
     base_folder_id: str,
@@ -1378,18 +1160,7 @@ def parse_turmas_from_folders_json(
     segredo já cadastrado na Fase 1 (auto-descobrindo `Entrada - {SIGLA}` e
     `Transcricoes_Medicina - {SIGLA}` via `transcricoes_base_id` quando omitidos).
     """
-    cleaned = (raw_json or "").strip()
-    if not cleaned:
-        raise TranscribeWorkerError("Variavel MEDHELP_FOLDERS_JSON ausente ou vazia.")
-
-    register_json_masks(cleaned)
-    try:
-        parsed = json.loads(cleaned)
-    except ValueError as err:
-        raise TranscribeWorkerError("MEDHELP_FOLDERS_JSON nao contem JSON valido.") from err
-
-    if not isinstance(parsed, dict):
-        raise TranscribeWorkerError("MEDHELP_FOLDERS_JSON deve ser um objeto JSON por sigla de turma.")
+    parsed = parse_folders_json_dict(raw_json, error_cls=TranscribeWorkerError)
 
     wanted = [t.strip().upper() for t in (target_turmas or list(DEFAULT_ROUTER.keys())) if t.strip()]
     configs: list[TurmaTranscribeConfig] = []
@@ -1466,28 +1237,12 @@ def resolve_target_turmas(
     *,
     env: dict[str, str] | None = None,
 ) -> list[str]:
-    source = env if env is not None else os.environ
-    known = tuple(DEFAULT_ROUTER.keys())
-
-    for candidate in (cli_turma, source.get("INPUT_TURMA")):
-        val = (candidate or "").strip().upper()
-        if val and val != "TODAS":
-            if val not in known:
-                raise TranscribeWorkerError(f"Turma '{val}' invalida. Use TODAS, UNDB ou CEUMA.")
-            return [val]
-
-    dispatch_raw = (source.get("DISPATCH_TURMAS_JSON") or "").strip()
-    if dispatch_raw and dispatch_raw.lower() != "null":
-        try:
-            parsed = json.loads(dispatch_raw)
-            if isinstance(parsed, list):
-                valid = [str(t).strip().upper() for t in parsed if str(t).strip().upper() in known]
-                if valid:
-                    return list(dict.fromkeys(valid))
-        except ValueError:
-            pass
-
-    return list(known)
+    return _resolve_target_turmas_common(
+        cli_turma,
+        env=env,
+        known_turmas=tuple(DEFAULT_ROUTER.keys()),
+        error_cls=TranscribeWorkerError,
+    )
 
 
 def discover_stabilized_lessons(
@@ -1815,7 +1570,8 @@ def processar_aula_job(
 ) -> bool:
     """
     Executa o pipeline completo de uma única aula em diretório `/tmp` isolado:
-      1. Verifica deduplicação em `Transcricoes_Medicina` (salvo `force=True`).
+      1. Verifica colisão com `.txt` homônimo pendente em `Transcricoes_Medicina` (salvo `force=True`),
+         mantendo o áudio/subpasta intacto na pasta de entrada sem jamais descartá-lo na Lixeira.
       2. Baixa PDFs de slides (se houver) -> `pypdf` + Gemini Flash Vision (`< 50` chars).
       3. Gera `prompt_whisper` automático (`~35` termos médicos) via Gemini Flash.
       4. Baixa cada parte de áudio -> `ffprobe` + `ffmpeg` (`.mp3` mono 64k, `<= 20 min`, overlap `5s`).
@@ -1834,13 +1590,12 @@ def processar_aula_job(
     anon_tag = anonymize_item(f"{turma_cfg.sigla}:{nome_saida_formatado}")
 
     if existing_txt_names is not None and txt_filename in existing_txt_names and not force:
-        log.info(
-            "[%s] %s ja possui .txt pendente na fila de resumos -> arquivando entrada duplicada.",
+        log.warning(
+            "[%s] Colisao detectada para %s: .txt homonimo ja pendente na fila de resumos -> "
+            "entrada mantida intacta (sem descarte na Lixeira; aguarde o GAS processar ou use --force).",
             turma_cfg.sigla,
             anon_tag,
         )
-        if not dry_run:
-            _finalizar_item_entrada_drive(job, turma_cfg, drive_client)
         stats.ignorados += 1
         return False
 
@@ -1999,7 +1754,10 @@ def _finalizar_item_entrada_drive(
             replace_existing_in_dest=True,
         )
     else:
-        drive_client.trash_file(job.root_item_id)
+        drive_client.trash_file(
+            job.root_item_id,
+            source_folder_id=turma_cfg.entrada_audios_id,
+        )
 
 
 def processar_turma_drive(
