@@ -1,0 +1,108 @@
+name: Tutoria PBL (Orquestrador Hibrido Variacao C)
+
+on:
+  workflow_dispatch:
+    inputs:
+      turma:
+        description: 'Turma alvo (UNDB ou CEUMA)'
+        required: true
+        default: 'UNDB'
+        type: choice
+        options:
+          - UNDB
+          - CEUMA
+      modo:
+        description: 'Modo de operacao (preview = gera config.json e PREVIEW.md; gerar = gera PDFs no Drive)'
+        required: true
+        default: 'preview'
+        type: choice
+        options:
+          - preview
+          - gerar
+      pasta_sessao:
+        description: 'Subpasta da sessao no Drive (ex: Problema 04) ou vazio para raiz de Tutoria da turma'
+        required: false
+        default: ''
+        type: string
+      modulo_nome:
+        description: 'Nome do modulo na capa/separador (ex: Modulo de Dor; vazio usa sessao.json/oculto)'
+        required: false
+        default: ''
+        type: string
+      problema_nome:
+        description: 'Nome do problema na capa/PDF consolidado (ex: Problema 04; vazio usa sessao.json/oculto)'
+        required: false
+        default: ''
+        type: string
+      fusoes:
+        description: 'Fusoes de objetivos em memoria (ex: 03+04 ou 01+02, 05+06; use nenhuma para limpar)'
+        required: false
+        default: ''
+        type: string
+      curar_videos:
+        description: 'Curar videoaulas complementares do YouTube (2 camadas: Tier 1 Whitelist / Tier 2)'
+        required: false
+        default: true
+        type: boolean
+      gerar_pdf_completo:
+        description: 'Gerar tambem PDF unico consolidado do problema ({PROBLEMA_NOME} - Completo.pdf)'
+        required: false
+        default: false
+        type: boolean
+      incluir_indice_fontes:
+        description: 'Exibir secao Fontes Incluidas clicavel na capa Variacao C'
+        required: false
+        default: true
+        type: boolean
+      incluir_rodape_paginas:
+        description: 'Exibir carimbo discreto de progresso (Obj. XX · k/N) nas paginas recortadas'
+        required: false
+        default: true
+        type: boolean
+
+# Serializa execucoes da mesma turma para evitar corrida em config.json / PREVIEW.md / saida/
+concurrency:
+  group: medhelp-tutoria-pbl-${{ inputs.turma || 'UNDB' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  orquestrar-tutoria:
+    name: Orquestrar Tutoria PBL (${{ inputs.turma }} - ${{ inputs.modo }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    container:
+      image: ghcr.io/gabrieltrovao12/medhelp-worker:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Executar tutoria_worker.py (logs blindados D9)
+        working-directory: medhelp/scripts/workers
+        env:
+          PUBLIC_LOG_SAFE: 'true'
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          MEDHELP_FOLDERS_JSON: ${{ secrets.MEDHELP_FOLDERS_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          INPUT_TURMA: ${{ inputs.turma }}
+          INPUT_MODO: ${{ inputs.modo }}
+          INPUT_PASTA_SESSAO: ${{ inputs.pasta_sessao }}
+          INPUT_MODULO_NOME: ${{ inputs.modulo_nome }}
+          INPUT_PROBLEMA_NOME: ${{ inputs.problema_nome }}
+          INPUT_FUSOES: ${{ inputs.fusoes }}
+          INPUT_CURAR_VIDEOS: ${{ inputs.curar_videos }}
+          INPUT_GERAR_PDF_COMPLETO: ${{ inputs.gerar_pdf_completo }}
+          INPUT_INCLUIR_INDICE_FONTES: ${{ inputs.incluir_indice_fontes }}
+          INPUT_INCLUIR_RODAPE_PAGINAS: ${{ inputs.incluir_rodape_paginas }}
+        run: |
+          python3 -m tutoria_worker

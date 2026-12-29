@@ -35,20 +35,22 @@ from common.drive_client import DRIVE_SCOPES, DriveClient, TOKEN_URI  # noqa: E4
 
 DEFAULT_CLIENT_SECRETS_PATH = _MEDHELP_ROOT / "config" / "gcp-oauth.keys.json"
 
-# IDs âncora já existentes em TurmaRouter.js (`Resumos_Prontos` e `Transcricoes_Medicina`)
-# usados apenas localmente para descobrir automaticamente as pastas irmãs de Fase 1 e Fase 2.
+# IDs âncora já existentes em TurmaRouter.js (`Resumos_Prontos`, `Transcricoes_Medicina` e `Tutoria/saida`)
+# usados apenas localmente para descobrir automaticamente as pastas irmãs de Fases 1, 2 e 3.
 KNOWN_ANCHOR_FOLDERS: dict[str, dict[str, str]] = {
     "UNDB": {
         "monitor": "João Gabriel R. Trovão",
         "sufixo": " - UNDB",
         "resumos_prontos_id": "1QnAfngespsRRQfEHouqcXq1x2MTxgPa6",
         "transcricoes_txt_id": "1qRBLRtpsNRUDiOn99mg2wA5qhwLvRJIh",
+        "tutoria_saida_anchor_id": "1woWImU-UQFDEEFPUBrOu9S1s7LJU16TB",
     },
     "CEUMA": {
         "monitor": "Gabriel Torquato",
         "sufixo": " - CEUMA",
         "resumos_prontos_id": "1mU2kiF4kLiascykOTXL0Ul0L4qrDY6mT",
         "transcricoes_txt_id": "1M8aiwpKDCvdsf5Sfo-QqiQ_XfmqbjJBF",
+        "tutoria_saida_anchor_id": "1f6yaGoYPaBVgUsw5db08H79yu3ptPJkj",
     },
 }
 
@@ -108,6 +110,89 @@ def load_oauth_client_credentials(
     return normalized, cid, csec
 
 
+def _discover_tutoria_for_turma(
+    drive_client: DriveClient,
+    raw_service: Any,
+    *,
+    sigla: str,
+    sufixo: str,
+    tutoria_anchor_id: str,
+    transcricoes_base_id: str,
+    create_missing: bool,
+) -> tuple[str, str]:
+    """
+    Descobre `(tutoria_livros_id, tutoria_saida_id)` para a Fase 3:
+      1. Tenta inspecionar `tutoria_anchor_id` (`ID_PASTA_ENTRADA_TUTORIA`):
+         - Se o nome iniciar por `saida`/`saída`, o pai é `Tutoria - {TURMA}` (`tutoria_livros_id`).
+         - Caso contrário, a própria pasta é `tutoria_livros_id` e `saida` é subpasta dela.
+      2. Fallback: sobe ao pai de `transcricoes_base_id` (`Logística - {TURMA}`) e procura
+         `Tutoria - {TURMA}` / `Tutoria`.
+    """
+    livros_id = ""
+    saida_id = ""
+
+    if tutoria_anchor_id:
+        try:
+            tut_meta = drive_client.execute_with_retry(
+                raw_service.files()
+                .get(fileId=tutoria_anchor_id, fields="id, name, parents", supportsAllDrives=True)
+                .execute,
+                f"discover_tutoria_anchor_{sigla}",
+            )
+            tut_name = str(tut_meta.get("name") or "").strip().lower()
+            tut_parents = tut_meta.get("parents") or []
+            if tut_name.startswith(("saida", "saída")) and tut_parents:
+                saida_id = tutoria_anchor_id
+                livros_id = str(tut_parents[0])
+            else:
+                livros_id = tutoria_anchor_id
+                found_saida = drive_client.ensure_subfolder(
+                    livros_id,
+                    "saida",
+                    create_if_missing=create_missing,
+                )
+                saida_id = found_saida or ""
+        except Exception:
+            pass
+
+    if not livros_id and transcricoes_base_id:
+        try:
+            tr_meta = drive_client.execute_with_retry(
+                raw_service.files()
+                .get(fileId=transcricoes_base_id, fields="id, name, parents", supportsAllDrives=True)
+                .execute,
+                f"discover_logistica_parent_{sigla}",
+            )
+            log_parents = tr_meta.get("parents") or []
+            if log_parents:
+                logistica_id = str(log_parents[0])
+                for cand in (f"Tutoria{sufixo}", f"Tutoria - {sigla}", "Tutoria"):
+                    matches = drive_client.find_files_by_name(
+                        logistica_id,
+                        cand,
+                        mime_type="application/vnd.google-apps.folder",
+                    )
+                    if matches:
+                        livros_id = str(matches[0]["id"])
+                        break
+                if livros_id and not saida_id:
+                    saida_id = (
+                        drive_client.ensure_subfolder(
+                            livros_id,
+                            "saida",
+                            create_if_missing=create_missing,
+                        )
+                        or ""
+                    )
+        except Exception:
+            pass
+
+    return (
+        livros_id or f"PREENCHER_ID_TUTORIA_LIVROS_{sigla}",
+        saida_id or tutoria_anchor_id or f"PREENCHER_ID_TUTORIA_SAIDA_{sigla}",
+    )
+
+
 def discover_turma_folders(
     drive_client: DriveClient,
     raw_service: Any,
@@ -115,14 +200,15 @@ def discover_turma_folders(
     create_missing: bool = False,
 ) -> dict[str, dict[str, Any]]:
     """
-    Descobre os IDs das pastas `PDFs_Premium - {TURMA}` e `Arquivados - {TURMA}`
-    inspecionando a pasta-mãe (`Transcrições - {TURMA}`) de `Resumos_Prontos`.
+    Descobre os IDs das pastas de Fases 1, 2 e 3 (`PDFs_Premium`, `Arquivados`, `Entrada`,
+    `Transcricoes_Medicina`, `Tutoria/Livros` e `Tutoria/saida`) para `MEDHELP_FOLDERS_JSON`.
     """
     folders_map: dict[str, dict[str, Any]] = {}
 
     for sigla, info in KNOWN_ANCHOR_FOLDERS.items():
         resumos_id = info["resumos_prontos_id"]
         txt_anchor_id = info.get("transcricoes_txt_id", "")
+        tutoria_anchor_id = info.get("tutoria_saida_anchor_id", "")
         sufixo = info["sufixo"]
         entry: dict[str, Any] = {
             "monitor": info["monitor"],
@@ -131,7 +217,10 @@ def discover_turma_folders(
             "resumos_prontos_id": resumos_id,
             "pdfs_premium_id": "",
             "resumos_arquivados_id": "",
+            "tutoria_livros_id": "",
+            "tutoria_saida_id": "",
         }
+        parent_id = ""
 
         try:
             meta = drive_client.execute_with_retry(
@@ -195,6 +284,18 @@ def discover_turma_folders(
             entry["transcricoes_txt_id"] = txt_anchor_id or f"PREENCHER_ID_TRANSCRICOES_TXT_{sigla}"
             entry["pdfs_premium_id"] = f"PREENCHER_ID_PDFS_PREMIUM_{sigla}"
             entry["resumos_arquivados_id"] = f"PREENCHER_ID_ARQUIVADOS_MD_{sigla}"
+
+        tut_livros_id, tut_saida_id = _discover_tutoria_for_turma(
+            drive_client,
+            raw_service,
+            sigla=sigla,
+            sufixo=sufixo,
+            tutoria_anchor_id=tutoria_anchor_id,
+            transcricoes_base_id=parent_id,
+            create_missing=create_missing,
+        )
+        entry["tutoria_livros_id"] = tut_livros_id
+        entry["tutoria_saida_id"] = tut_saida_id
 
         folders_map[sigla] = entry
 

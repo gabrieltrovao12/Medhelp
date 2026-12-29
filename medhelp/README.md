@@ -7,7 +7,7 @@ Repositório operacional das automações do Medhelp (Apps Script, Google Colab,
 - **[`.agents/`](file:///home/vvgfilhos/medhelp/.agents)** — Regras do projeto (`AGENTS.md`), referência MCP (`mcp.json`) e todas as **15 skills** ativas do Antigravity (Medhelp + estudos acadêmicos).
 - **[`scripts/`](file:///home/vvgfilhos/medhelp/scripts)** — Código e pipelines de automação:
   - [`apps-script/`](file:///home/vvgfilhos/medhelp/scripts/apps-script) — Projetos GAS ativos (`automacao-transcricoes/`, `medhelp-flashcards/`, `medhelp-catalogo-drive/`).
-  - [`workers/`](file:///home/vvgfilhos/medhelp/scripts/workers) — Workers Cloud (GitHub Actions / `ghcr.io`): base compartilhada OAuth2/LogGuard (`common/`), motor editorial `pdf_worker.py` (Fase 1) e motor de transcrição `transcribe_worker.py` com Groq Whisper + Gemini Flash (Fase 2).
+  - [`workers/`](file:///home/vvgfilhos/medhelp/scripts/workers) — Workers Cloud (GitHub Actions / `ghcr.io`): base compartilhada OAuth2/LogGuard (`common/`), motor editorial `pdf_worker.py` (Fase 1), motor de transcrição `transcribe_worker.py` com Groq Whisper + Gemini Flash (Fase 2) e orquestrador de Tutoria PBL Variação C `tutoria_worker.py` (Fase 3).
   - [`colab/`](file:///home/vvgfilhos/medhelp/scripts/colab) — Notebooks ativos (`Orquestrador_Hibrido.ipynb`, `Transcribe.ipynb`, `colab_gerador_pdf_premium.ipynb` em transição gradual).
   - [`python/`](file:///home/vvgfilhos/medhelp/scripts/python) — Utilitários ativos (`extrair_sumario_digital.py`, `juntar_medicina.py`).
   - [`node/`](file:///home/vvgfilhos/medhelp/scripts/node) — Wrapper do NotebookLM MCP (`notebooklm-wrapper.js`).

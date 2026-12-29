@@ -35,6 +35,7 @@ from .log_guard import SafeDiagnosticError, register_filename_masks, register_ma
 DRIVE_SCOPES: list[str] = ["https://www.googleapis.com/auth/drive"]
 TOKEN_URI: str = "https://oauth2.googleapis.com/token"
 FOLDER_MIME_TYPE: str = "application/vnd.google-apps.folder"
+GOOGLE_DOC_MIME_TYPE: str = "application/vnd.google-apps.document"
 RESUMABLE_THRESHOLD_BYTES: int = 5 * 1024 * 1024  # 5 MB
 
 _RETRYABLE_HTTP_STATUSES: frozenset[int] = frozenset({429, 500, 502, 503, 504})
@@ -294,6 +295,30 @@ class DriveClient:
         req = self._service.about().get(fields="user(displayName,emailAddress),storageQuota")
         return self.execute_with_retry(req.execute, "about.get")
 
+    def get_file_metadata(
+        self,
+        file_id: str,
+        *,
+        fields: str = "id, name, mimeType, size, md5Checksum, modifiedTime, parents, trashed",
+    ) -> dict[str, Any]:
+        """Obtém metadados de um arquivo ou pasta específica por `file_id`."""
+        register_mask(file_id)
+        req = self._service.files().get(
+            fileId=file_id,
+            fields=fields,
+            supportsAllDrives=True,
+        )
+        meta = self.execute_with_retry(req.execute, "files.get_metadata")
+        if isinstance(meta, dict):
+            if meta.get("id"):
+                register_mask(str(meta["id"]))
+            if meta.get("name"):
+                register_filename_masks(str(meta["name"]))
+            for p in meta.get("parents") or []:
+                if p:
+                    register_mask(str(p))
+        return meta
+
     def list_files(
         self,
         folder_id: str,
@@ -433,6 +458,94 @@ class DriveClient:
         if text.startswith("\ufeff"):
             text = text[1:]
         return text
+
+    def export_google_doc_text(self, file_id: str, *, encoding: str = "utf-8") -> str:
+        """Exporta um Google Doc nativo (`application/vnd.google-apps.document`) como `text/plain`."""
+        register_mask(file_id)
+
+        def _export_once() -> bytes:
+            files_res = self._service.files()
+            if hasattr(files_res, "export_media"):
+                try:
+                    req_media = files_res.export_media(fileId=file_id, mimeType="text/plain")
+                    buf = io.BytesIO()
+                    downloader = MediaIoBaseDownload(buf, req_media, chunksize=2 * 1024 * 1024)
+                    done = False
+                    while not done:
+                        _, done = downloader.next_chunk()
+                    return buf.getvalue()
+                except AttributeError:
+                    pass
+            req = files_res.export(fileId=file_id, mimeType="text/plain")
+            raw_out = req.execute()
+            if isinstance(raw_out, bytes):
+                return raw_out
+            if isinstance(raw_out, bytearray):
+                return bytes(raw_out)
+            return str(raw_out or "").encode(encoding)
+
+        raw = self.execute_with_retry(_export_once, "files.export_doc")
+        text = raw.decode(encoding, errors="replace")
+        if text.startswith("\ufeff"):
+            text = text[1:]
+        return text
+
+    def read_text_file(
+        self,
+        file_id: str,
+        *,
+        mime_type: str | None = None,
+        encoding: str = "utf-8",
+    ) -> str:
+        """
+        Lê conteúdo textual de um item do Drive de forma transparente tanto para arquivos
+        binários (`.md`, `.txt`, `.json`) quanto para Google Docs nativos (D5).
+        """
+        if mime_type == GOOGLE_DOC_MIME_TYPE:
+            return self.export_google_doc_text(file_id, encoding=encoding)
+        try:
+            return self.download_file_text(file_id, encoding=encoding)
+        except HttpError as err:
+            status = getattr(getattr(err, "resp", None), "status", None)
+            reasons = _extract_http_error_reasons(err)
+            if status == 403 and "fileNotDownloadable" in reasons:
+                return self.export_google_doc_text(file_id, encoding=encoding)
+            raise
+
+    def upload_text_atomic(
+        self,
+        content: str,
+        folder_id: str,
+        target_name: str,
+        *,
+        mime_type: str = "text/plain; charset=utf-8",
+        min_bytes: int = 1,
+        replace_existing: bool = True,
+        encoding: str = "utf-8",
+    ) -> dict[str, Any]:
+        """Grava texto em arquivo temporário com `fsync` e executa `upload_file_atomic`."""
+        raw_bytes = (content or "").encode(encoding)
+        tmp_path: str | None = None
+        try:
+            with tempfile.NamedTemporaryFile(delete=False) as tf:
+                tmp_path = tf.name
+                tf.write(raw_bytes)
+                tf.flush()
+                os.fsync(tf.fileno())
+            return self.upload_file_atomic(
+                tmp_path,
+                folder_id,
+                target_name,
+                mime_type=mime_type,
+                min_bytes=min_bytes,
+                replace_existing=replace_existing,
+            )
+        finally:
+            if tmp_path and os.path.exists(tmp_path):
+                try:
+                    os.remove(tmp_path)
+                except OSError:
+                    pass
 
     def download_file_to_path(self, file_id: str, dest_path: str) -> int:
         """Baixa `file_id` de forma atômica via arquivo temporário no mesmo diretório."""

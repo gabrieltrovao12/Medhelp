@@ -43,7 +43,9 @@ _PUBLIC_SAFE_TOKENS: frozenset[str] = frozenset(
         "PREVIEW",
         "GERAR",
         "APPLICATION/PDF",
+        "APPLICATION/JSON",
         "TEXT/MARKDOWN",
+        "TEXT/PLAIN",
     }
 )
 
@@ -69,6 +71,14 @@ _REDACTION_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
     (
         re.compile(r"https?://www\.googleapis\.com/(?:upload/)?drive/v3/[^\s\"'<>)\]]+"),
         "[DRIVE_API_URL_REDACTED]",
+    ),
+    (
+        re.compile(r"https?://www\.googleapis\.com/youtube/v3/[^\s\"'<>)\]]+"),
+        "[YOUTUBE_API_URL_REDACTED]",
+    ),
+    (
+        re.compile(r"([?&]key=)[^&\s\"'<>)\]]+"),
+        r"\1[API_KEY_REDACTED]",
     ),
     (
         re.compile(r"https?://oauth2\.googleapis\.com/token[^\s\"'<>)\]]*"),
