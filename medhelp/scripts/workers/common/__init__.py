@@ -19,6 +19,11 @@ from .folders_config import (
     pick_first_id,
     resolve_target_turmas,
 )
+from .gas_webhook import (
+    ACCEPTED_GAS_WEBHOOK_STATUSES,
+    RETRYABLE_GAS_HTTP_CODES,
+    trigger_gas_webhook,
+)
 from .gemini_client import (
     DEFAULT_GEMINI_FLASH_MODELS,
     GEMINI_HTTP_TIMEOUT_MS,
@@ -38,6 +43,7 @@ from .log_guard import (
 )
 
 __all__ = [
+    "ACCEPTED_GAS_WEBHOOK_STATUSES",
     "BaseGeminiFlashClient",
     "DEFAULT_GEMINI_FLASH_MODELS",
     "DriveAuthConfigError",
@@ -48,6 +54,7 @@ __all__ = [
     "GEMINI_HTTP_TIMEOUT_MS",
     "GeminiApiFatalError",
     "KNOWN_TURMA_DEFAULTS",
+    "RETRYABLE_GAS_HTTP_CODES",
     "anonymize_item",
     "build_default_router",
     "build_medical_safety_settings",
@@ -66,4 +73,5 @@ __all__ = [
     "resolve_target_turmas",
     "sanitize_exception",
     "sanitize_text",
+    "trigger_gas_webhook",
 ]

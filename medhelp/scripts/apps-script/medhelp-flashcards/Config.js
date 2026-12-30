@@ -19,6 +19,7 @@ const CONFIG = {
   DAISY_CHAIN_DELAY_MS:    60 * 1000,       // Retomada automática em 1 min após timeout parcial
   WEBHOOK_ASYNC_DELAY_MS:  3000,            // Atraso para execução assíncrona via doPost
   LOCK_TIMEOUT_MS:         10000,           // Espera máxima pelo LockService
+  MAX_LOCK_RETRIES:        5,               // Reagendamentos máximos de one-shot quando ScriptLock estiver ocupado
   MAX_PDF_BYTES:           18 * 1024 * 1024, // 18 MB (margem segura antes de Base64 para API REST)
 
   /**

@@ -3,6 +3,7 @@
 // ============================================================
 
 const _TRIGGER_CONTINUACAO_TUTORIA = 'continuarFlashcardsDeTutoria';
+const _PROP_PRIORITY_TURMA_TUTORIA = 'TUTORIA_WEBHOOK_PRIORITY_TURMA';
 const _REGEX_PDF_CONSOLIDADO_TUTORIA = /(?:—|–|-)\s*completo\.pdf$/i;
 const _REGEX_PREFIXO_OCULTO_TUTORIA = /^(?:\.|_|~\$)/;
 
@@ -29,17 +30,18 @@ function _deveIgnorarPdfTutoria(nomeArquivo) {
 
 /**
  * Entry point protegido por LockService para geração de flashcards de Tutoria (bi-turma).
+ * @param {{reagendarHandler?: string}} [opcoes]
  */
-function processarFlashcardsDeTutoria() {
-  executarComLock('processarFlashcardsDeTutoria', _executarCicloFlashcardsTutoria);
+function processarFlashcardsDeTutoria(opcoes) {
+  executarComLock('processarFlashcardsDeTutoria', _executarCicloFlashcardsTutoria, opcoes);
 }
 
 /**
- * Entry point para trigger one-shot Daisy-Chain.
+ * Entry point para trigger one-shot (Webhook imediato pós-`modo=gerar` ou Daisy-Chain).
  */
 function continuarFlashcardsDeTutoria() {
   _limparTriggersFlashcards(_TRIGGER_CONTINUACAO_TUTORIA);
-  processarFlashcardsDeTutoria();
+  processarFlashcardsDeTutoria({ reagendarHandler: _TRIGGER_CONTINUACAO_TUTORIA });
 }
 
 /**
@@ -57,8 +59,19 @@ function _executarCicloFlashcardsTutoria() {
     return;
   }
 
-  const turmasTutoria = getTurmasAtivasTutoria();
-  console.log(`[TURMA_ROUTER] Turmas com pasta de Tutoria ativa: ${turmasTutoria.join(', ')}`);
+  const turmasBase = getTurmasAtivasTutoria();
+  const turmaPrioritaria = String(_getScriptPropertySafe(_PROP_PRIORITY_TURMA_TUTORIA) || '')
+    .trim()
+    .toUpperCase();
+  const turmasTutoria = (turmaPrioritaria && turmasBase.includes(turmaPrioritaria))
+    ? [turmaPrioritaria].concat(turmasBase.filter(sigla => sigla !== turmaPrioritaria))
+    : turmasBase;
+
+  if (turmaPrioritaria && turmasBase.includes(turmaPrioritaria)) {
+    console.log(`[TURMA_ROUTER] Prioridade de webhook ativa para Tutoria: ${turmaPrioritaria} -> [${turmasTutoria.join(', ')}]`);
+  } else {
+    console.log(`[TURMA_ROUTER] Turmas com pasta de Tutoria ativa: ${turmasTutoria.join(', ')}`);
+  }
 
   let totalLotesSalvos = 0;
   let totalCardsGerados = 0;
@@ -133,6 +146,8 @@ function _executarCicloFlashcardsTutoria() {
 
   if (atingiuTimeout) {
     _agendarTriggerFlashcards(_TRIGGER_CONTINUACAO_TUTORIA, CONFIG.DAISY_CHAIN_DELAY_MS || 60000);
+  } else if (turmaPrioritaria) {
+    _deleteScriptPropertySafe(_PROP_PRIORITY_TURMA_TUTORIA);
   }
 
   NotificationUtils.sendExecutionReport({

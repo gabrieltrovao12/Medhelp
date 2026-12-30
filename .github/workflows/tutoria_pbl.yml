@@ -136,6 +136,9 @@ jobs:
           MEDHELP_FOLDERS_JSON: ${{ secrets.MEDHELP_FOLDERS_JSON }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GAS_WEBHOOK_FLASHCARDS_URL: ${{ secrets.GAS_WEBHOOK_FLASHCARDS_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          WEBHOOK_FLASHCARDS_SECRET: ${{ secrets.WEBHOOK_FLASHCARDS_SECRET }}
           INPUT_TURMA: ${{ inputs.turma }}
           INPUT_MODO: ${{ inputs.modo }}
           INPUT_PASTA_SESSAO: ${{ inputs.pasta_sessao }}

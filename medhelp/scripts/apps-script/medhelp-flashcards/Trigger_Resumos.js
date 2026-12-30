@@ -6,9 +6,10 @@ const _TRIGGER_CONTINUACAO_RESUMOS = 'continuarFlashcardsDeResumos';
 
 /**
  * Entry point protegido por LockService (acionado por Trigger Temporal ou Webhook assíncrono).
+ * @param {{reagendarHandler?: string}} [opcoes]
  */
-function processarFlashcardsDeResumos() {
-  executarComLock('processarFlashcardsDeResumos', _executarCicloFlashcardsResumos);
+function processarFlashcardsDeResumos(opcoes) {
+  executarComLock('processarFlashcardsDeResumos', _executarCicloFlashcardsResumos, opcoes);
 }
 
 /**
@@ -16,7 +17,7 @@ function processarFlashcardsDeResumos() {
  */
 function continuarFlashcardsDeResumos() {
   _limparTriggersFlashcards(_TRIGGER_CONTINUACAO_RESUMOS);
-  processarFlashcardsDeResumos();
+  processarFlashcardsDeResumos({ reagendarHandler: _TRIGGER_CONTINUACAO_RESUMOS });
 }
 
 /**

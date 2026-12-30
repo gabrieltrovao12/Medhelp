@@ -75,6 +75,7 @@ from .pdf_inspector import (
 )
 from .runner import (
     _merge_session_parameters,
+    acionar_webhook_flashcards_tutoria,
     build_session_params_from_cli_and_env,
     converter_roteiro_para_config_raw,
     main,
@@ -202,6 +203,7 @@ __all__ = [
     "VideoComplementarItemFlowable",
     "WHITELIST_CANAL_REGEX",
     "YouTubeQuotaError",
+    "acionar_webhook_flashcards_tutoria",
     "adicionar_videos",
     "aplicar_fusoes",
     "aplicar_offsets_deterministicos",

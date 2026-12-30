@@ -9,7 +9,7 @@
 | Ação que você quer fazer | O que VOCÊ faz | O que roda 100% AUTOMÁTICO | Onde o resultado final aparece |
 | :--- | :--- | :--- | :--- |
 | **Transformar aula gravada em Resumo + Flashcards + PDF Premium** | Jogar áudio (e slides) em `Entrada - {TURMA}` | Vigia GAS (10 min) → GitHub Actions (`transcribe_aulas`) → Resumo GAS → Flashcards GAS → GitHub Actions (`pdf_premium`) | PDF em `PDFs_Premium - {TURMA}` e Flashcards em `Flashcards` |
-| **Gerar PDFs de Tutoria PBL + Flashcards de Tutoria** | Salvar roteiro do NotebookLM no Drive → rodar `preview` → conferir `PREVIEW.md` → rodar `gerar` | GitHub Actions (`tutoria_pbl`) recorta livros, cura YouTube e sobe PDFs → Flashcards GAS (a cada 6h) gera os cards da Tutoria | PDFs em `Tutoria - {TURMA}/saida` e Flashcards em `Flashcards/Modular` (UNDB) ou `Flashcards - CEUMA` |
+| **Gerar PDFs de Tutoria PBL + Flashcards de Tutoria** | Salvar roteiro do NotebookLM no Drive → rodar `preview` → conferir `PREVIEW.md` → rodar `gerar` | GitHub Actions (`tutoria_pbl`) recorta livros, cura YouTube, sobe PDFs e **aciona na hora o webhook de Flashcards** (com relógio de 6h como rede de segurança) | PDFs em `Tutoria - {TURMA}/saida` e Flashcards em `Flashcards/Modular` (UNDB) ou `Flashcards - CEUMA` em poucos minutos |
 | **Atualizar Catálogo de Materiais do Portal (`materiais.html`)** | Copiar/mover o PDF pronto para a pasta pública do módulo/disciplina no Drive | Apps Script (`medhelp-catalogo-drive`) varre o Drive a cada **15 min** e publica no GitHub Pages se houver novidade | Portal Web → `materiais.html` |
 | **Publicar Flashcards ou Simulados no Portal Web** | Rodar script Python local (`publicar_flashcards_site.py` ou `publicar_questoes_site.py`) + `git push` | GitHub Pages republica o site em ~1 min | Portal Web → `flashcards.html` / `questoes.html` |
 | **Atualizar imagem Docker dos Workers** | Só se mexer em `Dockerfile` ou `requirements.txt` + `git push` na `main` | GitHub Actions (`build_worker_image.yml`) reconstrói e publica no GHCR | `ghcr.io/gabrieltrovao12/medhelp-worker:latest` |
@@ -95,7 +95,7 @@ flowchart TD
     E -- "Não (ajustar offset, roteiro ou fusões)" --> A
     E -- "Sim" --> F["4. Actions: tutoria_pbl.yml (modo = gerar)"]
     F --> G["Gera PDFs Variação C em Tutoria - TURMA / saida"]
-    G --> H["5. Apps Script: medhelp-flashcards (a cada 6h) gera Flashcards da Tutoria"]
+    G --> H["5. Webhook imediato -> Apps Script: medhelp-flashcards gera Flashcards da Tutoria em ~2-3 min"]
 ```
 
 #### O que VOCÊ precisa fazer
@@ -138,10 +138,10 @@ flowchart TD
    - Vá em `Actions → Tutoria PBL → Run workflow`.
    - Selecione a mesma `turma` e `pasta_sessao`, troque `modo` para **`gerar`** e execute. *(Os parâmetros do `preview` já ficam lembrados em `sessao.json`.)*
 7. **Entrega final aos alunos:**
-   - Os PDFs prontos caem automaticamente em `Tutoria - {TURMA} / saida` (e o `medhelp-flashcards` detecta essa pasta automaticamente a cada **6h** para gerar os flashcards — ignorando o `* — Completo.pdf` caso você tenha ativado essa opção).
+   - Os PDFs prontos caem automaticamente em `Tutoria - {TURMA} / saida` e o `tutoria_worker.py` **aciona imediatamente o webhook do `medhelp-flashcards`** (`modo: "tutoria"`), deixando o consolidado de flashcards pronto em poucos minutos (ignorando o `* — Completo.pdf` caso você tenha ativado essa opção; o relógio de **6h** permanece ativo como rede de segurança).
    - Copie/mova os PDFs prontos para a pasta pública do problema (ex.: `Módulo de Dor - Tutoria / Problema 04`). Em até **15 min**, eles aparecem no Portal (`materiais.html`).
 
-> **Dica (saída isolada sem disparar flashcards):** Se um dia quiser gerar PDFs de teste sem cair na pasta oficial `saida/` monitorada pelos flashcards, adicione `pasta_saida: local` no frontmatter YAML do roteiro (ou no `sessao.json`). Os PDFs serão salvos em `Problema 04/saida/`.
+> **Dica (saída isolada sem disparar flashcards):** Se um dia quiser gerar PDFs de teste sem cair na pasta oficial `saida/` monitorada pelos flashcards, adicione `pasta_saida: local` (ou `disparar_flashcards: false`) no frontmatter YAML do roteiro (ou no `sessao.json`). Com `pasta_saida: local`, os PDFs serão salvos em `Problema 04/saida/` e o webhook de flashcards será pulado automaticamente.
 
 ---
 
@@ -176,7 +176,7 @@ Logística - {TURMA}
 │   │   ├── PREVIEW.md                    👀 [VOCÊ LÊ] Relatório de conferência gerado pelo modo=preview/gerar
 │   │   ├── config.json / sessao.json     🤖 [AUTO] Cache e estado salvos automaticamente pelo worker
 │   │   └── saida/                        ⚙️ [OPCIONAL] Só usado se você definir pasta_saida: local
-│   └── saida/                            📤 [VOCÊ PEGA + AUTO] Destino padrão dos PDFs finais; monitorada pelo Flashcards (6h)
+│   └── saida/                            📤 [VOCÊ PEGA + AUTO] Destino padrão dos PDFs finais; dispara Flashcards via webhook imediato (+ fallback 6h)
 │
 └── Flashcards - {TURMA}/                 📤 [VOCÊ PEGA] Flashcards .md gerados automaticamente
     ├── (UNDB tem subpastas por categoria: TFC, LHM, Conferência/Modular, Lacuna Zero + geral)
@@ -205,7 +205,7 @@ Qualquer PDF que você jogar dentro destas pastas aparece automaticamente em `ma
 | **Apps Script (`automacao-transcricoes`)** | `vigiarEntradaAudios` | A cada **10 min** | Detecta áudios/subpastas estabilizados há ≥ 5 min e aciona o GitHub Actions `transcribe_aulas` |
 | **Apps Script (`automacao-transcricoes`)** | `processarNovasTranscricoes` | Webhook imediato + rede de segurança a cada **2h** | Transforma `.txt` em Resumo `.md` + YouTube e aciona webhook de Flashcards |
 | **Apps Script (`medhelp-flashcards`)** | `processarFlashcardsDeResumos` | Webhook imediato + rede de segurança a cada **4h** | Gera Flashcards dos Resumos `.md` e aciona o GitHub Actions `gerar_pdf_premium` |
-| **Apps Script (`medhelp-flashcards`)** | `processarFlashcardsDeTutoria` | A cada **6h** | Lê `Tutoria - {TURMA}/saida` e gera o consolidado de Flashcards da Tutoria |
+| **Apps Script (`medhelp-flashcards`)** | `processarFlashcardsDeTutoria` | Webhook imediato pós-`modo=gerar` + rede de segurança a cada **6h** | Lê `Tutoria - {TURMA}/saida` e gera o consolidado de Flashcards da Tutoria |
 | **Apps Script (`medhelp-catalogo-drive`)** | Sincronizador do Catálogo | A cada **15 min** | Varre as pastas públicas do Drive e atualiza `materiais-data.json` no GitHub Pages |
 
 ---
@@ -221,4 +221,4 @@ Qualquer PDF que você jogar dentro destas pastas aparece automaticamente em `ma
 - **Na Tutoria, o `preview` deu erro de página fora do limite ou texto errado:**
   - Abra `PREVIEW.md` na pasta da sessão no Drive, veja qual livro/página deu divergência, corrija o número no `offsets.json` (ou no `roteiro.md`) e rode `modo: preview` novamente.
 - **Os notebooks do Colab ainda servem para algo?**
-  - Apenas como **plano B de emergência** (`scripts/colab/`). Na rotina normal, tudo roda via **GitHub Actions + Apps Script**.
+  - Os notebooks legados do Colab foram descontinuados e removidos no Item 46; toda a operação roda 100% via **GitHub Actions + Apps Script**.

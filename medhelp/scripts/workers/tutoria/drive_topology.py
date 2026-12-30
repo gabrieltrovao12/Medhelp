@@ -697,6 +697,7 @@ def render_preview_markdown(
     diagnostics: Sequence[str],
     pdfs_gerados: Sequence[str] = (),
     sobras_saida: Sequence[str] = (),
+    flashcards_webhook_status: str = "",
     timestamp_utc: str | None = None,
 ) -> str:
     """
@@ -757,6 +758,17 @@ def render_preview_markdown(
         lines.append("")
         for pdf_name in pdfs_gerados:
             lines.append(f"- ✅ `{pdf_name}`")
+        wh_status_messages = {
+            "agendado": "- ⚡ **Flashcards de Tutoria:** `Acionado imediatamente via webhook (cards prontos em poucos minutos)`",
+            "pulado_saida_local": "- ℹ️ **Flashcards de Tutoria:** `Pulado (pasta_saida isolada fora da pasta oficial monitorada)`",
+            "pulado_desativado": "- ℹ️ **Flashcards de Tutoria:** `Desativado nesta sessão (disparar_flashcards: false)`",
+            "pulado_dry_run": "- ℹ️ **Flashcards de Tutoria:** `Pulado em simulação (dry-run)`",
+            "nao_configurado": "- ℹ️ **Flashcards de Tutoria:** `GAS_WEBHOOK_FLASHCARDS_URL não configurada (fallback automático no relógio de 6h)`",
+            "falha_fallback_6h": "- ⚠️ **Flashcards de Tutoria:** `Falha transitória no webhook imediato — PDFs salvos; o relógio de 6h processará os cards`",
+        }
+        if flashcards_webhook_status in wh_status_messages:
+            lines.append("")
+            lines.append(wh_status_messages[flashcards_webhook_status])
         if sobras_saida:
             lines.append("")
             lines.append(

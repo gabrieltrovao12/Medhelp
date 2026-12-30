@@ -22,6 +22,7 @@ import httpx
 from pypdf import PdfReader
 
 from common.drive_client import DriveClient, DriveError
+from common.gas_webhook import trigger_gas_webhook
 from common.log_guard import (
     anonymize_item,
     configure_safe_logging,
@@ -65,6 +66,7 @@ from tutoria.schemas import (
     TutoriaGeminiClient,
     TutoriaValidationError,
     TutoriaWorkerError,
+    _GENERATED_COMPLETO_PDF_RE,
     _parse_bool_flag,
     extract_roteiro_frontmatter,
     is_explicit_clear_fusoes,
@@ -150,6 +152,9 @@ def _merge_session_parameters(
         ),
         incluir_rodape_paginas=_resolve_bool(
             "incluir_rodape_paginas", cli_params.incluir_rodape_paginas, True
+        ),
+        disparar_flashcards=_resolve_bool(
+            "disparar_flashcards", cli_params.disparar_flashcards, True
         ),
         forcar_reconversao=cli_params.forcar_reconversao,
         recurar_videos=cli_params.recurar_videos,
@@ -548,6 +553,120 @@ def _execute_preview_mode(
     )
 
 
+def acionar_webhook_flashcards_tutoria(
+    webhook_url: str,
+    *,
+    turma: str,
+    webhook_secret: str | None = None,
+    http_client: httpx.Client | None = None,
+    timeout_sec: float = 30.0,
+    max_retries: int = 3,
+    base_delay: float = 1.5,
+    sleep_fn: Callable[[float], None] = time.sleep,
+    logger: logging.Logger | None = None,
+) -> bool:
+    """
+    Aciona o endpoint `doPost` do `medhelp-flashcards` com `modo="tutoria"` e `turma`,
+    agendando imediatamente a geração dos flashcards dos objetivos recém-enviados.
+    """
+    extra: dict[str, Any] = {"modo": "tutoria"}
+    sigla = (turma or "").strip().upper()
+    if sigla:
+        extra["turma"] = sigla
+
+    return trigger_gas_webhook(
+        webhook_url,
+        target_label="medhelp-flashcards (tutoria)",
+        env_var_hint="GAS_WEBHOOK_FLASHCARDS_URL",
+        origem="github-actions-tutoria",
+        webhook_secret=webhook_secret,
+        extra_payload=extra,
+        http_client=http_client,
+        timeout_sec=timeout_sec,
+        max_retries=max_retries,
+        base_delay=base_delay,
+        sleep_fn=sleep_fn,
+        logger=logger,
+    )
+
+
+def _dispatch_tutoria_flashcards_webhook(
+    ctx: _SessionRuntimeContext,
+    *,
+    output_folder_id: str,
+    pdfs_gerados: Sequence[str],
+    flashcards_webhook_url: str | None = None,
+    flashcards_webhook_secret: str | None = None,
+    webhook_http_client: httpx.Client | None = None,
+    sleep_fn: Callable[[float], None] = time.sleep,
+    log: logging.Logger,
+) -> tuple[bool, str]:
+    """
+    Avalia as guardas operacionais e dispara o webhook do `medhelp-flashcards` (fail-safe)
+    ao término de `modo=gerar`, retornando `(disparado_ok, status_code)`.
+    """
+    ep = ctx.effective_params
+    if ep.dry_run:
+        return False, "pulado_dry_run"
+
+    if not ep.disparar_flashcards:
+        log.info(
+            "[%s] Disparo imediato de flashcards desativado nesta sessao (disparar_flashcards=false).",
+            ctx.turma_cfg.sigla,
+        )
+        return False, "pulado_desativado"
+
+    if not ctx.turma_cfg.tutoria_saida_id or output_folder_id != ctx.turma_cfg.tutoria_saida_id:
+        log.info(
+            "[%s] Disparo imediato de flashcards omitido (pasta_saida isolada fora da pasta oficial monitorada).",
+            ctx.turma_cfg.sigla,
+        )
+        return False, "pulado_saida_local"
+
+    pdfs_objetivos_validos = [
+        nm for nm in pdfs_gerados if not _GENERATED_COMPLETO_PDF_RE.search(normalizar_nfc(nm))
+    ]
+    if not pdfs_objetivos_validos:
+        return False, ""
+
+    eff_wh_url = (
+        flashcards_webhook_url
+        if flashcards_webhook_url is not None
+        else os.environ.get("GAS_WEBHOOK_FLASHCARDS_URL", "")
+    ).strip()
+    if not eff_wh_url:
+        log.info(
+            "[%s] GAS_WEBHOOK_FLASHCARDS_URL nao configurada; flashcards ficarao para o trigger periodico de 6h.",
+            ctx.turma_cfg.sigla,
+        )
+        return False, "nao_configurado"
+
+    if flashcards_webhook_secret is not None:
+        eff_wh_secret = flashcards_webhook_secret.strip()
+    else:
+        eff_wh_secret = (
+            (os.environ.get("WEBHOOK_FLASHCARDS_SECRET") or "").strip()
+            or (os.environ.get("WEBHOOK_SECRET") or "").strip()
+        )
+
+    wh_disparado = acionar_webhook_flashcards_tutoria(
+        eff_wh_url,
+        turma=ctx.turma_cfg.sigla,
+        webhook_secret=eff_wh_secret,
+        http_client=webhook_http_client,
+        sleep_fn=sleep_fn,
+        logger=log,
+    )
+    if not wh_disparado:
+        log.warning(
+            "[%s] Disparo imediato de flashcards falhou; os PDFs permanecem salvos no Drive para o trigger periodico de 6h do GAS.",
+            ctx.turma_cfg.sigla,
+        )
+        return False, "falha_fallback_6h"
+
+    return True, "agendado"
+
+
 def _render_and_upload_pdfs(
     ctx: _SessionRuntimeContext,
     *,
@@ -561,6 +680,10 @@ def _render_and_upload_pdfs(
     roteiro_convertido: bool,
     livros_baixados: int,
     total_videos: int,
+    flashcards_webhook_url: str | None = None,
+    flashcards_webhook_secret: str | None = None,
+    webhook_http_client: httpx.Client | None = None,
+    sleep_fn: Callable[[float], None] = time.sleep,
     log: logging.Logger,
 ) -> TutoriaExecutionResult:
     ep = ctx.effective_params
@@ -655,6 +778,17 @@ def _render_and_upload_pdfs(
             if normalizar_nfc(str(f.get("name") or "")) not in gerados_set
         )
 
+    wh_disparado, wh_status = _dispatch_tutoria_flashcards_webhook(
+        ctx,
+        output_folder_id=output_folder_id,
+        pdfs_gerados=pdfs_gerados,
+        flashcards_webhook_url=flashcards_webhook_url,
+        flashcards_webhook_secret=flashcards_webhook_secret,
+        webhook_http_client=webhook_http_client,
+        sleep_fn=sleep_fn,
+        log=log,
+    )
+
     preview_final_md = render_preview_markdown(
         turma_cfg=ctx.turma_cfg,
         params=ep,
@@ -665,6 +799,7 @@ def _render_and_upload_pdfs(
         diagnostics=diagnostics,
         pdfs_gerados=pdfs_gerados,
         sobras_saida=sobras_saida,
+        flashcards_webhook_status=wh_status,
     )
     if not ep.dry_run:
         drive_client.upload_text_atomic(
@@ -676,12 +811,13 @@ def _render_and_upload_pdfs(
         )
 
     log.info(
-        "[%s] Geracao concluida para %s: pdfs_enviados=%d, sobras_antigas=%d, livros_baixados=%d.",
+        "[%s] Geracao concluida para %s: pdfs_enviados=%d, sobras_antigas=%d, livros_baixados=%d, flashcards_webhook=%s.",
         ctx.turma_cfg.sigla,
         ctx.sess_tag,
         len(pdfs_gerados),
         len(sobras_saida),
         livros_baixados,
+        wh_status or "n/a",
     )
     return TutoriaExecutionResult(
         turma=ctx.turma_cfg.sigla,
@@ -696,6 +832,8 @@ def _render_and_upload_pdfs(
         alertas_count=len(diagnostics),
         pdfs_gerados=pdfs_gerados,
         sobras_saida=sobras_saida,
+        flashcards_webhook_disparado=wh_disparado,
+        flashcards_webhook_status=wh_status,
         preview_markdown=preview_final_md,
     )
 
@@ -708,6 +846,9 @@ def run_tutoria_session(
     gemini_client: TutoriaGeminiClient | None = None,
     youtube_api_key: str | None = None,
     http_client: httpx.Client | None = None,
+    flashcards_webhook_url: str | None = None,
+    flashcards_webhook_secret: str | None = None,
+    webhook_http_client: httpx.Client | None = None,
     explicit_overrides: dict[str, bool] | None = None,
     cli_direct_overrides: dict[str, bool] | None = None,
     sleep_fn: Callable[[float], None] = time.sleep,
@@ -843,6 +984,10 @@ def run_tutoria_session(
             roteiro_convertido=roteiro_convertido,
             livros_baixados=livros_baixados,
             total_videos=total_videos,
+            flashcards_webhook_url=flashcards_webhook_url,
+            flashcards_webhook_secret=flashcards_webhook_secret,
+            webhook_http_client=webhook_http_client,
+            sleep_fn=sleep_fn,
             log=log,
         )
 
@@ -872,6 +1017,16 @@ def build_session_params_from_cli_and_env(
     parser.add_argument("--gerar-pdf-completo", default=None, help="true/false para gerar PDF único consolidado")
     parser.add_argument("--incluir-indice-fontes", default=None, help="true/false para Fontes Incluídas na capa")
     parser.add_argument("--incluir-rodape-paginas", default=None, help="true/false para carimbo discreto nas páginas")
+    parser.add_argument(
+        "--disparar-flashcards",
+        default=None,
+        help="true/false para acionar webhook imediato do medhelp-flashcards apos modo=gerar",
+    )
+    parser.add_argument(
+        "--sem-webhook-flashcards",
+        action="store_true",
+        help="Desativar disparo imediato do webhook medhelp-flashcards nesta execucao",
+    )
     parser.add_argument(
         "--forcar-reconversao",
         action="store_true",
@@ -908,6 +1063,10 @@ def build_session_params_from_cli_and_env(
     comp_raw, ov_cmp = _pick_raw(args.gerar_pdf_completo, "INPUT_GERAR_PDF_COMPLETO")
     fontes_raw, ov_fnt = _pick_raw(args.incluir_indice_fontes, "INPUT_INCLUIR_INDICE_FONTES")
     rodape_raw, ov_rod = _pick_raw(args.incluir_rodape_paginas, "INPUT_INCLUIR_RODAPE_PAGINAS")
+    flash_raw, ov_fls = _pick_raw(args.disparar_flashcards, "INPUT_DISPARAR_FLASHCARDS")
+    if args.sem_webhook_flashcards:
+        flash_raw = "false"
+        ov_fls = True
 
     dry_run_flag = bool(args.dry_run) or _parse_bool_flag(source.get("INPUT_DRY_RUN"), False)
     forcar_flag = bool(args.forcar_reconversao) or _parse_bool_flag(
@@ -931,10 +1090,14 @@ def build_session_params_from_cli_and_env(
         "gerar_pdf_completo": ov_cmp,
         "incluir_indice_fontes": ov_fnt,
         "incluir_rodape_paginas": ov_rod,
+        "disparar_flashcards": ov_fls,
         "_cli_curar_videos": args.curar_videos is not None,
         "_cli_gerar_pdf_completo": args.gerar_pdf_completo is not None,
         "_cli_incluir_indice_fontes": args.incluir_indice_fontes is not None,
         "_cli_incluir_rodape_paginas": args.incluir_rodape_paginas is not None,
+        "_cli_disparar_flashcards": (
+            args.disparar_flashcards is not None or bool(args.sem_webhook_flashcards)
+        ),
     }
 
     params = SessionParameters(
@@ -949,6 +1112,7 @@ def build_session_params_from_cli_and_env(
         gerar_pdf_completo=_parse_bool_flag(comp_raw, False),
         incluir_indice_fontes=_parse_bool_flag(fontes_raw, True),
         incluir_rodape_paginas=_parse_bool_flag(rodape_raw, True),
+        disparar_flashcards=_parse_bool_flag(flash_raw, True),
         forcar_reconversao=forcar_flag,
         recurar_videos=recurar_flag,
         dry_run=dry_run_flag,

@@ -94,7 +94,7 @@ _GENERATED_OBJ_PDF_RE = re.compile(
     re.IGNORECASE,
 )
 _GENERATED_COMPLETO_PDF_RE = re.compile(
-    r"(?:—|-)\s*completo\.pdf$",
+    r"(?:—|–|-)\s*completo\.pdf$",
     re.IGNORECASE,
 )
 _DRIVE_FOLDER_URL_RE = re.compile(r"/folders/([A-Za-z0-9_-]{16,})")
@@ -343,6 +343,7 @@ class SessionParameters:
     gerar_pdf_completo: bool = False
     incluir_indice_fontes: bool = True
     incluir_rodape_paginas: bool = True
+    disparar_flashcards: bool = True
     forcar_reconversao: bool = False
     recurar_videos: bool = False
     dry_run: bool = False
@@ -362,6 +363,8 @@ class TutoriaExecutionResult:
     alertas_count: int = 0
     pdfs_gerados: list[str] = field(default_factory=list)
     sobras_saida: list[str] = field(default_factory=list)
+    flashcards_webhook_disparado: bool = False
+    flashcards_webhook_status: str = ""
     preview_markdown: str = ""
 
 
@@ -560,6 +563,9 @@ def extract_roteiro_frontmatter(raw_text: str) -> tuple[dict[str, Any], str]:
         "incluir_rodape_paginas": "incluir_rodape_paginas",
         "curar_videos": "curar_videos",
         "videos": "curar_videos",
+        "disparar_flashcards": "disparar_flashcards",
+        "acionar_flashcards": "disparar_flashcards",
+        "flashcards": "disparar_flashcards",
         "pasta_saida": "pasta_saida",
         "saida": "pasta_saida",
         "saída": "pasta_saida",
@@ -570,6 +576,7 @@ def extract_roteiro_frontmatter(raw_text: str) -> tuple[dict[str, Any], str]:
         "incluir_indice_fontes": True,
         "incluir_rodape_paginas": True,
         "curar_videos": True,
+        "disparar_flashcards": True,
     }
 
     for raw_line in header_block.splitlines():

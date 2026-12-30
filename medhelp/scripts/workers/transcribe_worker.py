@@ -57,6 +57,7 @@ from common.folders_config import (  # noqa: E402
     pick_first_id as _pick_first_id,
     resolve_target_turmas as _resolve_target_turmas_common,
 )
+from common.gas_webhook import trigger_gas_webhook  # noqa: E402
 from common.gemini_client import (  # noqa: E402
     DEFAULT_GEMINI_FLASH_MODELS,
     GEMINI_HTTP_TIMEOUT_MS,
@@ -1428,86 +1429,26 @@ def acionar_webhook_transcricoes(
 ) -> bool:
     """
     Aciona o endpoint `doPost` do `automacao-transcricoes` (seguindo `302 -> GET` do Apps Script)
-    com Exponential Backoff + Full Jitter e validação do JSON `status in ('agendado', 'sucesso')`.
+    via cliente DRY `common.gas_webhook.trigger_gas_webhook`.
     """
-    log = logger or logging.getLogger("medhelp.worker")
-    url = (webhook_url or "").strip()
-    if not url:
-        log.warning("[WEBHOOK] GAS_WEBHOOK_TRANSCRICOES_URL nao configurada; disparo pulado.")
-        return False
-
-    register_mask(url)
-    secret = (webhook_secret or "").strip()
-    if secret:
-        register_mask(secret)
-
-    payload: dict[str, Any] = {"origem": "github-actions-transcribe"}
+    extra: dict[str, Any] = {}
     if turmas_processadas:
-        payload["turmas"] = list(turmas_processadas)
-    if secret:
-        payload["token"] = secret
+        extra["turmas"] = list(turmas_processadas)
 
-    owns_client = http_client is None
-    client = http_client or httpx.Client(
-        follow_redirects=True,
-        timeout=httpx.Timeout(timeout_sec, connect=15.0),
+    return trigger_gas_webhook(
+        webhook_url,
+        target_label="automacao-transcricoes",
+        env_var_hint="GAS_WEBHOOK_TRANSCRICOES_URL",
+        origem="github-actions-transcribe",
+        webhook_secret=webhook_secret,
+        extra_payload=extra,
+        http_client=http_client,
+        timeout_sec=timeout_sec,
+        max_retries=max_retries,
+        base_delay=base_delay,
+        sleep_fn=sleep_fn,
+        logger=logger,
     )
-
-    try:
-        for attempt in range(max(1, max_retries)):
-            try:
-                resp = client.post(url, json=payload)
-                code = resp.status_code
-
-                if code == 200:
-                    try:
-                        body = resp.json()
-                    except ValueError:
-                        log.error("[WEBHOOK] HTTP 200 sem JSON valido (verifique implantacao Web App do GAS).")
-                        return False
-
-                    status = str(body.get("status") or "").strip().lower()
-                    if status in ("agendado", "sucesso"):
-                        log.info("[WEBHOOK] automacao-transcricoes acionado com sucesso (status=%s).", status)
-                        return True
-
-                    log.error("[WEBHOOK] Apps Script rejeitou o disparo (status=%s).", status or "desconhecido")
-                    return False
-
-                if code in (429, 500, 502, 503, 504) and attempt + 1 < max_retries:
-                    delay = random.uniform(0.5, max(0.8, base_delay * (2**attempt)))
-                    log.warning(
-                        "[WEBHOOK RETRY] HTTP %d na tentativa %d/%d -> aguardando %.2fs.",
-                        code,
-                        attempt + 1,
-                        max_retries,
-                        delay,
-                    )
-                    sleep_fn(delay)
-                    continue
-
-                log.error("[WEBHOOK] Falha HTTP %d ao acionar automacao-transcricoes.", code)
-                return False
-
-            except httpx.HTTPError as err:
-                if attempt + 1 < max_retries:
-                    delay = random.uniform(0.5, max(0.8, base_delay * (2**attempt)))
-                    log.warning(
-                        "[WEBHOOK RETRY] Excecao de rede na tentativa %d/%d (%s) -> aguardando %.2fs.",
-                        attempt + 1,
-                        max_retries,
-                        sanitize_exception(err),
-                        delay,
-                    )
-                    sleep_fn(delay)
-                    continue
-                log.error("[WEBHOOK] Falha definitiva de rede ao acionar GAS: %s", sanitize_exception(err))
-                return False
-    finally:
-        if owns_client:
-            client.close()
-
-    return False
 
 
 # ==============================================================================
